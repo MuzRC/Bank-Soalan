@@ -150,6 +150,30 @@
       "count": 30,
       "lastId": "SMN-030",
       "sha256": "a76743ff6b728bcddb72a9ffa484547651f0fc9934bdf502d38f7fb0beb4dd36"
+    },
+    "sejarah/asas.json": {
+      "version": 1,
+      "count": 30,
+      "lastId": "SJA-030",
+      "sha256": "15033e3c7463a0f5bc93e47b74927693666f642bfa6a047118534633b695a805"
+    },
+    "sejarah/melaka.json": {
+      "version": 1,
+      "count": 30,
+      "lastId": "SJM-030",
+      "sha256": "e6be2ea265c4276ddfe8f3791958d1c408be072702d47649015dec417facc054"
+    },
+    "sejarah/negara.json": {
+      "version": 1,
+      "count": 30,
+      "lastId": "SJN-030",
+      "sha256": "e4a01b6cacad4f6df6a5b897e85687c156169d45b9b94aab3a19762929c59f2e"
+    },
+    "sejarah/warisan.json": {
+      "version": 1,
+      "count": 30,
+      "lastId": "SJW-030",
+      "sha256": "1815ebf26ebdc84e36e6f53d48301adc1189b38fd3cb73db655d61404b2f2e8d"
     }
   }
 }
