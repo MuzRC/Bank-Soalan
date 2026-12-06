@@ -127,6 +127,30 @@
       "lastId": "MUK-030",
       "sha256": "3e2b5190dda5029e3cf2fd29ed4f050c1ebc51f62104d7bd03d4d2f1997c9c81"
     },
+    "pjpk/kecergasan.json": {
+      "version": 1,
+      "count": 30,
+      "lastId": "PJK-030",
+      "sha256": "c134960dede902df6c8fd9dd45dbb86d0f4539cfacc3b6122714d861b0b01e86"
+    },
+    "pjpk/keselamatan.json": {
+      "version": 1,
+      "count": 30,
+      "lastId": "PJL-030",
+      "sha256": "a8b6af8290893eac39339d5867a8d815040cc7aa21567744118bb1824947963c"
+    },
+    "pjpk/kesihatan.json": {
+      "version": 1,
+      "count": 30,
+      "lastId": "PJH-030",
+      "sha256": "73737d8e0dd726035c1d1f98b7ab08ed15814cf3f0e872a7a4a17b2be56bcf53"
+    },
+    "pjpk/sukan.json": {
+      "version": 1,
+      "count": 30,
+      "lastId": "PJS-030",
+      "sha256": "d6e47b284a823276f685fd6553db32515c54e4c49c7c119c98716a6e45921cbb"
+    },
     "rbt/bengkel.json": {
       "version": 2,
       "count": 30,
