@@ -61,6 +61,16 @@ object QuestionVectorArt {
             "psv_not_krocet" -> R.drawable.q_psv_not_krocet
             "psv_not_kuaver" -> R.drawable.q_psv_not_kuaver
 
+            // Pengetahuan Am & IQ: Simbol Malaysia & Pola Logik
+            "am_bendera_sabah" -> R.drawable.q_am_bendera_sabah
+            "am_bendera_sarawak" -> R.drawable.q_am_bendera_sarawak
+            "am_menara_petronas" -> R.drawable.q_am_menara_petronas
+            "am_bunga_rafflesia" -> R.drawable.q_am_bunga_rafflesia
+            "am_pola_bentuk" -> R.drawable.q_am_pola_bentuk
+            "am_pola_putaran" -> R.drawable.q_am_pola_putaran
+            "am_pola_bilangan" -> R.drawable.q_am_pola_bilangan
+            "am_pola_warna" -> R.drawable.q_am_pola_warna
+
             else -> null
         }
     }

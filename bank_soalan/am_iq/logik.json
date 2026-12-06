@@ -1,0 +1,401 @@
+{
+  "kategori": "am_iq",
+  "sub_kategori": "logik",
+  "tajuk": "Logik & Pola IQ",
+  "soalan": [
+    {
+      "id": "PAL-001",
+      "tahap": 1,
+      "gambar": "am_pola_bentuk",
+      "soalan": "Perhatikan pola bentuk berulang dalam rajah di atas. Apakah bentuk yang sepatutnya mengisi kotak bertanda soal (?)?",
+      "pilihan": [
+        "Bulatan merah",
+        "Segi tiga biru",
+        "Segi empat sama hijau",
+        "Bintang kuning"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Pola berulang setiap tiga bentuk: Bulatan merah -> Segi tiga biru -> Segi empat sama hijau. Selepas segi tiga biru yang kedua, jawapannya ialah segi empat sama hijau."
+    },
+    {
+      "id": "PAL-002",
+      "tahap": 2,
+      "gambar": "am_pola_putaran",
+      "soalan": "Anak panah dalam rajah di atas berputar 90° mengikut arah jam dari satu kotak ke kotak berikutnya. Ke arah manakah anak panah di kotak keempat (?) menunjuk?",
+      "pilihan": [
+        "Ke atas",
+        "Ke kanan",
+        "Ke bawah",
+        "Ke kiri"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Putaran 90° ikut arah jam: Atas -> Kanan -> Bawah -> Kiri."
+    },
+    {
+      "id": "PAL-003",
+      "tahap": 1,
+      "gambar": "am_pola_bilangan",
+      "soalan": "Perhatikan bilangan titik biru di dalam kotak pada rajah di atas (1, 3, 5, ...). Berapakah bilangan titik di dalam kotak keempat (?)?",
+      "pilihan": [
+        "6 titik",
+        "7 titik",
+        "8 titik",
+        "9 titik"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Setiap kotak bertambah 2 titik (nombor ganjil berturutan): 1, 3, 5, maka seterusnya ialah 5 + 2 = 7 titik."
+    },
+    {
+      "id": "PAL-004",
+      "tahap": 1,
+      "gambar": "am_pola_warna",
+      "soalan": "Lihat susunan berselang-seli dalam rajah di atas. Apakah objek yang patut berada di kotak bertanda soal (?)?",
+      "pilihan": [
+        "Bulatan besar jingga",
+        "Segi empat kecil ungu",
+        "Segi tiga hijau",
+        "Bulatan kecil biru"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Pola berselang-seli antara bulatan besar jingga dengan segi empat kecil ungu. Selepas bulatan besar jingga kelima, jawapannya ialah segi empat kecil ungu."
+    },
+    {
+      "id": "PAL-005",
+      "tahap": 1,
+      "soalan": "Apakah nombor seterusnya dalam turutan ini: 2, 4, 6, 8, ___?",
+      "pilihan": [
+        "9",
+        "10",
+        "11",
+        "12"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Pola ini bertambah 2 setiap langkah (nombor genap): 8 + 2 = 10."
+    },
+    {
+      "id": "PAL-006",
+      "tahap": 1,
+      "soalan": "Apakah huruf seterusnya dalam turutan ini: A, C, E, G, ___?",
+      "pilihan": [
+        "H",
+        "I",
+        "J",
+        "K"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Pola ini melangkau 1 huruf setiap kali: A (b) C (d) E (f) G (h) I."
+    },
+    {
+      "id": "PAL-007",
+      "tahap": 1,
+      "soalan": "Pilih satu perkataan yang TIDAK tergolong dalam kumpulan yang sama (ganjil):",
+      "pilihan": [
+        "Epal",
+        "Pisang",
+        "Mangga",
+        "Kerusi"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Epal, pisang, dan mangga ialah buah-buahan, manakala kerusi ialah perabot."
+    },
+    {
+      "id": "PAL-008",
+      "tahap": 1,
+      "soalan": "Lengkapkan analogi ini: Siang : Matahari :: Malam : _______.",
+      "pilihan": [
+        "Bulan",
+        "Awan",
+        "Pelangi",
+        "Hujan"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Matahari kelihatan pada waktu siang, manakala Bulan kelihatan pada waktu malam."
+    },
+    {
+      "id": "PAL-009",
+      "tahap": 1,
+      "soalan": "Lengkapkan analogi ini: Burung : Terbang :: Ikan : _______.",
+      "pilihan": [
+        "Berenang",
+        "Berlari",
+        "Melompat",
+        "Merangkak"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Cara pergerakan utama burung ialah terbang, manakala ikan ialah berenang."
+    },
+    {
+      "id": "PAL-010",
+      "tahap": 1,
+      "soalan": "Apakah nombor yang hilang dalam turutan menurun ini: 50, 45, 40, ___, 30?",
+      "pilihan": [
+        "32",
+        "35",
+        "38",
+        "36"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Pola berkurang 5 pada setiap langkah: 40 - 5 = 35."
+    },
+    {
+      "id": "PAL-011",
+      "tahap": 1,
+      "soalan": "Pilih satu haiwan yang TIDAK sama kumpulannya dengan yang lain:",
+      "pilihan": [
+        "Kucing",
+        "Harimau",
+        "Singa",
+        "Ikan emas"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Kucing, harimau, dan singa ialah haiwan mamalia darat daripada keluarga kucing, manakala ikan emas hidup di dalam air."
+    },
+    {
+      "id": "PAL-012",
+      "tahap": 1,
+      "soalan": "Lengkapkan analogi ini: Tangan : Sarung tangan :: Kaki : _______.",
+      "pilihan": [
+        "Topi",
+        "Kasut",
+        "Cermin mata",
+        "Tali leher"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Sarung tangan dipakai pada tangan, manakala kasut (atau stoking) dipakai pada kaki."
+    },
+    {
+      "id": "PAL-013",
+      "tahap": 1,
+      "soalan": "Ali lebih tinggi daripada Abu. Abu lebih tinggi daripada Amin. Siapakah yang PALING TINGGI?",
+      "pilihan": [
+        "Ali",
+        "Abu",
+        "Amin",
+        "Sama tinggi"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Susunan dari paling tinggi ke paling rendah: Ali > Abu > Amin. Maka Ali yang paling tinggi."
+    },
+    {
+      "id": "PAL-014",
+      "tahap": 1,
+      "soalan": "Jika hari ini ialah hari Rabu, apakah hari lusa (dua hari selepas hari ini)?",
+      "pilihan": [
+        "Khamis",
+        "Jumaat",
+        "Sabtu",
+        "Selasa"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Hari ini Rabu -> Esok Khamis -> Lusa Jumaat."
+    },
+    {
+      "id": "PAL-015",
+      "tahap": 1,
+      "soalan": "Lengkapkan analogi ini: Guru : Sekolah :: Doktor : _______.",
+      "pilihan": [
+        "Hospital",
+        "Kedai buku",
+        "Padang",
+        "Pasar"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Tempat kerja guru ialah sekolah, manakala tempat kerja doktor ialah hospital atau klinik."
+    },
+    {
+      "id": "PAL-016",
+      "tahap": 2,
+      "soalan": "Apakah nombor seterusnya dalam pola berganda ini: 2, 4, 8, 16, ___?",
+      "pilihan": [
+        "20",
+        "24",
+        "32",
+        "36"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Setiap nombor didarab dengan 2: 2×2=4, 4×2=8, 8×2=16, dan 16×2=32."
+    },
+    {
+      "id": "PAL-017",
+      "tahap": 2,
+      "soalan": "Apakah nombor seterusnya dalam pola ini: 1, 2, 4, 7, 11, ___?",
+      "pilihan": [
+        "14",
+        "15",
+        "16",
+        "17"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Perbezaan bertambah 1 setiap langkah (+1, +2, +3, +4, +5): 11 + 5 = 16."
+    },
+    {
+      "id": "PAL-018",
+      "tahap": 2,
+      "soalan": "Apakah nombor seterusnya dalam pola kuasa dua ini: 1, 4, 9, 16, 25, ___?",
+      "pilihan": [
+        "30",
+        "32",
+        "36",
+        "49"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Ini ialah nombor kuasa dua: 1×1=1, 2×2=4, 3×3=9, 4×4=16, 5×5=25, dan seterusnya 6×6=36."
+    },
+    {
+      "id": "PAL-019",
+      "tahap": 2,
+      "soalan": "Dalam satu perlumbaan larian, kamu berjaya memotong pelari di tempat KEDUA. Sekarang kamu berada di tempat ke berapa?",
+      "pilihan": [
+        "Tempat pertama",
+        "Tempat kedua",
+        "Tempat ketiga",
+        "Tempat keempat"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Jika kamu memotong pelari tempat kedua, kamu mengambil alih kedudukannya — iaitu tempat kedua (pelari tempat pertama masih di hadapan!)."
+    },
+    {
+      "id": "PAL-020",
+      "tahap": 2,
+      "soalan": "Jika kod rahsia bagi A=1, B=2, C=3, D=4, apakah perkataan yang diwakili oleh kod nombor '2 - 1 - 3 - 1'?",
+      "pilihan": [
+        "BACA",
+        "BAPA",
+        "CABA",
+        "DADA"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "2=B, 1=A, 3=C, 1=A -> BACA."
+    },
+    {
+      "id": "PAL-021",
+      "tahap": 2,
+      "soalan": "Manakah lebih berat: 1 kilogram besi atau 1 kilogram kapas?",
+      "pilihan": [
+        "1 kilogram besi lebih berat",
+        "1 kilogram kapas lebih berat",
+        "Kedua-duanya sama berat",
+        "Bergantung pada warna kapas"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Kedua-duanya berjisim tepat 1 kilogram — hanya isi padu kapas kelihatan lebih besar, tetapi beratnya sama!"
+    },
+    {
+      "id": "PAL-022",
+      "tahap": 2,
+      "soalan": "Apakah nombor seterusnya dalam pola Fibonacci ini: 1, 1, 2, 3, 5, 8, ___?",
+      "pilihan": [
+        "11",
+        "12",
+        "13",
+        "15"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Dalam pola Fibonacci, setiap nombor ialah hasil tambah dua nombor sebelumnya: 5 + 8 = 13."
+    },
+    {
+      "id": "PAL-023",
+      "tahap": 2,
+      "soalan": "Pilih satu perkataan yang GANJIL (tidak sama jenisnya dengan yang lain):",
+      "pilihan": [
+        "Kilometer",
+        "Meter",
+        "Sentimeter",
+        "Kilogram"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Kilometer, meter, dan sentimeter ialah unit ukuran panjang, manakala kilogram ialah unit jisim."
+    },
+    {
+      "id": "PAL-024",
+      "tahap": 2,
+      "soalan": "Dalam sebuah keluarga ada 3 orang anak lelaki. Setiap anak lelaki mempunyai 1 orang kakak yang sama. Berapakah jumlah anak di dalam keluarga itu?",
+      "pilihan": [
+        "4 orang anak",
+        "6 orang anak",
+        "5 orang anak",
+        "3 orang anak"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "3 anak lelaki + 1 orang kakak yang dikongsi bersama = 4 orang anak kesemuanya."
+    },
+    {
+      "id": "PAL-025",
+      "tahap": 2,
+      "soalan": "Jika 5 buah mesin mengambil masa 5 minit untuk mencetak 5 helai poster, berapa minitkah masa yang diambil oleh 10 buah mesin yang sama untuk mencetak 10 helai poster?",
+      "pilihan": [
+        "5 minit",
+        "10 minit",
+        "20 minit",
+        "50 minit"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Setiap 1 mesin mencetak 1 helai poster dalam masa 5 minit. Jadi 10 mesin yang bekerja serentak mencetak 10 poster tetap mengambil masa 5 minit."
+    },
+    {
+      "id": "PAL-026",
+      "tahap": 2,
+      "soalan": "Apakah huruf seterusnya dalam turutan songsang ini: Z, Y, X, W, ___?",
+      "pilihan": [
+        "U",
+        "V",
+        "T",
+        "S"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Susunan abjad secara mengundur: Z, Y, X, W, V."
+    },
+    {
+      "id": "PAL-027",
+      "tahap": 2,
+      "soalan": "Lengkapkan analogi ini: Termometer : Suhu :: Jam : _______.",
+      "pilihan": [
+        "Masa",
+        "Berat",
+        "Panjang",
+        "Warna"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Termometer menyukat suhu, manakala jam menyukat masa."
+    },
+    {
+      "id": "PAL-028",
+      "tahap": 2,
+      "soalan": "Berapakah bilangan bulan dalam setahun yang mempunyai sekurang-kurangnya 28 hari?",
+      "pilihan": [
+        "1 bulan sahaja",
+        "6 bulan",
+        "11 bulan",
+        "Semua 12 bulan"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Soalan helah logik! Semua 12 bulan mempunyai sekurang-kurangnya 28 hari (Februari ada 28/29 hari, bulan lain ada 30 atau 31 hari)."
+    },
+    {
+      "id": "PAL-029",
+      "tahap": 2,
+      "soalan": "Seorang murid berdiri di tempat ke-5 dari hadapan dan juga ke-5 dari belakang dalam satu barisan lurus. Berapakah jumlah murid di dalam barisan itu?",
+      "pilihan": [
+        "8 orang",
+        "9 orang",
+        "10 orang",
+        "11 orang"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "4 murid di hadapan + dirinya sendiri (1) + 4 murid di belakang = 9 orang murid (atau 5 + 5 - 1 = 9)."
+    },
+    {
+      "id": "PAL-030",
+      "tahap": 2,
+      "soalan": "Jika semua bunga mawar ialah bunga, dan sesetengah bunga cepat layu, pernyataan manakah yang PASTI benar?",
+      "pilihan": [
+        "Semua bunga mawar berwarna biru",
+        "Semua bunga mawar tergolong dalam kumpulan bunga",
+        "Semua bunga ialah bunga mawar",
+        "Tiada bunga yang layu"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Daripada premis pertama, kita pasti bahawa setiap bunga mawar ialah bunga, tetapi tidak semua bunga ialah bunga mawar."
+    }
+  ]
+}

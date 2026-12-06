@@ -486,6 +486,51 @@ object CategoryCatalog {
                     accentColor = SoftPurple
                 )
             )
+        ),
+        MainCategory(
+            id = "am_iq",
+            title = "Pengetahuan Am & IQ",
+            subtitle = "Fakta Malaysia, Dunia, Logik Pola & Teka-Teki Pintar",
+            emoji = "🧠",
+            accentColor = Color(0xFF5E35B1),
+            subCategories = listOf(
+                SubCategory(
+                    id = "malaysia",
+                    parentId = "am_iq",
+                    title = "Malaysia & Negeri-Negeri",
+                    subtitle = "Bendera Negeri, Ibu Negeri, Mercu Tanda & Khazanah Malaysia",
+                    emoji = "🇲🇾",
+                    jsonRelativePath = "am_iq/malaysia.json",
+                    accentColor = Color(0xFFD32F2F)
+                ),
+                SubCategory(
+                    id = "dunia",
+                    parentId = "am_iq",
+                    title = "Dunia & Geografi",
+                    subtitle = "7 Benua, Lautan, Negara ASEAN, Ibu Negara & Haiwan Dunia",
+                    emoji = "🌍",
+                    jsonRelativePath = "am_iq/dunia.json",
+                    accentColor = SkyBlue
+                ),
+                SubCategory(
+                    id = "logik",
+                    parentId = "am_iq",
+                    title = "Logik & Pola IQ",
+                    subtitle = "Pola Bentuk, Putaran, Turutan Nombor, Analogi & Penaakulan",
+                    emoji = "🧩",
+                    jsonRelativePath = "am_iq/logik.json",
+                    accentColor = Color(0xFF5E35B1)
+                ),
+                SubCategory(
+                    id = "fakta",
+                    parentId = "am_iq",
+                    title = "Teka-Teki & Fakta Unik",
+                    subtitle = "Teka-Teki Pintar, Ciptaan Terkenal & Fakta Unik Harian",
+                    emoji = "💡",
+                    jsonRelativePath = "am_iq/fakta.json",
+                    accentColor = WarmOrange
+                )
+            )
         )
     )
 }

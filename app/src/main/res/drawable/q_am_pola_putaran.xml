@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="220dp"
+    android:height="90dp"
+    android:viewportWidth="220"
+    android:viewportHeight="90">
+    <!-- Kotak 1: Anak panah ATAS -->
+    <path android:fillColor="#E8F5E9" android:strokeColor="#43A047" android:strokeWidth="2" android:pathData="M10,20 L54,20 L54,70 L10,70 Z" />
+    <path android:fillColor="#1B5E20" android:pathData="M32,28 L44,44 L36,44 L36,62 L28,62 L28,44 L20,44 Z" />
+    <!-- Kotak 2: Anak panah KANAN (putar 90° ikut jam) -->
+    <path android:fillColor="#E3F2FD" android:strokeColor="#1E88E5" android:strokeWidth="2" android:pathData="M62,20 L106,20 L106,70 L62,70 Z" />
+    <path android:fillColor="#0D47A1" android:pathData="M98,45 L82,57 L82,49 L68,49 L68,41 L82,41 L82,33 Z" />
+    <!-- Kotak 3: Anak panah BAWAH (putar 90° ikut jam) -->
+    <path android:fillColor="#F3E5F5" android:strokeColor="#8E24AA" android:strokeWidth="2" android:pathData="M114,20 L158,20 L158,70 L114,70 Z" />
+    <path android:fillColor="#4A148C" android:pathData="M136,62 L124,46 L132,46 L132,28 L140,28 L140,46 L148,46 Z" />
+    <!-- Kotak 4: Tanda Soal [?] -->
+    <path android:fillColor="#FFF8E1" android:strokeColor="#FF8F00" android:strokeWidth="3" android:pathData="M166,20 L210,20 L210,70 L166,70 Z" />
+    <path android:strokeColor="#E65100" android:strokeWidth="3.5" android:strokeLineCap="round" android:pathData="M182,36 C182,30 194,30 194,36 C194,41 188,42 188,48" />
+    <path android:fillColor="#E65100" android:pathData="M188,56m-2.5,0a2.5,2.5 0,1 1,5 0a2.5,2.5 0,1 1,-5 0" />
+</vector>

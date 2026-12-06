@@ -1,0 +1,401 @@
+{
+  "kategori": "am_iq",
+  "sub_kategori": "malaysia",
+  "tajuk": "Malaysia & Negeri-Negeri",
+  "soalan": [
+    {
+      "id": "PAM-001",
+      "tahap": 1,
+      "gambar": "am_bendera_sabah",
+      "soalan": "Bendera negeri manakah yang ditunjukkan dalam rajah di atas dengan lakaran Gunung Kinabalu di sudut kiri atas?",
+      "pilihan": [
+        "Sabah",
+        "Sarawak",
+        "Johor",
+        "Perak"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Bendera Negeri Sabah memaparkan siluet Gunung Kinabalu dengan lima warna: biru zirkon, biru salak, biru tua, putih, dan merah cili."
+    },
+    {
+      "id": "PAM-002",
+      "tahap": 1,
+      "gambar": "am_bendera_sarawak",
+      "soalan": "Bendera negeri manakah yang ditunjukkan dalam rajah di atas dengan latar kuning, jalur hitam-merah, dan bintang pecah sembilan?",
+      "pilihan": [
+        "Sabah",
+        "Sarawak",
+        "Kedah",
+        "Selangor"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Bendera Negeri Sarawak dikenali sebagai Ibu Pertiwi; bintang pecah sembilan melambangkan sembilan bahagian asal Sarawak."
+    },
+    {
+      "id": "PAM-003",
+      "tahap": 1,
+      "gambar": "am_menara_petronas",
+      "soalan": "Apakah nama mercu tanda ikonik Malaysia yang ditunjukkan dalam rajah di atas?",
+      "pilihan": [
+        "Menara Berkembar Petronas (KLCC)",
+        "Menara Condong Teluk Intan",
+        "Komtar Pulau Pinang",
+        "Menara Taming Sari"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Menara Berkembar Petronas di Kuala Lumpur setinggi 451.9 meter dan dihubungkan oleh jejantas langit (skybridge) di tingkat 41 dan 42."
+    },
+    {
+      "id": "PAM-004",
+      "tahap": 1,
+      "gambar": "am_bunga_rafflesia",
+      "soalan": "Apakah nama bunga terbesar di dunia yang tumbuh di hutan hujan tropika Sabah dan Sarawak seperti dalam rajah di atas?",
+      "pilihan": [
+        "Bunga Rafflesia (Bunga Pakma)",
+        "Bunga Raya",
+        "Bunga Matahari",
+        "Bunga Melur"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Bunga Rafflesia (Bunga Pakma) boleh mekar melebihi satu meter lebarnya dan tidak mempunyai daun, batang, atau akar sebenar."
+    },
+    {
+      "id": "PAM-005",
+      "tahap": 1,
+      "soalan": "Apakah ibu negeri bagi negeri Sabah?",
+      "pilihan": [
+        "Sandakan",
+        "Kota Kinabalu",
+        "Tawau",
+        "Keningau"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Kota Kinabalu (dahulunya dikenali sebagai Jesselton) ialah ibu negeri Sabah yang terletak di pantai barat Sabah."
+    },
+    {
+      "id": "PAM-006",
+      "tahap": 1,
+      "soalan": "Apakah ibu negeri bagi negeri Sarawak?",
+      "pilihan": [
+        "Miri",
+        "Sibu",
+        "Kuching",
+        "Bintulu"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Kuching ialah ibu negeri Sarawak dan terkenal dengan gelaran Bandar Raya Kucing."
+    },
+    {
+      "id": "PAM-007",
+      "tahap": 1,
+      "soalan": "Negeri manakah yang terkenal dengan gelaran 'Negeri di Bawah Bayu'?",
+      "pilihan": [
+        "Sarawak",
+        "Sabah",
+        "Terengganu",
+        "Pahang"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Sabah digelar 'Negeri di Bawah Bayu' kerana kedudukannya terletak di bawah laluan angin taufan di Laut China Selatan dan Laut Sulu."
+    },
+    {
+      "id": "PAM-008",
+      "tahap": 1,
+      "soalan": "Negeri manakah yang terkenal dengan gelaran 'Bumi Kenyalang'?",
+      "pilihan": [
+        "Sabah",
+        "Sarawak",
+        "Perak",
+        "Kelantan"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Sarawak digelar 'Bumi Kenyalang' kerana burung kenyalang (hornbill) ialah burung negeri yang amat dihormati di Sarawak."
+    },
+    {
+      "id": "PAM-009",
+      "tahap": 1,
+      "soalan": "Apakah nama mata wang rasmi Malaysia?",
+      "pilihan": [
+        "Dolar",
+        "Ringgit Malaysia (RM)",
+        "Rupiah",
+        "Baht"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Mata wang rasmi negara kita ialah Ringgit Malaysia (RM / MYR) yang diterbitkan oleh Bank Negara Malaysia."
+    },
+    {
+      "id": "PAM-010",
+      "tahap": 1,
+      "soalan": "Apakah ibu negeri bagi negeri Johor?",
+      "pilihan": [
+        "Muar",
+        "Johor Bahru",
+        "Batu Pahat",
+        "Kluang"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Johor Bahru ialah ibu negeri Johor Darul Ta'zim dan terletak di bahagian paling selatan Semenanjung Malaysia."
+    },
+    {
+      "id": "PAM-011",
+      "tahap": 1,
+      "soalan": "Apakah ibu negeri bagi negeri Selangor?",
+      "pilihan": [
+        "Klang",
+        "Shah Alam",
+        "Kajang",
+        "Rawang"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Shah Alam ialah ibu negeri Selangor Darul Ehsan, manakala Klang ialah bandar diraja Selangor."
+    },
+    {
+      "id": "PAM-012",
+      "tahap": 1,
+      "soalan": "Apakah ibu negeri bagi negeri Perak?",
+      "pilihan": [
+        "Taiping",
+        "Ipoh",
+        "Lumut",
+        "Teluk Intan"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Ipoh ialah ibu negeri Perak Darul Ridzuan, manakala Kuala Kangsar ialah bandar diraja Perak."
+    },
+    {
+      "id": "PAM-013",
+      "tahap": 1,
+      "soalan": "Apakah nama ibu negara Malaysia?",
+      "pilihan": [
+        "Kuala Lumpur",
+        "George Town",
+        "Melaka",
+        "Kota Kinabalu"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Kuala Lumpur ialah ibu negara Malaysia, manakala Putrajaya ialah pusat pentadbiran Kerajaan Persekutuan."
+    },
+    {
+      "id": "PAM-014",
+      "tahap": 1,
+      "soalan": "Negeri manakah yang terbesar dari segi keluasan tanah di Malaysia?",
+      "pilihan": [
+        "Pahang",
+        "Sarawak",
+        "Sabah",
+        "Perak"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Sarawak ialah negeri terbesar di Malaysia, diikuti oleh Sabah (kedua) dan Pahang (terbesar di Semenanjung Malaysia)."
+    },
+    {
+      "id": "PAM-015",
+      "tahap": 1,
+      "soalan": "Negeri manakah yang paling kecil dari segi keluasan di Malaysia?",
+      "pilihan": [
+        "Melaka",
+        "Perlis",
+        "Pulau Pinang",
+        "Negeri Sembilan"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Perlis Indera Kayangan ialah negeri terkecil di Malaysia dengan ibu negerinya Kangar."
+    },
+    {
+      "id": "PAM-016",
+      "tahap": 2,
+      "soalan": "Apakah tiga Wilayah Persekutuan yang terdapat di Malaysia?",
+      "pilihan": [
+        "Kuala Lumpur, Labuan, dan Putrajaya",
+        "Kuala Lumpur, Pulau Pinang, dan Melaka",
+        "Sabah, Sarawak, dan Labuan",
+        "Putrajaya, Cyberjaya, dan Shah Alam"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Tiga Wilayah Persekutuan Malaysia ialah Kuala Lumpur (1974), Labuan di perairan Sabah (1984), dan Putrajaya (2001)."
+    },
+    {
+      "id": "PAM-017",
+      "tahap": 2,
+      "soalan": "Negeri manakah yang terkenal dengan gelaran 'Jelapang Padi Malaysia' kerana pengeluaran padi terbesar di negara ini?",
+      "pilihan": [
+        "Kedah",
+        "Melaka",
+        "Negeri Sembilan",
+        "Johor"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Kedah Darul Aman (ibu negeri Alor Setar) mempunyai dataran subur yang luas bagi penanaman padi."
+    },
+    {
+      "id": "PAM-018",
+      "tahap": 2,
+      "soalan": "Apakah ibu negeri bagi negeri Pahang Darul Makmur?",
+      "pilihan": [
+        "Temerloh",
+        "Kuantan",
+        "Pekan",
+        "Bentong"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Kuantan ialah ibu negeri Pahang, manakala Pekan ialah bandar diraja Pahang."
+    },
+    {
+      "id": "PAM-019",
+      "tahap": 2,
+      "soalan": "Apakah ibu negeri bagi negeri Pulau Pinang?",
+      "pilihan": [
+        "Butterworth",
+        "George Town",
+        "Bayan Lepas",
+        "Bukit Mertajam"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "George Town ialah ibu negeri Pulau Pinang (digelar Pulau Mutiara) dan diiktiraf sebagai Tapak Warisan Dunia UNESCO."
+    },
+    {
+      "id": "PAM-020",
+      "tahap": 2,
+      "soalan": "Apakah sungai terpanjang di seluruh Malaysia?",
+      "pilihan": [
+        "Sungai Rajang (Sarawak)",
+        "Sungai Pahang",
+        "Sungai Kinabatangan",
+        "Sungai Perak"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Sungai Rajang di Sarawak ialah sungai terpanjang di Malaysia (sekitar 563 km), diikuti Sungai Kinabatangan di Sabah (560 km) dan Sungai Pahang (terpanjang di Semenanjung)."
+    },
+    {
+      "id": "PAM-021",
+      "tahap": 2,
+      "soalan": "Apakah haiwan mamalia terancam yang hanya hidup liar di Pulau Borneo (termasuk Sabah dan Sarawak) serta Pulau Sumatera?",
+      "pilihan": [
+        "Orang utan",
+        "Kanggaru",
+        "Panda gergasi",
+        "Beruang kutub"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Pusat Pemuliharaan Orang Utan Sepilok di Sandakan, Sabah dan Semenggoh di Sarawak terkenal di seluruh dunia bagi pemeliharaan orang utan."
+    },
+    {
+      "id": "PAM-022",
+      "tahap": 2,
+      "soalan": "Apakah nama banjaran gunung terpanjang yang menjadi tulang belakang Semenanjung Malaysia?",
+      "pilihan": [
+        "Banjaran Crocker",
+        "Banjaran Titiwangsa",
+        "Banjaran Bintang",
+        "Banjaran Kapuas Hulu"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Banjaran Titiwangsa merentasi tengah Semenanjung Malaysia, manakala Banjaran Crocker terletak di negeri Sabah."
+    },
+    {
+      "id": "PAM-023",
+      "tahap": 2,
+      "soalan": "Apakah nama selat sibuk yang memisahkan Semenanjung Malaysia daripada Pulau Sumatera, Indonesia?",
+      "pilihan": [
+        "Selat Melaka",
+        "Selat Tebrau",
+        "Laut Sulu",
+        "Selat Sunda"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Selat Melaka ialah antara laluan perkapalan antarabangsa paling sibuk di dunia sejak zaman Kesultanan Melayu Melaka."
+    },
+    {
+      "id": "PAM-024",
+      "tahap": 2,
+      "soalan": "Apakah nama laut luas yang memisahkan Semenanjung Malaysia dengan negeri Sabah dan Sarawak?",
+      "pilihan": [
+        "Laut China Selatan",
+        "Laut Merah",
+        "Laut Mediterranean",
+        "Lautan Atlantik"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Laut China Selatan terletak di antara Semenanjung Malaysia dengan Pulau Borneo (Sabah dan Sarawak)."
+    },
+    {
+      "id": "PAM-025",
+      "tahap": 2,
+      "soalan": "Apakah ibu negeri bagi negeri Kelantan Darul Naim?",
+      "pilihan": [
+        "Pasir Mas",
+        "Kota Bharu",
+        "Tumpat",
+        "Gua Musang"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Kota Bharu ialah ibu negeri Kelantan yang terkenal dengan pasar tradisional seperti Pasar Besar Siti Khadijah."
+    },
+    {
+      "id": "PAM-026",
+      "tahap": 2,
+      "soalan": "Apakah ibu negeri bagi negeri Negeri Sembilan Darul Khusus?",
+      "pilihan": [
+        "Port Dickson",
+        "Seremban",
+        "Nilai",
+        "Kuala Pilah"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Seremban ialah ibu negeri Negeri Sembilan, manakala Seri Menanti ialah bandar dirajanya."
+    },
+    {
+      "id": "PAM-027",
+      "tahap": 2,
+      "soalan": "Apakah pulau peranginan terkenal di perairan negeri Kedah yang sering dikaitkan dengan legenda Mahsuri?",
+      "pilihan": [
+        "Pulau Langkawi",
+        "Pulau Sipadan",
+        "Pulau Redang",
+        "Pulau Tioman"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Pulau Langkawi ialah pulau bebas cukai dan Geopark Global UNESCO pertama di Asia Tenggara."
+    },
+    {
+      "id": "PAM-028",
+      "tahap": 2,
+      "soalan": "Pulau Sipadan yang diiktiraf antara tapak selam skuba tercantik di dunia terletak di perairan negeri mana?",
+      "pilihan": [
+        "Sabah",
+        "Terengganu",
+        "Pahang",
+        "Johor"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Pulau Sipadan terletak di Laut Sulawesi berhampiran Semporna, Sabah dan kaya dengan hidupan marin seperti penyu dan terumbu karang."
+    },
+    {
+      "id": "PAM-029",
+      "tahap": 2,
+      "soalan": "Apakah nama taman negara tertua di Semenanjung Malaysia yang merentasi Pahang, Kelantan, dan Terengganu?",
+      "pilihan": [
+        "Taman Negara Pahang (Taman Negara Malaysia)",
+        "Taman Kinabalu",
+        "Taman Negara Bako",
+        "Taman Negara Niah"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Hutan hujan tropika di Taman Negara Malaysia dianggarkan berusia lebih 130 juta tahun — antara yang tertua di dunia."
+    },
+    {
+      "id": "PAM-030",
+      "tahap": 2,
+      "soalan": "Apakah ibu negeri bagi negeri Terengganu Darul Iman?",
+      "pilihan": [
+        "Kemaman",
+        "Kuala Terengganu",
+        "Dungun",
+        "Marang"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Kuala Terengganu terkenal dengan Jambatan Angkat (Drawbridge), Masjid Kristal, dan keropok lekor."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="132dp"
+    android:viewportWidth="200"
+    android:viewportHeight="132">
+    <!-- Latar Kuning -->
+    <path
+        android:fillColor="#FFD600"
+        android:pathData="M10,12 L190,12 L190,120 L10,120 Z" />
+    <!-- Jalur pepenjuru Hitam (separuh atas dari kiri atas ke kanan bawah) -->
+    <path
+        android:fillColor="#212121"
+        android:pathData="M10,12 L52,12 L190,95 L190,120 Z" />
+    <!-- Jalur pepenjuru Merah (separuh bawah dari kiri atas ke kanan bawah) -->
+    <path
+        android:fillColor="#D32F2F"
+        android:pathData="M10,12 L190,120 L148,120 L10,37 Z" />
+    <!-- Bintang Pecah 9 Kuning di Tengah -->
+    <path
+        android:fillColor="#FFD600"
+        android:pathData="M100.0,45.0 L103.0,57.7 L113.5,49.9 L107.6,61.6 L120.7,62.4 L108.7,67.5 L118.2,76.5 L105.7,72.7 L107.2,85.7 L100.0,74.8 L92.8,85.7 L94.3,72.7 L81.8,76.5 L91.3,67.5 L79.3,62.4 L92.4,61.6 L86.5,49.9 L97.0,57.7 Z" />
+    <!-- Bingkai kemas bendera -->
+    <path
+        android:strokeColor="#B0BEC5"
+        android:strokeWidth="1.5"
+        android:pathData="M10,12 L190,12 L190,120 L10,120 Z" />
+</vector>

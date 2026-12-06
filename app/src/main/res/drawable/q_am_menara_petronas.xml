@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="160dp"
+    android:height="140dp"
+    android:viewportWidth="160"
+    android:viewportHeight="140">
+    <!-- Langit lembut -->
+    <path
+        android:fillColor="#E3F2FD"
+        android:pathData="M10,8 L150,8 Q154,8 154,12 L154,128 Q154,132 150,132 L10,132 Q6,132 6,128 L6,12 Q6,8 10,8 Z" />
+    <!-- Tapak taman hijau -->
+    <path
+        android:fillColor="#66BB6A"
+        android:pathData="M6,118 L154,118 L154,128 Q154,132 150,132 L10,132 Q6,132 6,128 Z" />
+    <!-- Menara Kiri -->
+    <path
+        android:fillColor="#90A4AE"
+        android:strokeColor="#37474F"
+        android:strokeWidth="2"
+        android:pathData="M42,120 L42,56 L46,56 L46,42 L50,42 L50,30 L56,14 L62,30 L62,42 L66,42 L66,56 L70,56 L70,120 Z" />
+    <!-- Menara Kanan -->
+    <path
+        android:fillColor="#90A4AE"
+        android:strokeColor="#37474F"
+        android:strokeWidth="2"
+        android:pathData="M90,120 L90,56 L94,56 L94,42 L98,42 L98,30 L104,14 L110,30 L110,42 L114,42 L114,56 L118,56 L118,120 Z" />
+    <!-- Jejantas Langit (Skybridge) -->
+    <path
+        android:fillColor="#CFD8DC"
+        android:strokeColor="#37474F"
+        android:strokeWidth="2"
+        android:pathData="M70,68 L90,68 L90,76 L70,76 Z" />
+    <!-- Tiang sokongan jejantas -->
+    <path
+        android:strokeColor="#37474F"
+        android:strokeWidth="2"
+        android:pathData="M70,88 L80,76 L90,88" />
+    <!-- Garisan tingkap berkilau -->
+    <path
+        android:strokeColor="#ECEFF1"
+        android:strokeWidth="1.5"
+        android:pathData="M46,66 L66,66 M46,80 L66,80 M46,94 L66,94 M46,108 L66,108 M94,66 L114,66 M94,80 L114,80 M94,94 L114,94 M94,108 L114,108" />
+</vector>

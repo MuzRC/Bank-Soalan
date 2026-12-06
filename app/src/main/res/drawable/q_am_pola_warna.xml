@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="220dp"
+    android:height="90dp"
+    android:viewportWidth="220"
+    android:viewportHeight="90">
+    <!-- 1: Bulatan Besar Oren -->
+    <path android:fillColor="#FB8C00" android:pathData="M24,45m-15,0a15,15 0,1 1,30 0a15,15 0,1 1,-30 0" />
+    <!-- 2: Segi Empat Kecil Ungu -->
+    <path android:fillColor="#8E24AA" android:pathData="M48,37 L64,37 L64,53 L48,53 Z" />
+    <!-- 3: Bulatan Besar Oren -->
+    <path android:fillColor="#FB8C00" android:pathData="M88,45m-15,0a15,15 0,1 1,30 0a15,15 0,1 1,-30 0" />
+    <!-- 4: Segi Empat Kecil Ungu -->
+    <path android:fillColor="#8E24AA" android:pathData="M112,37 L128,37 L128,53 L112,53 Z" />
+    <!-- 5: Bulatan Besar Oren -->
+    <path android:fillColor="#FB8C00" android:pathData="M152,45m-15,0a15,15 0,1 1,30 0a15,15 0,1 1,-30 0" />
+    <!-- 6: Tanda Soal [?] -->
+    <path android:fillColor="#FFF8E1" android:strokeColor="#FF8F00" android:strokeWidth="3" android:pathData="M178,28 L210,28 L210,62 L178,62 Z" />
+    <path android:strokeColor="#E65100" android:strokeWidth="3" android:strokeLineCap="round" android:pathData="M189,39 C189,34 199,34 199,39 C199,43 194,44 194,49" />
+    <path android:fillColor="#E65100" android:pathData="M194,55m-2,0a2,2 0,1 1,4 0a2,2 0,1 1,-4 0" />
+</vector>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="220dp"
+    android:height="90dp"
+    android:viewportWidth="220"
+    android:viewportHeight="90">
+    <!-- 1: Bulatan Merah -->
+    <path
+        android:fillColor="#E53935"
+        android:pathData="M24,45m-14,0a14,14 0,1 1,28 0a14,14 0,1 1,-28 0" />
+    <!-- 2: Segi Tiga Biru -->
+    <path
+        android:fillColor="#1E88E5"
+        android:pathData="M60,31 L74,59 L46,59 Z" />
+    <!-- 3: Segi Empat Sama Hijau -->
+    <path
+        android:fillColor="#43A047"
+        android:pathData="M82,31 L110,31 L110,59 L82,59 Z" />
+    <!-- 4: Bulatan Merah -->
+    <path
+        android:fillColor="#E53935"
+        android:pathData="M132,45m-14,0a14,14 0,1 1,28 0a14,14 0,1 1,-28 0" />
+    <!-- 5: Segi Tiga Biru -->
+    <path
+        android:fillColor="#1E88E5"
+        android:pathData="M168,31 L182,59 L154,59 Z" />
+    <!-- 6: Kotak Tanda Soal [?] -->
+    <path
+        android:fillColor="#FFF8E1"
+        android:strokeColor="#FF8F00"
+        android:strokeWidth="3"
+        android:pathData="M188,28 L214,28 L214,62 L188,62 Z" />
+    <path
+        android:strokeColor="#E65100"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M196,39 C196,34 206,34 206,39 C206,43 201,44 201,49" />
+    <path
+        android:fillColor="#E65100"
+        android:pathData="M201,55m-2,0a2,2 0,1 1,4 0a2,2 0,1 1,-4 0" />
+</vector>

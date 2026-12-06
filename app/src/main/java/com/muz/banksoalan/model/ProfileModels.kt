@@ -337,7 +337,35 @@ object AchievementCatalog {
         AchievementDef("muzik_correct_10", "muzik", "Tepat Irama", "Jawab 10 soalan Asas Muzik & Alat Tradisional dengan betul.", "🎼", "Klef Emas", AchievementMetric.TOTAL_CORRECT, 10),
         AchievementDef("muzik_streak_5", "muzik", "Melodi Harmoni", "Capai 5 jawapan betul berturut-turut dalam Asas Muzik.", "⚡", "Kilat Irama", AchievementMetric.BEST_STREAK, 5),
         AchievementDef("muzik_sessions_3", "muzik", "Komposer Muda", "Tamatkan 3 sesi kuiz Asas Muzik & Alat Tradisional.", "🏆", "Piala Muzik", AchievementMetric.SESSIONS_COMPLETED, 3),
-        AchievementDef("muzik_correct_30", "muzik", "Juara Muzik", "Kumpul 30 jawapan betul dalam Asas Muzik & Alat Tradisional.", "👑", "Mahkota Muzik", AchievementMetric.TOTAL_CORRECT, 30)
+        AchievementDef("muzik_correct_30", "muzik", "Juara Muzik", "Kumpul 30 jawapan betul dalam Asas Muzik & Alat Tradisional.", "👑", "Mahkota Muzik", AchievementMetric.TOTAL_CORRECT, 30),
+
+        // --- PENGETAHUAN AM & IQ: MALAYSIA & NEGERI-NEGERI ---
+        AchievementDef("malaysia_welcome", "malaysia", "Kenali Malaysia", "Sedia meneroka bendera, ibu negeri dan keunikan Malaysia!", "🇲🇾", "Peta Malaysia", AchievementMetric.PROFILE_READY, 1),
+        AchievementDef("malaysia_correct_10", "malaysia", "Celik Negeri", "Jawab 10 soalan Malaysia & Negeri-Negeri dengan betul.", "🏙️", "Lencana Negeri", AchievementMetric.TOTAL_CORRECT, 10),
+        AchievementDef("malaysia_streak_5", "malaysia", "Jelajah Borneo & Semenanjung", "Capai 5 jawapan betul berturut-turut dalam topik Malaysia.", "🔥", "Semangat Malaysia", AchievementMetric.BEST_STREAK, 5),
+        AchievementDef("malaysia_sessions_3", "malaysia", "Duta Kecil Malaysia", "Tamatkan 3 sesi kuiz Malaysia & Negeri-Negeri.", "🏆", "Piala Malaysia", AchievementMetric.SESSIONS_COMPLETED, 3),
+        AchievementDef("malaysia_correct_30", "malaysia", "Juara Malaysia", "Kumpul 30 jawapan betul dalam Malaysia & Negeri-Negeri.", "👑", "Mahkota Negaraku", AchievementMetric.TOTAL_CORRECT, 30),
+
+        // --- PENGETAHUAN AM & IQ: DUNIA & GEOGRAFI ---
+        AchievementDef("dunia_welcome", "dunia", "Pengembara Dunia", "Sedia menjelajah 7 benua, lautan dan negara dunia!", "🌍", "Glob Cilik", AchievementMetric.PROFILE_READY, 1),
+        AchievementDef("dunia_correct_10", "dunia", "Celik Geografi", "Jawab 10 soalan Dunia & Geografi dengan betul.", "🧭", "Kompas Dunia", AchievementMetric.TOTAL_CORRECT, 10),
+        AchievementDef("dunia_streak_5", "dunia", "Peneroka Benua", "Capai 5 jawapan betul berturut-turut dalam Dunia & Geografi.", "✈️", "Sayap Kembara", AchievementMetric.BEST_STREAK, 5),
+        AchievementDef("dunia_sessions_3", "dunia", "Pakar Peta", "Tamatkan 3 sesi kuiz Dunia & Geografi.", "🏅", "Pingat Geografi", AchievementMetric.SESSIONS_COMPLETED, 3),
+        AchievementDef("dunia_correct_30", "dunia", "Juara Geografi", "Kumpul 30 jawapan betul dalam Dunia & Geografi.", "👑", "Mahkota Dunia", AchievementMetric.TOTAL_CORRECT, 30),
+
+        // --- PENGETAHUAN AM & IQ: LOGIK & POLA IQ ---
+        AchievementDef("logik_welcome", "logik", "Minda Pintar", "Sedia mengasah ketajaman logik dan pola IQ!", "🧩", "Kepingan Logik", AchievementMetric.PROFILE_READY, 1),
+        AchievementDef("logik_correct_10", "logik", "Detektif Pola", "Jawab 10 soalan Logik & Pola IQ dengan betul.", "🔍", "Kanta Pintar", AchievementMetric.TOTAL_CORRECT, 10),
+        AchievementDef("logik_streak_5", "logik", "Pemikir Pantas", "Capai 5 jawapan betul berturut-turut dalam Logik & Pola IQ.", "⚡", "Kilat Minda", AchievementMetric.BEST_STREAK, 5),
+        AchievementDef("logik_sessions_3", "logik", "Ahli Strategi Cilik", "Tamatkan 3 sesi kuiz Logik & Pola IQ.", "🏆", "Piala Logik", AchievementMetric.SESSIONS_COMPLETED, 3),
+        AchievementDef("logik_correct_30", "logik", "Juara Logik IQ", "Kumpul 30 jawapan betul dalam Logik & Pola IQ.", "👑", "Mahkota Logik", AchievementMetric.TOTAL_CORRECT, 30),
+
+        // --- PENGETAHUAN AM & IQ: TEKA-TEKI & FAKTA UNIK ---
+        AchievementDef("fakta_welcome", "fakta", "Pemburu Fakta", "Sedia membongkar teka-teki pintar dan fakta unik dunia!", "💡", "Mentol Idea", AchievementMetric.PROFILE_READY, 1),
+        AchievementDef("fakta_correct_10", "fakta", "Pintar Teka-Teki", "Jawab 10 soalan Teka-Teki & Fakta Unik dengan betul.", "🎯", "Lencana Fakta", AchievementMetric.TOTAL_CORRECT, 10),
+        AchievementDef("fakta_streak_5", "fakta", "Otak Tajam", "Capai 5 jawapan betul berturut-turut dalam Teka-Teki & Fakta.", "🌟", "Bintang Idea", AchievementMetric.BEST_STREAK, 5),
+        AchievementDef("fakta_sessions_3", "fakta", "Ensiklopedia Cilik", "Tamatkan 3 sesi kuiz Teka-Teki & Fakta Unik.", "🏆", "Piala Fakta", AchievementMetric.SESSIONS_COMPLETED, 3),
+        AchievementDef("fakta_correct_30", "fakta", "Juara Fakta Unik", "Kumpul 30 jawapan betul dalam Teka-Teki & Fakta Unik.", "👑", "Mahkota Fakta", AchievementMetric.TOTAL_CORRECT, 30)
     )
 
     // =========================================================================
@@ -423,7 +451,15 @@ object AchievementCatalog {
         AchievementDef("lt_psv_streak_15", "", "Streak Emas Seni", "Capai 15 jawapan betul berturut-turut dalam mana-mana topik PSV & Muzik.", "🌟", "Inspirasi Emas", AchievementMetric.CATEGORY_BEST_STREAK, 15, "psv", true),
         AchievementDef("lt_psv_perfect_5", "", "Sempurna Seni & Muzik", "Capai skor penuh 100% sebanyak 5 kali dalam kuiz PSV & Muzik.", "💯", "Karya Sempurna", AchievementMetric.CATEGORY_PERFECT_SESSIONS, 5, "psv", true),
         AchievementDef("lt_psv_all_topics", "", "Pakar Semua Topik Seni", "Kumpul sekurang-kurangnya 30 betul bagi setiap 4 sub-topik PSV & Muzik.", "🎼", "Seniman Serba Boleh", AchievementMetric.CATEGORY_ALL_SUBTOPICS_30, 4, "psv", true),
-        AchievementDef("lt_psv_correct_500", "", "Legenda PSV & Muzik", "Kumpul 500 jawapan betul merentas semua topik PSV & Muzik.", "💎", "Legenda Seni", AchievementMetric.CATEGORY_TOTAL_CORRECT, 500, "psv", true)
+        AchievementDef("lt_psv_correct_500", "", "Legenda PSV & Muzik", "Kumpul 500 jawapan betul merentas semua topik PSV & Muzik.", "💎", "Legenda Seni", AchievementMetric.CATEGORY_TOTAL_CORRECT, 500, "psv", true),
+
+        // 11. PENGETAHUAN AM & IQ (4 Sub-Topik)
+        AchievementDef("lt_am_iq_correct_100", "", "Cendekiawan Minda", "Kumpul 100 jawapan betul merentas semua topik Pengetahuan Am & IQ.", "🧠", "Cendekiawan IQ", AchievementMetric.CATEGORY_TOTAL_CORRECT, 100, "am_iq", true),
+        AchievementDef("lt_am_iq_sessions_15", "", "Tekun Mengasah Minda", "Tamatkan 15 sesi kuiz merentas semua topik Pengetahuan Am & IQ.", "📚", "Pengkaji Tekun", AchievementMetric.CATEGORY_SESSIONS_COMPLETED, 15, "am_iq", true),
+        AchievementDef("lt_am_iq_streak_15", "", "Streak Emas IQ", "Capai 15 jawapan betul berturut-turut dalam mana-mana topik Pengetahuan Am & IQ.", "⚡", "Minda Kilat", AchievementMetric.CATEGORY_BEST_STREAK, 15, "am_iq", true),
+        AchievementDef("lt_am_iq_perfect_5", "", "Sempurna IQ", "Capai skor penuh 100% sebanyak 5 kali dalam kuiz Pengetahuan Am & IQ.", "💯", "Genius Sempurna", AchievementMetric.CATEGORY_PERFECT_SESSIONS, 5, "am_iq", true),
+        AchievementDef("lt_am_iq_all_topics", "", "Pakar Semua Topik Am & IQ", "Kumpul sekurang-kurangnya 30 betul bagi setiap 4 sub-topik Pengetahuan Am & IQ.", "🌍", "Ensiklopedia Hidup", AchievementMetric.CATEGORY_ALL_SUBTOPICS_30, 4, "am_iq", true),
+        AchievementDef("lt_am_iq_correct_500", "", "Legenda Pengetahuan Am & IQ", "Kumpul 500 jawapan betul merentas semua topik Pengetahuan Am & IQ.", "💎", "Legenda IQ", AchievementMetric.CATEGORY_TOTAL_CORRECT, 500, "am_iq", true)
     )
 
     val allAchievements: List<AchievementDef> = subTopicAchievements + longTermCategoryAchievements

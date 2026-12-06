@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="220dp"
+    android:height="90dp"
+    android:viewportWidth="220"
+    android:viewportHeight="90">
+    <!-- Kotak 1: 1 Titik -->
+    <path android:fillColor="#FFFFFF" android:strokeColor="#90A4AE" android:strokeWidth="2" android:pathData="M10,18 L54,18 L54,72 L10,72 Z" />
+    <path android:fillColor="#1E88E5" android:pathData="M32,45m-5.5,0a5.5,5.5 0,1 1,11 0a5.5,5.5 0,1 1,-11 0" />
+    <!-- Kotak 2: 3 Titik -->
+    <path android:fillColor="#FFFFFF" android:strokeColor="#90A4AE" android:strokeWidth="2" android:pathData="M62,18 L106,18 L106,72 L62,72 Z" />
+    <path android:fillColor="#1E88E5" android:pathData="M74,56m-5,0a5,5 0,1 1,10 0a5,5 0,1 1,-10 0 M84,34m-5,0a5,5 0,1 1,10 0a5,5 0,1 1,-10 0 M94,56m-5,0a5,5 0,1 1,10 0a5,5 0,1 1,-10 0" />
+    <!-- Kotak 3: 5 Titik -->
+    <path android:fillColor="#FFFFFF" android:strokeColor="#90A4AE" android:strokeWidth="2" android:pathData="M114,18 L158,18 L158,72 L114,72 Z" />
+    <path android:fillColor="#1E88E5" android:pathData="M124,30m-4.8,0a4.8,4.8 0,1 1,9.6 0a4.8,4.8 0,1 1,-9.6 0 M148,30m-4.8,0a4.8,4.8 0,1 1,9.6 0a4.8,4.8 0,1 1,-9.6 0 M136,45m-4.8,0a4.8,4.8 0,1 1,9.6 0a4.8,4.8 0,1 1,-9.6 0 M124,60m-4.8,0a4.8,4.8 0,1 1,9.6 0a4.8,4.8 0,1 1,-9.6 0 M148,60m-4.8,0a4.8,4.8 0,1 1,9.6 0a4.8,4.8 0,1 1,-9.6 0" />
+    <!-- Kotak 4: Tanda Soal [?] -->
+    <path android:fillColor="#FFF8E1" android:strokeColor="#FF8F00" android:strokeWidth="3" android:pathData="M166,18 L210,18 L210,72 L166,72 Z" />
+    <path android:strokeColor="#E65100" android:strokeWidth="3.5" android:strokeLineCap="round" android:pathData="M182,36 C182,30 194,30 194,36 C194,41 188,42 188,48" />
+    <path android:fillColor="#E65100" android:pathData="M188,56m-2.5,0a2.5,2.5 0,1 1,5 0a2.5,2.5 0,1 1,-5 0" />
+</vector>

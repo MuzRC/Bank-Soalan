@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="126dp"
+    android:viewportWidth="200"
+    android:viewportHeight="126">
+    <!-- Jalur 1 (Atas): Biru Zirkon / Biru Muda -->
+    <path
+        android:fillColor="#0095D9"
+        android:pathData="M10,12 L190,12 L190,46 L10,46 Z" />
+    <!-- Jalur 2 (Tengah): Putih -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M10,46 L190,46 L190,80 L10,80 Z" />
+    <!-- Jalur 3 (Bawah): Merah Cili -->
+    <path
+        android:fillColor="#D32F2F"
+        android:pathData="M10,80 L190,80 L190,114 L10,114 Z" />
+    <!-- Kanton (Kiri Atas): Biru Salak / Biru Ais -->
+    <path
+        android:fillColor="#4FC3F7"
+        android:pathData="M10,12 L94,12 L94,64 L10,64 Z" />
+    <!-- Siluet Gunung Kinabalu (Biru Tua) -->
+    <path
+        android:fillColor="#0D47A1"
+        android:pathData="M16,58 L30,36 L38,40 L45,28 L52,32 L58,24 L65,34 L73,32 L88,58 Z" />
+    <!-- Bingkai kemas bendera -->
+    <path
+        android:strokeColor="#B0BEC5"
+        android:strokeWidth="1.5"
+        android:pathData="M10,12 L190,12 L190,114 L10,114 Z" />
+</vector>

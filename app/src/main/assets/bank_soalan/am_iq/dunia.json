@@ -1,0 +1,397 @@
+{
+  "kategori": "am_iq",
+  "sub_kategori": "dunia",
+  "tajuk": "Dunia & Geografi",
+  "soalan": [
+    {
+      "id": "PAD-001",
+      "tahap": 1,
+      "soalan": "Berapakah bilangan benua utama yang terdapat di planet Bumi?",
+      "pilihan": [
+        "5 benua",
+        "6 benua",
+        "7 benua",
+        "9 benua"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Tujuh benua di dunia ialah Asia, Afrika, Eropah, Amerika Utara, Amerika Selatan, Australia (Oceania), dan Antartika."
+    },
+    {
+      "id": "PAD-002",
+      "tahap": 1,
+      "soalan": "Di benua manakah terletaknya negara kita Malaysia?",
+      "pilihan": [
+        "Benua Eropah",
+        "Benua Asia",
+        "Benua Afrika",
+        "Benua Amerika Selatan"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Malaysia terletak di rantau Asia Tenggara dalam Benua Asia — benua terbesar di dunia."
+    },
+    {
+      "id": "PAD-003",
+      "tahap": 1,
+      "soalan": "Apakah lautan yang PALING BESAR dan paling dalam di dunia?",
+      "pilihan": [
+        "Lautan Hindi",
+        "Lautan Atlantik",
+        "Lautan Pasifik",
+        "Lautan Artik"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Lautan Pasifik meliputi kira-kira satu pertiga daripada keseluruhan permukaan Bumi dan menempatkan Jurang Mariana yang paling dalam."
+    },
+    {
+      "id": "PAD-004",
+      "tahap": 1,
+      "soalan": "Apakah negara jiran di selatan Semenanjung Malaysia yang dihubungkan melalui Tambak Johor?",
+      "pilihan": [
+        "Thailand",
+        "Singapura",
+        "Filipina",
+        "Vietnam"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Singapura ialah negara pulau kecil yang terletak tepat di selatan negeri Johor, dipisahkan oleh Selat Tebrau."
+    },
+    {
+      "id": "PAD-005",
+      "tahap": 1,
+      "soalan": "Apakah negara jiran yang bersempadan di sebelah utara Semenanjung Malaysia (Perlis, Kedah, Perak, dan Kelantan)?",
+      "pilihan": [
+        "Thailand",
+        "Indonesia",
+        "Brunei",
+        "Jepun"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Thailand (ibu negaranya Bangkok) bersempadan darat secara terus di bahagian utara Semenanjung Malaysia."
+    },
+    {
+      "id": "PAD-006",
+      "tahap": 1,
+      "soalan": "Apakah negara kecil yang makmur dan berkongsi Pulau Borneo bersama Sabah, Sarawak, dan Kalimantan (Indonesia)?",
+      "pilihan": [
+        "Brunei Darussalam",
+        "Singapura",
+        "Laos",
+        "Kemboja"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Brunei Darussalam (ibu negaranya Bandar Seri Begawan) berjiran rapat dengan negeri Sarawak dan Sabah di Pulau Borneo."
+    },
+    {
+      "id": "PAD-007",
+      "tahap": 1,
+      "soalan": "Apakah haiwan berkantung ikonik yang terkenal sebagai simbol negara Australia?",
+      "pilihan": [
+        "Kanggaru",
+        "Panda gergasi",
+        "Harimau Bengal",
+        "Singa Afrika"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Kanggaru dan koala ialah haiwan marsupial (berkantung) yang hidup secara semula jadi di Australia."
+    },
+    {
+      "id": "PAD-008",
+      "tahap": 1,
+      "soalan": "Haiwan hitam putih comel yang gemar makan buluh iaitu 'Panda Gergasi' berasal dari negara mana?",
+      "pilihan": [
+        "Jepun",
+        "China",
+        "India",
+        "Mesir"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Panda gergasi berasal dari kawasan hutan buluh pergunungan di negara China."
+    },
+    {
+      "id": "PAD-009",
+      "tahap": 1,
+      "soalan": "Apakah benua paling sejuk di Kutub Selatan yang dilitupi ais tebal dan menjadi habitat burung penguin?",
+      "pilihan": [
+        "Antartika",
+        "Afrika",
+        "Asia",
+        "Eropah"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Antartika tidak mempunyai penduduk tetap kecuali para saintis yang menjalankan penyelidikan di stesen kajian."
+    },
+    {
+      "id": "PAD-010",
+      "tahap": 1,
+      "soalan": "Apakah ibu negara bagi negara Jepun?",
+      "pilihan": [
+        "Seoul",
+        "Tokyo",
+        "Beijing",
+        "Bangkok"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Tokyo ialah ibu negara Jepun, dan Jepun terkenal dengan gelaran 'Negara Matahari Terbit'."
+    },
+    {
+      "id": "PAD-011",
+      "tahap": 1,
+      "soalan": "Di negara manakah terletaknya Piramid Giza dan Sungai Nil yang masyhur?",
+      "pilihan": [
+        "Mesir",
+        "India",
+        "Itali",
+        "Brazil"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Mesir terletak di utara Benua Afrika dengan ibu negaranya Kaherah."
+    },
+    {
+      "id": "PAD-012",
+      "tahap": 1,
+      "soalan": "Apakah ibu negara bagi negara jiran kita, Thailand?",
+      "pilihan": [
+        "Jakarta",
+        "Bangkok",
+        "Manila",
+        "Hanoi"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Bangkok ialah ibu negara Thailand yang terkenal dengan Sungai Chao Phraya."
+    },
+    {
+      "id": "PAD-013",
+      "tahap": 1,
+      "soalan": "Apakah nama gunung PALING TINGGI di dunia yang terletak di Banjaran Himalaya?",
+      "pilihan": [
+        "Gunung Kinabalu",
+        "Gunung Fuji",
+        "Gunung Everest",
+        "Gunung Kilimanjaro"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Gunung Everest berketinggian kira-kira 8,849 meter dari aras laut dan terletak di sempadan Nepal dan Tibet (China)."
+    },
+    {
+      "id": "PAD-014",
+      "tahap": 1,
+      "soalan": "Apakah nama empat arah mata angin utama pada sebuah kompas?",
+      "pilihan": [
+        "Utara, Selatan, Timur, dan Barat",
+        "Atas, Bawah, Kiri, dan Kanan",
+        "Pagi, Petang, Siang, dan Malam",
+        "Depan, Belakang, Tengah, dan Tepi"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Jarum kompas bermagnet sentiasa menunjuk ke arah Utara Bumi bagi membantu pelayar dan pengembara menentukan arah."
+    },
+    {
+      "id": "PAD-015",
+      "tahap": 1,
+      "soalan": "Di negara manakah terletaknya mercu tanda terkenal Menara Eiffel?",
+      "pilihan": [
+        "Perancis (Paris)",
+        "United Kingdom (London)",
+        "Jepun (Tokyo)",
+        "Amerika Syarikat (New York)"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Menara Eiffel di Paris, Perancis dibina daripada besi tempa pada tahun 1889."
+    },
+    {
+      "id": "PAD-016",
+      "tahap": 2,
+      "soalan": "Apakah nama garisan bayangan di tengah-tengah glob Bumi (0° latitud) yang membahagikan Bumi kepada Hemisfera Utara dan Hemisfera Selatan?",
+      "pilihan": [
+        "Garisan Khatulistiwa",
+        "Garisan Kutub",
+        "Garisan Pantai",
+        "Garisan Sempadan"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Malaysia terletak berhampiran Garisan Khatulistiwa, sebab itulah negara kita beriklim Khatulistiwa iaitu panas dan lembap sepanjang tahun."
+    },
+    {
+      "id": "PAD-017",
+      "tahap": 2,
+      "soalan": "Apakah nama gurun panas terbesar di dunia yang terletak di utara Benua Afrika?",
+      "pilihan": [
+        "Gurun Sahara",
+        "Gurun Gobi",
+        "Gurun Atacama",
+        "Gurun Kalahari"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Gurun Sahara merentasi lebih 10 buah negara di Afrika Utara dan terkenal dengan bukit pasir yang sangat luas."
+    },
+    {
+      "id": "PAD-018",
+      "tahap": 2,
+      "soalan": "Apakah nama hutan hujan tropika terbesar di dunia yang terletak di Amerika Selatan dan digelar 'Peparu Dunia'?",
+      "pilihan": [
+        "Hutan Hujan Amazon",
+        "Hutan Simpan Belum",
+        "Hutan Tundra",
+        "Hutan Konifer Siberia"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Hutan Hujan Amazon di lembangan Sungai Amazon (sebahagian besarnya di Brazil) membekalkan sebahagian besar oksigen dan kepelbagaian biologi Bumi."
+    },
+    {
+      "id": "PAD-019",
+      "tahap": 2,
+      "soalan": "Apakah ibu negara bagi United Kingdom?",
+      "pilihan": [
+        "Paris",
+        "London",
+        "Rome",
+        "Berlin"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "London ialah ibu negara United Kingdom yang terkenal dengan Menara Jam Big Ben dan Sungai Thames."
+    },
+    {
+      "id": "PAD-020",
+      "tahap": 2,
+      "soalan": "Apakah ibu negara bagi negara Korea Selatan?",
+      "pilihan": [
+        "Tokyo",
+        "Seoul",
+        "Beijing",
+        "Taipei"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Seoul ialah ibu negara Korea Selatan yang terkenal dengan teknologi moden dan seni budaya tradisi."
+    },
+    {
+      "id": "PAD-021",
+      "tahap": 2,
+      "soalan": "Di negara manakah terletaknya bangunan marmar putih bersejarah 'Taj Mahal'?",
+      "pilihan": [
+        "India",
+        "Turki",
+        "Arab Saudi",
+        "Maghribi"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Taj Mahal terletak di bandar Agra, India dan diiktiraf sebagai antara Tujuh Keajaiban Dunia Baharu."
+    },
+    {
+      "id": "PAD-022",
+      "tahap": 2,
+      "soalan": "Apakah nama pulau ketiga terbesar di dunia yang dikongsi oleh Malaysia (Sabah & Sarawak), Brunei, dan Indonesia (Kalimantan)?",
+      "pilihan": [
+        "Pulau Borneo",
+        "Pulau Jawa",
+        "Pulau Sumatera",
+        "Pulau Greenland"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Pulau Borneo ialah pulau ketiga terbesar di dunia (selepas Greenland dan New Guinea) serta satu-satunya pulau yang ditadbir oleh tiga buah negara."
+    },
+    {
+      "id": "PAD-023",
+      "tahap": 2,
+      "soalan": "Apakah nama pertubuhan serantau yang menyatukan negara-negara Asia Tenggara termasuk Malaysia, Indonesia, Thailand, Singapura, dan Brunei?",
+      "pilihan": [
+        "ASEAN",
+        "FIFA",
+        "NASA",
+        "WHO"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "ASEAN ialah Persatuan Negara-Negara Asia Tenggara yang ditubuhkan pada 8 Ogos 1967 bagi memupuk keamanan dan kerjasama serantau."
+    },
+    {
+      "id": "PAD-024",
+      "tahap": 2,
+      "soalan": "Apakah nama tembok pertahanan purba yang sangat panjang di negara China dan boleh dilihat merentasi pergunungan?",
+      "pilihan": [
+        "Tembok Besar China",
+        "Kota A Famosa",
+        "Colosseum",
+        "Machu Picchu"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Tembok Besar China dibina merentasi ribuan kilometer bagi melindungi empayar China purba daripada serangan luar."
+    },
+    {
+      "id": "PAD-025",
+      "tahap": 2,
+      "soalan": "Apakah nama negara di Asia Barat tempat terletaknya dua kota suci umat Islam iaitu Mekah dan Madinah?",
+      "pilihan": [
+        "Arab Saudi",
+        "Jordan",
+        "Oman",
+        "Kuwait"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Kerajaan Arab Saudi (ibu negaranya Riyadh) menempatkan Masjidil Haram di Mekah dan Masjid Nabawi di Madinah."
+    },
+    {
+      "id": "PAD-026",
+      "tahap": 2,
+      "soalan": "Apakah ibu negara bagi negara Filipina?",
+      "pilihan": [
+        "Hanoi",
+        "Manila",
+        "Phnom Penh",
+        "Vientiane"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Manila ialah ibu negara Filipina, sebuah negara kepulauan yang terletak di timur laut Sabah."
+    },
+    {
+      "id": "PAD-027",
+      "tahap": 2,
+      "soalan": "Apakah nama benua yang mempunyai bilangan penduduk paling ramai di dunia?",
+      "pilihan": [
+        "Benua Asia",
+        "Benua Eropah",
+        "Benua Australia",
+        "Benua Amerika Utara"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Lebih separuh daripada keseluruhan penduduk dunia tinggal di Benua Asia, termasuk India dan China."
+    },
+    {
+      "id": "PAD-028",
+      "tahap": 2,
+      "soalan": "Apakah nama saluran air buatan manusia terkenal di Mesir yang menghubungkan Laut Mediterranean dengan Laut Merah?",
+      "pilihan": [
+        "Terusan Suez",
+        "Selat Melaka",
+        "Terusan Panama",
+        "Sungai Nil"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Terusan Suez memendekkan jarak pelayaran kapal dagang antara Eropah dan Asia tanpa perlu mengelilingi benua Afrika."
+    },
+    {
+      "id": "PAD-029",
+      "tahap": 2,
+      "soalan": "Apakah nama ibu negara bagi Australia?",
+      "pilihan": [
+        "Sydney",
+        "Melbourne",
+        "Canberra",
+        "Perth"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Ramai yang menyangka Sydney ialah ibu negara Australia, namun ibu negara rasmi Australia ialah Canberra."
+    },
+    {
+      "id": "PAD-030",
+      "tahap": 2,
+      "soalan": "Apakah nama negara paling kecil di dunia dari segi keluasan yang terletak di tengah bandar raya Rome, Itali?",
+      "pilihan": [
+        "Kota Vatican (Vatican City)",
+        "Monaco",
+        "Singapura",
+        "Maldives"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Kota Vatican mempunyai keluasan kurang daripada setengah kilometer persegi, menjadikannya negara merdeka terkecil di dunia."
+    }
+  ]
+}

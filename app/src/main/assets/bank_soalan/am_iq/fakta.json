@@ -1,0 +1,397 @@
+{
+  "kategori": "am_iq",
+  "sub_kategori": "fakta",
+  "tajuk": "Teka-Teki & Fakta Unik",
+  "soalan": [
+    {
+      "id": "PAF-001",
+      "tahap": 1,
+      "soalan": "Teka-teki: Apakah yang mempunyai muka dan dua jarum, tetapi tidak mempunyai tangan atau kaki?",
+      "pilihan": [
+        "Jam dinding",
+        "Kerusi kayu",
+        "Basikal",
+        "Kasut"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Jam analog mempunyai muka jam serta jarum jam dan jarum minit untuk menunjukkan waktu."
+    },
+    {
+      "id": "PAF-002",
+      "tahap": 1,
+      "soalan": "Teka-teki: Semakin banyak ia mengeringkan badan kamu, semakin basah dirinya. Apakah benda itu?",
+      "pilihan": [
+        "Tuala mandi",
+        "Payung",
+        "Batu bata",
+        "Cermin"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Tuala mandi menyerap air dari badan kita yang basah sehingga tuala itu pula menjadi basah."
+    },
+    {
+      "id": "PAF-003",
+      "tahap": 1,
+      "soalan": "Teka-teki: Apakah yang mempunyai banyak gigi tetapi tidak boleh menggigit makanan?",
+      "pilihan": [
+        "Sikat rambut",
+        "Harimau",
+        "Buaya",
+        "Kucing"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Sikat rambut (dan juga gergaji) mempunyai barisan gigi halus untuk merapikan rambut."
+    },
+    {
+      "id": "PAF-004",
+      "tahap": 1,
+      "soalan": "Teka-teki: Saya sentiasa naik ke atas dan tidak pernah turun kembali. Apakah saya?",
+      "pilihan": [
+        "Umur kamu",
+        "Bola sepak",
+        "Layang-layang",
+        "Lif bangunan"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Umur setiap manusia sentiasa bertambah setiap tahun dan tidak akan pernah menurun."
+    },
+    {
+      "id": "PAF-005",
+      "tahap": 1,
+      "soalan": "Fakta Unik: Apakah haiwan darat yang PALING LAJU berlari di dunia?",
+      "pilihan": [
+        "Citah (Cheetah)",
+        "Kuda belang",
+        "Arnab",
+        "Gajah"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Citah mampu memecut melebihi 100 kilometer sejam dalam jarak pendek ketika memburu mangsa."
+    },
+    {
+      "id": "PAF-006",
+      "tahap": 1,
+      "soalan": "Fakta Unik: Apakah haiwan PALING BESAR yang pernah hidup di planet Bumi hingga hari ini?",
+      "pilihan": [
+        "Gajah Afrika",
+        "Paus Biru",
+        "Zirafah",
+        "Jerung putih"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Paus Biru ialah mamalia laut terbesar di Bumi — panjangnya boleh mencapai hampir 30 meter!"
+    },
+    {
+      "id": "PAF-007",
+      "tahap": 1,
+      "soalan": "Fakta Unik: Berapakah bilangan warna utama di dalam pelangi mengikut turutan yang betul?",
+      "pilihan": [
+        "5 warna",
+        "7 warna",
+        "9 warna",
+        "12 warna"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Tujuh warna pelangi: Merah, Jingga, Kuning, Hijau, Biru, Indigo, dan Ungu (mudah diingat: Me-Ji-Ku-Hi-Bi-In-U)."
+    },
+    {
+      "id": "PAF-008",
+      "tahap": 1,
+      "soalan": "Teka-teki: Apakah yang mempunyai empat kaki tetapi tidak boleh berjalan sendiri?",
+      "pilihan": [
+        "Meja",
+        "Kuda",
+        "Kambing",
+        "Rusa"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Meja dan kerusi mempunyai empat kaki sokongan tetapi ialah benda bukan hidup."
+    },
+    {
+      "id": "PAF-009",
+      "tahap": 1,
+      "soalan": "Fakta Unik: Apakah haiwan darat yang PALING TINGGI di dunia?",
+      "pilihan": [
+        "Gajah",
+        "Zirafah",
+        "Unta",
+        "Kuda"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Zirafah mempunyai leher yang sangat panjang sehingga membolehkannya mencapai daun segar di pucuk pokok tinggi."
+    },
+    {
+      "id": "PAF-010",
+      "tahap": 1,
+      "soalan": "Teka-teki: Saya perlu dipecahkan terlebih dahulu sebelum kamu boleh menggunakan saya untuk memasak. Apakah saya?",
+      "pilihan": [
+        "Telur",
+        "Beras",
+        "Gula",
+        "Garam"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Kulit telur dipecahkan terlebih dahulu untuk mengeluarkan isi putih dan kuning telur sebelum digoreng atau direbus."
+    },
+    {
+      "id": "PAF-011",
+      "tahap": 1,
+      "soalan": "Fakta Unik: Apakah burung paling besar di dunia yang boleh berlari sangat pantas tetapi tidak boleh terbang?",
+      "pilihan": [
+        "Burung unta (Ostrich)",
+        "Burung helang",
+        "Burung merak",
+        "Burung gagak"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Burung unta juga menghasilkan telur paling besar dalam kalangan semua spesies burung."
+    },
+    {
+      "id": "PAF-012",
+      "tahap": 1,
+      "soalan": "Teka-teki: Apakah yang mempunyai leher tetapi tiada kepala?",
+      "pilihan": [
+        "Botol",
+        "Zirafah",
+        "Angsa",
+        "Kura-kura"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Botol minuman dan baju mempunyai bahagian leher tetapi tidak mempunyai kepala."
+    },
+    {
+      "id": "PAF-013",
+      "tahap": 1,
+      "soalan": "Fakta Unik: Haiwan laut manakah yang mempunyai 8 sesungut panjang dan 3 buah jantung?",
+      "pilihan": [
+        "Sotong kurita (Octopus)",
+        "Ikan lumba-lumba",
+        "Penyu",
+        "Tapak sulaiman"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Sotong kurita sangat pintar, mempunyai 3 jantung, darah berwarna biru, dan boleh menyembur dakwat hitam untuk melarikan diri."
+    },
+    {
+      "id": "PAF-014",
+      "tahap": 1,
+      "soalan": "Teka-teki: Benda ini penuh dengan lubang kecil, tetapi masih mampu menampung air. Apakah benda itu?",
+      "pilihan": [
+        "Span",
+        "Baldi bocor",
+        "Jaring bola",
+        "Penapis besi"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Rongga-rongga halus di dalam span menyerap dan memerangkap air dengan sangat berkesan."
+    },
+    {
+      "id": "PAF-015",
+      "tahap": 1,
+      "soalan": "Fakta Unik: Serangga manakah yang menghasilkan madu manis dan membantu pendebungaan bunga?",
+      "pilihan": [
+        "Lebah madu",
+        "Nyamuk",
+        "Lipas",
+        "Lalat"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Lebah mengumpul nektar daripada bunga, menyimpannya di dalam sarang heksagon, lalu menghasilkan madu yang berkhasiat."
+    },
+    {
+      "id": "PAF-016",
+      "tahap": 2,
+      "soalan": "Fakta Unik: Siapakah dua beradik dari Amerika Syarikat yang berjaya mencipta dan menerbangkan kapal terbang bermotor pertama pada tahun 1903?",
+      "pilihan": [
+        "Wright Bersaudara (Orville dan Wilbur Wright)",
+        "Thomas Edison",
+        "Alexander Graham Bell",
+        "Isaac Newton"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Penerbangan pertama Wright Bersaudara di Kitty Hawk pada 17 Disember 1903 mengubah sejarah pengangkutan udara manusia."
+    },
+    {
+      "id": "PAF-017",
+      "tahap": 2,
+      "soalan": "Fakta Unik: Siapakah pencipta yang terkenal dengan ciptaan telefon pertama pada tahun 1876?",
+      "pilihan": [
+        "Alexander Graham Bell",
+        "Albert Einstein",
+        "Galileo Galilei",
+        "Louis Pasteur"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Alexander Graham Bell menghantar mesej suara pertama melalui telefon kepada pembantunya, Thomas Watson."
+    },
+    {
+      "id": "PAF-018",
+      "tahap": 2,
+      "soalan": "Fakta Unik: Siapakah pencipta terkenal yang membangunkan mentol lampu elektrik yang tahan lama untuk kegunaan meluas?",
+      "pilihan": [
+        "Thomas Alva Edison",
+        "Wright Bersaudara",
+        "Charles Darwin",
+        "Neil Armstrong"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Thomas Edison tidak pernah berputus asa walaupun gagal ribuan kali sebelum berjaya menghasilkan filamen mentol yang tahan lama."
+    },
+    {
+      "id": "PAF-019",
+      "tahap": 2,
+      "soalan": "Fakta Unik: Siapakah angkasawan pertama di dunia yang menjejakkan kaki di permukaan Bulan pada tahun 1969?",
+      "pilihan": [
+        "Neil Armstrong",
+        "Yuri Gagarin",
+        "Dato' Dr. Sheikh Muszaphar Shukor",
+        "Buzz Aldrin"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Neil Armstrong mendarat di Bulan melalui misi Apollo 11 pada 20 Julai 1969, manakala Dato' Dr. Sheikh Muszaphar Shukor ialah angkasawan pertama Malaysia (2007)."
+    },
+    {
+      "id": "PAF-020",
+      "tahap": 2,
+      "soalan": "Fakta Unik: Siapakah angkasawan pertama Malaysia yang berlepas ke Stesen Angkasa Antarabangsa (ISS) pada 10 Oktober 2007?",
+      "pilihan": [
+        "Dato' Dr. Sheikh Muszaphar Shukor",
+        "Datuk Nicol David",
+        "Tan Sri P. Ramlee",
+        "Tunku Abdul Rahman"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Dato' Dr. Sheikh Muszaphar Shukor menjalankan pelbagai eksperimen sains di ISS dan menjadi sumber inspirasi sains buat murid Malaysia."
+    },
+    {
+      "id": "PAF-021",
+      "tahap": 2,
+      "soalan": "Teka-teki: Apakah yang mempunyai banyak bandar tetapi tiada rumah, banyak gunung tetapi tiada pokok, dan banyak air tetapi tiada ikan?",
+      "pilihan": [
+        "Peta dunia",
+        "Buku cerita",
+        "Telefon pintar",
+        "Televisyen"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Peta melukiskan simbol bandar, gunung, sungai, dan lautan di atas permukaan rata."
+    },
+    {
+      "id": "PAF-022",
+      "tahap": 2,
+      "soalan": "Fakta Unik: Bahan semula jadi apakah yang paling keras di planet Bumi?",
+      "pilihan": [
+        "Berlian (Intan)",
+        "Besi",
+        "Emas",
+        "Batu granit"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Berlian terbentuk daripada unsur karbon di bawah tekanan dan haba sangat tinggi jauh di dalam kerak Bumi."
+    },
+    {
+      "id": "PAF-023",
+      "tahap": 2,
+      "soalan": "Fakta Unik: Apakah satu-satunya makanan semula jadi yang hampir tidak pernah rosak atau basi jika disimpan rapat dengan bersih?",
+      "pilihan": [
+        "Madu lebah asli",
+        "Susu segar",
+        "Roti putih",
+        "Pisang masak"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Madu asli mengandungi kandungan air sangat rendah dan bersifat sedikit berasid, menyukarkan bakteria membiak di dalamnya."
+    },
+    {
+      "id": "PAF-024",
+      "tahap": 2,
+      "soalan": "Fakta Unik: Apakah burung terkecil di dunia yang mampu mengepakkan sayapnya sangat laju sehingga boleh terbang mengundur?",
+      "pilihan": [
+        "Burung madu (Hummingbird)",
+        "Burung merpati",
+        "Burung gagak",
+        "Burung hantu"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Burung madu (Hummingbird) boleh terapung setempat di udara dan terbang ke belakang ketika menghisap nektar bunga."
+    },
+    {
+      "id": "PAF-025",
+      "tahap": 2,
+      "soalan": "Teka-teki: Semakin banyak yang kamu ambil daripadanya, semakin besar saiznya menjadi. Apakah itu?",
+      "pilihan": [
+        "Lubang di tanah",
+        "Sebiji kek",
+        "Segelas air",
+        "Bongkah ais"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Semakin banyak tanah yang kita korek dan ambil keluar, semakin besar dan dalam lubang yang terhasil!"
+    },
+    {
+      "id": "PAF-026",
+      "tahap": 2,
+      "soalan": "Fakta Unik: Mengapakah kita melihat kilat terlebih dahulu sebelum mendengar bunyi guruh semasa ribut petir?",
+      "pilihan": [
+        "Kerana cahaya bergerak jauh lebih laju daripada bunyi",
+        "Kerana kilat berlaku di atas tanah",
+        "Kerana bunyi guruh datang dari laut",
+        "Kerana mata lebih dekat daripada telinga"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Kelajuan cahaya ialah kira-kira 300,000 km/saat, jauh lebih pantas daripada kelajuan bunyi di udara (sekitar 343 meter/saat)."
+    },
+    {
+      "id": "PAF-027",
+      "tahap": 2,
+      "soalan": "Fakta Unik: Apakah organ paling besar pada tubuh manusia?",
+      "pilihan": [
+        "Kulit",
+        "Jantung",
+        "Otak",
+        "Perut"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Kulit ialah organ terbesar yang menyelaputi seluruh badan manusia untuk melindungi kita daripada kuman dan mengawal suhu badan."
+    },
+    {
+      "id": "PAF-028",
+      "tahap": 2,
+      "soalan": "Fakta Unik: Apakah bahasa pengaturcaraan, kod, atau sistem tulisan timbul bertitik yang dicipta oleh Louis Braille untuk membantu golongan cacat penglihatan membaca?",
+      "pilihan": [
+        "Tulisan Braille",
+        "Kod Morse",
+        "Tulisan Jawi",
+        "Tulisan Hieroglif"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Tulisan Braille menggunakan susunan titik timbul yang dibaca melalui deria sentuhan hujung jari."
+    },
+    {
+      "id": "PAF-029",
+      "tahap": 2,
+      "soalan": "Fakta Unik: Siapakah ilmuwan Islam terkenal zaman keemasan ilmu yang digelar 'Bapa Algebra' dan namanya menjadi asal perkataan 'Algoritma'?",
+      "pilihan": [
+        "Al-Khwarizmi",
+        "Ibnu Sina",
+        "Ibnu Battuta",
+        "Al-Biruni"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Muhammad ibn Musa al-Khwarizmi ialah ahli matematik agung yang menghasilkan kitab asas algebra dan mencetuskan istilah algoritma dalam sains komputer."
+    },
+    {
+      "id": "PAF-030",
+      "tahap": 2,
+      "soalan": "Teka-teki: Apakah yang milik kamu seorang, tetapi orang lain lebih kerap menggunakannya berbanding diri kamu sendiri?",
+      "pilihan": [
+        "Nama kamu",
+        "Kasut kamu",
+        "Basikal kamu",
+        "Beg sekolah kamu"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Ibu bapa, guru, dan rakan-rakan menyebut nama kita setiap hari untuk memanggil atau bercakap dengan kita!"
+    }
+  ]
+}

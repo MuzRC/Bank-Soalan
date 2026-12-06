@@ -54,24 +54,24 @@ Jika soalan memerlukan **gambar vektor** (medan pilihan `"gambar"` dalam JSON):
 
 ```json
 {
-  "kategori": "psv",
-  "sub_kategori": "muzik",
-  "tajuk": "Asas Muzik & Alat Tradisional",
+  "kategori": "am_iq",
+  "sub_kategori": "malaysia",
+  "tajuk": "Malaysia & Negeri-Negeri",
   "soalan": [
     {
-      "id": "PSZ-001",
-      "tahap": 2,
-      "gambar": "psv_not_semibrif",
-      "soalan": "Apakah nama not muzik berbentuk bujur kosong tanpa batang dalam rajah di atas, dan berapakah nilai detiknya dalam meter 4/4?",
-      "pilihan": ["Not Semibrif (4 detik)", "Not Minim (2 detik)", "Not Krocet (1 detik)", "Not Kuaver (1/2 detik)"],
+      "id": "PAM-001",
+      "tahap": 1,
+      "gambar": "am_bendera_sabah",
+      "soalan": "Bendera negeri manakah yang ditunjukkan dalam rajah di atas dengan lakaran Gunung Kinabalu di sudut kiri atas?",
+      "pilihan": ["Sabah", "Sarawak", "Johor", "Perak"],
       "jawapan_index": 0,
-      "nota_ilmu": "Not Semibrif mempunyai kepala bujur kosong tanpa batang dan bernilai paling panjang iaitu 4 detik."
+      "nota_ilmu": "Bendera Negeri Sabah memaparkan siluet Gunung Kinabalu dengan lima warna: biru zirkon, biru salak, biru tua, putih, dan merah cili."
     }
   ]
 }
 ```
 
-Kod awalan ID standard:
+Kod awalan ID standard (11 Kategori Utama, 45 Sub-Kategori):
 - **Kategori Agama (`agama/`):** `AKD` (akidah), `IBD` (ibadah), `SRH` (sirah), `ADB` (adab), `QRJ` (quran_jawi).
 - **Kategori Sains (`sains/`):** `SHD` (hidupan), `SMN` (manusia), `SBH` (bahan), `SAK` (angkasa).
 - **Kategori Matematik (`matematik/`):** `MOP` (operasi), `MPC` (pecahan), `MUK` (ukuran), `MBT` (bentuk).
@@ -82,8 +82,9 @@ Kod awalan ID standard:
 - **Kategori Bahasa Arab (`arab/`):** `ARN` (nombor), `ARS` (sekolah), `ARA` (alam), `ART` (tatabahasa).
 - **Kategori PJPK (`pjpk/`):** `PJK` (kecergasan), `PJS` (sukan), `PJH` (kesihatan), `PJL` (keselamatan).
 - **Kategori PSV & Muzik (`psv/`):** `PSW` (warna), `PSK` (kraf), `PSM` (media), `PSZ` (muzik).
+- **Kategori Pengetahuan Am & IQ (`am_iq/`):** `PAM` (malaysia), `PAD` (dunia), `PAL` (logik), `PAF` (fakta).
 
-Kunci gambar vektor tersedia dalam `QuestionVectorArt.kt` (36 vektor):
+Kunci gambar vektor tersedia dalam `QuestionVectorArt.kt` (44 vektor):
 - **RBT Keselamatan Bengkel:** `rbt_mudah_terbakar`, `rbt_beracun`, `rbt_voltan_tinggi`, `rbt_pemadam_api`
 - **RBT Mata Jahitan Asas:** `rbt_jahitan_jelujur`, `rbt_jahitan_kia`, `rbt_jahitan_insang_pari`
 - **RBT Simbol Carta Alir:** `rbt_carta_terminal`, `rbt_carta_proses`, `rbt_carta_pilihan`
@@ -91,6 +92,7 @@ Kunci gambar vektor tersedia dalam `QuestionVectorArt.kt` (36 vektor):
 - **Sejarah & Warisan:** `sej_jalur_gemilang`, `sej_bunga_raya`, `sej_keris`, `sej_a_famosa`, `sej_batu_bersurat`, `sej_alat_batu`, `sej_kapal_layar`, `sej_tengkolok_diraja`
 - **PJPK Pemakanan & Keselamatan:** `pjpk_piramid_makanan`, `pjpk_pinggan_sihat`, `pjpk_lintasan_belang`, `pjpk_dilarang_berenang`, `pjpk_peti_cemas`, `pjpk_larangan_merokok`
 - **PSV & Muzik:** `psv_roda_warna`, `psv_garisan_beralun`, `psv_garisan_zig_zag`, `psv_anyaman_kelarai`, `psv_not_semibrif`, `psv_not_minim`, `psv_not_krocet`, `psv_not_kuaver`
+- **Pengetahuan Am & IQ:** `am_bendera_sabah`, `am_bendera_sarawak`, `am_menara_petronas`, `am_bunga_rafflesia`, `am_pola_bentuk`, `am_pola_putaran`, `am_pola_bilangan`, `am_pola_warna`
 
 Syarat medan:
 - `tahap`: `1` (Tahun 1–3) atau `2` (Tahun 4–6).
@@ -105,27 +107,31 @@ Syarat medan:
 <!-- AUTO_FOLDER_MAP_START -->
 | Laluan Fail | Kategori | Sub-Kategori | Versi | Jumlah Soalan | ID Terakhir |
 | :--- | :--- | :--- | :---: | :---: | :---: |
-| `bank_soalan/agama/adab.json` | agama | adab | v2 | 30 | `ADB-030` |
-| `bank_soalan/agama/akidah.json` | agama | akidah | v3 | 30 | `AKD-030` |
-| `bank_soalan/agama/ibadah.json` | agama | ibadah | v2 | 30 | `IBD-030` |
+| `bank_soalan/agama/adab.json` | agama | adab | v1 | 30 | `ADB-030` |
+| `bank_soalan/agama/akidah.json` | agama | akidah | v1 | 30 | `AKD-030` |
+| `bank_soalan/agama/ibadah.json` | agama | ibadah | v1 | 30 | `IBD-030` |
 | `bank_soalan/agama/quran_jawi.json` | agama | quran_jawi | v1 | 30 | `QRJ-030` |
 | `bank_soalan/agama/sirah.json` | agama | sirah | v1 | 30 | `SRH-030` |
+| `bank_soalan/am_iq/dunia.json` | am_iq | dunia | v1 | 30 | `PAD-030` |
+| `bank_soalan/am_iq/fakta.json` | am_iq | fakta | v1 | 30 | `PAF-030` |
+| `bank_soalan/am_iq/logik.json` | am_iq | logik | v1 | 30 | `PAL-030` |
+| `bank_soalan/am_iq/malaysia.json` | am_iq | malaysia | v1 | 30 | `PAM-030` |
 | `bank_soalan/arab/alam.json` | arab | alam | v1 | 30 | `ARA-030` |
 | `bank_soalan/arab/nombor.json` | arab | nombor | v1 | 30 | `ARN-030` |
 | `bank_soalan/arab/sekolah.json` | arab | sekolah | v1 | 30 | `ARS-030` |
 | `bank_soalan/arab/tatabahasa.json` | arab | tatabahasa | v1 | 30 | `ART-030` |
-| `bank_soalan/bm/ejaan.json` | bm | ejaan | v2 | 30 | `BME-030` |
+| `bank_soalan/bm/ejaan.json` | bm | ejaan | v1 | 30 | `BME-030` |
 | `bank_soalan/bm/kosa_kata.json` | bm | kosa_kata | v1 | 30 | `BMK-030` |
-| `bank_soalan/bm/peribahasa.json` | bm | peribahasa | v2 | 30 | `BMP-030` |
-| `bank_soalan/bm/tatabahasa.json` | bm | tatabahasa | v2 | 30 | `BMT-030` |
-| `bank_soalan/english/grammar.json` | english | grammar | v2 | 30 | `ENG-030` |
-| `bank_soalan/english/idioms.json` | english | idioms | v2 | 30 | `ENI-030` |
+| `bank_soalan/bm/peribahasa.json` | bm | peribahasa | v1 | 30 | `BMP-030` |
+| `bank_soalan/bm/tatabahasa.json` | bm | tatabahasa | v1 | 30 | `BMT-030` |
+| `bank_soalan/english/grammar.json` | english | grammar | v1 | 30 | `ENG-030` |
+| `bank_soalan/english/idioms.json` | english | idioms | v1 | 30 | `ENI-030` |
 | `bank_soalan/english/social.json` | english | social | v1 | 30 | `ENS-030` |
-| `bank_soalan/english/vocabulary.json` | english | vocabulary | v2 | 30 | `ENV-030` |
-| `bank_soalan/matematik/bentuk.json` | matematik | bentuk | v2 | 30 | `MBT-030` |
-| `bank_soalan/matematik/operasi.json` | matematik | operasi | v2 | 30 | `MOP-030` |
-| `bank_soalan/matematik/pecahan.json` | matematik | pecahan | v2 | 30 | `MPC-030` |
-| `bank_soalan/matematik/ukuran.json` | matematik | ukuran | v2 | 30 | `MUK-030` |
+| `bank_soalan/english/vocabulary.json` | english | vocabulary | v1 | 30 | `ENV-030` |
+| `bank_soalan/matematik/bentuk.json` | matematik | bentuk | v1 | 30 | `MBT-030` |
+| `bank_soalan/matematik/operasi.json` | matematik | operasi | v1 | 30 | `MOP-030` |
+| `bank_soalan/matematik/pecahan.json` | matematik | pecahan | v1 | 30 | `MPC-030` |
+| `bank_soalan/matematik/ukuran.json` | matematik | ukuran | v1 | 30 | `MUK-030` |
 | `bank_soalan/pjpk/kecergasan.json` | pjpk | kecergasan | v1 | 30 | `PJK-030` |
 | `bank_soalan/pjpk/keselamatan.json` | pjpk | keselamatan | v1 | 30 | `PJL-030` |
 | `bank_soalan/pjpk/kesihatan.json` | pjpk | kesihatan | v1 | 30 | `PJH-030` |
@@ -134,16 +140,16 @@ Syarat medan:
 | `bank_soalan/psv/media.json` | psv | media | v1 | 30 | `PSM-030` |
 | `bank_soalan/psv/muzik.json` | psv | muzik | v1 | 30 | `PSZ-030` |
 | `bank_soalan/psv/warna.json` | psv | warna | v1 | 30 | `PSW-030` |
-| `bank_soalan/rbt/bengkel.json` | rbt | bengkel | v2 | 30 | `RBB-030` |
-| `bank_soalan/rbt/koding.json` | rbt | koding | v2 | 30 | `RBK-030` |
-| `bank_soalan/rbt/pertanian.json` | rbt | pertanian | v2 | 30 | `RBP-030` |
-| `bank_soalan/rbt/rekabentuk.json` | rbt | rekabentuk | v2 | 30 | `RBR-030` |
-| `bank_soalan/sains/angkasa.json` | sains | angkasa | v2 | 30 | `SAK-030` |
-| `bank_soalan/sains/bahan.json` | sains | bahan | v2 | 30 | `SBH-030` |
-| `bank_soalan/sains/hidupan.json` | sains | hidupan | v2 | 30 | `SHD-030` |
-| `bank_soalan/sains/manusia.json` | sains | manusia | v2 | 30 | `SMN-030` |
-| `bank_soalan/sejarah/asas.json` | sejarah | asas | v2 | 30 | `SJA-030` |
-| `bank_soalan/sejarah/melaka.json` | sejarah | melaka | v2 | 30 | `SJM-030` |
-| `bank_soalan/sejarah/negara.json` | sejarah | negara | v2 | 30 | `SJN-030` |
-| `bank_soalan/sejarah/warisan.json` | sejarah | warisan | v2 | 30 | `SJW-030` |
+| `bank_soalan/rbt/bengkel.json` | rbt | bengkel | v1 | 30 | `RBB-030` |
+| `bank_soalan/rbt/koding.json` | rbt | koding | v1 | 30 | `RBK-030` |
+| `bank_soalan/rbt/pertanian.json` | rbt | pertanian | v1 | 30 | `RBP-030` |
+| `bank_soalan/rbt/rekabentuk.json` | rbt | rekabentuk | v1 | 30 | `RBR-030` |
+| `bank_soalan/sains/angkasa.json` | sains | angkasa | v1 | 30 | `SAK-030` |
+| `bank_soalan/sains/bahan.json` | sains | bahan | v1 | 30 | `SBH-030` |
+| `bank_soalan/sains/hidupan.json` | sains | hidupan | v1 | 30 | `SHD-030` |
+| `bank_soalan/sains/manusia.json` | sains | manusia | v1 | 30 | `SMN-030` |
+| `bank_soalan/sejarah/asas.json` | sejarah | asas | v1 | 30 | `SJA-030` |
+| `bank_soalan/sejarah/melaka.json` | sejarah | melaka | v1 | 30 | `SJM-030` |
+| `bank_soalan/sejarah/negara.json` | sejarah | negara | v1 | 30 | `SJN-030` |
+| `bank_soalan/sejarah/warisan.json` | sejarah | warisan | v1 | 30 | `SJW-030` |
 <!-- AUTO_FOLDER_MAP_END -->
