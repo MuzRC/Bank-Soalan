@@ -1,0 +1,397 @@
+{
+  "kategori": "matematik",
+  "sub_kategori": "pecahan",
+  "tajuk": "Pecahan, Perpuluhan & Peratus",
+  "soalan": [
+    {
+      "id": "MPC-001",
+      "tahap": 1,
+      "soalan": "Sebiji kek dipotong kepada 2 bahagian sama besar. Satu bahagian daripadanya disebut sebagai apa?",
+      "pilihan": [
+        "Satu perdua (Separuh)",
+        "Satu pertiga",
+        "Satu perempat",
+        "Dua pertiga"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "1 daripada 2 bahagian sama besar ditulis sebagai 1/2 (satu perdua atau separuh)."
+    },
+    {
+      "id": "MPC-002",
+      "tahap": 1,
+      "soalan": "Sebiji piza dipotong kepada 4 bahagian sama besar. Amin makan 1 bahagian. Apakah pecahan piza yang dimakan Amin?",
+      "pilihan": [
+        "1/2",
+        "1/3",
+        "1/4",
+        "3/4"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "1 bahagian daripada 4 bahagian sama besar ialah 1/4 (suku)."
+    },
+    {
+      "id": "MPC-003",
+      "tahap": 1,
+      "soalan": "Dalam pecahan 3/5, apakah nama bagi nombor 3 di bahagian atas?",
+      "pilihan": [
+        "Penyebut",
+        "Pengangka",
+        "Peratus",
+        "Perpuluhan"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Nombor di atas garis pecahan ialah pengangka (3), manakala nombor di bawah ialah penyebut (5)."
+    },
+    {
+      "id": "MPC-004",
+      "tahap": 1,
+      "soalan": "Berapakah hasil tambah 1/5 + 2/5?",
+      "pilihan": [
+        "3/10",
+        "3/5",
+        "2/5",
+        "4/5"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Apabila penyebut sama (5), tambah pengangka sahaja: 1 + 2 = 3, jawapannya 3/5."
+    },
+    {
+      "id": "MPC-005",
+      "tahap": 1,
+      "soalan": "Berapakah hasil tolak 7/8 - 3/8?",
+      "pilihan": [
+        "4/8 (atau 1/2)",
+        "3/8",
+        "5/8",
+        "4/0"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Penyebut sama (8), tolak pengangka: 7 - 3 = 4. Jadi 4/8, yang boleh dipermudahkan menjadi 1/2."
+    },
+    {
+      "id": "MPC-006",
+      "tahap": 1,
+      "soalan": "Pecahan manakah yang nilainya sama dengan 1/2?",
+      "pilihan": [
+        "2/3",
+        "2/4",
+        "1/4",
+        "3/4"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "2/4 ialah pecahan setara dengan 1/2 kerana 2 ÷ 2 = 1 dan 4 ÷ 2 = 2."
+    },
+    {
+      "id": "MPC-007",
+      "tahap": 1,
+      "soalan": "Tukarkan 3/10 kepada nombor perpuluhan.",
+      "pilihan": [
+        "0.03",
+        "0.3",
+        "3.0",
+        "3.10"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "3 persepuluh (3/10) ditulis dalam perpuluhan sebagai 0.3."
+    },
+    {
+      "id": "MPC-008",
+      "tahap": 1,
+      "soalan": "Nombor perpuluhan manakah yang paling besar?",
+      "pilihan": [
+        "0.2",
+        "0.8",
+        "0.5",
+        "0.1"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Bandingkan digit persepuluh selepas titik perpuluhan: 8 paling besar, jadi 0.8 ialah nilai terbesar."
+    },
+    {
+      "id": "MPC-009",
+      "tahap": 1,
+      "soalan": "Berapakah hasil tambah 0.4 + 0.5?",
+      "pilihan": [
+        "0.8",
+        "0.9",
+        "1.0",
+        "0.09"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "0.4 + 0.5 = 0.9. Pastikan titik perpuluhan disusun sebaris."
+    },
+    {
+      "id": "MPC-010",
+      "tahap": 1,
+      "soalan": "Berapakah hasil tolak 0.9 - 0.3?",
+      "pilihan": [
+        "0.5",
+        "0.6",
+        "0.7",
+        "0.3"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "0.9 - 0.3 = 0.6."
+    },
+    {
+      "id": "MPC-011",
+      "tahap": 1,
+      "soalan": "Apakah simbol bagi peratus?",
+      "pilihan": [
+        "$",
+        "%",
+        "#",
+        "@"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Simbol '%' bermaksud peratus, iaitu perseratus (daripada 100)."
+    },
+    {
+      "id": "MPC-012",
+      "tahap": 1,
+      "soalan": "Tukarkan 25/100 kepada peratus.",
+      "pilihan": [
+        "2.5%",
+        "25%",
+        "50%",
+        "75%"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Sebarang pecahan berpenyebut 100 boleh terus ditulis sebagai peratus: 25/100 = 25%."
+    },
+    {
+      "id": "MPC-013",
+      "tahap": 1,
+      "soalan": "Pecahan manakah yang lebih besar: 1/2 atau 1/4?",
+      "pilihan": [
+        "1/4 lebih besar",
+        "1/2 lebih besar",
+        "Kedua-duanya sama besar",
+        "Tidak boleh dibandingkan"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Separuh kek (1/2) lebih besar daripada suku kek (1/4)."
+    },
+    {
+      "id": "MPC-014",
+      "tahap": 1,
+      "soalan": "Sebuah coklat ada 6 petak sama besar. Sara makan 5 petak. Berapakah pecahan coklat yang tinggal?",
+      "pilihan": [
+        "1/6",
+        "2/6",
+        "5/6",
+        "6/6"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "6/6 - 5/6 = 1/6 bahagian coklat yang tinggal."
+    },
+    {
+      "id": "MPC-015",
+      "tahap": 1,
+      "soalan": "Apakah bacaan yang betul bagi nombor perpuluhan 0.7?",
+      "pilihan": [
+        "Tujuh perpuluhan sifar",
+        "Sifar perpuluhan tujuh",
+        "Tujuh puluh",
+        "Sifar perpuluhan sifar tujuh"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "0.7 disebut 'sifar perpuluhan tujuh'."
+    },
+    {
+      "id": "MPC-016",
+      "tahap": 2,
+      "soalan": "Permudahkan pecahan 6/9 kepada bentuk termudah.",
+      "pilihan": [
+        "1/3",
+        "2/3",
+        "3/4",
+        "2/5"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Bahagikan pengangka dan penyebut dengan 3: (6 ÷ 3)/(9 ÷ 3) = 2/3."
+    },
+    {
+      "id": "MPC-017",
+      "tahap": 2,
+      "soalan": "Tukarkan pecahan 1/2 kepada peratus.",
+      "pilihan": [
+        "20%",
+        "25%",
+        "50%",
+        "75%"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "1/2 × 100% = 50%."
+    },
+    {
+      "id": "MPC-018",
+      "tahap": 2,
+      "soalan": "Tukarkan pecahan 3/4 kepada peratus.",
+      "pilihan": [
+        "25%",
+        "50%",
+        "75%",
+        "80%"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "3/4 × 100% = 75% (kerana 1/4 = 25%, maka 3 × 25% = 75%)."
+    },
+    {
+      "id": "MPC-019",
+      "tahap": 2,
+      "soalan": "Berapakah hasil tambah 1/2 + 1/4?",
+      "pilihan": [
+        "2/6",
+        "3/4",
+        "2/4",
+        "1/6"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Samakan penyebut dahulu: 1/2 = 2/4. Jadi 2/4 + 1/4 = 3/4."
+    },
+    {
+      "id": "MPC-020",
+      "tahap": 2,
+      "soalan": "Berapakah 1/5 daripada 40 biji epal?",
+      "pilihan": [
+        "5 biji",
+        "8 biji",
+        "10 biji",
+        "12 biji"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "1/5 × 40 = 40 ÷ 5 = 8 biji epal."
+    },
+    {
+      "id": "MPC-021",
+      "tahap": 2,
+      "soalan": "Berapakah 20% daripada 50?",
+      "pilihan": [
+        "5",
+        "10",
+        "15",
+        "20"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "20/100 × 50 = (20 × 50) ÷ 100 = 1,000 ÷ 100 = 10."
+    },
+    {
+      "id": "MPC-022",
+      "tahap": 2,
+      "soalan": "Berapakah hasil tambah 2.35 + 1.45?",
+      "pilihan": [
+        "3.70",
+        "3.80",
+        "3.90",
+        "4.80"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "2.35 + 1.45 = 3.80 (atau 3.8)."
+    },
+    {
+      "id": "MPC-023",
+      "tahap": 2,
+      "soalan": "Berapakah hasil tolak 5.0 - 1.75?",
+      "pilihan": [
+        "3.25",
+        "3.35",
+        "3.75",
+        "4.25"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "5.00 - 1.75 = 3.25. Semak: 3.25 + 1.75 = 5.00."
+    },
+    {
+      "id": "MPC-024",
+      "tahap": 2,
+      "soalan": "Berapakah hasil darab 0.4 × 5?",
+      "pilihan": [
+        "0.2",
+        "2.0",
+        "4.5",
+        "20.0"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "4 × 5 = 20. Oleh kerana ada 1 tempat perpuluhan, jawapannya ialah 2.0 (atau 2)."
+    },
+    {
+      "id": "MPC-025",
+      "tahap": 2,
+      "soalan": "Tukarkan nombor bercampur 1 1/2 kepada pecahan tak wajar.",
+      "pilihan": [
+        "2/2",
+        "3/2",
+        "4/2",
+        "5/2"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Darab penyebut dengan nombor bulat lalu tambah pengangka: (2 × 1) + 1 = 3, kekalkan penyebut 2 -> 3/2."
+    },
+    {
+      "id": "MPC-026",
+      "tahap": 2,
+      "soalan": "Tukarkan 0.75 kepada pecahan dalam bentuk termudah.",
+      "pilihan": [
+        "1/4",
+        "1/2",
+        "3/4",
+        "4/5"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "0.75 = 75/100. Bahagikan atas dan bawah dengan 25 -> 3/4."
+    },
+    {
+      "id": "MPC-027",
+      "tahap": 2,
+      "soalan": "Berapakah hasil bagi 3.6 ÷ 3?",
+      "pilihan": [
+        "0.12",
+        "1.2",
+        "1.3",
+        "12.0"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "36 ÷ 3 = 12. Dengan 1 tempat perpuluhan, 3.6 ÷ 3 = 1.2."
+    },
+    {
+      "id": "MPC-028",
+      "tahap": 2,
+      "soalan": "Dalam satu ujian, Faris menjawab 18 daripada 20 soalan dengan betul. Berapakah peratus markah Faris?",
+      "pilihan": [
+        "80%",
+        "85%",
+        "90%",
+        "95%"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "(18/20) × 100% = 18 × 5% = 90%."
+    },
+    {
+      "id": "MPC-029",
+      "tahap": 2,
+      "soalan": "Apakah hasil darab 2.45 × 10?",
+      "pilihan": [
+        "0.245",
+        "24.5",
+        "245",
+        "2.450"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Apabila mendarab perpuluhan dengan 10, gerakkan titik perpuluhan 1 langkah ke kanan: 2.45 × 10 = 24.5."
+    },
+    {
+      "id": "MPC-030",
+      "tahap": 2,
+      "soalan": "Berapakah 2/3 daripada 30 orang murid?",
+      "pilihan": [
+        "10 orang",
+        "15 orang",
+        "20 orang",
+        "25 orang"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "1/3 daripada 30 ialah 10. Jadi 2/3 daripada 30 = 2 × 10 = 20 orang murid."
+    }
+  ]
+}

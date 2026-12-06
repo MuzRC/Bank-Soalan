@@ -41,35 +41,35 @@ object AvatarCatalog {
 
 object AchievementCatalog {
     val allAchievements: List<AchievementDef> = listOf(
-        // --- AKIDAH ---
+        // --- AGAMA: AKIDAH ---
         AchievementDef("akidah_welcome", "akidah", "Langkah Pertama Akidah", "Sedia memulakan pengembaraan ilmu Akidah!", "🌱", "Tunas Iman", AchievementMetric.PROFILE_READY, 1),
         AchievementDef("akidah_correct_10", "akidah", "Bintang Akidah", "Jawab 10 soalan Akidah dengan betul.", "⭐", "Bintang Akidah", AchievementMetric.TOTAL_CORRECT, 10),
         AchievementDef("akidah_streak_5", "akidah", "Pantas & Tepat", "Capai 5 jawapan betul berturut-turut dalam Akidah.", "🔥", "Api Semangat", AchievementMetric.BEST_STREAK, 5),
         AchievementDef("akidah_sessions_3", "akidah", "Murid Rajin Akidah", "Tamatkan 3 sesi kuiz Akidah.", "🏆", "Piala Akidah", AchievementMetric.SESSIONS_COMPLETED, 3),
         AchievementDef("akidah_correct_30", "akidah", "Juara Akidah", "Kumpul 30 jawapan betul dalam Akidah.", "👑", "Mahkota Akidah", AchievementMetric.TOTAL_CORRECT, 30),
 
-        // --- IBADAH ---
+        // --- AGAMA: IBADAH ---
         AchievementDef("ibadah_welcome", "ibadah", "Langkah Pertama Ibadah", "Sedia belajar ilmu Ibadah dengan ceria!", "💧", "Titisan Wuduk", AchievementMetric.PROFILE_READY, 1),
         AchievementDef("ibadah_correct_10", "ibadah", "Anak Soleh", "Jawab 10 soalan Ibadah dengan betul.", "🕌", "Lencana Solat", AchievementMetric.TOTAL_CORRECT, 10),
         AchievementDef("ibadah_streak_5", "ibadah", "Tekun Beribadah", "Capai 5 jawapan betul berturut-turut dalam Ibadah.", "🌟", "Sinar Ibadah", AchievementMetric.BEST_STREAK, 5),
         AchievementDef("ibadah_sessions_3", "ibadah", "Istiqamah Ibadah", "Tamatkan 3 sesi kuiz Ibadah.", "🏅", "Pingat Istiqamah", AchievementMetric.SESSIONS_COMPLETED, 3),
         AchievementDef("ibadah_correct_30", "ibadah", "Juara Ibadah", "Kumpul 30 jawapan betul dalam Ibadah.", "👑", "Mahkota Ibadah", AchievementMetric.TOTAL_CORRECT, 30),
 
-        // --- SIRAH ---
+        // --- AGAMA: SIRAH ---
         AchievementDef("sirah_welcome", "sirah", "Pengembara Sirah", "Sedia meneroka kisah Nabi dan Rasul!", "🧭", "Kompas Sirah", AchievementMetric.PROFILE_READY, 1),
         AchievementDef("sirah_correct_10", "sirah", "Pencinta Sirah", "Jawab 10 soalan Sirah dengan betul.", "📜", "Skrol Sirah", AchievementMetric.TOTAL_CORRECT, 10),
         AchievementDef("sirah_streak_5", "sirah", "Ingatan Tajam", "Capai 5 jawapan betul berturut-turut dalam Sirah.", "⚡", "Kilat Sejarah", AchievementMetric.BEST_STREAK, 5),
         AchievementDef("sirah_sessions_3", "sirah", "Pengkaji Sirah", "Tamatkan 3 sesi kuiz Sirah.", "🏆", "Piala Sirah", AchievementMetric.SESSIONS_COMPLETED, 3),
         AchievementDef("sirah_correct_30", "sirah", "Juara Sirah", "Kumpul 30 jawapan betul dalam Sirah.", "👑", "Mahkota Sirah", AchievementMetric.TOTAL_CORRECT, 30),
 
-        // --- ADAB & AKHLAK ---
+        // --- AGAMA: ADAB & AKHLAK ---
         AchievementDef("adab_welcome", "adab", "Hati Mulia", "Sedia mengamalkan adab dan akhlak terpuji!", "🌸", "Bunga Adab", AchievementMetric.PROFILE_READY, 1),
         AchievementDef("adab_correct_10", "adab", "Anak Berbudi", "Jawab 10 soalan Adab & Akhlak dengan betul.", "💖", "Lencana Budi", AchievementMetric.TOTAL_CORRECT, 10),
         AchievementDef("adab_streak_5", "adab", "Akhlak Terpuji", "Capai 5 jawapan betul berturut-turut dalam Adab.", "✨", "Kilauan Akhlak", AchievementMetric.BEST_STREAK, 5),
         AchievementDef("adab_sessions_3", "adab", "Sahabat Baik", "Tamatkan 3 sesi kuiz Adab & Akhlak.", "🎖️", "Pingat Akhlak", AchievementMetric.SESSIONS_COMPLETED, 3),
         AchievementDef("adab_correct_30", "adab", "Ikon Adab", "Kumpul 30 jawapan betul dalam Adab & Akhlak.", "👑", "Mahkota Adab", AchievementMetric.TOTAL_CORRECT, 30),
 
-        // --- AL-QURAN & JAWI ---
+        // --- AGAMA: AL-QURAN & JAWI ---
         AchievementDef("quran_jawi_welcome", "quran_jawi", "Celik Al-Quran & Jawi", "Sedia menguasai Al-Quran, Tajwid & Jawi!", "📖", "Kitab Ilmu", AchievementMetric.PROFILE_READY, 1),
         AchievementDef("quran_jawi_correct_10", "quran_jawi", "Pintar Jawi", "Jawab 10 soalan Al-Quran & Jawi dengan betul.", "✒️", "Pena Jawi", AchievementMetric.TOTAL_CORRECT, 10),
         AchievementDef("quran_jawi_streak_5", "quran_jawi", "Fasih Tajwid", "Capai 5 jawapan betul berturut-turut dalam Al-Quran & Jawi.", "🌙", "Bulan Tajwid", AchievementMetric.BEST_STREAK, 5),
@@ -102,7 +102,35 @@ object AchievementCatalog {
         AchievementDef("angkasa_correct_10", "angkasa", "Peneroka Planet", "Jawab 10 soalan Bumi & Angkasa dengan betul.", "🪐", "Cincin Zuhal", AchievementMetric.TOTAL_CORRECT, 10),
         AchievementDef("angkasa_streak_5", "angkasa", "Pemburu Bintang", "Capai 5 jawapan betul berturut-turut dalam Angkasa.", "☄️", "Komet Pantas", AchievementMetric.BEST_STREAK, 5),
         AchievementDef("angkasa_sessions_3", "angkasa", "Kapten Galaksi", "Tamatkan 3 sesi kuiz Bumi & Angkasa.", "🏆", "Piala Galaksi", AchievementMetric.SESSIONS_COMPLETED, 3),
-        AchievementDef("angkasa_correct_30", "angkasa", "Juara Angkasa", "Kumpul 30 jawapan betul dalam Bumi & Angkasa.", "👑", "Mahkota Galaksi", AchievementMetric.TOTAL_CORRECT, 30)
+        AchievementDef("angkasa_correct_30", "angkasa", "Juara Angkasa", "Kumpul 30 jawapan betul dalam Bumi & Angkasa.", "👑", "Mahkota Galaksi", AchievementMetric.TOTAL_CORRECT, 30),
+
+        // --- MATEMATIK: OPERASI ASAS ---
+        AchievementDef("operasi_welcome", "operasi", "Jaguh Nombor", "Sedia menakluki tambah, tolak, darab dan bahagi!", "➕", "Bintang Nombor", AchievementMetric.PROFILE_READY, 1),
+        AchievementDef("operasi_correct_10", "operasi", "Cekap Mengira", "Jawab 10 soalan Operasi Asas dengan betul.", "🔢", "Lencana Kira", AchievementMetric.TOTAL_CORRECT, 10),
+        AchievementDef("operasi_streak_5", "operasi", "Kilat Sifir", "Capai 5 jawapan betul berturut-turut dalam Operasi Asas.", "⚡", "Kilat Sifir", AchievementMetric.BEST_STREAK, 5),
+        AchievementDef("operasi_sessions_3", "operasi", "Tekun Mengira", "Tamatkan 3 sesi kuiz Operasi Asas.", "🏆", "Piala Operasi", AchievementMetric.SESSIONS_COMPLETED, 3),
+        AchievementDef("operasi_correct_30", "operasi", "Juara Operasi Asas", "Kumpul 30 jawapan betul dalam Operasi Asas.", "👑", "Mahkota Nombor", AchievementMetric.TOTAL_CORRECT, 30),
+
+        // --- MATEMATIK: PECAHAN, PERPULUHAN & PERATUS ---
+        AchievementDef("pecahan_welcome", "pecahan", "Pemotong Piza", "Sedia menguasai pecahan, perpuluhan dan peratus!", "🍰", "Kek Pecahan", AchievementMetric.PROFILE_READY, 1),
+        AchievementDef("pecahan_correct_10", "pecahan", "Bijak Pecahan", "Jawab 10 soalan Pecahan & Peratus dengan betul.", "🎯", "Sasaran Tepat", AchievementMetric.TOTAL_CORRECT, 10),
+        AchievementDef("pecahan_streak_5", "pecahan", "Pakar Peratus", "Capai 5 jawapan betul berturut-turut dalam Pecahan.", "🔥", "Api Peratus", AchievementMetric.BEST_STREAK, 5),
+        AchievementDef("pecahan_sessions_3", "pecahan", "Rajin Berlatih", "Tamatkan 3 sesi kuiz Pecahan & Peratus.", "🏅", "Pingat Pecahan", AchievementMetric.SESSIONS_COMPLETED, 3),
+        AchievementDef("pecahan_correct_30", "pecahan", "Juara Pecahan", "Kumpul 30 jawapan betul dalam Pecahan & Peratus.", "👑", "Mahkota Peratus", AchievementMetric.TOTAL_CORRECT, 30),
+
+        // --- MATEMATIK: WANG, MASA & UKURAN ---
+        AchievementDef("ukuran_welcome", "ukuran", "Pengukur Hebat", "Sedia mengira wang, masa dan unit ukuran!", "⏱️", "Jam Emas", AchievementMetric.PROFILE_READY, 1),
+        AchievementDef("ukuran_correct_10", "ukuran", "Bijak Wang & Masa", "Jawab 10 soalan Wang, Masa & Ukuran dengan betul.", "💰", "Tabung Pintar", AchievementMetric.TOTAL_CORRECT, 10),
+        AchievementDef("ukuran_streak_5", "ukuran", "Tepat Masa", "Capai 5 jawapan betul berturut-turut dalam Ukuran.", "🌟", "Bintang Masa", AchievementMetric.BEST_STREAK, 5),
+        AchievementDef("ukuran_sessions_3", "ukuran", "Pakar Unit", "Tamatkan 3 sesi kuiz Wang, Masa & Ukuran.", "🏆", "Piala Ukuran", AchievementMetric.SESSIONS_COMPLETED, 3),
+        AchievementDef("ukuran_correct_30", "ukuran", "Juara Ukuran", "Kumpul 30 jawapan betul dalam Wang, Masa & Ukuran.", "👑", "Mahkota Ukuran", AchievementMetric.TOTAL_CORRECT, 30),
+
+        // --- MATEMATIK: BENTUK & RUANG ---
+        AchievementDef("bentuk_welcome", "bentuk", "Arkitek Cilik", "Sedia meneroka bentuk 2D, 3D, luas dan sudut!", "📐", "Sesiku Cilik", AchievementMetric.PROFILE_READY, 1),
+        AchievementDef("bentuk_correct_10", "bentuk", "Pakar Bentuk", "Jawab 10 soalan Bentuk & Ruang dengan betul.", "🔷", "Permata Geometri", AchievementMetric.TOTAL_CORRECT, 10),
+        AchievementDef("bentuk_streak_5", "bentuk", "Mata Tajam", "Capai 5 jawapan betul berturut-turut dalam Bentuk.", "✨", "Kilau Sudut", AchievementMetric.BEST_STREAK, 5),
+        AchievementDef("bentuk_sessions_3", "bentuk", "Pereka Muda", "Tamatkan 3 sesi kuiz Bentuk & Ruang.", "🏆", "Piala Geometri", AchievementMetric.SESSIONS_COMPLETED, 3),
+        AchievementDef("bentuk_correct_30", "bentuk", "Juara Geometri", "Kumpul 30 jawapan betul dalam Bentuk & Ruang.", "👑", "Mahkota Ruang", AchievementMetric.TOTAL_CORRECT, 30)
     )
 
     fun forSubCategory(subCategoryId: String): List<AchievementDef> {

@@ -1,0 +1,397 @@
+{
+  "kategori": "matematik",
+  "sub_kategori": "bentuk",
+  "tajuk": "Bentuk & Ruang",
+  "soalan": [
+    {
+      "id": "MBT-001",
+      "tahap": 1,
+      "soalan": "Berapakah bilangan sisi lurus bagi sebuah segi tiga?",
+      "pilihan": [
+        "2 sisi",
+        "3 sisi",
+        "4 sisi",
+        "5 sisi"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Segi tiga mempunyai 3 sisi lurus dan 3 bucu."
+    },
+    {
+      "id": "MBT-002",
+      "tahap": 1,
+      "soalan": "Apakah bentuk 2D yang mempunyai 4 sisi yang SAMA panjang dan 4 bucu?",
+      "pilihan": [
+        "Segi tiga",
+        "Segi empat sama",
+        "Bulatan",
+        "Pentagon"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Segi empat sama mempunyai 4 sisi lurus yang kesemuanya sama panjang."
+    },
+    {
+      "id": "MBT-003",
+      "tahap": 1,
+      "soalan": "Bentuk 2D manakah yang mempunyai 1 sisi melengkung dan tiada bucu?",
+      "pilihan": [
+        "Segi empat tepat",
+        "Segi tiga",
+        "Bulatan",
+        "Heksagon"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Bulatan mempunyai 1 sisi melengkung yang berterusan dan 0 bucu."
+    },
+    {
+      "id": "MBT-004",
+      "tahap": 1,
+      "soalan": "Bentuk 3D manakah yang kelihatan seperti sebiji dadu?",
+      "pilihan": [
+        "Sfera",
+        "Kubus",
+        "Kon",
+        "Silinder"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Kubus ialah bentuk 3D yang mempunyai 6 permukaan rata berbentuk segi empat sama."
+    },
+    {
+      "id": "MBT-005",
+      "tahap": 1,
+      "soalan": "Bentuk 3D manakah yang kelihatan seperti sebiji bola sepak?",
+      "pilihan": [
+        "Kubus",
+        "Kuboid",
+        "Sfera",
+        "Piramid"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Sfera mempunyai 1 permukaan melengkung sahaja dan tiada bucu atau sisi lurus."
+    },
+    {
+      "id": "MBT-006",
+      "tahap": 1,
+      "soalan": "Bentuk 3D manakah yang kelihatan seperti tin minuman?",
+      "pilihan": [
+        "Silinder",
+        "Kon",
+        "Piramid",
+        "Kubus"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Silinder mempunyai 2 permukaan rata berbentuk bulatan (atas dan bawah) serta 1 permukaan melengkung."
+    },
+    {
+      "id": "MBT-007",
+      "tahap": 1,
+      "soalan": "Bentuk 3D manakah yang kelihatan seperti topi hari jadi atau kon ais krim?",
+      "pilihan": [
+        "Kuboid",
+        "Kon",
+        "Sfera",
+        "Prisma"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Kon mempunyai 1 tapak bulat rata, 1 permukaan melengkung, dan 1 puncak (bucu)."
+    },
+    {
+      "id": "MBT-008",
+      "tahap": 1,
+      "soalan": "Berapakah bilangan permukaan rata yang terdapat pada sebuah kubus?",
+      "pilihan": [
+        "4",
+        "6",
+        "8",
+        "12"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Kubus dan kuboid masing-masing mempunyai 6 permukaan rata, 8 bucu, dan 12 sisi lurus."
+    },
+    {
+      "id": "MBT-009",
+      "tahap": 1,
+      "soalan": "Apakah nama bentuk 2D yang mempunyai 5 sisi lurus?",
+      "pilihan": [
+        "Segi empat",
+        "Pentagon",
+        "Heksagon",
+        "Oktagon"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Pentagon ada 5 sisi, Heksagon ada 6 sisi, Heptagon ada 7 sisi, dan Oktagon ada 8 sisi."
+    },
+    {
+      "id": "MBT-010",
+      "tahap": 1,
+      "soalan": "Apakah nama bentuk 2D yang mempunyai 6 sisi lurus seperti sarang lebah?",
+      "pilihan": [
+        "Pentagon",
+        "Heksagon",
+        "Oktagon",
+        "Segi tiga"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Heksagon mempunyai 6 sisi lurus dan 6 bucu."
+    },
+    {
+      "id": "MBT-011",
+      "tahap": 1,
+      "soalan": "Berapakah bilangan bucu bagi sebuah segi empat tepat?",
+      "pilihan": [
+        "2 bucu",
+        "3 bucu",
+        "4 bucu",
+        "6 bucu"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Segi empat tepat mempunyai 4 bucu dan 2 pasang sisi bertentangan yang sama panjang."
+    },
+    {
+      "id": "MBT-012",
+      "tahap": 1,
+      "soalan": "Kotak tisu dan kotak kasut biasanya berbentuk 3D apa?",
+      "pilihan": [
+        "Kuboid",
+        "Kon",
+        "Sfera",
+        "Piramid"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Kuboid mempunyai 6 permukaan rata yang kebanyakannya berbentuk segi empat tepat."
+    },
+    {
+      "id": "MBT-013",
+      "tahap": 1,
+      "soalan": "Berapakah bilangan bucu pada sebuah bentuk piramid bertapak segi empat?",
+      "pilihan": [
+        "3 bucu",
+        "4 bucu",
+        "5 bucu",
+        "8 bucu"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Piramid bertapak segi empat mempunyai 4 bucu di tapak dan 1 bucu di puncak, jumlahnya 5 bucu."
+    },
+    {
+      "id": "MBT-014",
+      "tahap": 1,
+      "soalan": "Apakah nama bentuk 2D yang mempunyai 8 sisi lurus seperti papan tanda 'BERHENTI'?",
+      "pilihan": [
+        "Pentagon",
+        "Heksagon",
+        "Oktagon",
+        "Bulatan"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Oktagon mempunyai 8 sisi lurus dan 8 bucu."
+    },
+    {
+      "id": "MBT-015",
+      "tahap": 1,
+      "soalan": "Manakah antara berikut merupakan bentuk 2D (rata)?",
+      "pilihan": [
+        "Kubus",
+        "Segi empat sama",
+        "Silinder",
+        "Sfera"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Bentuk 2D hanya mempunyai panjang dan lebar (rata), manakala bentuk 3D mempunyai ruang (isi padu)."
+    },
+    {
+      "id": "MBT-016",
+      "tahap": 2,
+      "soalan": "Sebuah segi empat sama mempunyai panjang sisi 5 cm. Berapakah perimeternya?",
+      "pilihan": [
+        "10 cm",
+        "15 cm",
+        "20 cm",
+        "25 cm"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Perimeter ialah jumlah panjang semua sisi luar: 5 + 5 + 5 + 5 = 20 cm."
+    },
+    {
+      "id": "MBT-017",
+      "tahap": 2,
+      "soalan": "Sebuah segi empat tepat mempunyai panjang 8 cm dan lebar 4 cm. Berapakah luasnya?",
+      "pilihan": [
+        "12 cm²",
+        "24 cm²",
+        "32 cm²",
+        "36 cm²"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Luas segi empat tepat = Panjang × Lebar = 8 cm × 4 cm = 32 cm²."
+    },
+    {
+      "id": "MBT-018",
+      "tahap": 2,
+      "soalan": "Sebuah segi empat tepat mempunyai panjang 7 cm dan lebar 3 cm. Berapakah perimeternya?",
+      "pilihan": [
+        "10 cm",
+        "20 cm",
+        "21 cm",
+        "24 cm"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Perimeter = 7 + 3 + 7 + 3 = 20 cm."
+    },
+    {
+      "id": "MBT-019",
+      "tahap": 2,
+      "soalan": "Sebuah segi empat sama mempunyai panjang sisi 6 cm. Berapakah luasnya?",
+      "pilihan": [
+        "12 cm²",
+        "24 cm²",
+        "36 cm²",
+        "42 cm²"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Luas segi empat sama = Sisi × Sisi = 6 cm × 6 cm = 36 cm²."
+    },
+    {
+      "id": "MBT-020",
+      "tahap": 2,
+      "soalan": "Apakah nama sudut yang tepat berukuran 90° (seperti bucu sekeping kertas A4)?",
+      "pilihan": [
+        "Sudut tirus",
+        "Sudut tegak",
+        "Sudut cakah",
+        "Sudut lurus"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Sudut tegak = 90°, sudut tirus < 90°, dan sudut cakah > 90° tetapi < 180°."
+    },
+    {
+      "id": "MBT-021",
+      "tahap": 2,
+      "soalan": "Sudut yang berukuran kurang daripada 90° (contohnya 45°) dipanggil sudut apa?",
+      "pilihan": [
+        "Sudut tirus",
+        "Sudut tegak",
+        "Sudut cakah",
+        "Sudut refleks"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Sudut tirus ialah sudut yang lebih kecil daripada sudut tegak (antara 1° hingga 89°)."
+    },
+    {
+      "id": "MBT-022",
+      "tahap": 2,
+      "soalan": "Sudut yang berukuran lebih daripada 90° tetapi kurang daripada 180° (contohnya 120°) dipanggil sudut apa?",
+      "pilihan": [
+        "Sudut tirus",
+        "Sudut tegak",
+        "Sudut cakah",
+        "Sudut penuh"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Sudut cakah lebih besar daripada 90° tetapi lebih kecil daripada 180°."
+    },
+    {
+      "id": "MBT-023",
+      "tahap": 2,
+      "soalan": "Berapakah isi padu sebuah kubus yang mempunyai panjang sisi 3 cm?",
+      "pilihan": [
+        "9 cm³",
+        "18 cm³",
+        "27 cm³",
+        "36 cm³"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Isi padu kubus = Panjang × Lebar × Tinggi = 3 × 3 × 3 = 27 cm³."
+    },
+    {
+      "id": "MBT-024",
+      "tahap": 2,
+      "soalan": "Berapakah isi padu sebuah kuboid dengan panjang 5 cm, lebar 2 cm, dan tinggi 4 cm?",
+      "pilihan": [
+        "11 cm³",
+        "20 cm³",
+        "40 cm³",
+        "50 cm³"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Isi padu kuboid = 5 × 2 × 4 = 40 cm³."
+    },
+    {
+      "id": "MBT-025",
+      "tahap": 2,
+      "soalan": "Sebuah segi tiga mempunyai tapak 6 cm dan tinggi 4 cm. Berapakah luas segi tiga tersebut?",
+      "pilihan": [
+        "10 cm²",
+        "12 cm²",
+        "24 cm²",
+        "48 cm²"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Luas segi tiga = 1/2 × Tapak × Tinggi = 1/2 × 6 × 4 = 12 cm²."
+    },
+    {
+      "id": "MBT-026",
+      "tahap": 2,
+      "soalan": "Apakah nama dua garis lurus yang tidak akan pernah bersilang walaupun dipanjangkan (seperti landasan kereta api)?",
+      "pilihan": [
+        "Garis serenjang",
+        "Garis selari",
+        "Garis melengkung",
+        "Garis putus"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Garis selari sentiasa mempunyai jarak yang sama antara satu sama lain dan tidak pernah bersilang."
+    },
+    {
+      "id": "MBT-027",
+      "tahap": 2,
+      "soalan": "Apakah nama dua garis lurus yang bersilang dan membentuk sudut tegak 90°?",
+      "pilihan": [
+        "Garis selari",
+        "Garis serenjang",
+        "Garis melengkung",
+        "Garis bengkang-bengkok"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Garis serenjang bertemu atau bersilang pada sudut tepat 90°."
+    },
+    {
+      "id": "MBT-028",
+      "tahap": 2,
+      "soalan": "Sebuah segi tiga sama sisi mempunyai panjang setiap sisi 9 cm. Berapakah perimeternya?",
+      "pilihan": [
+        "18 cm",
+        "27 cm",
+        "36 cm",
+        "81 cm"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Perimeter segi tiga sama sisi = 9 + 9 + 9 = 27 cm."
+    },
+    {
+      "id": "MBT-029",
+      "tahap": 2,
+      "soalan": "Berapakah bilangan paksi simetri bagi sebuah segi empat sama?",
+      "pilihan": [
+        "1",
+        "2",
+        "4",
+        "6"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Segi empat sama mempunyai 4 paksi simetri (1 menegak, 1 melintang, dan 2 pepenjuru)."
+    },
+    {
+      "id": "MBT-030",
+      "tahap": 2,
+      "soalan": "Apakah koordinat bagi titik asalan pada satah Cartes?",
+      "pilihan": [
+        "(1, 1)",
+        "(0, 0)",
+        "(0, 1)",
+        "(1, 0)"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Titik asalan ialah tempat persilangan paksi-x dan paksi-y yang mempunyai koordinat (0, 0)."
+    }
+  ]
+}

@@ -126,6 +126,51 @@ object CategoryCatalog {
                     accentColor = DeepSkyBlue
                 )
             )
+        ),
+        MainCategory(
+            id = "matematik",
+            title = "Matematik",
+            subtitle = "Matematik Sekolah Rendah KSSR (Tahun 1 - 6)",
+            emoji = "🧮",
+            accentColor = WarmOrange,
+            subCategories = listOf(
+                SubCategory(
+                    id = "operasi",
+                    parentId = "matematik",
+                    title = "Operasi Asas",
+                    subtitle = "Tambah, Tolak, Darab, Bahagi, Nilai Tempat & Operasi Bergabung",
+                    emoji = "➕",
+                    jsonRelativePath = "matematik/operasi.json",
+                    accentColor = WarmOrange
+                ),
+                SubCategory(
+                    id = "pecahan",
+                    parentId = "matematik",
+                    title = "Pecahan, Perpuluhan & Peratus",
+                    subtitle = "Pecahan Wajar, Perpuluhan, Peratus & Pengiraan Mudah",
+                    emoji = "🍰",
+                    jsonRelativePath = "matematik/pecahan.json",
+                    accentColor = Color(0xFFAB47BC)
+                ),
+                SubCategory(
+                    id = "ukuran",
+                    parentId = "matematik",
+                    title = "Wang, Masa & Ukuran",
+                    subtitle = "Duit RM & Sen, Jam, Panjang (cm/m), Jisim (g/kg) & Isi Padu",
+                    emoji = "⏱️",
+                    jsonRelativePath = "matematik/ukuran.json",
+                    accentColor = MintGreen
+                ),
+                SubCategory(
+                    id = "bentuk",
+                    parentId = "matematik",
+                    title = "Bentuk & Ruang",
+                    subtitle = "Bentuk 2D & 3D, Perimeter, Luas, Isi Padu & Sudut",
+                    emoji = "📐",
+                    jsonRelativePath = "matematik/bentuk.json",
+                    accentColor = SkyBlue
+                )
+            )
         )
     )
 }

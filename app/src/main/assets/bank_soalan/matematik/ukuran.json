@@ -1,0 +1,397 @@
+{
+  "kategori": "matematik",
+  "sub_kategori": "ukuran",
+  "tajuk": "Wang, Masa & Ukuran",
+  "soalan": [
+    {
+      "id": "MUK-001",
+      "tahap": 1,
+      "soalan": "Berapakah nilai RM1 dalam sen?",
+      "pilihan": [
+        "10 sen",
+        "50 sen",
+        "100 sen",
+        "1,000 sen"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "RM1 bersamaan dengan 100 sen (contoh: dua keping syiling 50 sen = RM1)."
+    },
+    {
+      "id": "MUK-002",
+      "tahap": 1,
+      "soalan": "Ali membeli buku berharga RM4 dan pensel berharga RM2. Berapakah jumlah yang perlu dibayar?",
+      "pilihan": [
+        "RM5",
+        "RM6",
+        "RM7",
+        "RM8"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "RM4 + RM2 = RM6."
+    },
+    {
+      "id": "MUK-003",
+      "tahap": 1,
+      "soalan": "Siti membayar RM10 untuk sebungkus nasi lemak berharga RM3. Berapakah baki wangnya?",
+      "pilihan": [
+        "RM6",
+        "RM7",
+        "RM8",
+        "RM13"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "RM10 - RM3 = RM7."
+    },
+    {
+      "id": "MUK-004",
+      "tahap": 1,
+      "soalan": "Berapakah bilangan hari dalam satu minggu?",
+      "pilihan": [
+        "5 hari",
+        "6 hari",
+        "7 hari",
+        "10 hari"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Satu minggu ada 7 hari: Isnin, Selasa, Rabu, Khamis, Jumaat, Sabtu, dan Ahad."
+    },
+    {
+      "id": "MUK-005",
+      "tahap": 1,
+      "soalan": "Berapakah bilangan bulan dalam satu tahun?",
+      "pilihan": [
+        "10 bulan",
+        "12 bulan",
+        "14 bulan",
+        "24 bulan"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Satu tahun mempunyai 12 bulan bermula dari Januari hingga Disember."
+    },
+    {
+      "id": "MUK-006",
+      "tahap": 1,
+      "soalan": "Berapakah bilangan minit dalam 1 jam?",
+      "pilihan": [
+        "30 minit",
+        "60 minit",
+        "100 minit",
+        "24 minit"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "1 jam = 60 minit, dan 1 minit = 60 saat."
+    },
+    {
+      "id": "MUK-007",
+      "tahap": 1,
+      "soalan": "Berapakah bilangan jam dalam 1 hari?",
+      "pilihan": [
+        "12 jam",
+        "24 jam",
+        "30 jam",
+        "60 jam"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Satu hari penuh (siang dan malam) mempunyai 24 jam."
+    },
+    {
+      "id": "MUK-008",
+      "tahap": 1,
+      "soalan": "Berapakah sentimeter (cm) dalam 1 meter (m)?",
+      "pilihan": [
+        "10 cm",
+        "100 cm",
+        "1,000 cm",
+        "50 cm"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "1 m = 100 cm."
+    },
+    {
+      "id": "MUK-009",
+      "tahap": 1,
+      "soalan": "Berapakah gram (g) dalam 1 kilogram (kg)?",
+      "pilihan": [
+        "10 g",
+        "100 g",
+        "1,000 g",
+        "500 g"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "1 kg = 1,000 g. Unit kilogram digunakan untuk menyukat objek lebih berat seperti beras atau buah tembikai."
+    },
+    {
+      "id": "MUK-010",
+      "tahap": 1,
+      "soalan": "Berapakah mililiter (ml) dalam 1 liter (l)?",
+      "pilihan": [
+        "10 ml",
+        "100 ml",
+        "1,000 ml",
+        "500 ml"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "1 l = 1,000 ml. Unit liter dan mililiter digunakan untuk menyukat isi padu cecair."
+    },
+    {
+      "id": "MUK-011",
+      "tahap": 1,
+      "soalan": "Jika jarum pendek jam menunjuk angka 3 dan jarum panjang menunjuk angka 12, pukul berapakah itu?",
+      "pilihan": [
+        "3:00",
+        "3:12",
+        "12:03",
+        "3:30"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Jarum panjang di angka 12 bermaksud tepat (00 minit), jadi waktunya ialah pukul 3:00."
+    },
+    {
+      "id": "MUK-012",
+      "tahap": 1,
+      "soalan": "Jika ada 3 keping wang kertas RM5, berapakah jumlah nilainya?",
+      "pilihan": [
+        "RM8",
+        "RM10",
+        "RM15",
+        "RM20"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "3 × RM5 = RM15."
+    },
+    {
+      "id": "MUK-013",
+      "tahap": 1,
+      "soalan": "Alat manakah yang sesuai untuk mengukur panjang sebatang pensel?",
+      "pilihan": [
+        "Alat penimbang",
+        "Pembaris sentimeter",
+        "Silinder penyukat",
+        "Jam dinding"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Pembaris digunakan untuk mengukur panjang objek pendek dalam unit sentimeter (cm) atau milimeter (mm)."
+    },
+    {
+      "id": "MUK-014",
+      "tahap": 1,
+      "soalan": "Setengah jam bersamaan dengan berapa minit?",
+      "pilihan": [
+        "15 minit",
+        "30 minit",
+        "45 minit",
+        "60 minit"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "1 jam = 60 minit, jadi setengah jam = 60 ÷ 2 = 30 minit."
+    },
+    {
+      "id": "MUK-015",
+      "tahap": 1,
+      "soalan": "Apakah unit yang paling sesuai untuk menyukat isi padu air di dalam sekotak susu kecil?",
+      "pilihan": [
+        "Kilometer (km)",
+        "Mililiter (ml)",
+        "Kilogram (kg)",
+        "Meter (m)"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Isi padu cecair dalam bekas kecil disukat dalam unit mililiter (ml)."
+    },
+    {
+      "id": "MUK-016",
+      "tahap": 2,
+      "soalan": "Tukarkan 2.5 meter kepada sentimeter (cm).",
+      "pilihan": [
+        "25 cm",
+        "250 cm",
+        "2,500 cm",
+        "205 cm"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "1 m = 100 cm. Jadi 2.5 × 100 = 250 cm."
+    },
+    {
+      "id": "MUK-017",
+      "tahap": 2,
+      "soalan": "Tukarkan 3,400 gram kepada kilogram (kg).",
+      "pilihan": [
+        "0.34 kg",
+        "3.4 kg",
+        "34 kg",
+        "340 kg"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Bahagikan gram dengan 1,000 untuk mendapat kilogram: 3,400 ÷ 1,000 = 3.4 kg."
+    },
+    {
+      "id": "MUK-018",
+      "tahap": 2,
+      "soalan": "Tukarkan 1.5 liter kepada mililiter (ml).",
+      "pilihan": [
+        "150 ml",
+        "1,050 ml",
+        "1,500 ml",
+        "15,000 ml"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "1.5 × 1,000 ml = 1,500 ml."
+    },
+    {
+      "id": "MUK-019",
+      "tahap": 2,
+      "soalan": "Kelas Matematik bermula pada jam 8:15 pagi dan tamat pada jam 9:45 pagi. Berapa lamakah tempoh kelas tersebut?",
+      "pilihan": [
+        "1 jam",
+        "1 jam 15 minit",
+        "1 jam 30 minit",
+        "2 jam"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Dari 8:15 ke 9:15 ialah 1 jam; dari 9:15 ke 9:45 ialah 30 minit. Jumlah = 1 jam 30 minit."
+    },
+    {
+      "id": "MUK-020",
+      "tahap": 2,
+      "soalan": "Tukarkan pukul 3:30 petang kepada sistem 24 jam.",
+      "pilihan": [
+        "Jam 0330",
+        "Jam 1330",
+        "Jam 1530",
+        "Jam 1830"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Untuk waktu petang/malam (p.m.), tambah 12 pada jam: 3 + 12 = 15, jadi Jam 1530."
+    },
+    {
+      "id": "MUK-021",
+      "tahap": 2,
+      "soalan": "Harga sepasang kasut ialah RM80. Kedai memberi diskaun sebanyak 10%. Berapakah harga selepas diskaun?",
+      "pilihan": [
+        "RM70",
+        "RM72",
+        "RM75",
+        "RM68"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Diskaun = 10% × RM80 = RM8. Harga selepas diskaun = RM80 - RM8 = RM72."
+    },
+    {
+      "id": "MUK-022",
+      "tahap": 2,
+      "soalan": "Berapakah jumlah RM12.50 + RM7.80?",
+      "pilihan": [
+        "RM19.30",
+        "RM20.30",
+        "RM20.50",
+        "RM21.30"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "RM12.50 + RM7.80 = RM20.30 (50 sen + 80 sen = RM1.30, tambah RM19 = RM20.30)."
+    },
+    {
+      "id": "MUK-023",
+      "tahap": 2,
+      "soalan": "Berapakah meter (m) dalam 4 kilometer (km)?",
+      "pilihan": [
+        "40 m",
+        "400 m",
+        "4,000 m",
+        "40,000 m"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "1 km = 1,000 m, maka 4 km = 4 × 1,000 = 4,000 m."
+    },
+    {
+      "id": "MUK-024",
+      "tahap": 2,
+      "soalan": "Berapakah bilangan tahun dalam 1 dekad?",
+      "pilihan": [
+        "5 tahun",
+        "10 tahun",
+        "50 tahun",
+        "100 tahun"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "1 dekad = 10 tahun, manakala 1 abad = 100 tahun."
+    },
+    {
+      "id": "MUK-025",
+      "tahap": 2,
+      "soalan": "Sebuah bas bertolak pada jam 10:00 pagi dan tiba selepas 2 jam 25 minit. Pukul berapakah bas itu tiba?",
+      "pilihan": [
+        "12:15 tengah hari",
+        "12:25 tengah hari",
+        "12:35 tengah hari",
+        "1:25 petang"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "10:00 + 2 jam = 12:00 tengah hari, tambah 25 minit = 12:25 tengah hari."
+    },
+    {
+      "id": "MUK-026",
+      "tahap": 2,
+      "soalan": "Harga 5 batang pen yang sama ialah RM15.00. Berapakah harga bagi 1 batang pen?",
+      "pilihan": [
+        "RM2.00",
+        "RM2.50",
+        "RM3.00",
+        "RM3.50"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "RM15.00 ÷ 5 = RM3.00 sebatang."
+    },
+    {
+      "id": "MUK-027",
+      "tahap": 2,
+      "soalan": "Sehelai reben panjangnya 3 m. Ibu memotong 120 cm daripada reben itu. Berapakah baki panjang reben dalam cm?",
+      "pilihan": [
+        "180 cm",
+        "220 cm",
+        "280 cm",
+        "150 cm"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Tukarkan 3 m kepada cm dahulu: 3 m = 300 cm. Kemudian 300 cm - 120 cm = 180 cm."
+    },
+    {
+      "id": "MUK-028",
+      "tahap": 2,
+      "soalan": "Berapakah bilangan hari dalam bulan Februari pada tahun lompat?",
+      "pilihan": [
+        "28 hari",
+        "29 hari",
+        "30 hari",
+        "31 hari"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Tahun biasa ada 28 hari dalam bulan Februari, manakala tahun lompat (setiap 4 tahun) ada 29 hari."
+    },
+    {
+      "id": "MUK-029",
+      "tahap": 2,
+      "soalan": "Sebiji tembikai berjisim 2.5 kg dan sebiji betik berjisim 1.2 kg. Berapakah jumlah jisim kedua-dua buah itu?",
+      "pilihan": [
+        "3.5 kg",
+        "3.7 kg",
+        "3.8 kg",
+        "4.7 kg"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "2.5 kg + 1.2 kg = 3.7 kg."
+    },
+    {
+      "id": "MUK-030",
+      "tahap": 2,
+      "soalan": "Aiman menyimpan RM2.50 setiap hari. Berapakah jumlah simpanannya selepas 10 hari?",
+      "pilihan": [
+        "RM12.50",
+        "RM20.00",
+        "RM25.00",
+        "RM30.00"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "RM2.50 × 10 = RM25.00."
+    }
+  ]
+}
