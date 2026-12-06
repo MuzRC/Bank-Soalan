@@ -55,6 +55,30 @@
       "lastId": "BMT-030",
       "sha256": "f7f37f4f86e3289acce5039cea35a59f98fc0d5d42721888a5cb269e2165fa08"
     },
+    "english/grammar.json": {
+      "version": 1,
+      "count": 30,
+      "lastId": "ENG-030",
+      "sha256": "1e709c4f8f2aee7745c55a5a2cca1ea863738eed13690d185fd83afca15c99f0"
+    },
+    "english/idioms.json": {
+      "version": 1,
+      "count": 30,
+      "lastId": "ENI-030",
+      "sha256": "95d32e44566562a3b23ef175f19f7043c2b2f6c3bb056365612fea002a9d92fe"
+    },
+    "english/social.json": {
+      "version": 1,
+      "count": 30,
+      "lastId": "ENS-030",
+      "sha256": "f8632eed2bf2bdc5353e5e626731225077823dffaa3879c0dfb54eecaf4e6a8e"
+    },
+    "english/vocabulary.json": {
+      "version": 1,
+      "count": 30,
+      "lastId": "ENV-030",
+      "sha256": "0cebc844ee5a5180c324d021efce5fc47b7c57dea027a7466da19f27951e36b7"
+    },
     "matematik/bentuk.json": {
       "version": 1,
       "count": 30,
