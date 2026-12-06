@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Sinaran cahaya mentol -->
+    <path
+        android:strokeColor="#FFF59D"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:pathData="M54,15 L54,21 M28,25 L32,29 M80,25 L76,29 M20,47 L26,47 M88,47 L82,47" />
+
+    <!-- Badan Mentol Kuning Ceria -->
+    <path
+        android:fillColor="#FFD54F"
+        android:strokeColor="#F57F17"
+        android:strokeWidth="2.5"
+        android:pathData="M54,26 C40.7,26 30,36.7 30,50 C30,58.5 34.4,65.9 41,70.2 L42,76 L66,76 L67,70.2 C73.6,65.9 78,58.5 78,50 C78,36.7 67.3,26 54,26 Z" />
+
+    <!-- Kilauan lembut pada mentol -->
+    <path
+        android:fillColor="#FFF9C4"
+        android:pathData="M42,35 C37.5,38.5 35,43.5 35,49 C35,50.5 37.5,50.5 38,49 C38.5,44.5 40.5,40.5 44,37.8 C45.2,36.8 43.3,34 42,35 Z" />
+
+    <!-- Tapak skru mentol -->
+    <path
+        android:fillColor="#90A4AE"
+        android:strokeColor="#455A64"
+        android:strokeWidth="2"
+        android:pathData="M43,76 L65,76 L64,83 C64,85.5 61.5,88 58,88 L50,88 C46.5,88 44,85.5 44,83 Z" />
+    <path
+        android:strokeColor="#ECEFF1"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:pathData="M46,80 L62,80 M47,84 L61,84" />
+
+    <!-- Simbol Tanda Soal (?) di tengah mentol -->
+    <path
+        android:strokeColor="#E65100"
+        android:strokeWidth="4.8"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M47,44 C47,39.5 50.2,37 54,37 C58,37 61,39.5 61,43.2 C61,46.8 57.5,48.5 55.2,50.3 C54.3,51.1 54,52.2 54,54.5" />
+    <path
+        android:fillColor="#E65100"
+        android:pathData="M54,62m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" />
+</vector>

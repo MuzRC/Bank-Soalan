@@ -1,0 +1,46 @@
+{
+  "kategori": "agama",
+  "sub_kategori": "akidah",
+  "tajuk": "Akidah Sekolah Rendah",
+  "soalan": [
+    {
+      "id": "AKD-001",
+      "tahap": 1,
+      "soalan": "Berapakah bilangan Rukun Iman yang wajib dipercayai oleh umat Islam?",
+      "pilihan": [
+        "4 perkara",
+        "5 perkara",
+        "6 perkara",
+        "7 perkara"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Rukun Iman ada 6 perkara: beriman kepada Allah, Malaikat, Kitab, Rasul, Hari Kiamat, serta Qada dan Qadar."
+    },
+    {
+      "id": "AKD-002",
+      "tahap": 1,
+      "soalan": "Malaikat manakah yang ditugaskan menyampaikan wahyu kepada para nabi?",
+      "pilihan": [
+        "Malaikat Mikail",
+        "Malaikat Jibril",
+        "Malaikat Israfil",
+        "Malaikat Malik"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Malaikat Jibril ialah ketua para malaikat yang ditugaskan menurunkan wahyu daripada Allah SWT."
+    },
+    {
+      "id": "AKD-003",
+      "tahap": 1,
+      "soalan": "Apakah kitab suci yang diturunkan kepada Nabi Muhammad SAW?",
+      "pilihan": [
+        "Taurat",
+        "Zabur",
+        "Injil",
+        "Al-Quran"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Al-Quran ialah kitab suci terakhir yang diturunkan kepada Nabi Muhammad SAW sebagai panduan seluruh umat manusia."
+    }
+  ]
+}

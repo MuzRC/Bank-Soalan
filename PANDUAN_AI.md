@@ -1,0 +1,66 @@
+# PANDUAN AI — Repositori Bank Soalan (`MuzRC/Bank-Soalan`)
+
+Fail ini ialah panduan rasmi untuk mana-mana AI yang membantu membangunkan aplikasi **Bank Soalan** atau menjana/mengemas kini bank soalan kuiz.
+
+---
+
+## 1. Peraturan Wajib Untuk AI
+1. **JANGAN jana sebarang fail kod atau skrip tanpa arahan eksplisit daripada pengguna.** Bincang dahulu jika diminta atau jika ada perkara yang perlu disahkan.
+2. **Jangan ubah fail `manifest.json` secara manual.** GitHub Actions (`update-manifest.yml`) akan mengira versi, jumlah soalan, hash SHA-256, dan mengemas kini jadual folder dalam fail ini secara automatik setiap kali fail JSON di dalam `bank_soalan/` dikemas kini.
+3. **Semak zon Peta Folder Automatik di bawah** sebelum menjana soalan baharu supaya ID soalan tidak bertindih dan sambung terus dari ID terakhir.
+4. **Gaya Bahasa Soalan:** Bahasa Melayu yang ringkas, tepat fakta, dan mesra kanak-kanak sekolah rendah (Tahun 1 hingga Tahun 6). Wajib sertakan `nota_ilmu` yang pendek dan mendidik.
+5. **Format Penghantaran:** Sediakan fail dalam bentuk skrip `.sh` (berformat `base64` agar selamat di Termux) berserta arahan Termux ringkas (masuk folder, `git pull`, jalankan skrip, `git push`, trigger workflow).
+
+---
+
+## 2. Aliran Kerja Termux Standard (Rujukan Untuk AI)
+Setiap kali menghantar skrip kemas kini (cth: `update_soalan.sh`), sertakan arahan Termux mengikut turutan ini:
+
+```bash
+cd ~/Bank-Soalan && git pull --rebase
+chmod +x ~/storage/downloads/NAMA_SKRIP.sh
+bash ~/storage/downloads/NAMA_SKRIP.sh
+git add . && git commit -m "kemaskini: penerangan ringkas" && git push origin main
+```
+
+Nota Workflow:
+- Push pada kod aplikasi (`app/`, `build.gradle.kts`, dll.) akan mencetuskan **Build Bank Soalan Release APK** secara automatik (`build-apk.yml`).
+- Push pada fail soalan (`bank_soalan/**/*.json`) hanya akan mencetuskan **Auto Kemaskini Manifest & Panduan AI** (`update-manifest.yml`) tanpa membina semula APK.
+- Untuk trigger manual dari GitHub CLI (jika perlu): `gh workflow run build-apk.yml`
+
+---
+
+## 3. Skema JSON Wajib (`bank_soalan/<kategori>/<sub_kategori>.json`)
+
+```json
+{
+  "kategori": "agama",
+  "sub_kategori": "akidah",
+  "tajuk": "Akidah Sekolah Rendah",
+  "soalan": [
+    {
+      "id": "AKD-001",
+      "tahap": 1,
+      "soalan": "Teks soalan pendek dan jelas?",
+      "pilihan": ["Pilihan A", "Pilihan B", "Pilihan C", "Pilihan D"],
+      "jawapan_index": 0,
+      "nota_ilmu": "Penerangan ringkas dan tepat untuk pembelajaran murid."
+    }
+  ]
+}
+```
+
+- `id`: Kod unik huruf besar + nombor 3 digit (cth: `AKD-001`, `IBD-001`, `SRH-001`).
+- `tahap`: `1` (Tahun 1–3) atau `2` (Tahun 4–6).
+- `pilihan`: Tepat 3 atau 4 pilihan jawapan.
+- `jawapan_index`: Indeks berasaskan 0 (`0` = A, `1` = B, `2` = C, `3` = D).
+
+---
+
+## 4. Peta Folder & Status Bank Soalan (Dikemas Kini Automatik oleh GitHub Actions)
+
+<!-- AUTO_FOLDER_MAP_START -->
+| Laluan Fail | Kategori | Sub-Kategori | Versi | Jumlah Soalan | ID Terakhir |
+| :--- | :--- | :--- | :---: | :---: | :---: |
+| `bank_soalan/agama/akidah.json` | agama | akidah | v1 | 3 | `AKD-003` |
+<!-- AUTO_FOLDER_MAP_END -->

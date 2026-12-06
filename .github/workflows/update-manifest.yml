@@ -1,0 +1,117 @@
+name: Auto Kemaskini Manifest & Panduan AI
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'bank_soalan/**/*.json'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync-manifest:
+    name: Kira Versi Bank Soalan & Kemaskini PANDUAN_AI.md
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: 1. Checkout Repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: 2. Imbas Folder bank_soalan & Kemaskini manifest.json + PANDUAN_AI.md
+        run: |
+          python3 - << 'PYEOF'
+          import glob, hashlib, json, os, re
+          from datetime import datetime, timezone
+
+          manifest_path = "manifest.json"
+          old_manifest = {"files": {}}
+          if os.path.exists(manifest_path):
+              try:
+                  with open(manifest_path, "r", encoding="utf-8") as f:
+                      old_manifest = json.load(f)
+              except Exception:
+                  old_manifest = {"files": {}}
+
+          old_files = old_manifest.get("files", {})
+          new_files = {}
+          table_rows = []
+
+          json_paths = sorted(glob.glob("bank_soalan/**/*.json", recursive=True))
+          for full_path in json_paths:
+              rel_path = os.path.relpath(full_path, "bank_soalan").replace("\\", "/")
+              with open(full_path, "rb") as f:
+                  raw_bytes = f.read()
+              sha = hashlib.sha256(raw_bytes).hexdigest()
+
+              data = json.loads(raw_bytes.decode("utf-8"))
+              soalan_list = data.get("soalan", [])
+              count = len(soalan_list)
+              last_id = soalan_list[-1].get("id", "-") if soalan_list else "-"
+              kategori = data.get("kategori", rel_path.split("/")[0] if "/" in rel_path else "-")
+              sub_kategori = data.get("sub_kategori", os.path.splitext(os.path.basename(rel_path))[0])
+
+              prev = old_files.get(rel_path, {})
+              prev_sha = prev.get("sha256", "")
+              prev_ver = int(prev.get("version", 0))
+
+              if prev_ver == 0:
+                  new_ver = 1
+              elif prev_sha and prev_sha != sha:
+                  new_ver = prev_ver + 1
+              else:
+                  new_ver = prev_ver
+
+              new_files[rel_path] = {
+                  "version": new_ver,
+                  "count": count,
+                  "lastId": last_id,
+                  "sha256": sha
+              }
+              table_rows.append(
+                  f"| `bank_soalan/{rel_path}` | {kategori} | {sub_kategori} | v{new_ver} | {count} | `{last_id}` |"
+              )
+
+          today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+          new_manifest = {
+              "updatedAt": today,
+              "files": new_files
+          }
+          with open(manifest_path, "w", encoding="utf-8") as f:
+              json.dump(new_manifest, f, indent=2, ensure_ascii=False)
+              f.write("\n")
+
+          # Kemaskini zon automatik dalam PANDUAN_AI.md tanpa usik arahan manual
+          panduan_path = "PANDUAN_AI.md"
+          if os.path.exists(panduan_path):
+              with open(panduan_path, "r", encoding="utf-8") as f:
+                  content = f.read()
+              header = "| Laluan Fail | Kategori | Sub-Kategori | Versi | Jumlah Soalan | ID Terakhir |\n| :--- | :--- | :--- | :---: | :---: | :---: |"
+              body = "\n".join(table_rows) if table_rows else "| *(Tiada fail JSON ditemui)* | - | - | - | 0 | - |"
+              replacement = f"<!-- AUTO_FOLDER_MAP_START -->\n{header}\n{body}\n<!-- AUTO_FOLDER_MAP_END -->"
+              updated = re.sub(
+                  r"<!-- AUTO_FOLDER_MAP_START -->.*?<!-- AUTO_FOLDER_MAP_END -->",
+                  replacement,
+                  content,
+                  flags=re.DOTALL
+              )
+              with open(panduan_path, "w", encoding="utf-8") as f:
+                  f.write(updated)
+          print(f"Manifest & PANDUAN_AI.md dikemas kini ({len(new_files)} fail).")
+          PYEOF
+
+      - name: 3. Commit & Push [skip ci]
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add manifest.json PANDUAN_AI.md
+          if ! git diff --staged --quiet; then
+            git commit -m "chore: auto-kemaskini manifest.json dan PANDUAN_AI.md [skip ci]"
+            git push origin HEAD:main
+          else
+            echo "Tiada perubahan pada manifest.json atau PANDUAN_AI.md."
+          fi
