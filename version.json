@@ -1,10 +1,10 @@
 {
-  "versionCode": 3,
-  "versionName": "1.0.3",
-  "latestVersion": "1.0.3",
-  "apkUrl": "https://github.com/MuzRC/Bank-Soalan/releases/download/v1.0.3/BankSoalan-v1.0.3-signed.apk",
-  "downloadUrl": "https://github.com/MuzRC/Bank-Soalan/releases/download/v1.0.3/BankSoalan-v1.0.3-signed.apk",
-  "size": 10695452,
-  "releaseNotes": "- Pengenalan versi baharu aplikasi kuiz kanak-kanak yang lebih ceria dan interaktif\n- Penambahan ikon grafik yang menarik dan warna-warni untuk kefahaman anak-anak\n- Persediaan asas reka bentuk antara muka yang lebih mesra pengguna dan mudah diakses",
+  "versionCode": 5,
+  "versionName": "1.0.5",
+  "latestVersion": "1.0.5",
+  "apkUrl": "https://github.com/MuzRC/Bank-Soalan/releases/download/v1.0.5/BankSoalan-v1.0.5-signed.apk",
+  "downloadUrl": "https://github.com/MuzRC/Bank-Soalan/releases/download/v1.0.5/BankSoalan-v1.0.5-signed.apk",
+  "size": 1141237,
+  "releaseNotes": "- Pengenalan profil global baharu untuk anak-anak menguruskan akaun mereka dengan lebih menyeronokkan.\n- Sistem pencapaian dan pingat ganjaran ditambah untuk memberi lebih semangat kepada anak-anak semasa menjawab kuiz.\n- Muzik latar belakang (BGM) dan kesan bunyi (SFX) yang menarik kini disertakan untuk pengalaman kuiz yang lebih ceria.\n- Prestasi aplikasi ditambah baik supaya lebih lancar, pantas, dan menyeronokkan.",
   "updatedAt": "2026-12-06"
 }
