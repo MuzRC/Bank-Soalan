@@ -3,7 +3,8 @@ package com.muz.banksoalan.model
 data class SubCategoryStats(
     val totalCorrect: Int = 0,
     val bestStreak: Int = 0,
-    val sessionsCompleted: Int = 0
+    val sessionsCompleted: Int = 0,
+    val perfectSessions: Int = 0
 )
 
 data class PlayerProfile(
@@ -15,10 +16,18 @@ data class PlayerProfile(
 )
 
 enum class AchievementMetric {
+    // Metrik Sub-Topik
     PROFILE_READY,
     TOTAL_CORRECT,
     BEST_STREAK,
-    SESSIONS_COMPLETED
+    SESSIONS_COMPLETED,
+
+    // Metrik Jangka Masa Panjang (Terkumpul Merentas Semua Sub-Topik Kategori Utama)
+    CATEGORY_TOTAL_CORRECT,
+    CATEGORY_BEST_STREAK,
+    CATEGORY_SESSIONS_COMPLETED,
+    CATEGORY_PERFECT_SESSIONS,
+    CATEGORY_ALL_SUBTOPICS_30
 }
 
 data class AchievementDef(
@@ -29,7 +38,9 @@ data class AchievementDef(
     val medalEmoji: String,
     val medalName: String,
     val metric: AchievementMetric,
-    val target: Int
+    val target: Int,
+    val mainCategoryId: String = "",
+    val isLongTerm: Boolean = false
 )
 
 object AvatarCatalog {
@@ -40,7 +51,7 @@ object AvatarCatalog {
 }
 
 object AchievementCatalog {
-    val allAchievements: List<AchievementDef> = listOf(
+    private val subTopicAchievements: List<AchievementDef> = listOf(
         // --- AGAMA: AKIDAH ---
         AchievementDef("akidah_welcome", "akidah", "Langkah Pertama Akidah", "Sedia memulakan pengembaraan ilmu Akidah!", "🌱", "Tunas Iman", AchievementMetric.PROFILE_READY, 1),
         AchievementDef("akidah_correct_10", "akidah", "Bintang Akidah", "Jawab 10 soalan Akidah dengan betul.", "⭐", "Bintang Akidah", AchievementMetric.TOTAL_CORRECT, 10),
@@ -245,8 +256,76 @@ object AchievementCatalog {
         AchievementDef("warisan_correct_30", "warisan", "Juara Warisan", "Kumpul 30 jawapan betul dalam Tokoh & Warisan Malaysia.", "👑", "Mahkota Warisan", AchievementMetric.TOTAL_CORRECT, 30)
     )
 
+    // =========================================================================
+    // PENCAPAIAN JANGKA MASA PANJANG (7 Kategori Utama x 6 = 42 Pingat Gah)
+    // 100 Betul & 500 Betul DIASINGKAN sebagai 2 pencapaian & pingat berbeza
+    // =========================================================================
+    private val longTermCategoryAchievements: List<AchievementDef> = listOf(
+        // 1. SOALAN AGAMA (5 Sub-Topik)
+        AchievementDef("lt_agama_correct_100", "", "Cendekiawan Agama", "Kumpul 100 jawapan betul merentas semua topik Agama.", "🌙", "Cendekiawan Agama", AchievementMetric.CATEGORY_TOTAL_CORRECT, 100, "agama", true),
+        AchievementDef("lt_agama_sessions_15", "", "Tekun Ilmu Agama", "Tamatkan 15 sesi kuiz merentas semua topik Agama.", "📿", "Istiqamah Emas", AchievementMetric.CATEGORY_SESSIONS_COMPLETED, 15, "agama", true),
+        AchievementDef("lt_agama_streak_15", "", "Streak Emas Agama", "Capai 15 jawapan betul berturut-turut dalam mana-mana topik Agama.", "🌟", "Nur Emas", AchievementMetric.CATEGORY_BEST_STREAK, 15, "agama", true),
+        AchievementDef("lt_agama_perfect_5", "", "Sempurna Agama", "Capai skor penuh 100% sebanyak 5 kali dalam kuiz Agama.", "💯", "Bintang Sempurna", AchievementMetric.CATEGORY_PERFECT_SESSIONS, 5, "agama", true),
+        AchievementDef("lt_agama_all_topics", "", "Pakar Semua Topik Agama", "Kumpul sekurang-kurangnya 30 betul bagi setiap 5 sub-topik Agama.", "🕌", "Ilmuwan 5 Teras", AchievementMetric.CATEGORY_ALL_SUBTOPICS_30, 5, "agama", true),
+        AchievementDef("lt_agama_correct_500", "", "Legenda Agama", "Kumpul 500 jawapan betul merentas semua topik Agama.", "💎", "Legenda Agama", AchievementMetric.CATEGORY_TOTAL_CORRECT, 500, "agama", true),
+
+        // 2. SAINS (4 Sub-Topik)
+        AchievementDef("lt_sains_correct_100", "", "Cendekiawan Sains", "Kumpul 100 jawapan betul merentas semua topik Sains.", "🔬", "Cendekiawan Sains", AchievementMetric.CATEGORY_TOTAL_CORRECT, 100, "sains", true),
+        AchievementDef("lt_sains_sessions_15", "", "Rajin Eksperimen", "Tamatkan 15 sesi kuiz merentas semua topik Sains.", "🧪", "Saintis Tekun", AchievementMetric.CATEGORY_SESSIONS_COMPLETED, 15, "sains", true),
+        AchievementDef("lt_sains_streak_15", "", "Streak Emas Sains", "Capai 15 jawapan betul berturut-turut dalam mana-mana topik Sains.", "⚡", "Kilat Sains", AchievementMetric.CATEGORY_BEST_STREAK, 15, "sains", true),
+        AchievementDef("lt_sains_perfect_5", "", "Sempurna Sains", "Capai skor penuh 100% sebanyak 5 kali dalam kuiz Sains.", "💯", "Geni Sains", AchievementMetric.CATEGORY_PERFECT_SESSIONS, 5, "sains", true),
+        AchievementDef("lt_sains_all_topics", "", "Pakar Semua Topik Sains", "Kumpul sekurang-kurangnya 30 betul bagi setiap 4 sub-topik Sains.", "🌌", "Profesor Cilik", AchievementMetric.CATEGORY_ALL_SUBTOPICS_30, 4, "sains", true),
+        AchievementDef("lt_sains_correct_500", "", "Legenda Sains", "Kumpul 500 jawapan betul merentas semua topik Sains.", "💎", "Legenda Sains", AchievementMetric.CATEGORY_TOTAL_CORRECT, 500, "sains", true),
+
+        // 3. MATEMATIK (4 Sub-Topik)
+        AchievementDef("lt_matematik_correct_100", "", "Cendekiawan Matematik", "Kumpul 100 jawapan betul merentas semua topik Matematik.", "🧮", "Cendekiawan Kira", AchievementMetric.CATEGORY_TOTAL_CORRECT, 100, "matematik", true),
+        AchievementDef("lt_matematik_sessions_15", "", "Rajin Mengira", "Tamatkan 15 sesi kuiz merentas semua topik Matematik.", "📏", "Tekun Matematik", AchievementMetric.CATEGORY_SESSIONS_COMPLETED, 15, "matematik", true),
+        AchievementDef("lt_matematik_streak_15", "", "Streak Emas Matematik", "Capai 15 jawapan betul berturut-turut dalam mana-mana topik Matematik.", "🔥", "Kalkulator Kilat", AchievementMetric.CATEGORY_BEST_STREAK, 15, "matematik", true),
+        AchievementDef("lt_matematik_perfect_5", "", "Sempurna Matematik", "Capai skor penuh 100% sebanyak 5 kali dalam kuiz Matematik.", "💯", "Sifar Silap", AchievementMetric.CATEGORY_PERFECT_SESSIONS, 5, "matematik", true),
+        AchievementDef("lt_matematik_all_topics", "", "Pakar Semua Topik Matematik", "Kumpul sekurang-kurangnya 30 betul bagi setiap 4 sub-topik Matematik.", "🏆", "Master Matematik", AchievementMetric.CATEGORY_ALL_SUBTOPICS_30, 4, "matematik", true),
+        AchievementDef("lt_matematik_correct_500", "", "Legenda Matematik", "Kumpul 500 jawapan betul merentas semua topik Matematik.", "💎", "Legenda Matematik", AchievementMetric.CATEGORY_TOTAL_CORRECT, 500, "matematik", true),
+
+        // 4. BAHASA MELAYU (4 Sub-Topik)
+        AchievementDef("lt_bm_correct_100", "", "Cendekiawan Bahasa", "Kumpul 100 jawapan betul merentas semua topik Bahasa Melayu.", "📚", "Cendekiawan BM", AchievementMetric.CATEGORY_TOTAL_CORRECT, 100, "bm", true),
+        AchievementDef("lt_bm_sessions_15", "", "Rajin Membaca", "Tamatkan 15 sesi kuiz merentas semua topik Bahasa Melayu.", "🖋️", "Tekun Bahasa", AchievementMetric.CATEGORY_SESSIONS_COMPLETED, 15, "bm", true),
+        AchievementDef("lt_bm_streak_15", "", "Streak Emas Bahasa", "Capai 15 jawapan betul berturut-turut dalam mana-mana topik BM.", "🌟", "Pujangga Emas", AchievementMetric.CATEGORY_BEST_STREAK, 15, "bm", true),
+        AchievementDef("lt_bm_perfect_5", "", "Sempurna Bahasa", "Capai skor penuh 100% sebanyak 5 kali dalam kuiz Bahasa Melayu.", "💯", "Munsyi Sempurna", AchievementMetric.CATEGORY_PERFECT_SESSIONS, 5, "bm", true),
+        AchievementDef("lt_bm_all_topics", "", "Pakar Semua Topik BM", "Kumpul sekurang-kurangnya 30 betul bagi setiap 4 sub-topik BM.", "🏅", "Sasterawan Cilik", AchievementMetric.CATEGORY_ALL_SUBTOPICS_30, 4, "bm", true),
+        AchievementDef("lt_bm_correct_500", "", "Legenda Bahasa Melayu", "Kumpul 500 jawapan betul merentas semua topik Bahasa Melayu.", "💎", "Legenda BM", AchievementMetric.CATEGORY_TOTAL_CORRECT, 500, "bm", true),
+
+        // 5. ENGLISH (4 Sub-Topik)
+        AchievementDef("lt_english_correct_100", "", "English Scholar", "Collect 100 correct answers across all English sub-topics.", "📘", "English Scholar", AchievementMetric.CATEGORY_TOTAL_CORRECT, 100, "english", true),
+        AchievementDef("lt_english_sessions_15", "", "Dedicated Learner", "Complete 15 quiz sessions across all English sub-topics.", "🎓", "Steady Learner", AchievementMetric.CATEGORY_SESSIONS_COMPLETED, 15, "english", true),
+        AchievementDef("lt_english_streak_15", "", "Golden English Streak", "Reach a 15-question streak in any English sub-topic.", "⚡", "Golden Streak", AchievementMetric.CATEGORY_BEST_STREAK, 15, "english", true),
+        AchievementDef("lt_english_perfect_5", "", "Flawless English", "Score 100% perfect marks 5 times in English quizzes.", "💯", "Flawless Ace", AchievementMetric.CATEGORY_PERFECT_SESSIONS, 5, "english", true),
+        AchievementDef("lt_english_all_topics", "", "All-Rounder English", "Reach at least 30 correct answers in all 4 English sub-topics.", "🌍", "English Master", AchievementMetric.CATEGORY_ALL_SUBTOPICS_30, 4, "english", true),
+        AchievementDef("lt_english_correct_500", "", "English Legend", "Collect 500 correct answers across all English sub-topics.", "💎", "English Legend", AchievementMetric.CATEGORY_TOTAL_CORRECT, 500, "english", true),
+
+        // 6. RBT (4 Sub-Topik)
+        AchievementDef("lt_rbt_correct_100", "", "Cendekiawan RBT", "Kumpul 100 jawapan betul merentas semua topik RBT.", "🛠️", "Cendekiawan RBT", AchievementMetric.CATEGORY_TOTAL_CORRECT, 100, "rbt", true),
+        AchievementDef("lt_rbt_sessions_15", "", "Tekun Berinovasi", "Tamatkan 15 sesi kuiz merentas semua topik RBT.", "⚙️", "Inovator Tekun", AchievementMetric.CATEGORY_SESSIONS_COMPLETED, 15, "rbt", true),
+        AchievementDef("lt_rbt_streak_15", "", "Streak Emas RBT", "Capai 15 jawapan betul berturut-turut dalam mana-mana topik RBT.", "⚡", "Teknologi Emas", AchievementMetric.CATEGORY_BEST_STREAK, 15, "rbt", true),
+        AchievementDef("lt_rbt_perfect_5", "", "Sempurna RBT", "Capai skor penuh 100% sebanyak 5 kali dalam kuiz RBT.", "💯", "Rekaan Sempurna", AchievementMetric.CATEGORY_PERFECT_SESSIONS, 5, "rbt", true),
+        AchievementDef("lt_rbt_all_topics", "", "Pakar Semua Topik RBT", "Kumpul sekurang-kurangnya 30 betul bagi setiap 4 sub-topik RBT.", "🤖", "Jurutera Serba Boleh", AchievementMetric.CATEGORY_ALL_SUBTOPICS_30, 4, "rbt", true),
+        AchievementDef("lt_rbt_correct_500", "", "Legenda RBT", "Kumpul 500 jawapan betul merentas semua topik RBT.", "💎", "Legenda RBT", AchievementMetric.CATEGORY_TOTAL_CORRECT, 500, "rbt", true),
+
+        // 7. SEJARAH (4 Sub-Topik)
+        AchievementDef("lt_sejarah_correct_100", "", "Cendekiawan Sejarah", "Kumpul 100 jawapan betul merentas semua topik Sejarah.", "🏛️", "Cendekiawan Sejarah", AchievementMetric.CATEGORY_TOTAL_CORRECT, 100, "sejarah", true),
+        AchievementDef("lt_sejarah_sessions_15", "", "Tekun Mengkaji", "Tamatkan 15 sesi kuiz merentas semua topik Sejarah.", "📜", "Pengkaji Tekun", AchievementMetric.CATEGORY_SESSIONS_COMPLETED, 15, "sejarah", true),
+        AchievementDef("lt_sejarah_streak_15", "", "Streak Emas Sejarah", "Capai 15 jawapan betul berturut-turut dalam mana-mana topik Sejarah.", "🔥", "Wira Sejarah", AchievementMetric.CATEGORY_BEST_STREAK, 15, "sejarah", true),
+        AchievementDef("lt_sejarah_perfect_5", "", "Sempurna Sejarah", "Capai skor penuh 100% sebanyak 5 kali dalam kuiz Sejarah.", "💯", "Fakta Sempurna", AchievementMetric.CATEGORY_PERFECT_SESSIONS, 5, "sejarah", true),
+        AchievementDef("lt_sejarah_all_topics", "", "Pakar Semua Topik Sejarah", "Kumpul sekurang-kurangnya 30 betul bagi setiap 4 sub-topik Sejarah.", "🇲🇾", "Sejarawan Cilik", AchievementMetric.CATEGORY_ALL_SUBTOPICS_30, 4, "sejarah", true),
+        AchievementDef("lt_sejarah_correct_500", "", "Legenda Sejarah", "Kumpul 500 jawapan betul merentas semua topik Sejarah.", "💎", "Legenda Sejarah", AchievementMetric.CATEGORY_TOTAL_CORRECT, 500, "sejarah", true)
+    )
+
+    val allAchievements: List<AchievementDef> = subTopicAchievements + longTermCategoryAchievements
+
     fun forSubCategory(subCategoryId: String): List<AchievementDef> {
-        return allAchievements.filter { it.subCategoryId == subCategoryId }
+        return subTopicAchievements.filter { it.subCategoryId == subCategoryId }
+    }
+
+    fun forMainCategory(mainCategoryId: String): List<AchievementDef> {
+        return longTermCategoryAchievements.filter { it.mainCategoryId == mainCategoryId }
     }
 
     fun findById(id: String): AchievementDef? {
@@ -254,12 +333,37 @@ object AchievementCatalog {
     }
 
     fun getProgress(profile: PlayerProfile, def: AchievementDef): Int {
-        val stats = profile.statsBySubCategory[def.subCategoryId] ?: SubCategoryStats()
+        if (!def.isLongTerm) {
+            val stats = profile.statsBySubCategory[def.subCategoryId] ?: SubCategoryStats()
+            return when (def.metric) {
+                AchievementMetric.PROFILE_READY -> 1
+                AchievementMetric.TOTAL_CORRECT -> stats.totalCorrect
+                AchievementMetric.BEST_STREAK -> stats.bestStreak
+                AchievementMetric.SESSIONS_COMPLETED -> stats.sessionsCompleted
+                else -> 0
+            }
+        }
+
+        val subIds = CategoryCatalog.mainCategories
+            .find { it.id == def.mainCategoryId }
+            ?.subCategories
+            ?.map { it.id }
+            .orEmpty()
+
+        if (subIds.isEmpty()) return 0
+
         return when (def.metric) {
-            AchievementMetric.PROFILE_READY -> 1
-            AchievementMetric.TOTAL_CORRECT -> stats.totalCorrect
-            AchievementMetric.BEST_STREAK -> stats.bestStreak
-            AchievementMetric.SESSIONS_COMPLETED -> stats.sessionsCompleted
+            AchievementMetric.CATEGORY_TOTAL_CORRECT ->
+                subIds.sumOf { profile.statsBySubCategory[it]?.totalCorrect ?: 0 }
+            AchievementMetric.CATEGORY_BEST_STREAK ->
+                subIds.maxOfOrNull { profile.statsBySubCategory[it]?.bestStreak ?: 0 } ?: 0
+            AchievementMetric.CATEGORY_SESSIONS_COMPLETED ->
+                subIds.sumOf { profile.statsBySubCategory[it]?.sessionsCompleted ?: 0 }
+            AchievementMetric.CATEGORY_PERFECT_SESSIONS ->
+                subIds.sumOf { profile.statsBySubCategory[it]?.perfectSessions ?: 0 }
+            AchievementMetric.CATEGORY_ALL_SUBTOPICS_30 ->
+                subIds.count { (profile.statsBySubCategory[it]?.totalCorrect ?: 0) >= 30 }
+            else -> 0
         }
     }
 }

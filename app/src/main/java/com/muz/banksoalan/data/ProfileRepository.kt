@@ -48,7 +48,8 @@ class ProfileRepository(context: Context) {
                         statsMap[subId] = SubCategoryStats(
                             totalCorrect = sObj.optInt("totalCorrect", 0),
                             bestStreak = sObj.optInt("bestStreak", 0),
-                            sessionsCompleted = sObj.optInt("sessionsCompleted", 0)
+                            sessionsCompleted = sObj.optInt("sessionsCompleted", 0),
+                            perfectSessions = sObj.optInt("perfectSessions", 0)
                         )
                     }
                 }
@@ -122,15 +123,13 @@ class ProfileRepository(context: Context) {
     }
 
     /**
-     * Syarat ketat: Sekali claim sahaja bagi setiap achievement per profil.
-     * Memulangkan senarai profil baharu jika berjaya claim, atau null jika sudah dituntut / belum layak.
+     * Syarat ketat: Sekali claim sahaja bagi setiap achievement (Sub-Topik & Jangka Panjang) per profil.
      */
     fun claimAchievementOnce(profileId: String, achievementId: String): List<PlayerProfile>? {
         val def = AchievementCatalog.findById(achievementId) ?: return null
         val currentList = loadProfiles()
         val targetProfile = currentList.find { it.id == profileId } ?: return null
 
-        // Kunci sekali claim sahaja
         if (targetProfile.claimedAchievementIds.contains(achievementId)) {
             return null
         }
@@ -155,7 +154,8 @@ class ProfileRepository(context: Context) {
         profileId: String,
         subCategoryId: String,
         correctAdded: Int,
-        sessionBestStreak: Int
+        sessionBestStreak: Int,
+        isPerfectSession: Boolean = false
     ): List<PlayerProfile> {
         val updated = loadProfiles().map { profile ->
             if (profile.id == profileId) {
@@ -163,7 +163,8 @@ class ProfileRepository(context: Context) {
                 val newStats = oldStats.copy(
                     totalCorrect = oldStats.totalCorrect + correctAdded,
                     bestStreak = maxOf(oldStats.bestStreak, sessionBestStreak),
-                    sessionsCompleted = oldStats.sessionsCompleted + 1
+                    sessionsCompleted = oldStats.sessionsCompleted + 1,
+                    perfectSessions = oldStats.perfectSessions + if (isPerfectSession) 1 else 0
                 )
                 profile.copy(
                     statsBySubCategory = profile.statsBySubCategory + (subCategoryId to newStats)
@@ -196,6 +197,7 @@ class ProfileRepository(context: Context) {
                 sObj.put("totalCorrect", st.totalCorrect)
                 sObj.put("bestStreak", st.bestStreak)
                 sObj.put("sessionsCompleted", st.sessionsCompleted)
+                sObj.put("perfectSessions", st.perfectSessions)
                 statsObj.put(subId, sObj)
             }
             obj.put("stats", statsObj)

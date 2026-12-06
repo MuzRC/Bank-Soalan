@@ -28,11 +28,13 @@ Nota Workflow:
 
 ---
 
-## 3. Cara Menambah Sub-Kategori / Gambar Vektor Baharu
-Jika pengguna meminta menambah sub-kategori baharu:
+## 3. Cara Menambah Sub-Kategori, Pencapaian & Gambar Vektor Baharu
+Jika pengguna meminta menambah sub-kategori atau kategori utama baharu:
 1. Cipta fail JSON baharu di **kedua-dua lokasi**: `bank_soalan/<kategori>/<sub_kategori>.json` **dan** `app/src/main/assets/bank_soalan/<kategori>/<sub_kategori>.json`.
 2. Daftarkan `SubCategory` (atau `MainCategory`) baharu dalam `app/src/main/java/com/muz/banksoalan/model/CategoryModels.kt`.
-3. Tambah senarai `AchievementDef` khas bagi sub-kategori tersebut dalam `app/src/main/java/com/muz/banksoalan/model/ProfileModels.kt`.
+3. Tambah senarai `AchievementDef` dalam `app/src/main/java/com/muz/banksoalan/model/ProfileModels.kt`:
+   - **5 Pencapaian Sub-Topik** (`isLongTerm = false`) bagi setiap sub-kategori baharu.
+   - **6 Pencapaian Jangka Masa Panjang** (`isLongTerm = true`, `mainCategoryId = "<id>"`) bagi setiap kategori utama baharu: **100 Betul** (berasingan), **500 Betul** (berasingan), **15 Sesi**, **15 Streak**, **5× Skor Penuh 100%**, dan **Pakar Semua Sub-Topik** (≥30 betul bagi setiap sub-topik). Semua pencapaian kekal terkunci **sekali claim sahaja** per profil.
 4. Dev Menu (`SettingsScreen.kt`) akan memaparkan sub-kategori baharu secara automatik daripada `CategoryCatalog`.
 
 Jika soalan memerlukan **gambar vektor** (medan pilihan `"gambar"` dalam JSON):
@@ -93,7 +95,7 @@ Syarat medan:
 | Laluan Fail | Kategori | Sub-Kategori | Versi | Jumlah Soalan | ID Terakhir |
 | :--- | :--- | :--- | :---: | :---: | :---: |
 | `bank_soalan/agama/adab.json` | agama | adab | v1 | 30 | `ADB-030` |
-| `bank_soalan/agama/akidah.json` | agama | akidah | v2 | 30 | `AKD-030` |
+| `bank_soalan/agama/akidah.json` | agama | akidah | v1 | 30 | `AKD-030` |
 | `bank_soalan/agama/ibadah.json` | agama | ibadah | v1 | 30 | `IBD-030` |
 | `bank_soalan/agama/quran_jawi.json` | agama | quran_jawi | v1 | 30 | `QRJ-030` |
 | `bank_soalan/agama/sirah.json` | agama | sirah | v1 | 30 | `SRH-030` |

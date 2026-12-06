@@ -224,11 +224,14 @@ fun BankSoalanApp(
                                     questionRepository.markQuestionAnswered(activeProfile.id, sub.id, qId)
                                 },
                                 onSessionFinished = { summary ->
+                                    val isPerfect = summary.totalQuestions > 0 &&
+                                        summary.correctCount == summary.totalQuestions
                                     profiles = profileRepository.recordQuizResult(
                                         profileId = activeProfile.id,
                                         subCategoryId = sub.id,
                                         correctAdded = summary.correctCount,
-                                        sessionBestStreak = summary.bestStreak
+                                        sessionBestStreak = summary.bestStreak,
+                                        isPerfectSession = isPerfect
                                     )
                                 },
                                 onPlayCorrect = { soundEngine.playCorrect() },
@@ -280,8 +283,13 @@ fun BankSoalanApp(
                         )
                     }
                     selectedSubCategory != null -> {
+                        val sub = selectedSubCategory!!
+                        val parentMain = selectedMainCategory
+                            ?: CategoryCatalog.mainCategories.find { it.id == sub.parentId }
+                            ?: CategoryCatalog.mainCategories.first()
                         ProfileHubScreen(
-                            subCategory = selectedSubCategory!!,
+                            mainCategory = parentMain,
+                            subCategory = sub,
                             profiles = profiles,
                             activeProfile = activeProfile,
                             onBack = {

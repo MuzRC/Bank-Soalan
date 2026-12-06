@@ -54,6 +54,7 @@ import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
@@ -66,24 +67,31 @@ import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.compose.ui.window.Dialog
 import com.muz.banksoalan.model.AchievementCatalog
 import com.muz.banksoalan.model.AchievementDef
 import com.muz.banksoalan.model.AvatarCatalog
+import com.muz.banksoalan.model.MainCategory
 import com.muz.banksoalan.model.PlayerProfile
 import com.muz.banksoalan.model.SubCategory
 import com.muz.banksoalan.ui.theme.MintGreen
 import com.muz.banksoalan.ui.theme.SkyBlue
+import com.muz.banksoalan.ui.theme.SoftPurple
 import com.muz.banksoalan.ui.theme.SunnyYellow
 import com.muz.banksoalan.ui.theme.WarmOrange
 import kotlin.math.PI
 import kotlin.math.cos
 import kotlin.math.sin
 
+private val LegendaryGold = Color(0xFFFFB300)
+private val LegendaryPurple = Color(0xFF7B1FA2)
+
 @Composable
 fun ProfileHubScreen(
+    mainCategory: MainCategory,
     subCategory: SubCategory,
     profiles: List<PlayerProfile>,
     activeProfile: PlayerProfile,
@@ -100,14 +108,40 @@ fun ProfileHubScreen(
     var showSwitchDialog by remember { mutableStateOf(false) }
     var celebratedAchievement by remember { mutableStateOf<AchievementDef?>(null) }
 
+    // 0 = Sub-Topik, 1 = Jangka Panjang Kategori Utama
+    var selectedAchTab by remember { mutableIntStateOf(0) }
+
     val subAchievements = remember(subCategory.id) {
         AchievementCatalog.forSubCategory(subCategory.id)
     }
-
-    // Semua pingat global milik profil aktif
-    val collectedMedals = remember(activeProfile.claimedAchievementIds) {
-        activeProfile.claimedAchievementIds.mapNotNull { AchievementCatalog.findById(it) }
+    val longTermAchievements = remember(mainCategory.id) {
+        AchievementCatalog.forMainCategory(mainCategory.id)
     }
+
+    val hasReadySubClaim = remember(activeProfile, subAchievements) {
+        subAchievements.any { ach ->
+            !activeProfile.claimedAchievementIds.contains(ach.id) &&
+                AchievementCatalog.getProgress(activeProfile, ach) >= ach.target
+        }
+    }
+    val hasReadyLongTermClaim = remember(activeProfile, longTermAchievements) {
+        longTermAchievements.any { ach ->
+            !activeProfile.claimedAchievementIds.contains(ach.id) &&
+                AchievementCatalog.getProgress(activeProfile, ach) >= ach.target
+        }
+    }
+
+    // Semua pingat global milik profil aktif (pingat Jangka Panjang didahulukan)
+    val collectedMedals = remember(activeProfile.claimedAchievementIds) {
+        activeProfile.claimedAchievementIds
+            .mapNotNull { AchievementCatalog.findById(it) }
+            .sortedByDescending { it.isLongTerm }
+    }
+    val longTermMedalCount = remember(collectedMedals) {
+        collectedMedals.count { it.isLongTerm }
+    }
+
+    val displayedAchievements = if (selectedAchTab == 0) subAchievements else longTermAchievements
 
     Column(modifier = Modifier.fillMaxSize()) {
         // Header Sub-Kategori
@@ -138,7 +172,7 @@ fun ProfileHubScreen(
                     fontWeight = FontWeight.ExtraBold
                 )
                 Text(
-                    text = "Profil Pemain & Pencapaian",
+                    text = "${mainCategory.title} • Profil & Pencapaian",
                     style = MaterialTheme.typography.bodyMedium,
                     color = Color.White.copy(alpha = 0.9f)
                 )
@@ -150,7 +184,7 @@ fun ProfileHubScreen(
             contentPadding = PaddingValues(18.dp),
             verticalArrangement = Arrangement.spacedBy(16.dp)
         ) {
-            // BAHAGIAN ATAS: Kad Profil Global + Pingat
+            // BAHAGIAN ATAS: Kad Profil Global + Koleksi Pingat
             item {
                 Card(
                     modifier = Modifier.fillMaxWidth(),
@@ -185,7 +219,11 @@ fun ProfileHubScreen(
                                     fontWeight = FontWeight.ExtraBold
                                 )
                                 Text(
-                                    text = "${collectedMedals.size} Pingat Dikumpul",
+                                    text = if (longTermMedalCount > 0) {
+                                        "${collectedMedals.size} Pingat ($longTermMedalCount Gred Legenda)"
+                                    } else {
+                                        "${collectedMedals.size} Pingat Dikumpul"
+                                    },
                                     style = MaterialTheme.typography.bodyMedium,
                                     color = MintGreen,
                                     fontWeight = FontWeight.Bold
@@ -205,7 +243,6 @@ fun ProfileHubScreen(
 
                         Spacer(modifier = Modifier.height(12.dp))
 
-                        // Barisan butang Tukar Profil & Cipta Profil Baru
                         Row(
                             modifier = Modifier.fillMaxWidth(),
                             horizontalArrangement = Arrangement.spacedBy(10.dp)
@@ -247,7 +284,6 @@ fun ProfileHubScreen(
 
                         Spacer(modifier = Modifier.height(14.dp))
 
-                        // Koleksi Pingat Yang Sudah Diperolehi
                         Text(
                             text = "Koleksi Pingat",
                             style = MaterialTheme.typography.titleMedium
@@ -271,20 +307,50 @@ fun ProfileHubScreen(
                                 horizontalArrangement = Arrangement.spacedBy(10.dp)
                             ) {
                                 items(collectedMedals, key = { it.id }) { medal ->
-                                    Column(
-                                        modifier = Modifier
-                                            .clip(RoundedCornerShape(16.dp))
-                                            .background(SunnyYellow.copy(alpha = 0.2f))
-                                            .border(1.5.dp, SunnyYellow, RoundedCornerShape(16.dp))
-                                            .padding(horizontal = 12.dp, vertical = 8.dp),
-                                        horizontalAlignment = Alignment.CenterHorizontally
-                                    ) {
-                                        Text(text = medal.medalEmoji, fontSize = 26.sp)
-                                        Text(
-                                            text = medal.medalName,
-                                            fontSize = 11.sp,
-                                            fontWeight = FontWeight.Bold
-                                        )
+                                    if (medal.isLongTerm) {
+                                        // Pingat Gred Legenda (Jangka Panjang): Bingkai Emas & Latar Gradien Diraja
+                                        Column(
+                                            modifier = Modifier
+                                                .clip(RoundedCornerShape(16.dp))
+                                                .background(
+                                                    Brush.linearGradient(
+                                                        colors = listOf(Color(0xFFFFF8E1), Color(0xFFF3E5F5))
+                                                    )
+                                                )
+                                                .border(2.dp, LegendaryGold, RoundedCornerShape(16.dp))
+                                                .padding(horizontal = 12.dp, vertical = 8.dp),
+                                            horizontalAlignment = Alignment.CenterHorizontally
+                                        ) {
+                                            Text(text = medal.medalEmoji, fontSize = 26.sp)
+                                            Text(
+                                                text = medal.medalName,
+                                                fontSize = 11.sp,
+                                                fontWeight = FontWeight.ExtraBold,
+                                                color = LegendaryPurple
+                                            )
+                                            Text(
+                                                text = "★ LEGENDA",
+                                                fontSize = 9.sp,
+                                                fontWeight = FontWeight.ExtraBold,
+                                                color = LegendaryGold
+                                            )
+                                        }
+                                    } else {
+                                        Column(
+                                            modifier = Modifier
+                                                .clip(RoundedCornerShape(16.dp))
+                                                .background(SunnyYellow.copy(alpha = 0.2f))
+                                                .border(1.5.dp, SunnyYellow, RoundedCornerShape(16.dp))
+                                                .padding(horizontal = 12.dp, vertical = 8.dp),
+                                            horizontalAlignment = Alignment.CenterHorizontally
+                                        ) {
+                                            Text(text = medal.medalEmoji, fontSize = 26.sp)
+                                            Text(
+                                                text = medal.medalName,
+                                                fontSize = 11.sp,
+                                                fontWeight = FontWeight.Bold
+                                            )
+                                        }
                                     }
                                 }
                             }
@@ -315,22 +381,63 @@ fun ProfileHubScreen(
                     Spacer(modifier = Modifier.width(8.dp))
                     Text(
                         text = "MULA KUIZ ${subCategory.title.uppercase()}",
-                        fontSize = 18.sp,
-                        fontWeight = FontWeight.ExtraBold
+                        fontSize = 17.sp,
+                        fontWeight = FontWeight.ExtraBold,
+                        maxLines = 1,
+                        overflow = TextOverflow.Ellipsis
                     )
                 }
             }
 
-            // BAHAGIAN BAWAH: Senarai Achievement Khas Sub-Kategori
+            // BAHAGIAN BAWAH: Suis 2 Tab Pil (Sub-Topik vs Jangka Panjang Kategori Utama)
             item {
-                Text(
-                    text = "Pencapaian ${subCategory.title} (Sekali Claim Sahaja)",
-                    style = MaterialTheme.typography.titleMedium,
-                    color = MaterialTheme.colorScheme.onSurfaceVariant
-                )
+                Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
+                    Row(
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .clip(RoundedCornerShape(18.dp))
+                            .background(Color(0xFFEDE7DC))
+                            .padding(4.dp),
+                        horizontalArrangement = Arrangement.spacedBy(6.dp)
+                    ) {
+                        AchievementTabPill(
+                            modifier = Modifier.weight(1f),
+                            label = "Sub-Topik",
+                            selected = selectedAchTab == 0,
+                            hasNotificationDot = hasReadySubClaim,
+                            accentColor = subCategory.accentColor,
+                            onClick = {
+                                onPlayClick()
+                                selectedAchTab = 0
+                            }
+                        )
+                        AchievementTabPill(
+                            modifier = Modifier.weight(1f),
+                            label = "Jangka Panjang",
+                            selected = selectedAchTab == 1,
+                            hasNotificationDot = hasReadyLongTermClaim,
+                            accentColor = LegendaryPurple,
+                            onClick = {
+                                onPlayClick()
+                                selectedAchTab = 1
+                            }
+                        )
+                    }
+
+                    Text(
+                        text = if (selectedAchTab == 0) {
+                            "Pencapaian ${subCategory.title} (Sekali Claim Sahaja)"
+                        } else {
+                            "Pencapaian Jangka Panjang ${mainCategory.title} (Terkumpul Semua Sub-Topik)"
+                        },
+                        style = MaterialTheme.typography.titleMedium,
+                        fontSize = 14.sp,
+                        color = if (selectedAchTab == 1) LegendaryPurple else MaterialTheme.colorScheme.onSurfaceVariant
+                    )
+                }
             }
 
-            items(subAchievements, key = { it.id }) { ach ->
+            items(displayedAchievements, key = { it.id }) { ach ->
                 val progress = AchievementCatalog.getProgress(activeProfile, ach)
                 val isClaimed = activeProfile.claimedAchievementIds.contains(ach.id)
                 val isReadyToClaim = !isClaimed && progress >= ach.target
@@ -351,7 +458,6 @@ fun ProfileHubScreen(
         }
     }
 
-    // Dialog Cipta Profil Baru
     if (showCreateDialog) {
         ProfileEditorDialog(
             dialogTitle = "Cipta Profil Baru",
@@ -366,7 +472,6 @@ fun ProfileHubScreen(
         )
     }
 
-    // Dialog Sunting Profil Aktif
     if (showEditDialog) {
         ProfileEditorDialog(
             dialogTitle = "Sunting Profil",
@@ -381,7 +486,6 @@ fun ProfileHubScreen(
         )
     }
 
-    // Dialog Tukar Profil
     if (showSwitchDialog) {
         AlertDialog(
             onDismissRequest = { showSwitchDialog = false },
@@ -434,12 +538,49 @@ fun ProfileHubScreen(
         )
     }
 
-    // Animasi Pop-In & Kilauan (Sparkle) bila Claim Pingat
     celebratedAchievement?.let { ach ->
         MedalUnlockedDialog(
             achievement = ach,
             onDismiss = { celebratedAchievement = null }
         )
+    }
+}
+
+@Composable
+private fun AchievementTabPill(
+    modifier: Modifier,
+    label: String,
+    selected: Boolean,
+    hasNotificationDot: Boolean,
+    accentColor: Color,
+    onClick: () -> Unit
+) {
+    Row(
+        modifier = modifier
+            .clip(RoundedCornerShape(14.dp))
+            .background(if (selected) accentColor else Color.Transparent)
+            .clickable(onClick = onClick)
+            .padding(vertical = 10.dp, horizontal = 8.dp),
+        horizontalArrangement = Arrangement.Center,
+        verticalAlignment = Alignment.CenterVertically
+    ) {
+        Text(
+            text = label,
+            fontSize = 13.sp,
+            fontWeight = FontWeight.ExtraBold,
+            color = if (selected) Color.White else Color(0xFF5D534A),
+            maxLines = 1,
+            overflow = TextOverflow.Ellipsis
+        )
+        if (hasNotificationDot) {
+            Spacer(modifier = Modifier.width(6.dp))
+            Box(
+                modifier = Modifier
+                    .size(9.dp)
+                    .clip(CircleShape)
+                    .background(if (selected) SunnyYellow else WarmOrange)
+            )
+        }
     }
 }
 
@@ -454,13 +595,30 @@ private fun AchievementCard(
     val clampedProgress = progress.coerceAtMost(def.target)
     val fraction = (clampedProgress.toFloat() / def.target.toFloat()).coerceIn(0f, 1f)
 
+    val containerColor = when {
+        isClaimed && def.isLongTerm -> Color(0xFFFFF8E1)
+        isClaimed -> Color(0xFFE8F5E9)
+        def.isLongTerm -> Color(0xFFFDFAFF)
+        else -> Color.White
+    }
+
+    val cardModifier = if (def.isLongTerm) {
+        Modifier
+            .fillMaxWidth()
+            .border(
+                width = if (isClaimed || isReadyToClaim) 2.dp else 1.2.dp,
+                color = if (isClaimed || isReadyToClaim) LegendaryGold else SoftPurple.copy(alpha = 0.45f),
+                shape = RoundedCornerShape(20.dp)
+            )
+    } else {
+        Modifier.fillMaxWidth()
+    }
+
     Card(
-        modifier = Modifier.fillMaxWidth(),
+        modifier = cardModifier,
         shape = RoundedCornerShape(20.dp),
-        colors = CardDefaults.cardColors(
-            containerColor = if (isClaimed) Color(0xFFE8F5E9) else Color.White
-        ),
-        elevation = CardDefaults.cardElevation(defaultElevation = 3.dp)
+        colors = CardDefaults.cardColors(containerColor = containerColor),
+        elevation = CardDefaults.cardElevation(defaultElevation = if (def.isLongTerm) 4.dp else 3.dp)
     ) {
         Row(
             modifier = Modifier
@@ -470,13 +628,22 @@ private fun AchievementCard(
         ) {
             Box(
                 modifier = Modifier
-                    .size(52.dp)
+                    .size(54.dp)
                     .clip(CircleShape)
                     .background(
                         when {
+                            def.isLongTerm && isClaimed -> LegendaryGold.copy(alpha = 0.28f)
+                            def.isLongTerm -> LegendaryPurple.copy(alpha = 0.14f)
                             isClaimed -> MintGreen.copy(alpha = 0.2f)
                             isReadyToClaim -> SunnyYellow.copy(alpha = 0.3f)
                             else -> Color(0xFFECEFF1)
+                        }
+                    )
+                    .then(
+                        if (def.isLongTerm) {
+                            Modifier.border(1.5.dp, LegendaryGold, CircleShape)
+                        } else {
+                            Modifier
                         }
                     ),
                 contentAlignment = Alignment.Center
@@ -485,10 +652,19 @@ private fun AchievementCard(
             }
             Spacer(modifier = Modifier.width(12.dp))
             Column(modifier = Modifier.weight(1f)) {
+                if (def.isLongTerm) {
+                    Text(
+                        text = "★ GRED LEGENDA",
+                        fontSize = 10.sp,
+                        fontWeight = FontWeight.ExtraBold,
+                        color = LegendaryGold
+                    )
+                }
                 Text(
                     text = def.title,
                     style = MaterialTheme.typography.titleMedium,
-                    fontWeight = FontWeight.Bold
+                    fontWeight = FontWeight.Bold,
+                    color = if (def.isLongTerm) LegendaryPurple else MaterialTheme.colorScheme.onSurface
                 )
                 Text(
                     text = def.description,
@@ -502,13 +678,19 @@ private fun AchievementCard(
                         .fillMaxWidth()
                         .height(8.dp)
                         .clip(RoundedCornerShape(8.dp)),
-                    color = if (isClaimed) MintGreen else SkyBlue,
+                    color = when {
+                        isClaimed && def.isLongTerm -> LegendaryGold
+                        isClaimed -> MintGreen
+                        def.isLongTerm -> LegendaryPurple
+                        else -> SkyBlue
+                    },
                     trackColor = Color(0xFFE0E0E0)
                 )
                 Spacer(modifier = Modifier.height(3.dp))
                 Text(
                     text = "$clampedProgress / ${def.target}",
                     fontSize = 11.sp,
+                    fontWeight = if (def.isLongTerm) FontWeight.Bold else FontWeight.Normal,
                     color = MaterialTheme.colorScheme.onSurfaceVariant
                 )
             }
@@ -519,14 +701,14 @@ private fun AchievementCard(
                         Icon(
                             imageVector = Icons.Rounded.CheckCircle,
                             contentDescription = "Sudah Dituntut",
-                            tint = MintGreen,
+                            tint = if (def.isLongTerm) LegendaryGold else MintGreen,
                             modifier = Modifier.size(26.dp)
                         )
                         Text(
                             text = "Dituntut",
                             fontSize = 11.sp,
                             fontWeight = FontWeight.Bold,
-                            color = MintGreen
+                            color = if (def.isLongTerm) LegendaryPurple else MintGreen
                         )
                     }
                 }
@@ -534,7 +716,9 @@ private fun AchievementCard(
                     Button(
                         onClick = onClaim,
                         shape = RoundedCornerShape(14.dp),
-                        colors = ButtonDefaults.buttonColors(containerColor = SunnyYellow),
+                        colors = ButtonDefaults.buttonColors(
+                            containerColor = if (def.isLongTerm) LegendaryGold else SunnyYellow
+                        ),
                         contentPadding = PaddingValues(horizontal = 12.dp, vertical = 8.dp)
                     ) {
                         Text(
@@ -655,6 +839,8 @@ private fun MedalUnlockedDialog(
         label = "pulse"
     )
 
+    val isLegendary = achievement.isLongTerm
+
     Dialog(onDismissRequest = onDismiss) {
         Card(
             modifier = Modifier
@@ -669,21 +855,26 @@ private fun MedalUnlockedDialog(
                     .fillMaxWidth()
                     .background(
                         Brush.verticalGradient(
-                            colors = listOf(Color(0xFFFFF8E1), Color.White)
+                            colors = if (isLegendary) {
+                                listOf(Color(0xFFFFF3C4), Color(0xFFF3E5F5), Color.White)
+                            } else {
+                                listOf(Color(0xFFFFF8E1), Color.White)
+                            }
                         )
                     )
                     .padding(24.dp),
                 horizontalAlignment = Alignment.CenterHorizontally
             ) {
                 Text(
-                    text = "TAHNIAH!",
+                    text = if (isLegendary) "TAHNIAH, LEGENDA!" else "TAHNIAH!",
                     style = MaterialTheme.typography.headlineMedium,
-                    color = WarmOrange,
-                    fontWeight = FontWeight.ExtraBold
+                    color = if (isLegendary) LegendaryPurple else WarmOrange,
+                    fontWeight = FontWeight.ExtraBold,
+                    textAlign = TextAlign.Center
                 )
                 Spacer(modifier = Modifier.height(6.dp))
                 Text(
-                    text = "Pingat Baharu Diperolehi!",
+                    text = if (isLegendary) "Pingat Jangka Panjang Diperolehi!" else "Pingat Baharu Diperolehi!",
                     style = MaterialTheme.typography.bodyLarge
                 )
                 Spacer(modifier = Modifier.height(16.dp))
@@ -695,24 +886,35 @@ private fun MedalUnlockedDialog(
                     Canvas(modifier = Modifier.fillMaxSize()) {
                         val center = Offset(size.width / 2f, size.height / 2f)
                         val radius = size.minDimension * 0.44f * sparklePulse
-                        val sparkleColors = listOf(SunnyYellow, WarmOrange, SkyBlue, MintGreen)
+                        val sparkleColors = if (isLegendary) {
+                            listOf(LegendaryGold, LegendaryPurple, WarmOrange, SkyBlue)
+                        } else {
+                            listOf(SunnyYellow, WarmOrange, SkyBlue, MintGreen)
+                        }
                         for (i in 0 until 8) {
                             val angle = (i * 45.0) * PI / 180.0
                             val x = center.x + (radius * cos(angle)).toFloat()
                             val y = center.y + (radius * sin(angle)).toFloat()
                             drawCircle(
                                 color = sparkleColors[i % sparkleColors.size],
-                                radius = if (i % 2 == 0) 7f else 5f,
+                                radius = if (i % 2 == 0) 7.5f else 5f,
                                 center = Offset(x, y)
                             )
                         }
                     }
                     Box(
                         modifier = Modifier
-                            .size(86.dp)
+                            .size(88.dp)
                             .clip(CircleShape)
-                            .background(SunnyYellow.copy(alpha = 0.28f))
-                            .border(3.dp, SunnyYellow, CircleShape),
+                            .background(
+                                if (isLegendary) LegendaryGold.copy(alpha = 0.32f)
+                                else SunnyYellow.copy(alpha = 0.28f)
+                            )
+                            .border(
+                                width = if (isLegendary) 3.5.dp else 3.dp,
+                                color = if (isLegendary) LegendaryGold else SunnyYellow,
+                                shape = CircleShape
+                            ),
                         contentAlignment = Alignment.Center
                     ) {
                         Text(text = achievement.medalEmoji, fontSize = 46.sp)
@@ -724,6 +926,7 @@ private fun MedalUnlockedDialog(
                     text = achievement.medalName,
                     style = MaterialTheme.typography.titleLarge,
                     fontWeight = FontWeight.ExtraBold,
+                    color = if (isLegendary) LegendaryPurple else MaterialTheme.colorScheme.onSurface,
                     textAlign = TextAlign.Center
                 )
                 Spacer(modifier = Modifier.height(4.dp))
@@ -737,10 +940,12 @@ private fun MedalUnlockedDialog(
                     onClick = onDismiss,
                     modifier = Modifier.fillMaxWidth(),
                     shape = RoundedCornerShape(16.dp),
-                    colors = ButtonDefaults.buttonColors(containerColor = MintGreen)
+                    colors = ButtonDefaults.buttonColors(
+                        containerColor = if (isLegendary) LegendaryPurple else MintGreen
+                    )
                 ) {
                     Text(
-                        text = "Hebat!",
+                        text = if (isLegendary) "Luar Biasa!" else "Hebat!",
                         fontWeight = FontWeight.Bold,
                         fontSize = 16.sp
                     )
