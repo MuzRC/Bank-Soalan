@@ -33,6 +33,16 @@ object QuestionVectorArt {
             "rbt_litar_led" -> R.drawable.q_rbt_litar_led
             "rbt_litar_perintang" -> R.drawable.q_rbt_litar_perintang
 
+            // Sejarah: Ikon & Simbol Warisan / Negara
+            "sej_jalur_gemilang" -> R.drawable.q_sej_jalur_gemilang
+            "sej_bunga_raya" -> R.drawable.q_sej_bunga_raya
+            "sej_keris" -> R.drawable.q_sej_keris
+            "sej_a_famosa" -> R.drawable.q_sej_a_famosa
+            "sej_batu_bersurat" -> R.drawable.q_sej_batu_bersurat
+            "sej_alat_batu" -> R.drawable.q_sej_alat_batu
+            "sej_kapal_layar" -> R.drawable.q_sej_kapal_layar
+            "sej_tengkolok_diraja" -> R.drawable.q_sej_tengkolok_diraja
+
             else -> null
         }
     }

@@ -1,0 +1,401 @@
+{
+  "kategori": "sejarah",
+  "sub_kategori": "negara",
+  "tajuk": "Identiti & Kemerdekaan",
+  "soalan": [
+    {
+      "id": "SJN-001",
+      "tahap": 2,
+      "gambar": "sej_jalur_gemilang",
+      "soalan": "Apakah nama rasmi bagi bendera kebangsaan Malaysia yang ditunjukkan dalam rajah di atas?",
+      "pilihan": [
+        "Jalur Gemilang",
+        "Sang Saka",
+        "Bintang Utara",
+        "Panji Malaya"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Bendera Malaysia dinamakan secara rasmi sebagai 'Jalur Gemilang' pada 31 Ogos 1997 sempena ulang tahun kemerdekaan ke-40."
+    },
+    {
+      "id": "SJN-002",
+      "tahap": 2,
+      "gambar": "sej_jalur_gemilang",
+      "soalan": "Berapakah bilangan jalur merah dan putih serta bilangan bucu bintang pada Jalur Gemilang dalam rajah di atas?",
+      "pilihan": [
+        "11 jalur dan 11 bucu",
+        "14 jalur dan 14 bucu",
+        "12 jalur dan 12 bucu",
+        "10 jalur dan 10 bucu"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "14 jalur merah dan putih serta bintang 14 bucu melambangkan keanggotaan yang sama bagi 13 buah negeri dan Kerajaan Persekutuan Malaysia."
+    },
+    {
+      "id": "SJN-003",
+      "tahap": 2,
+      "gambar": "sej_bunga_raya",
+      "soalan": "Apakah nama Bunga Kebangsaan Malaysia yang ditunjukkan dalam rajah di atas?",
+      "pilihan": [
+        "Bunga Melur",
+        "Bunga Raya",
+        "Bunga Orkid",
+        "Bunga Matahari"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Bunga Raya (Hibiscus rosa-sinensis) berwarna merah diisytiharkan sebagai Bunga Kebangsaan pada 28 Julai 1960 oleh Tunku Abdul Rahman."
+    },
+    {
+      "id": "SJN-004",
+      "tahap": 2,
+      "gambar": "sej_bunga_raya",
+      "soalan": "Lima kelopak merah pada Bunga Raya dalam rajah di atas melambangkan apa bagi rakyat Malaysia?",
+      "pilihan": [
+        "Lima prinsip Rukun Negara serta keberanian",
+        "Lima buah sungai utama",
+        "Lima jenis makanan",
+        "Lima warna pelangi"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Warna merah melambangkan keteguhan politik dan keberanian, manakala 5 kelopaknya melambangkan 5 prinsip Rukun Negara."
+    },
+    {
+      "id": "SJN-005",
+      "tahap": 2,
+      "soalan": "Apakah maksud warna BIRU TUA pada bahagian petak (kanton) Jalur Gemilang?",
+      "pilihan": [
+        "Perpaduan rakyat Malaysia yang berbilang kaum",
+        "Warna diraja",
+        "Agama Islam",
+        "Keberanian pahlawan"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Maksud warna Jalur Gemilang: Biru tua = Perpaduan rakyat, Kuning = Warna Diraja, Merah = Keberanian, Putih = Kesucian."
+    },
+    {
+      "id": "SJN-006",
+      "tahap": 2,
+      "soalan": "Apakah maksud lambang BULAN SABIT pada Jalur Gemilang?",
+      "pilihan": [
+        "Islam sebagai agama bagi Persekutuan Malaysia",
+        "Waktu malam di Malaysia",
+        "Bentuk kapal layar",
+        "Keindahan pantai"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Bulan sabit melambangkan agama Islam sebagai agama bagi Persekutuan Malaysia, manakala agama lain bebas diamalkan dengan aman."
+    },
+    {
+      "id": "SJN-007",
+      "tahap": 2,
+      "soalan": "Bilakah tarikh keramat kemerdekaan Persekutuan Tanah Melayu?",
+      "pilihan": [
+        "31 Ogos 1957",
+        "16 September 1963",
+        "1 Mei 1955",
+        "31 Disember 1957"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Persekutuan Tanah Melayu mencapai kemerdekaan daripada British pada 31 Ogos 1957."
+    },
+    {
+      "id": "SJN-008",
+      "tahap": 2,
+      "soalan": "Siapakah Perdana Menteri Malaysia yang pertama dan digelar 'Bapa Kemerdekaan'?",
+      "pilihan": [
+        "Tunku Abdul Rahman Putra Al-Haj",
+        "Tun Abdul Razak Hussein",
+        "Tun Hussein Onn",
+        "Tun Dr. Mahathir Mohamad"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Tunku Abdul Rahman Putra Al-Haj mengetuai rombongan rundingan kemerdekaan ke London dan melaungkan 'Merdeka!' sebanyak 7 kali di Stadium Merdeka."
+    },
+    {
+      "id": "SJN-009",
+      "tahap": 2,
+      "soalan": "Di manakah tempat bersejarah pengisytiharan kemerdekaan Persekutuan Tanah Melayu pada pagi 31 Ogos 1957?",
+      "pilihan": [
+        "Stadium Merdeka, Kuala Lumpur",
+        "Padang Merdeka, Kota Kinabalu",
+        "Kota A Famosa, Melaka",
+        "Menara Kuala Lumpur"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Pada 31 Ogos 1957, Tunku Abdul Rahman membacakan Pemasyhuran Kemerdekaan di Stadium Merdeka di hadapan ribuan rakyat."
+    },
+    {
+      "id": "SJN-010",
+      "tahap": 2,
+      "soalan": "Bilakah tarikh bersejarah Pembentukan Malaysia yang menyatukan Persekutuan Tanah Melayu, Sabah, dan Sarawak (serta Singapura ketika itu)?",
+      "pilihan": [
+        "31 Ogos 1957",
+        "16 September 1963",
+        "31 Ogos 1970",
+        "1 Januari 1960"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Hari Malaysia disambut pada 16 September setiap tahun bagi memperingati pembentukan Persekutuan Malaysia pada 16 September 1963."
+    },
+    {
+      "id": "SJN-011",
+      "tahap": 2,
+      "soalan": "Apakah tajuk Lagu Kebangsaan Malaysia?",
+      "pilihan": [
+        "Negaraku",
+        "Jalur Gemilang",
+        "Malaysia Berjaya",
+        "Tanggal 31"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Lagu 'Negaraku' dipilih sebagai Lagu Kebangsaan pada tahun 1957 dengan melodi yang diadaptasi daripada lagu negeri Perak (Terang Bulan)."
+    },
+    {
+      "id": "SJN-012",
+      "tahap": 2,
+      "soalan": "Apakah etika yang WAJIB diamalkan semasa menyanyikan lagu 'Negaraku'?",
+      "pilihan": [
+        "Berdiri tegak, kedua-dua tangan di sisi lurus, dan menyanyi dengan penuh semangat",
+        "Bercakap-cakap dengan rakan di sebelah",
+        "Duduk sambil makan",
+        "Berjalan keluar dari barisan"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Berdiri tegak dan menyanyikan lagu Negaraku dengan penuh hormat menzahirkan rasa cinta serta kesetiaan kepada tanah air."
+    },
+    {
+      "id": "SJN-013",
+      "tahap": 2,
+      "soalan": "Berapakah bilangan prinsip Rukun Negara Malaysia?",
+      "pilihan": [
+        "3 prinsip",
+        "4 prinsip",
+        "5 prinsip",
+        "6 prinsip"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "5 Prinsip Rukun Negara: 1. Kepercayaan kepada Tuhan, 2. Kesetiaan kepada Raja dan Negara, 3. Keluhuran Perlembagaan, 4. Kedaulatan Undang-undang, 5. Kesopanan dan Kesusilaan."
+    },
+    {
+      "id": "SJN-014",
+      "tahap": 2,
+      "soalan": "Apakah prinsip Rukun Negara yang PERTAMA?",
+      "pilihan": [
+        "Kesopanan dan Kesusilaan",
+        "Kepercayaan kepada Tuhan",
+        "Kedaulatan Undang-undang",
+        "Keluhuran Perlembagaan"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Kepercayaan kepada Tuhan menjadi prinsip pertama bagi membentuk rakyat yang berpegang teguh pada nilai agama dan moral."
+    },
+    {
+      "id": "SJN-015",
+      "tahap": 2,
+      "soalan": "Apakah prinsip Rukun Negara yang KELIMA?",
+      "pilihan": [
+        "Kesopanan dan Kesusilaan",
+        "Kesetiaan kepada Raja dan Negara",
+        "Kepercayaan kepada Tuhan",
+        "Keluhuran Perlembagaan"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Kesopanan dan Kesusilaan menekankan adab sopan, budi bahasa, dan saling menghormati dalam masyarakat majmuk."
+    },
+    {
+      "id": "SJN-016",
+      "tahap": 2,
+      "soalan": "Apakah cogan kata yang tertulis pada Jata Negara Malaysia?",
+      "pilihan": [
+        "Bersekutu Bertambah Mutu",
+        "Maju dan Jaya",
+        "Bersatu Selamanya",
+        "Malaysia Boleh"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "'Bersekutu Bertambah Mutu' ditulis dalam tulisan Rumi dan Jawi pada Jata Negara, bermaksud perpaduan dan kerjasama menjadikan negara lebih kuat."
+    },
+    {
+      "id": "SJN-017",
+      "tahap": 2,
+      "soalan": "Apakah dua ekor haiwan yang mengapit perisai pada Jata Negara Malaysia sebagai lambang keberanian?",
+      "pilihan": [
+        "Dua ekor harimau (Harimau Malaya)",
+        "Dua ekor gajah",
+        "Dua ekor burung helang",
+        "Dua ekor singa"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Dua ekor Harimau Malaya pada Jata Negara melambangkan keberanian, kegagahan, dan kekuatan rakyat Malaysia."
+    },
+    {
+      "id": "SJN-018",
+      "tahap": 2,
+      "soalan": "Berapakah bilangan negeri dan Wilayah Persekutuan di Malaysia hari ini?",
+      "pilihan": [
+        "10 negeri dan 1 Wilayah Persekutuan",
+        "13 negeri dan 3 Wilayah Persekutuan",
+        "14 negeri dan 2 Wilayah Persekutuan",
+        "12 negeri dan 4 Wilayah Persekutuan"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Malaysia terdiri daripada 13 buah negeri (termasuk Sabah dan Sarawak) serta 3 Wilayah Persekutuan (Kuala Lumpur, Labuan, dan Putrajaya)."
+    },
+    {
+      "id": "SJN-019",
+      "tahap": 2,
+      "soalan": "Apakah nama rasmi Bahasa Kebangsaan Malaysia seperti termaktub dalam Perkara 152 Perlembagaan Persekutuan?",
+      "pilihan": [
+        "Bahasa Melayu",
+        "Bahasa Inggeris",
+        "Bahasa Latin",
+        "Bahasa Sanskrit"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Bahasa Melayu ialah Bahasa Kebangsaan dan bahasa rasmi yang menyatupadukan seluruh rakyat Malaysia."
+    },
+    {
+      "id": "SJN-020",
+      "tahap": 2,
+      "soalan": "Apakah nama asal negeri Sabah sebelum pembentukan Malaysia pada tahun 1963?",
+      "pilihan": [
+        "Borneo Utara (North Borneo)",
+        "Temasik",
+        "Naning",
+        "Siam"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Sebelum 1963, Sabah dikenali sebagai Borneo Utara (North Borneo) dan berada di bawah pentadbiran British."
+    },
+    {
+      "id": "SJN-021",
+      "tahap": 2,
+      "soalan": "Siapakah tokoh pemimpin utama dari Sabah yang memperjuangkan pembentukan Malaysia dan menjadi Ketua Menteri Sabah yang pertama?",
+      "pilihan": [
+        "Tun Fuad Stephens (Donald Stephens)",
+        "Tun Tan Cheng Lock",
+        "Tun V.T. Sambanthan",
+        "Dato' Onn Jaafar"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Tun Fuad Stephens bersama Tun Datu Mustapha Datu Harun memainkan peranan penting membawa Sabah menyertai Persekutuan Malaysia."
+    },
+    {
+      "id": "SJN-022",
+      "tahap": 2,
+      "soalan": "Siapakah tokoh kemerdekaan yang digelar 'Bapa Pembangunan' dan merupakan Perdana Menteri Malaysia yang kedua?",
+      "pilihan": [
+        "Tun Abdul Razak Hussein",
+        "Tunku Abdul Rahman",
+        "Tun Hussein Onn",
+        "Tun Abdullah Ahmad Badawi"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Tun Abdul Razak Hussein memperkenalkan pelbagai rancangan pembangunan luar bandar (seperti FELDA) dan Rukun Negara."
+    },
+    {
+      "id": "SJN-023",
+      "tahap": 2,
+      "soalan": "Siapakah tokoh yang mencipta reka bentuk asal Bendera Persekutuan Tanah Melayu (asas Jalur Gemilang)?",
+      "pilihan": [
+        "Mohamed bin Hamzah",
+        "P. Ramlee",
+        "Za'ba",
+        "Munshi Abdullah"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Mohamed bin Hamzah, seorang arkitek Jabatan Kerja Raya (JKR) Johor, memenangi pertandingan mencipta bendera kebangsaan pada tahun 1949."
+    },
+    {
+      "id": "SJN-024",
+      "tahap": 2,
+      "soalan": "Mengapakah Tunku Abdul Rahman membawa wakil daripada pelbagai kaum (UMNO, MCA, dan MIC) ke rundingan kemerdekaan di London?",
+      "pilihan": [
+        "Membuktikan kepada British bahawa semua kaum di Tanah Melayu bersatu padu dan bersedia memerintah sendiri",
+        "Untuk melancong sahaja",
+        "Kerana kapal terbang terlalu besar",
+        "Untuk belajar bahasa asing"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Perpaduan antara kaum melalui Parti Perikatan menjadi kunci utama kemerdekaan negara dicapai secara aman melalui rundingan tanpa pertumpahan darah."
+    },
+    {
+      "id": "SJN-025",
+      "tahap": 2,
+      "soalan": "Apakah maksud warna KUNING pada bulan sabit dan bintang Jalur Gemilang?",
+      "pilihan": [
+        "Warna Diraja bagi Duli-Duli Yang Maha Mulia Raja-Raja Melayu",
+        "Warna padi di sawah",
+        "Warna matahari terbit",
+        "Warna pasir pantai"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Warna kuning melambangkan kedaulatan institusi Raja-Raja Melayu sebagai payung negara."
+    },
+    {
+      "id": "SJN-026",
+      "tahap": 2,
+      "soalan": "Apakah nama suruhanjaya yang ditubuhkan pada tahun 1962 untuk meninjau pandangan penduduk Sabah dan Sarawak tentang pembentukan Malaysia?",
+      "pilihan": [
+        "Suruhanjaya Cobbold",
+        "Suruhanjaya Reid",
+        "Suruhanjaya Pilihan Raya",
+        "Suruhanjaya Pertahanan"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Suruhanjaya Cobbold mendapati majoriti penduduk Sabah dan Sarawak bersetuju menyertai pembentukan Malaysia dengan syarat dan jaminan tertentu."
+    },
+    {
+      "id": "SJN-027",
+      "tahap": 2,
+      "soalan": "Apakah nama bandar pusat pentadbiran Kerajaan Persekutuan Malaysia hari ini?",
+      "pilihan": [
+        "Putrajaya",
+        "Ipoh",
+        "Miri",
+        "Sandakan"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Kuala Lumpur ialah ibu negara Malaysia, manakala Putrajaya ialah pusat pentadbiran Kerajaan Persekutuan."
+    },
+    {
+      "id": "SJN-028",
+      "tahap": 2,
+      "soalan": "Apakah gelaran bagi Perdana Menteri Malaysia yang ketiga, Tun Hussein Onn?",
+      "pilihan": [
+        "Bapa Perpaduan",
+        "Bapa Kemerdekaan",
+        "Bapa Pemodenan",
+        "Bapa Pembangunan"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Tun Hussein Onn digelar 'Bapa Perpaduan' kerana usaha gigihnya memupuk keharmonian rakyat berbilang kaum di Malaysia."
+    },
+    {
+      "id": "SJN-029",
+      "tahap": 2,
+      "soalan": "Apakah yang patut dilakukan apabila melihat Jalur Gemilang yang sudah lusuh atau koyak?",
+      "pilihan": [
+        "Menurunkannya dengan tertib dan melupuskannya secara sopan dan tertutup",
+        "Membiarkannya berkibar koyak-rabak",
+        "Membuangnya di tepi jalan",
+        "Menjadikannya kain lap meja"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Menghormati Jalur Gemilang adalah tanggungjawab setiap warganegara; bendera yang uzur tidak boleh dibiarkan berkibar atau dipijak."
+    },
+    {
+      "id": "SJN-030",
+      "tahap": 2,
+      "soalan": "Bagaimanakah cara terbaik murid sekolah rendah menunjukkan semangat patriotik dan menghargai kemerdekaan negara?",
+      "pilihan": [
+        "Belajar bersungguh-sungguh, mematuhi undang-undang, dan berkawan baik tanpa mengira kaum",
+        "Bergaduh dengan rakan berlainan kaum",
+        "Merosakkan harta benda awam",
+        "Mengabaikan pelajaran"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Murid yang berilmu, berdisiplin, dan bersatu padu akan menjaga kedaulatan dan kemajuan Malaysia pada masa hadapan."
+    }
+  ]
+}

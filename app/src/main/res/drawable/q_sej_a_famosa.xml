@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="160dp"
+    android:height="130dp"
+    android:viewportWidth="160"
+    android:viewportHeight="130">
+    <!-- Langit latar -->
+    <path
+        android:fillColor="#E1F5FE"
+        android:pathData="M10,10 L150,10 L150,120 L10,120 Z" />
+    <!-- Rumput tapak -->
+    <path
+        android:fillColor="#66BB6A"
+        android:pathData="M10,106 L150,106 L150,120 L10,120 Z" />
+    <!-- Dinding batu A Famosa (Porta de Santiago) -->
+    <path
+        android:fillColor="#D7CCC8"
+        android:strokeColor="#5D4037"
+        android:strokeWidth="3"
+        android:pathData="M30,44 L130,44 L130,108 L30,108 Z" />
+    <!-- Pedimen / Bumbung segi tiga atas -->
+    <path
+        android:fillColor="#BCAAA4"
+        android:strokeColor="#5D4037"
+        android:strokeWidth="3"
+        android:strokeLineJoin="round"
+        android:pathData="M24,44 L80,18 L136,44 Z" />
+    <!-- Tiang tepi -->
+    <path
+        android:fillColor="#A1887F"
+        android:pathData="M38,48 L48,48 L48,108 L38,108 Z M112,48 L122,48 L122,108 L112,108 Z" />
+    <!-- Gerbang melengkung pintu masuk -->
+    <path
+        android:fillColor="#4E342E"
+        android:pathData="M60,108 L60,76 A20,20 0 0,1 100,76 L100,108 Z" />
+    <!-- Lambang ukiran di atas gerbang -->
+    <path
+        android:fillColor="#8D6E63"
+        android:pathData="M80,46m-7,0a7,7 0,1 1,14 0a7,7 0,1 1,-14 0" />
+</vector>

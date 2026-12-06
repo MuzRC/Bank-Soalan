@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="150dp"
+    android:height="140dp"
+    android:viewportWidth="150"
+    android:viewportHeight="140">
+    <!-- Daun hijau latar -->
+    <path
+        android:fillColor="#43A047"
+        android:pathData="M34,96 C16,94 12,112 24,122 C36,128 50,116 48,104 Z" />
+    <path
+        android:fillColor="#43A047"
+        android:pathData="M116,96 C134,94 138,112 126,122 C114,128 100,116 102,104 Z" />
+    <!-- 5 Kelopak Merah Bunga Raya -->
+    <!-- Kelopak 1 (Atas) -->
+    <path
+        android:fillColor="#E53935"
+        android:strokeColor="#B71C1C"
+        android:strokeWidth="2"
+        android:pathData="M75,68 C58,52 54,18 75,16 C96,18 92,52 75,68 Z" />
+    <!-- Kelopak 2 (Kanan Atas) -->
+    <path
+        android:fillColor="#E53935"
+        android:strokeColor="#B71C1C"
+        android:strokeWidth="2"
+        android:pathData="M75,68 C88,46 122,42 128,62 C130,82 96,86 75,68 Z" />
+    <!-- Kelopak 3 (Kanan Bawah) -->
+    <path
+        android:fillColor="#E53935"
+        android:strokeColor="#B71C1C"
+        android:strokeWidth="2"
+        android:pathData="M75,68 C98,74 120,104 104,118 C88,128 74,98 75,68 Z" />
+    <!-- Kelopak 4 (Kiri Bawah) -->
+    <path
+        android:fillColor="#E53935"
+        android:strokeColor="#B71C1C"
+        android:strokeWidth="2"
+        android:pathData="M75,68 C76,98 62,128 46,118 C30,104 52,74 75,68 Z" />
+    <!-- Kelopak 5 (Kiri Atas) -->
+    <path
+        android:fillColor="#E53935"
+        android:strokeColor="#B71C1C"
+        android:strokeWidth="2"
+        android:pathData="M75,68 C54,86 20,82 22,62 C28,42 62,46 75,68 Z" />
+    <!-- Tengah gelap bunga -->
+    <path
+        android:fillColor="#8E0000"
+        android:pathData="M75,68m-10,0a10,10 0,1 1,20 0a10,10 0,1 1,-20 0" />
+    <!-- Stamen / Sulur Kuning -->
+    <path
+        android:strokeColor="#FFEB3B"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:pathData="M75,68 Q84,54 90,42" />
+    <path
+        android:fillColor="#FDD835"
+        android:pathData="M90,42m-5,0a5,5 0,1 1,10 0a5,5 0,1 1,-10 0" />
+    <path
+        android:fillColor="#FFF176"
+        android:pathData="M84,48m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" />
+    <path
+        android:fillColor="#FFF176"
+        android:pathData="M94,49m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" />
+</vector>

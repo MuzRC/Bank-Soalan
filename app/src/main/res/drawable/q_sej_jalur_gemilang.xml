@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="132dp"
+    android:viewportWidth="200"
+    android:viewportHeight="132">
+    <!-- 14 Jalur Merah & Putih -->
+    <path android:fillColor="#CC0001" android:pathData="M10,10 L190,10 L190,18 L10,18 Z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M10,18 L190,18 L190,26 L10,26 Z" />
+    <path android:fillColor="#CC0001" android:pathData="M10,26 L190,26 L190,34 L10,34 Z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M10,34 L190,34 L190,42 L10,42 Z" />
+    <path android:fillColor="#CC0001" android:pathData="M10,42 L190,42 L190,50 L10,50 Z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M10,50 L190,50 L190,58 L10,58 Z" />
+    <path android:fillColor="#CC0001" android:pathData="M10,58 L190,58 L190,66 L10,66 Z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M10,66 L190,66 L190,74 L10,74 Z" />
+    <path android:fillColor="#CC0001" android:pathData="M10,74 L190,74 L190,82 L10,82 Z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M10,82 L190,82 L190,90 L10,90 Z" />
+    <path android:fillColor="#CC0001" android:pathData="M10,90 L190,90 L190,98 L10,98 Z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M10,98 L190,98 L190,106 L10,106 Z" />
+    <path android:fillColor="#CC0001" android:pathData="M10,106 L190,106 L190,114 L10,114 Z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M10,114 L190,114 L190,122 L10,122 Z" />
+    <!-- Kanton Biru Tua (8 jalur tinggi) -->
+    <path
+        android:fillColor="#010066"
+        android:pathData="M10,10 L96,10 L96,74 L10,74 Z" />
+    <!-- Bulan Sabit Kuning -->
+    <path
+        android:fillColor="#FFCC00"
+        android:pathData="M48,22 A20,20 0 1,0 48,62 A16,16 0 1,1 48,22 Z" />
+    <!-- Bintang Persekutuan 14 Bucu -->
+    <path
+        android:fillColor="#FFCC00"
+        android:pathData="M66.0,27.5 L67.3,36.2 L72.3,28.9 L69.7,37.3 L77.3,33.0 L71.4,39.4 L80.1,38.8 L72.0,42.0 L80.1,45.2 L71.4,44.6 L77.3,51.0 L69.7,46.7 L72.3,55.1 L67.3,47.8 L66.0,56.5 L64.7,47.8 L59.7,55.1 L62.3,46.7 L54.7,51.0 L60.6,44.6 L51.9,45.2 L60.0,42.0 L51.9,38.8 L60.6,39.4 L54.7,33.0 L62.3,37.3 L59.7,28.9 L64.7,36.2 Z" />
+    <!-- Bingkai kemas bendera -->
+    <path
+        android:strokeColor="#B0BEC5"
+        android:strokeWidth="1.5"
+        android:pathData="M10,10 L190,10 L190,122 L10,122 Z" />
+</vector>

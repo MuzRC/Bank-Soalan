@@ -306,6 +306,51 @@ object CategoryCatalog {
                     accentColor = DeepSkyBlue
                 )
             )
+        ),
+        MainCategory(
+            id = "sejarah",
+            title = "Sejarah",
+            subtitle = "Sejarah Sekolah Rendah KSSR Tahap 2 (Tahun 4 - 6)",
+            emoji = "🏛️",
+            accentColor = Color(0xFF8D6E63),
+            subCategories = listOf(
+                SubCategory(
+                    id = "asas",
+                    parentId = "sejarah",
+                    title = "Asas Sejarah & Prasejarah",
+                    subtitle = "Sumber Sejarah, Zaman Air Batu, Prasejarah & Kerajaan Awal",
+                    emoji = "🏺",
+                    jsonRelativePath = "sejarah/asas.json",
+                    accentColor = Color(0xFF8D6E63)
+                ),
+                SubCategory(
+                    id = "melaka",
+                    parentId = "sejarah",
+                    title = "Kesultanan Melayu Melaka",
+                    subtitle = "Parameswara, Hang Tuah, Tun Perak, Pembesar & Kegemilangan",
+                    emoji = "⚔️",
+                    jsonRelativePath = "sejarah/melaka.json",
+                    accentColor = WarmOrange
+                ),
+                SubCategory(
+                    id = "negara",
+                    parentId = "sejarah",
+                    title = "Identiti & Kemerdekaan",
+                    subtitle = "Jalur Gemilang, Bunga Raya, Rukun Negara, 1957 & Malaysia 1963",
+                    emoji = "🇲🇾",
+                    jsonRelativePath = "sejarah/negara.json",
+                    accentColor = Color(0xFFD32F2F)
+                ),
+                SubCategory(
+                    id = "warisan",
+                    parentId = "sejarah",
+                    title = "Tokoh & Warisan Malaysia",
+                    subtitle = "Pejuang Tempatan, Yang di-Pertuan Agong & Warisan Kaum",
+                    emoji = "👑",
+                    jsonRelativePath = "sejarah/warisan.json",
+                    accentColor = SoftPurple
+                )
+            )
         )
     )
 }

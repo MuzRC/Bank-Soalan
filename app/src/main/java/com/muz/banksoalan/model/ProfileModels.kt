@@ -214,7 +214,35 @@ object AchievementCatalog {
         AchievementDef("koding_correct_10", "koding", "Pakar Carta Alir", "Jawab 10 soalan Pengaturcaraan & Elektronik dengan betul.", "💻", "Lencana Kod", AchievementMetric.TOTAL_CORRECT, 10),
         AchievementDef("koding_streak_5", "koding", "Kilat Litar", "Capai 5 jawapan betul berturut-turut dalam Pengaturcaraan.", "⚡", "Kilat Kod", AchievementMetric.BEST_STREAK, 5),
         AchievementDef("koding_sessions_3", "koding", "Jurutera Robotik", "Tamatkan 3 sesi kuiz Pengaturcaraan & Elektronik.", "🏆", "Piala Robotik", AchievementMetric.SESSIONS_COMPLETED, 3),
-        AchievementDef("koding_correct_30", "koding", "Juara Koding & Litar", "Kumpul 30 jawapan betul dalam Pengaturcaraan & Elektronik.", "👑", "Mahkota Robotik", AchievementMetric.TOTAL_CORRECT, 30)
+        AchievementDef("koding_correct_30", "koding", "Juara Koding & Litar", "Kumpul 30 jawapan betul dalam Pengaturcaraan & Elektronik.", "👑", "Mahkota Robotik", AchievementMetric.TOTAL_CORRECT, 30),
+
+        // --- SEJARAH: ASAS SEJARAH & PRASEJARAH ---
+        AchievementDef("asas_welcome", "asas", "Arkeologi Cilik", "Sedia menggali sumber sejarah dan Zaman Prasejarah!", "🏺", "Tembikar Purba", AchievementMetric.PROFILE_READY, 1),
+        AchievementDef("asas_correct_10", "asas", "Pengkaji Purba", "Jawab 10 soalan Asas Sejarah & Prasejarah dengan betul.", "🪨", "Batu Bersurat", AchievementMetric.TOTAL_CORRECT, 10),
+        AchievementDef("asas_streak_5", "asas", "Jejak Zaman", "Capai 5 jawapan betul berturut-turut dalam Asas Sejarah.", "⏳", "Jam Pasir", AchievementMetric.BEST_STREAK, 5),
+        AchievementDef("asas_sessions_3", "asas", "Kurator Muda", "Tamatkan 3 sesi kuiz Asas Sejarah & Prasejarah.", "🏆", "Piala Muzium", AchievementMetric.SESSIONS_COMPLETED, 3),
+        AchievementDef("asas_correct_30", "asas", "Juara Prasejarah", "Kumpul 30 jawapan betul dalam Asas Sejarah & Prasejarah.", "👑", "Mahkota Arkeologi", AchievementMetric.TOTAL_CORRECT, 30),
+
+        // --- SEJARAH: KESULTANAN MELAYU MELAKA ---
+        AchievementDef("melaka_welcome", "melaka", "Laksamana Cilik", "Sedia meneroka kegemilangan Kesultanan Melayu Melaka!", "⚔️", "Keris Melaka", AchievementMetric.PROFILE_READY, 1),
+        AchievementDef("melaka_correct_10", "melaka", "Pelayar Selat", "Jawab 10 soalan Kesultanan Melayu Melaka dengan betul.", "⛵", "Kapal Dagang", AchievementMetric.TOTAL_CORRECT, 10),
+        AchievementDef("melaka_streak_5", "melaka", "Pahlawan Setia", "Capai 5 jawapan betul berturut-turut dalam Sejarah Melaka.", "🔥", "Semangat Tuah", AchievementMetric.BEST_STREAK, 5),
+        AchievementDef("melaka_sessions_3", "melaka", "Bendahara Bijak", "Tamatkan 3 sesi kuiz Kesultanan Melayu Melaka.", "🏆", "Piala Melaka", AchievementMetric.SESSIONS_COMPLETED, 3),
+        AchievementDef("melaka_correct_30", "melaka", "Juara Melaka", "Kumpul 30 jawapan betul dalam Kesultanan Melayu Melaka.", "👑", "Mahkota Melaka", AchievementMetric.TOTAL_CORRECT, 30),
+
+        // --- SEJARAH: IDENTITI & KEMERDEKAAN ---
+        AchievementDef("negara_welcome", "negara", "Anak Merdeka", "Sedia mengenali Jalur Gemilang, Bunga Raya & kemerdekaan!", "🇲🇾", "Lencana Merdeka", AchievementMetric.PROFILE_READY, 1),
+        AchievementDef("negara_correct_10", "negara", "Cinta Negara", "Jawab 10 soalan Identiti & Kemerdekaan dengan betul.", "🌺", "Bunga Raya", AchievementMetric.TOTAL_CORRECT, 10),
+        AchievementDef("negara_streak_5", "negara", "Semangat 1957", "Capai 5 jawapan betul berturut-turut dalam Identiti Negara.", "⭐", "Bintang 14", AchievementMetric.BEST_STREAK, 5),
+        AchievementDef("negara_sessions_3", "negara", "Patriot Muda", "Tamatkan 3 sesi kuiz Identiti & Kemerdekaan.", "🏅", "Pingat Patriot", AchievementMetric.SESSIONS_COMPLETED, 3),
+        AchievementDef("negara_correct_30", "negara", "Juara Kemerdekaan", "Kumpul 30 jawapan betul dalam Identiti & Kemerdekaan.", "👑", "Mahkota Malaysia", AchievementMetric.TOTAL_CORRECT, 30),
+
+        // --- SEJARAH: TOKOH & WARISAN MALAYSIA ---
+        AchievementDef("warisan_welcome", "warisan", "Pewaris Bangsa", "Sedia menghargai tokoh pejuang dan warisan Malaysia!", "🏛️", "Tiang Warisan", AchievementMetric.PROFILE_READY, 1),
+        AchievementDef("warisan_correct_10", "warisan", "Penjaga Budaya", "Jawab 10 soalan Tokoh & Warisan Malaysia dengan betul.", "🪁", "Wau Bulan", AchievementMetric.TOTAL_CORRECT, 10),
+        AchievementDef("warisan_streak_5", "warisan", "Wira Tanah Air", "Capai 5 jawapan betul berturut-turut dalam Warisan.", "✨", "Kilau Warisan", AchievementMetric.BEST_STREAK, 5),
+        AchievementDef("warisan_sessions_3", "warisan", "Duta Budaya", "Tamatkan 3 sesi kuiz Tokoh & Warisan Malaysia.", "🏆", "Piala Warisan", AchievementMetric.SESSIONS_COMPLETED, 3),
+        AchievementDef("warisan_correct_30", "warisan", "Juara Warisan", "Kumpul 30 jawapan betul dalam Tokoh & Warisan Malaysia.", "👑", "Mahkota Warisan", AchievementMetric.TOTAL_CORRECT, 30)
     )
 
     fun forSubCategory(subCategoryId: String): List<AchievementDef> {

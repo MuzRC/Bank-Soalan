@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="140dp"
+    android:height="130dp"
+    android:viewportWidth="140"
+    android:viewportHeight="130">
+    <!-- Tapak pameran -->
+    <path
+        android:fillColor="#8D6E63"
+        android:pathData="M26,108 L114,108 L118,120 L22,120 Z" />
+    <!-- Bongkah Batu Bersurat -->
+    <path
+        android:fillColor="#78909C"
+        android:strokeColor="#37474F"
+        android:strokeWidth="3"
+        android:strokeLineJoin="round"
+        android:pathData="M42,20 L98,16 L104,108 L36,108 Z" />
+    <!-- Sisi bayang batu -->
+    <path
+        android:fillColor="#546E7A"
+        android:pathData="M98,16 L108,24 L112,108 L104,108 Z" />
+    <!-- Baris-baris ukiran tulisan Jawi kuno -->
+    <path
+        android:strokeColor="#ECEFF1"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M48,34 L90,34 M48,46 L86,46 M50,58 L92,58 M48,70 L88,70 M50,82 L84,82 M48,94 L90,94" />
+</vector>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="180dp"
+    android:height="120dp"
+    android:viewportWidth="180"
+    android:viewportHeight="120">
+    <!-- Laut biru -->
+    <path
+        android:fillColor="#4FC3F7"
+        android:pathData="M10,92 Q35,84 60,92 T110,92 T170,92 L170,112 L10,112 Z" />
+    <!-- Badan Kapal Kayu Tradisional -->
+    <path
+        android:fillColor="#8D6E63"
+        android:strokeColor="#4E342E"
+        android:strokeWidth="3"
+        android:pathData="M34,74 L146,74 L132,96 L48,96 Z" />
+    <!-- Tiang Layar -->
+    <path
+        android:strokeColor="#5D4037"
+        android:strokeWidth="4.5"
+        android:strokeLineCap="round"
+        android:pathData="M90,18 L90,74" />
+    <!-- Layar Besar Kiri & Kanan -->
+    <path
+        android:fillColor="#FFF8E1"
+        android:strokeColor="#FF8F00"
+        android:strokeWidth="2.5"
+        android:pathData="M90,22 Q132,42 134,68 L90,68 Z" />
+    <path
+        android:fillColor="#FFECB3"
+        android:strokeColor="#FF8F00"
+        android:strokeWidth="2.5"
+        android:pathData="M86,28 Q54,46 52,68 L86,68 Z" />
+    <!-- Panji merah kecil di puncak tiang -->
+    <path
+        android:fillColor="#E53935"
+        android:pathData="M90,14 L110,19 L90,24 Z" />
+</vector>

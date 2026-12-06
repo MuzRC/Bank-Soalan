@@ -1,0 +1,398 @@
+{
+  "kategori": "sejarah",
+  "sub_kategori": "warisan",
+  "tajuk": "Tokoh & Warisan Malaysia",
+  "soalan": [
+    {
+      "id": "SJW-001",
+      "tahap": 2,
+      "gambar": "sej_tengkolok_diraja",
+      "soalan": "Pakaian hulu diraja dalam rajah di atas (Tengkolok Diraja) ialah salah satu alat kebesaran bagi Ketua Utama Negara Malaysia, iaitu siapakah?",
+      "pilihan": [
+        "Yang di-Pertuan Agong",
+        "Perdana Menteri",
+        "Ketua Polis Negara",
+        "Yang di-Pertua Negeri"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Tengkolok Diraja berwarna hitam bersulam benang emas dipakai oleh Seri Paduka Baginda Yang di-Pertuan Agong dalam istiadat rasmi."
+    },
+    {
+      "id": "SJW-002",
+      "tahap": 2,
+      "soalan": "Siapakah pahlawan terbilang dari Sabah yang mengetuai penentangan terhadap Syarikat Borneo Utara British (SBUB) di Tambunan dan Inanam?",
+      "pilihan": [
+        "Mat Salleh (Datu Paduka Mohammad Salleh)",
+        "Rentap",
+        "Tok Janggut",
+        "Dol Said"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Mat Salleh bangkit menentang cukai yang membebankan dan sekatan kuasa tempatan oleh SBUB di Sabah pada penghujung abad ke-19."
+    },
+    {
+      "id": "SJW-003",
+      "tahap": 2,
+      "soalan": "Siapakah pahlawan Murut di Sabah yang terkenal menentang pentadbiran SBUB di Rundum?",
+      "pilihan": [
+        "Antanom (Ontoros)",
+        "Dato' Bahaman",
+        "Sharif Masahor",
+        "Yamtuan Antah"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Antanom ialah ketua kaum Murut yang berani mempertahankan tanah adat dan maruah masyarakat tempatan daripada penindasan SBUB."
+    },
+    {
+      "id": "SJW-004",
+      "tahap": 2,
+      "soalan": "Siapakah pahlawan Iban di Sarawak yang terkenal dengan semboyan 'Agi Idup Agi Ngelaban' ketika mempertahankan Bukit Sadok daripada James Brooke?",
+      "pilihan": [
+        "Rentap",
+        "Mat Kilau",
+        "Tok Janggut",
+        "Dato' Maharaja Lela"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Rentap ('Libau') ialah pahlawan Iban yang gagah berani. Semboyan 'Agi Idup Agi Ngelaban' bermaksud 'Selagi hidup, selagi itu berjuang'."
+    },
+    {
+      "id": "SJW-005",
+      "tahap": 2,
+      "soalan": "Siapakah tokoh pejuang tempatan di Pasir Puteh, Kelantan yang menentang sistem cukai British pada tahun 1915?",
+      "pilihan": [
+        "Tok Janggut (Haji Mat Hassan bin Munas)",
+        "Dol Said",
+        "Mat Salleh",
+        "Antanom"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Tok Janggut membantah pengenalan cukai baharu oleh British yang membebankan petani dan penduduk tempatan di Kelantan."
+    },
+    {
+      "id": "SJW-006",
+      "tahap": 2,
+      "soalan": "Siapakah pejuang terkenal dari Pahang yang bangkit menentang British bersama anaknya Mat Kilau?",
+      "pilihan": [
+        "Dato' Bahaman (Orang Kaya Semantan)",
+        "Rentap",
+        "Sharif Masahor",
+        "Dato' Maharaja Lela"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Dato' Bahaman, Tok Gajah, dan Mat Kilau ialah barisan pahlawan Pahang yang gigih menentang campur tangan British."
+    },
+    {
+      "id": "SJW-007",
+      "tahap": 2,
+      "soalan": "Siapakah pejuang dari Naning, Melaka yang menentang bayaran ufti dan penaklukan British pada tahun 1831?",
+      "pilihan": [
+        "Dol Said (Abdul Said)",
+        "Tok Janggut",
+        "Rentap",
+        "Haji Abdul Rahman Limbong"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Dol Said mempertahankan kebebasan wilayah Naning daripada tuntutan British."
+    },
+    {
+      "id": "SJW-008",
+      "tahap": 2,
+      "soalan": "Siapakah pembesar Perak yang menentang campur tangan Residen British pertama, J.W.W. Birch, di Pasir Salak?",
+      "pilihan": [
+        "Dato' Maharaja Lela",
+        "Mat Salleh",
+        "Rentap",
+        "Tun Perak"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Dato' Maharaja Lela dan Sultan Abdullah menentang tindakan J.W.W. Birch yang tidak menghormati adat resam dan kuasa pembesar Perak."
+    },
+    {
+      "id": "SJW-009",
+      "tahap": 2,
+      "soalan": "Siapakah ulama dan pejuang dari Terengganu yang membela hak petani tempatan menentang undang-undang tanah British?",
+      "pilihan": [
+        "Haji Abdul Rahman Limbong",
+        "Dol Said",
+        "Antanom",
+        "Sharif Masahor"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Haji Abdul Rahman Limbong menegaskan bahawa tanah adalah milik Allah dan membela petani miskin di mahkamah serta dalam kebangkitan rakyat."
+    },
+    {
+      "id": "SJW-010",
+      "tahap": 2,
+      "soalan": "Berapa lamakah tempoh pemerintahan bagi seorang Yang di-Pertuan Agong dalam sistem giliran di Malaysia?",
+      "pilihan": [
+        "2 tahun",
+        "5 tahun",
+        "10 tahun",
+        "Seumur hidup"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Yang di-Pertuan Agong dipilih oleh Majlis Raja-Raja secara bergilir setiap 5 tahun sekali daripada 9 orang Raja Melayu — sistem unik di dunia."
+    },
+    {
+      "id": "SJW-011",
+      "tahap": 2,
+      "soalan": "Berapakah bilangan negeri di Malaysia yang mempunyai Raja / Sultan (Institusi Beraja)?",
+      "pilihan": [
+        "5 buah negeri",
+        "9 buah negeri",
+        "13 buah negeri",
+        "4 buah negeri"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "9 negeri beraja ialah Perlis, Kedah, Perak, Selangor, Negeri Sembilan, Johor, Pahang, Terengganu, dan Kelantan. 4 negeri lagi (Sabah, Sarawak, Melaka, Pulau Pinang) diketuai Yang di-Pertua Negeri."
+    },
+    {
+      "id": "SJW-012",
+      "tahap": 2,
+      "soalan": "Apakah gelaran bagi Ketua Negeri bagi negeri Sabah, Sarawak, Melaka, dan Pulau Pinang?",
+      "pilihan": [
+        "Yang di-Pertua Negeri",
+        "Sultan",
+        "Raja Muda",
+        "Yang di-Pertuan Besar"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Yang di-Pertua Negeri (TYT) dilantik oleh Yang di-Pertuan Agong untuk mengetuai 4 negeri yang tidak mempunyai Raja."
+    },
+    {
+      "id": "SJW-013",
+      "tahap": 2,
+      "soalan": "Apakah nama perayaan menuai padi yang disambut meriah oleh masyarakat Kadazandusun dan Murut di Sabah pada 30 dan 31 Mei setiap tahun?",
+      "pilihan": [
+        "Pesta Kaamatan",
+        "Hari Gawai",
+        "Deepavali",
+        "Tahun Baharu Cina"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Pesta Kaamatan (Tadau Kaamatan) ialah perayaan kesyukuran selepas musim menuai padi oleh masyarakat Kadazandusun, Murut, dan Rungus di Sabah."
+    },
+    {
+      "id": "SJW-014",
+      "tahap": 2,
+      "soalan": "Apakah nama perayaan menuai yang disambut oleh masyarakat Dayak (Iban, Bidayuh, Orang Ulu) di Sarawak pada 1 Jun setiap tahun?",
+      "pilihan": [
+        "Hari Gawai (Gawai Dayak)",
+        "Pesta Kaamatan",
+        "Hari Wesak",
+        "Ponggal"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Hari Gawai disambut pada 1 dan 2 Jun di Sarawak sebagai tanda kesyukuran atas hasil tuaian padi dan mengeratkan perpaduan."
+    },
+    {
+      "id": "SJW-015",
+      "tahap": 2,
+      "soalan": "Apakah nama tarian tradisional terkenal dari Sabah yang ditarikan dengan iringan gong ketika Pesta Kaamatan?",
+      "pilihan": [
+        "Tarian Sumazau",
+        "Tarian Zapin",
+        "Tarian Ngajat",
+        "Tarian Bharatanatyam"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Tarian Sumazau ialah tarian tradisional suku kaum Kadazandusun di Sabah dengan pergerakan tangan lemah gemalai bagai burung terbang."
+    },
+    {
+      "id": "SJW-016",
+      "tahap": 2,
+      "soalan": "Apakah nama tarian pahlawan tradisional yang terkenal bagi masyarakat Iban di Sarawak?",
+      "pilihan": [
+        "Tarian Ngajat",
+        "Tarian Sumazau",
+        "Tarian Boria",
+        "Tarian Singa"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Tarian Ngajat terkenal dengan kostum bulu burung kenyalang dan pergerakan tangkas masyarakat Iban di Sarawak."
+    },
+    {
+      "id": "SJW-017",
+      "tahap": 2,
+      "soalan": "Apakah alat muzik bertali tradisional yang amat masyhur dari Sarawak dan dimainkan oleh masyarakat Orang Ulu?",
+      "pilihan": [
+        "Sape",
+        "Kompang",
+        "Tabla",
+        "Erhu"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Sape ialah alat muzik petikan tradisional dari Sarawak yang diukir daripada kayu dan menghasilkan alunan bunyi yang sangat merdu."
+    },
+    {
+      "id": "SJW-018",
+      "tahap": 2,
+      "soalan": "Apakah nama permainan tradisional Malaysia yang menggunakan papan berlubang dan biji guli atau getah?",
+      "pilihan": [
+        "Congkak",
+        "Wau Bulan",
+        "Sepak Raga",
+        "Gasing"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Congkak melatih kemahiran mengira dan strategi, serta menjadi warisan permainan tradisional yang masih dimainkan hingga hari ini."
+    },
+    {
+      "id": "SJW-019",
+      "tahap": 2,
+      "soalan": "Apakah nama layang-layang tradisional yang terkenal dari negeri Kelantan dan menjadi lambang warisan negara?",
+      "pilihan": [
+        "Wau Bulan",
+        "Congkak",
+        "Batu Seremban",
+        "Konda Kondi"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Wau Bulan mempunyai corak sobek yang halus dan indah pada bahagian ekornya yang berbentuk bulan sabit."
+    },
+    {
+      "id": "SJW-020",
+      "tahap": 2,
+      "soalan": "Perayaan 'Deepavali' yang dikenali sebagai Pesta Cahaya disambut oleh penganut agama apa di Malaysia?",
+      "pilihan": [
+        "Agama Hindu",
+        "Agama Buddha",
+        "Agama Kristian",
+        "Agama Sikh"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Deepavali melambangkan kemenangan cahaya menewaskan kegelapan dan kebaikan menewaskan kejahatan."
+    },
+    {
+      "id": "SJW-021",
+      "tahap": 2,
+      "soalan": "Apakah amalan tradisi unik masyarakat Malaysia semasa musim perayaan seperti Hari Raya, Tahun Baharu Cina, Deepavali, Krismas, dan Kaamatan?",
+      "pilihan": [
+        "Rumah Terbuka dan kunjung-mengunjung",
+        "Menutup semua pintu rumah",
+        "Tidak bertegur sapa",
+        "Bercuti seorang diri"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Amalan Rumah Terbuka mengeratkan silaturahim dan persefahaman antara rakyat Malaysia yang berbilang kaum dan agama."
+    },
+    {
+      "id": "SJW-022",
+      "tahap": 2,
+      "soalan": "Siapakah tokoh seniman agung Malaysia yang terkenal dalam bidang perfileman dan muzik klasik Melayu?",
+      "pilihan": [
+        "Tan Sri P. Ramlee",
+        "Mokhtar Dahari",
+        "Nicol David",
+        "Lee Chong Wei"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Tan Sri P. Ramlee (Teuku Zakaria bin Teuku Nyak Puteh) ialah pelakon, pengarah, dan penggubah lagu lagenda kebanggaan negara."
+    },
+    {
+      "id": "SJW-023",
+      "tahap": 2,
+      "soalan": "Siapakah legenda bola sepak Malaysia yang digelar 'Supermokh' kerana ketajaman jaringannya mengharumkan nama negara?",
+      "pilihan": [
+        "Allahyarham Dato' Mokhtar Dahari",
+        "Datuk Nicol David",
+        "Datuk Azizulhasni Awang",
+        "Pandela Rinong"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Dato' Mokhtar Dahari ialah penjaring terbanyak sepanjang zaman skuad kebangsaan Malaysia yang amat digeruni di peringkat Asia."
+    },
+    {
+      "id": "SJW-024",
+      "tahap": 2,
+      "soalan": "Siapakah ratu skuasy Malaysia yang pernah memegang gelaran juara dunia sebanyak 8 kali dan mengharumkan nama Malaysia di persada dunia?",
+      "pilihan": [
+        "Datuk Nicol Ann David",
+        "Datuk Lee Chong Wei",
+        "Siti Nurhaliza",
+        "Tunku Abdul Rahman"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Datuk Nicol Ann David membuktikan disiplin, kerja keras, dan semangat juang mampu mengangkat atlet Malaysia ke puncak dunia."
+    },
+    {
+      "id": "SJW-025",
+      "tahap": 2,
+      "soalan": "Apakah nama tugu peringatan di Kuala Lumpur yang dibina bagi memperingati jasa pahlawan negara yang terkorban mempertahankan tanah air?",
+      "pilihan": [
+        "Tugu Negara",
+        "Menara Berkembar Petronas",
+        "Jambatan Pulau Pinang",
+        "Istana Budaya"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Tugu Negara memperingati pengorbanan anggota keselamatan yang berjuang menentang penjajahan dan ancaman komunis."
+    },
+    {
+      "id": "SJW-026",
+      "tahap": 2,
+      "soalan": "Apakah jenis pakaian tradisional lelaki Melayu yang lengkap dipakai dengan samping dan songkok?",
+      "pilihan": [
+        "Baju Melayu",
+        "Ceongsam",
+        "Sari",
+        "Dhoti"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Kepelbagaian pakaian tradisional di Malaysia (Baju Melayu, Baju Kurung, Ceongsam, Sari, Baju Tradisional Kadazandusun dan Iban) mencerminkan keunikan budaya kita."
+    },
+    {
+      "id": "SJW-027",
+      "tahap": 2,
+      "soalan": "Apakah nama seni kain bercorak halus yang dihasilkan menggunakan lilin cair (canting atau blok) dan menjadi kebanggaan warisan Malaysia?",
+      "pilihan": [
+        "Batik Malaysia",
+        "Kain guni",
+        "Plastik bercorak",
+        "Kain kapas kosong"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Batik Malaysia (terkenal di Kelantan dan Terengganu) bermotifkan flora seperti bunga dan daun yang indah dan digayakan dalam majlis rasmi."
+    },
+    {
+      "id": "SJW-028",
+      "tahap": 2,
+      "soalan": "Apakah nama gunung tertinggi di Malaysia dan Asia Tenggara yang terletak di negeri Sabah serta menjadi Tapak Warisan Dunia UNESCO?",
+      "pilihan": [
+        "Gunung Kinabalu",
+        "Gunung Tahan",
+        "Gunung Jerai",
+        "Gunung Ledang"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Gunung Kinabalu di Sabah berketinggian 4,095 meter dan Taman Kinabalu merupakan Tapak Warisan Dunia UNESCO pertama Malaysia (tahun 2000)."
+    },
+    {
+      "id": "SJW-029",
+      "tahap": 2,
+      "soalan": "Apakah maksud 'Raja Berperlembagaan' yang diamalkan di Malaysia?",
+      "pilihan": [
+        "Raja menjalankan kuasa pemerintahan berpandukan Perlembagaan Persekutuan dan undang-undang negara",
+        "Raja memerintah tanpa undang-undang",
+        "Negara tidak mempunyai Raja",
+        "Raja dipilih oleh negara asing"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Sistem Raja Berperlembagaan dan Demokrasi Berparlimen menjamin kestabilan, keadilan, dan hak rakyat Malaysia."
+    },
+    {
+      "id": "SJW-030",
+      "tahap": 2,
+      "soalan": "Mengapakah kita mesti memelihara bangunan bersejarah, adat resam, dan warisan pelbagai kaum di Malaysia?",
+      "pilihan": [
+        "Sebagai bukti jati diri bangsa, sumber pendidikan generasi akan datang, dan tarikan pelancongan",
+        "Supaya bangunan itu boleh dirobohkan cepat",
+        "Kerana tidak penting lagi",
+        "Untuk menyusahkan pelancong"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Warisan sejarah dan budaya ialah khazanah tidak ternilai yang menyatukan rakyat serta memperkenalkan keunikan Malaysia kepada dunia."
+    }
+  ]
+}

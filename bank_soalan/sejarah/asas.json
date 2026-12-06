@@ -1,0 +1,399 @@
+{
+  "kategori": "sejarah",
+  "sub_kategori": "asas",
+  "tajuk": "Asas Sejarah & Prasejarah",
+  "soalan": [
+    {
+      "id": "SJA-001",
+      "tahap": 2,
+      "gambar": "sej_batu_bersurat",
+      "soalan": "Artifak sejarah dalam rajah di atas (Batu Bersurat Terengganu) tergolong dalam jenis sumber sejarah apa?",
+      "pilihan": [
+        "Sumber primer (pertama)",
+        "Sumber sekunder (kedua)",
+        "Sumber khayalan",
+        "Sumber hiburan"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Batu bersurat, fosil, artifak, dan dokumen asal ialah sumber primer (sumber pertama) yang bersifat asli dan belum diolah."
+    },
+    {
+      "id": "SJA-002",
+      "tahap": 2,
+      "gambar": "sej_alat_batu",
+      "soalan": "Peralatan daripada batu dan kayu seperti dalam rajah di atas mula digunakan oleh manusia pada zaman apa?",
+      "pilihan": [
+        "Zaman Moden",
+        "Zaman Prasejarah",
+        "Zaman Digital",
+        "Zaman Perindustrian"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Manusia Zaman Prasejarah (Paleolitik hingga Neolitik) mencipta alat batu seperti kapak batu untuk memburu, memotong, dan menetak."
+    },
+    {
+      "id": "SJA-003",
+      "tahap": 2,
+      "soalan": "Apakah maksud perkataan 'Sejarah' daripada perkataan Arab 'syajaratun'?",
+      "pilihan": [
+        "Sungai yang mengalir",
+        "Pokok atau salasilah keturunan",
+        "Batu yang besar",
+        "Istana raja"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Dalam bahasa Arab, 'syajaratun' bermaksud pokok, salasilah, riwayat, keturunan, dan asal usul."
+    },
+    {
+      "id": "SJA-004",
+      "tahap": 2,
+      "soalan": "Manakah antara berikut merupakan contoh SUMBER SEKUNDER (sumber kedua)?",
+      "pilihan": [
+        "Fosil manusia purba",
+        "Buku teks sejarah dan majalah",
+        "Batu bersurat asal",
+        "Diari tulisan tangan tokoh"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Sumber sekunder ialah bahan yang telah dikaji, ditulis, atau diterbitkan semula seperti buku teks, ensiklopedia, dan surat khabar."
+    },
+    {
+      "id": "SJA-005",
+      "tahap": 2,
+      "soalan": "Apakah kaedah penyelidikan sejarah yang dilakukan dengan menggali tanah untuk mencari artifak purba?",
+      "pilihan": [
+        "Kaedah lisan",
+        "Kaedah arkeologi",
+        "Kaedah bertulis",
+        "Kaedah nyanyian"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Kaedah arkeologi dijalankan oleh ahli arkeologi dengan menggali tapak sejarah untuk menemui fosil, tembikar, dan alat batu."
+    },
+    {
+      "id": "SJA-006",
+      "tahap": 2,
+      "soalan": "Apakah yang dimaksudkan dengan 'Kaedah Lisan' dalam pengkajian sejarah?",
+      "pilihan": [
+        "Membaca buku di perpustakaan",
+        "Mendapatkan maklumat melalui temu bual dengan tokoh atau saksi peristiwa",
+        "Menggali gua purba",
+        "Melukis peta negara"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Kaedah lisan mengumpul maklumat sejarah terus daripada ingatan dan penceritaan individu yang mengalami sesuatu peristiwa."
+    },
+    {
+      "id": "SJA-007",
+      "tahap": 2,
+      "soalan": "Apakah maksud istilah 'Abad' (kurun) dalam kronologi masa sejarah?",
+      "pilihan": [
+        "Tempoh masa 10 tahun",
+        "Tempoh masa 100 tahun",
+        "Tempoh masa 1,000 tahun",
+        "Tempoh masa 5 tahun"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "1 dekad = 10 tahun, 1 abad (kurun) = 100 tahun, dan 1 alaf = 1,000 tahun."
+    },
+    {
+      "id": "SJA-008",
+      "tahap": 2,
+      "soalan": "Apakah maksud 'Salasilah Keluarga'?",
+      "pilihan": [
+        "Senarai harga makanan keluarga",
+        "Carta asal usul dan susur galur keturunan sesebuah keluarga",
+        "Jadual waktu belajar",
+        "Peta jalan ke kampung"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Salasilah keluarga membantu kita mengenali datuk, nenek, ibu bapa, dan pertalian persaudaraan dalam keluarga."
+    },
+    {
+      "id": "SJA-009",
+      "tahap": 2,
+      "soalan": "Apakah yang dimaksudkan dengan 'Zaman Air Batu'?",
+      "pilihan": [
+        "Zaman manusia membuat ais krim",
+        "Tempoh masa suhu Bumi sangat sejuk sehingga air laut membeku menjadi glasier dan litupan ais tebal",
+        "Zaman tiada air di Bumi",
+        "Zaman gunung berapi sahaja"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Pada Zaman Air Batu Akhir, paras air laut sangat rendah sehingga Tanah Melayu, Sabah, Sarawak, dan pulau-pulau sekitarnya bersambung menjadi daratan Pentas Sunda."
+    },
+    {
+      "id": "SJA-010",
+      "tahap": 2,
+      "soalan": "Apakah yang berlaku apabila suhu Bumi meningkat pada penghujung Zaman Air Batu Akhir?",
+      "pilihan": [
+        "Ais mencair menyebabkan paras air laut naik lalu membentuk lautan dan pulau-pulau seperti hari ini",
+        "Bumi menjadi lebih sejuk",
+        "Semua sungai menjadi kering",
+        "Gunung-ganang hilang"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Pencairan glasier menenggelamkan kawasan rendah Pentas Sunda lalu membentuk Selat Melaka, Laut China Selatan, serta pulau-pulau di Asia Tenggara."
+    },
+    {
+      "id": "SJA-011",
+      "tahap": 2,
+      "soalan": "Apakah gelaran bagi kawasan daratan luas di Asia Tenggara yang dahulunya bersambung semasa Zaman Air Batu?",
+      "pilihan": [
+        "Pentas Sunda",
+        "Benua Artik",
+        "Gurun Sahara",
+        "Lembah Nil"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Pentas Sunda merangkumi Semenanjung Tanah Melayu, Borneo (Sabah & Sarawak), Sumatera, dan Jawa yang bersambung sebelum paras laut meningkat."
+    },
+    {
+      "id": "SJA-012",
+      "tahap": 2,
+      "soalan": "Berapakah tahap utama Zaman Prasejarah di Malaysia mengikut turutan yang betul?",
+      "pilihan": [
+        "Paleolitik -> Mesolitik -> Neolitik -> Logam",
+        "Logam -> Neolitik -> Mesolitik -> Paleolitik",
+        "Moden -> Logam -> Batu -> Air",
+        "Neolitik -> Paleolitik -> Logam -> Mesolitik"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Empat tahap Zaman Prasejarah mengikut urutan: 1. Paleolitik, 2. Mesolitik, 3. Neolitik, dan 4. Zaman Logam."
+    },
+    {
+      "id": "SJA-013",
+      "tahap": 2,
+      "soalan": "Di manakah manusia Zaman Paleolitik biasanya tinggal?",
+      "pilihan": [
+        "Di dalam rumah batu bertingkat",
+        "Di dalam gua dan kawasan lapang secara berpindah-randah (nomad)",
+        "Di dalam istana",
+        "Di dalam kapal besar"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Manusia Zaman Paleolitik hidup berpindah-randah memburu haiwan, memungut hasil hutan, dan berlindung di dalam gua."
+    },
+    {
+      "id": "SJA-014",
+      "tahap": 2,
+      "soalan": "Pada zaman prasejarah manakah manusia mula hidup menetap, bercucuk tanam, menternak haiwan, dan membuat tembikar?",
+      "pilihan": [
+        "Zaman Paleolitik",
+        "Zaman Neolitik",
+        "Zaman Air Batu",
+        "Zaman Moden"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Zaman Neolitik menyaksikan perubahan besar apabila manusia mula menetap di tepi sungai, bertani, dan menjalankan sistem tukar barang (barter)."
+    },
+    {
+      "id": "SJA-015",
+      "tahap": 2,
+      "soalan": "Apakah tapak prasejarah yang amat terkenal di Sarawak tempat penemuan tengkorak manusia purba berusia kira-kira 40,000 tahun?",
+      "pilihan": [
+        "Gua Niah",
+        "Kota Tampan",
+        "Bukit Tengkorak",
+        "Lembah Bujang"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Gua Niah di Sarawak ialah antara tapak penempatan prasejarah tertua dan paling terkenal di Asia Tenggara."
+    },
+    {
+      "id": "SJA-016",
+      "tahap": 2,
+      "soalan": "Di negeri manakah terletaknya tapak prasejarah Bukit Tengkorak (pusat pembuatan tembikar purba)?",
+      "pilihan": [
+        "Perak",
+        "Sabah (Semporna)",
+        "Melaka",
+        "Perlis"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Bukit Tengkorak di Semporna, Sabah merupakan tapak arkeologi Zaman Neolitik yang terkenal dengan penemuan tembikar purba."
+    },
+    {
+      "id": "SJA-017",
+      "tahap": 2,
+      "soalan": "Di negeri manakah penemuan rangka manusia prasejarah 'Perak Man' di Gua Gunung Runtuh, Lembah Lenggong?",
+      "pilihan": [
+        "Johor",
+        "Perak",
+        "Kelantan",
+        "Pahang"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Lembah Lenggong di Perak telah diiktiraf sebagai Tapak Warisan Dunia UNESCO kerana bukti petempatan prasejarahnya yang lengkap."
+    },
+    {
+      "id": "SJA-018",
+      "tahap": 2,
+      "soalan": "Apakah keistimewaan utama manusia pada Zaman Logam?",
+      "pilihan": [
+        "Hanya menggunakan batu kasar",
+        "Pandai melebur dan mencipta alatan daripada gangsa dan besi",
+        "Belum pandai menyalakan api",
+        "Tidak tahu bercucuk tanam"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Alatan logam seperti kapak gangsa, sabit, dan mata lembing besi menjadikan kerja bertani dan memburu lebih cekap."
+    },
+    {
+      "id": "SJA-019",
+      "tahap": 2,
+      "soalan": "Apakah maksud 'Sistem Barter' yang mula diamalkan sejak Zaman Neolitik?",
+      "pilihan": [
+        "Membayar menggunakan kad bank",
+        "Kegiatan bertukar-tukar barang tanpa menggunakan wang",
+        "Membeli barang secara dalam talian",
+        "Menyimpan emas di bank"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Dalam sistem barter, hasil tanaman atau tembikar ditukarkan secara terus dengan barang keperluan lain seperti ikan atau garam."
+    },
+    {
+      "id": "SJA-020",
+      "tahap": 2,
+      "soalan": "Manakah antara berikut merupakan contoh Kerajaan Melayu Awal di Semenanjung Tanah Melayu sebelum Kesultanan Melayu Melaka?",
+      "pilihan": [
+        "Kedah Tua dan Gangga Nagara",
+        "Empayar Rom",
+        "Kerajaan Mesir Purba",
+        "Kerajaan Yunani"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Antara Kerajaan Melayu Awal di Alam Melayu termasuklah Kedah Tua, Gangga Nagara, Chih-Tu, Santubong (Sarawak), dan Beruas."
+    },
+    {
+      "id": "SJA-021",
+      "tahap": 2,
+      "soalan": "Kerajaan Kedah Tua amat terkenal sebagai pusat perdagangan maritim awal. Di kawasan manakah banyak tinggalan candi Kedah Tua ditemui?",
+      "pilihan": [
+        "Lembah Bujang, Kedah",
+        "Gunung Kinabalu, Sabah",
+        "Pulau Tioman, Pahang",
+        "Kota Bharu, Kelantan"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Lembah Bujang di Kedah menyimpan banyak bukti arkeologi pelabuhan perdagangan antarabangsa Kerajaan Kedah Tua."
+    },
+    {
+      "id": "SJA-022",
+      "tahap": 2,
+      "soalan": "Apakah nama gunung yang menjadi panduan kepada kapal-kapal pedagang yang menuju ke pelabuhan Kedah Tua?",
+      "pilihan": [
+        "Gunung Jerai",
+        "Gunung Tahan",
+        "Gunung Ledang",
+        "Gunung Santubong"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Puncak Gunung Jerai yang tinggi mudah dilihat dari laut dan menjadi mercu tanda penting bagi pelayar zaman dahulu."
+    },
+    {
+      "id": "SJA-023",
+      "tahap": 2,
+      "soalan": "Kerajaan Melayu Awal Santubong yang terkenal dengan aktiviti peleburan bijih besi terletak di negeri mana?",
+      "pilihan": [
+        "Sarawak",
+        "Perak",
+        "Terengganu",
+        "Melaka"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Santubong di Sarawak merupakan pusat perdagangan dan industri peleburan bijih besi penting pada zaman Kerajaan Melayu Awal."
+    },
+    {
+      "id": "SJA-024",
+      "tahap": 2,
+      "soalan": "Mengapakah kebanyakan Kerajaan Melayu Awal dibina di kawasan lembah sungai dan pesisir pantai?",
+      "pilihan": [
+        "Kerana memudahkan perhubungan air, aktiviti perdagangan, sumber air, dan tanah subur",
+        "Kerana takut kepada gunung",
+        "Kerana tiada pokok di darat",
+        "Kerana cuaca sejuk melampau"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Sungai dan laut menjadi lebuh raya utama untuk pengangkutan serta perdagangan pada zaman dahulu."
+    },
+    {
+      "id": "SJA-025",
+      "tahap": 2,
+      "soalan": "Apakah maksud 'Artifak' dalam ilmu sejarah?",
+      "pilihan": [
+        "Tulang haiwan purba",
+        "Barangan buatan manusia zaman lampau seperti tembikar, kapak batu, dan duit syiling lama",
+        "Cerita dongeng semata-mata",
+        "Gambar baharu di internet"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Artifak ialah objek ciptaan manusia masa lalu, manakala fosil ialah tinggalan tulang atau tumbuhan yang membatu."
+    },
+    {
+      "id": "SJA-026",
+      "tahap": 2,
+      "soalan": "Apakah maksud istilah 'Sebelum Masihi (SM)' dalam garis masa sejarah?",
+      "pilihan": [
+        "Zaman sebelum kelahiran Nabi Isa AS",
+        "Zaman selepas kemerdekaan",
+        "Zaman 10 tahun lepas",
+        "Zaman akan datang"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Garis masa kalendar Masihi dibahagikan kepada Sebelum Masihi (SM) dan Masihi (M)."
+    },
+    {
+      "id": "SJA-027",
+      "tahap": 2,
+      "soalan": "Di manakah tempat terbaik untuk kita melihat dan menghargai pelbagai artifak sejarah negara yang dipelihara dengan selamat?",
+      "pilihan": [
+        "Muzium",
+        "Pasar malam",
+        "Taman permainan",
+        "Stesen bas"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Muzium (seperti Muzium Negara dan Muzium Negeri Sabah) memelihara dan mempamerkan khazanah sejarah untuk pendidikan generasi muda."
+    },
+    {
+      "id": "SJA-028",
+      "tahap": 2,
+      "soalan": "Batu Bersurat Terengganu yang ditemui di Sungai Tersat, Kuala Berang menjadi bukti sejarah penting tentang apa?",
+      "pilihan": [
+        "Kedatangan agama Islam dan penggunaan tulisan Jawi awal di Tanah Melayu pada tahun 1303 Masihi",
+        "Pembinaan kereta api pertama",
+        "Penemuan gunung berapi",
+        "Cara membuat kapal terbang"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Batu Bersurat Terengganu bertarikh 702 Hijrah (1303 Masihi) membuktikan Islam dan tulisan Jawi telah bertapak kukuh di Terengganu sejak abad ke-14."
+    },
+    {
+      "id": "SJA-029",
+      "tahap": 2,
+      "soalan": "Apakah kepentingan utama mempelajari mata pelajaran Sejarah di sekolah?",
+      "pilihan": [
+        "Mengambil iktibar daripada peristiwa lalu, memupuk semangat cinta akan negara, dan menghargai warisan",
+        "Sekadar menghafal tarikh tanpa makna",
+        "Supaya boleh melupakan asal usul",
+        "Untuk bersaing dengan rakan sahaja"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Sejarah mendidik kita mengenali jati diri bangsa, mengelakkan kesilapan lampau, dan menyemai semangat patriotisme."
+    },
+    {
+      "id": "SJA-030",
+      "tahap": 2,
+      "soalan": "Apakah aktiviti ekonomi utama masyarakat Kerajaan Melayu Awal di Alam Melayu?",
+      "pilihan": [
+        "Pertanian, perdagangan maritim, mengutip hasil hutan dan hasil laut",
+        "Membuat satelit angkasa",
+        "Menjual telefon pintar",
+        "Membina kereta api laju"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Hasil hutan (rotan, damar, kapur barus), hasil laut, dan rempah-ratus dari Alam Melayu amat dicari oleh pedagang dari India, China, dan Arab."
+    }
+  ]
+}

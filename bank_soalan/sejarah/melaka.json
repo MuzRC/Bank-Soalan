@@ -1,0 +1,400 @@
+{
+  "kategori": "sejarah",
+  "sub_kategori": "melaka",
+  "tajuk": "Kesultanan Melayu Melaka",
+  "soalan": [
+    {
+      "id": "SJM-001",
+      "tahap": 2,
+      "gambar": "sej_keris",
+      "soalan": "Senjata tradisional Melayu dalam rajah di atas merupakan lambang kepahlawanan dan sering dikaitkan dengan Laksamana Melaka yang masyhur, iaitu siapakah?",
+      "pilihan": [
+        "Hang Tuah",
+        "Parameswara",
+        "Alfonso de Albuquerque",
+        "Raja Siam"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Laksamana Hang Tuah ialah pahlawan terbilang Kesultanan Melayu Melaka yang terkenal dengan keris Taming Sari serta kesetiaannya kepada sultan."
+    },
+    {
+      "id": "SJM-002",
+      "tahap": 2,
+      "gambar": "sej_kapal_layar",
+      "soalan": "Kapal layar dagang seperti dalam rajah di atas berlabuh di Melaka dari seluruh dunia kerana Melaka merupakan apa pada abad ke-15?",
+      "pilihan": [
+        "Pelabuhan perdagangan antarabangsa (entrepot) yang strategik dan selamat",
+        "Kawasan padang pasir",
+        "Zon peperangan sepanjang tahun",
+        "Kawasan pertanian padi sahaja"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Kedudukan strategik Melaka di Selat Melaka yang terlindung daripada angin monsun menjadikannya pelabuhan entrepot termasyhur."
+    },
+    {
+      "id": "SJM-003",
+      "tahap": 2,
+      "gambar": "sej_a_famosa",
+      "soalan": "Pintu gerbang kota bersejarah dalam rajah di atas ialah Kota A Famosa (Porta de Santiago) di Melaka. Kuasa Eropah manakah yang membinanya selepas menawan Melaka pada tahun 1511?",
+      "pilihan": [
+        "Portugis",
+        "Belanda",
+        "British",
+        "Sepanyol"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Portugis di bawah pimpinan Alfonso de Albuquerque menawan Melaka pada tahun 1511 lalu membina kubu pertahanan Kota A Famosa."
+    },
+    {
+      "id": "SJM-004",
+      "tahap": 2,
+      "soalan": "Siapakah pengasas Kesultanan Melayu Melaka sekitar tahun 1400?",
+      "pilihan": [
+        "Parameswara",
+        "Tun Perak",
+        "Sultan Mansur Shah",
+        "Hang Jebat"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Parameswara ialah putera raja dari Palembang yang mengasaskan kerajaan Melaka."
+    },
+    {
+      "id": "SJM-005",
+      "tahap": 2,
+      "soalan": "Bagaimanakah asal usul nama 'Melaka' menurut kisah sejarah tempatan (Sejarah Melayu)?",
+      "pilihan": [
+        "Sempena nama pokok Melaka tempat Parameswara berehat ketika melihat pelanduk putih menendang anjing perburuannya",
+        "Sempena nama sebuah gunung tinggi",
+        "Sempena nama kapal pedagang",
+        "Sempena nama sungai di China"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Keberanian pelanduk kecil mengalahkan anjing perburuan itu dianggap petanda bertuah oleh Parameswara lalu baginda menamakan tempat itu Melaka."
+    },
+    {
+      "id": "SJM-006",
+      "tahap": 2,
+      "soalan": "Dari manakah asal Parameswara sebelum baginda berundur ke Temasik, Muar, dan akhirnya membuka Melaka?",
+      "pilihan": [
+        "Palembang",
+        "Brunei",
+        "Siam",
+        "Pattani"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Parameswara meninggalkan Palembang apabila diserang Majapahit, kemudian singgah di Temasik (Singapura) dan Muar sebelum menemui kawasan strategik di Melaka."
+    },
+    {
+      "id": "SJM-007",
+      "tahap": 2,
+      "soalan": "Apakah nama sistem pentadbiran utama Kesultanan Melayu Melaka yang mempunyai 4 jawatan pembesar utama?",
+      "pilihan": [
+        "Sistem Pembesar Empat Lipatan",
+        "Sistem Parlimen Moden",
+        "Sistem Republik",
+        "Sistem Pilihan Raya"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Empat pembesar utama ialah Bendahara, Penghulu Bendahari, Temenggung, dan Laksamana."
+    },
+    {
+      "id": "SJM-008",
+      "tahap": 2,
+      "soalan": "Dalam Sistem Pembesar Empat Lipatan Melaka, siapakah yang bertindak sebagai penasihat utama Sultan dan ketua pentadbir (seperti Perdana Menteri)?",
+      "pilihan": [
+        "Bendahara",
+        "Laksamana",
+        "Syahbandar",
+        "Temenggung"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Bendahara ialah jawatan paling tinggi selepas Sultan; bertindak sebagai penasihat raja, pemangku sultan, dan ketua angkatan perang."
+    },
+    {
+      "id": "SJM-009",
+      "tahap": 2,
+      "soalan": "Apakah tugas utama 'Penghulu Bendahari' dalam Kesultanan Melayu Melaka?",
+      "pilihan": [
+        "Menjaga keamanan kota",
+        "Menguruskan kewangan, perbendaharaan, dan hasil cukai kerajaan",
+        "Mengetuai angkatan laut",
+        "Menulis surat diplomatik"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Penghulu Bendahari mengawal harta benda negara dan memungut hasil cukai (seperti Menteri Kewangan hari ini)."
+    },
+    {
+      "id": "SJM-010",
+      "tahap": 2,
+      "soalan": "Apakah tugas utama 'Temenggung' di Melaka?",
+      "pilihan": [
+        "Menjaga keamanan, keselamatan kota, dan menguatkuasakan undang-undang di darat",
+        "Mengetuai kapal dagang",
+        "Mengajar membaca",
+        "Mengurus ladang padi"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Temenggung menjaga keamanan dalam negeri, menangkap pesalah, dan mengawal sukatan serta timbangan di pasar (seperti Ketua Polis)."
+    },
+    {
+      "id": "SJM-011",
+      "tahap": 2,
+      "soalan": "Apakah tugas utama 'Laksamana' dalam pentadbiran Kesultanan Melayu Melaka?",
+      "pilihan": [
+        "Ketua angkatan tentera laut dan pengawal peribadi Sultan",
+        "Ketua pemungut cukai pasar",
+        "Ketua tukang kayu",
+        "Ketua penulis kitab"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Laksamana menjaga keselamatan perairan Selat Melaka daripada ancaman lanun dan mengetuai utusan diplomatik."
+    },
+    {
+      "id": "SJM-012",
+      "tahap": 2,
+      "soalan": "Siapakah pegawai pelabuhan Melaka yang menguruskan kapal dagang, gudang, dan kutipan cukai mengikut kumpulan pedagang?",
+      "pilihan": [
+        "Syahbandar",
+        "Panglima",
+        "Hulubalang",
+        "Pendeta"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Syahbandar memastikan urusan perdagangan di pelabuhan Melaka berjalan lancar, teratur, dan adil bagi pedagang dari pelbagai negara."
+    },
+    {
+      "id": "SJM-013",
+      "tahap": 2,
+      "soalan": "Siapakah Bendahara Melaka yang sangat bijaksana dan berjaya mematahkan serangan tentera Siam dengan strategi memasang jamung (obor) di tepi pantai?",
+      "pilihan": [
+        "Tun Perak",
+        "Tun Mutahir",
+        "Hang Kasturi",
+        "Bendahara Tepok"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Tun Perak menyuruh pengikutnya memasang banyak jamung pada pokok bakau di pantai pada waktu malam sehingga tentera Siam menyangka tentera Melaka terlalu ramai lalu berundur."
+    },
+    {
+      "id": "SJM-014",
+      "tahap": 2,
+      "soalan": "Berapakah orang Sultan yang pernah berkhidmat bersama Bendahara Tun Perak sepanjang kerjayanya?",
+      "pilihan": [
+        "1 orang Sultan",
+        "2 orang Sultan",
+        "4 orang Sultan",
+        "10 orang Sultan"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Tun Perak berkhidmat dengan setia di bawah 4 orang Sultan Melaka: Sultan Muzaffar Shah, Sultan Mansur Shah, Sultan Alauddin Riayat Shah, dan Sultan Mahmud Shah."
+    },
+    {
+      "id": "SJM-015",
+      "tahap": 2,
+      "soalan": "Siapakah empat orang sahabat karib Hang Tuah yang terkenal sebagai lima bersaudara pahlawan Melaka?",
+      "pilihan": [
+        "Hang Jebat, Hang Kasturi, Hang Lekir, dan Hang Lekiu",
+        "Mat Salleh, Rentap, Tok Janggut, dan Dol Said",
+        "Tun Perak, Tun Ali, Tun Mutahir, dan Tun Fatimah",
+        "Ali, Abu, Ahmad, dan Amin"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Lima bersaudara pahlawan Melaka — Hang Tuah, Hang Jebat, Hang Kasturi, Hang Lekir, dan Hang Lekiu — terkenal dengan ilmu persilatan dan keberanian mereka."
+    },
+    {
+      "id": "SJM-016",
+      "tahap": 2,
+      "soalan": "Apakah nama dua kitab undang-undang bertulis yang amat masyhur dalam Kesultanan Melayu Melaka?",
+      "pilihan": [
+        "Hukum Kanun Melaka dan Undang-Undang Laut Melaka",
+        "Perlembagaan Persekutuan dan Akta Pendidikan",
+        "Rukun Negara dan Hikayat Merong",
+        "Piagam Madinah sahaja"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Hukum Kanun Melaka mengawal pentadbiran di darat, manakala Undang-Undang Laut Melaka mengawal peraturan pelayaran dan perdagangan di laut."
+    },
+    {
+      "id": "SJM-017",
+      "tahap": 2,
+      "soalan": "Apakah bahasa yang menjadi bahasa perantaraan (lingua franca) utama dalam urusan perdagangan di pelabuhan Melaka?",
+      "pilihan": [
+        "Bahasa Melayu",
+        "Bahasa Perancis",
+        "Bahasa Rusia",
+        "Bahasa Jerman"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Bahasa Melayu mudah dipelajari dan digunakan secara meluas oleh pedagang dari China, India, Arab, dan Eropah di pelabuhan Melaka."
+    },
+    {
+      "id": "SJM-018",
+      "tahap": 2,
+      "soalan": "Apakah sumbangan besar orang laut kepada Kesultanan Melayu Melaka?",
+      "pilihan": [
+        "Menjaga keselamatan perairan Selat Melaka daripada ancaman lanun",
+        "Membina bangunan konkrit",
+        "Menjual emas di Eropah",
+        "Menjadi tukang jahit istana"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Orang Laut yang mahir selok-belok lautan sangat setia kepada Sultan Melaka dan membantu mengawal perairan pelabuhan."
+    },
+    {
+      "id": "SJM-019",
+      "tahap": 2,
+      "soalan": "Mengapakah Melaka menjalinkan hubungan diplomatik yang erat dengan negara China (Dinasti Ming)?",
+      "pilihan": [
+        "Mendapat pengiktirafan dan perlindungan daripada ancaman Siam serta meluaskan perdagangan",
+        "Kerana Melaka mahu berperang dengan China",
+        "Kerana tiada air di Melaka",
+        "Untuk menukar bahasa"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Hubungan baik Melaka-China diterajui oleh lawatan Laksamana Cheng Ho (Zheng He) yang membawa hadiah dan mengukuhkan perdagangan kedua-dua pihak."
+    },
+    {
+      "id": "SJM-020",
+      "tahap": 2,
+      "soalan": "Siapakah laksamana terkenal dari China yang beberapa kali mengetuai armada kapal besar melawat Melaka pada abad ke-15?",
+      "pilihan": [
+        "Laksamana Cheng Ho (Zheng He)",
+        "Alfonso de Albuquerque",
+        "Francis Light",
+        "James Brooke"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Laksamana Cheng Ho ialah pelayar muslim terkenal dari Dinasti Ming yang mengeratkan hubungan persahabatan antara China dengan Melaka."
+    },
+    {
+      "id": "SJM-021",
+      "tahap": 2,
+      "soalan": "Apakah peranan penting Kesultanan Melayu Melaka dalam perkembangan agama Islam di Asia Tenggara?",
+      "pilihan": [
+        "Menjadi pusat penyebaran dan pengajian agama Islam yang utama di rantau ini",
+        "Menghalang penyebaran agama",
+        "Menutup semua masjid",
+        "Tidak membenarkan ulama masuk"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Istana Melaka menjadi pusat ilmu, penulisan kitab, dan penyebaran Islam melalui perdagangan, perkahwinan, serta peranan para ulama."
+    },
+    {
+      "id": "SJM-022",
+      "tahap": 2,
+      "soalan": "Apakah nama bentuk muka bumi semula jadi di Melaka yang dijadikan tempat berkawal untuk melihat kapal-kapal dari jauh?",
+      "pilihan": [
+        "Bukit Melaka (kini Bukit St. Paul)",
+        "Gunung Kinabalu",
+        "Banjaran Titiwangsa",
+        "Pulau Langkawi"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Bukit Melaka strategik sebagai petunjuk arah pelayar dan kubu tinjau keselamatan dari laut."
+    },
+    {
+      "id": "SJM-023",
+      "tahap": 2,
+      "soalan": "Apakah fungsi utama pokok bakau dan pokok api-api yang tumbuh subur di persisiran pantai Melaka ketika itu?",
+      "pilihan": [
+        "Menjadi benteng pertahanan semula jadi yang menyukarkan musuh mendarat",
+        "Menjadi tempat menanam padi",
+        "Menghalang cahaya matahari",
+        "Menjadi bahan membuat kaca"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Hutan bakau bertindak sebagai pelindung semula jadi pantai dan benteng pertahanan Melaka daripada serangan laut."
+    },
+    {
+      "id": "SJM-024",
+      "tahap": 2,
+      "soalan": "Apakah punca utama kejatuhan Kesultanan Melayu Melaka ke tangan Portugis pada tahun 1511?",
+      "pilihan": [
+        "Kelemahan kepimpinan, perpecahan rakyat, fitnah dalam istana, serta kelebihan senjata moden Portugis",
+        "Melaka kekurangan air hujan",
+        "Tiada kapal dagang lagi",
+        "Serangan haiwan liar"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Iktibar besar kejatuhan Melaka ialah perpecahan, rasuah, dan fitnah melemahkan negara walaupun ia pernah menjadi empayar yang sangat kuat."
+    },
+    {
+      "id": "SJM-025",
+      "tahap": 2,
+      "soalan": "Siapakah Sultan Melaka terakhir yang berundur ke Johor-Riau selepas serangan Portugis pada tahun 1511?",
+      "pilihan": [
+        "Sultan Mahmud Shah",
+        "Sultan Iskandar Shah",
+        "Sultan Muzaffar Shah",
+        "Sultan Mansur Shah"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Selepas berundur dari Melaka, zuriat Sultan Mahmud Shah meneruskan warisan Kesultanan Melayu melalui Kesultanan Johor-Riau dan Kesultanan Perak."
+    },
+    {
+      "id": "SJM-026",
+      "tahap": 2,
+      "soalan": "Apakah konsep 'Waadat' (perjanjian setia) antara raja dengan rakyat dalam Kesultanan Melayu Melaka?",
+      "pilihan": [
+        "Raja memerintah dengan adil dan rakyat memberikan taat setia yang tidak berbelah bahagi",
+        "Rakyat tidak perlu patuh kepada undang-undang",
+        "Raja mengutip cukai sesuka hati",
+        "Perjanjian antara dua pedagang sahaja"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Hubungan timbal balik antara pemerintah yang adil dengan rakyat yang setia menjamin keamanan dan kemakmuran negara."
+    },
+    {
+      "id": "SJM-027",
+      "tahap": 2,
+      "soalan": "Apakah sikap terpuji Sultan Alauddin Riayat Shah yang terkenal dalam sejarah Melaka?",
+      "pilihan": [
+        "Sanggup menyamar sebagai rakyat biasa pada waktu malam untuk membanteras pencuri dan memastikan keamanan kota",
+        "Hanya duduk di dalam istana",
+        "Menutup pelabuhan pada waktu malam",
+        "Melarang pedagang berniaga"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Sultan Alauddin Riayat Shah ialah contoh pemimpin yang prihatin, berani, dan turun padang menjaga keselamatan rakyat."
+    },
+    {
+      "id": "SJM-028",
+      "tahap": 2,
+      "soalan": "Apakah bukti fizikal kegemilangan mata wang Kesultanan Melayu Melaka?",
+      "pilihan": [
+        "Penggunaan duit syiling timah bertulis nama Sultan dalam tulisan Jawi",
+        "Penggunaan wang kertas moden",
+        "Penggunaan kad kredit",
+        "Tiada sebarang mata wang digunakan"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Penggunaan mata wang timah yang teratur memudahkan urusan jual beli di pelabuhan Melaka."
+    },
+    {
+      "id": "SJM-029",
+      "tahap": 2,
+      "soalan": "Apakah pengajaran utama yang dapat kita pelajari daripada sifat kesetiaan dan kebijaksanaan Tun Perak?",
+      "pilihan": [
+        "Pemimpin yang bijak merancang strategi dan mengutamakan perpaduan akan membawa keamanan negara",
+        "Kita perlu mementingkan diri sendiri",
+        "Kita tidak perlu mendengar nasihat",
+        "Perpecahan membawa kejayaan"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Tun Perak mendahulukan kepentingan negara berbanding kepentingan peribadi demi mengekalkan kestabilan Melaka."
+    },
+    {
+      "id": "SJM-030",
+      "tahap": 2,
+      "soalan": "Bilakah tarikh bersejarah Bandaraya Melaka diisytiharkan sebagai Tapak Warisan Dunia UNESCO bersama George Town?",
+      "pilihan": [
+        "7 Julai 2008",
+        "31 Ogos 1957",
+        "16 September 1963",
+        "1 Januari 2020"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Melaka dan George Town menerima pengiktirafan Tapak Warisan Dunia UNESCO pada 7 Julai 2008 kerana nilai sejarah dan seni bina warisannya yang unik."
+    }
+  ]
+}

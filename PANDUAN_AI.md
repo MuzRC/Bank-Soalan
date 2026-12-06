@@ -8,7 +8,7 @@ Fail ini ialah panduan rasmi untuk mana-mana AI yang membantu membangunkan aplik
 1. **JANGAN jana sebarang fail kod atau skrip tanpa arahan eksplisit daripada pengguna.** Bincang dahulu jika diminta atau jika ada perkara yang perlu disahkan.
 2. **Jangan ubah fail `manifest.json` secara manual.** GitHub Actions (`update-manifest.yml`) akan mengira versi, jumlah soalan, hash SHA-256, dan mengemas kini jadual folder dalam fail ini secara automatik setiap kali fail JSON di dalam `bank_soalan/` dikemas kini.
 3. **Semak zon Peta Folder Automatik di bawah** sebelum menjana soalan baharu supaya ID soalan tidak bertindih dan sambung terus dari ID terakhir.
-4. **Gaya Bahasa Soalan:** Bahasa Melayu yang ringkas, tepat fakta (mengikut sukatan KSSR / KAFA / DBP Malaysia), dan mesra kanak-kanak sekolah rendah (Tahun 1 hingga Tahun 6). Untuk subjek **English** (CEFR Year 1–6), gunakan Bahasa Inggeris yang jelas serta `nota_ilmu` dwibahasa ringkas. Untuk subjek **RBT** (KSSR Tahun 4–6), gunakan `tahap: 2`. Wajib sertakan `nota_ilmu` bagi setiap soalan.
+4. **Gaya Bahasa Soalan:** Bahasa Melayu yang ringkas, tepat fakta (mengikut sukatan KSSR / KAFA / DBP Malaysia), dan mesra kanak-kanak sekolah rendah (Tahun 1 hingga Tahun 6). Untuk subjek **English** (CEFR Year 1–6), gunakan Bahasa Inggeris yang jelas serta `nota_ilmu` dwibahasa ringkas. Untuk subjek **RBT** dan **Sejarah** (KSSR Tahun 4–6), gunakan `tahap: 2`. Wajib sertakan `nota_ilmu` bagi setiap soalan.
 5. **R8 Minify & Shrink Resources Wajib Aktif:** Pastikan `isMinifyEnabled = true` dan `isShrinkResources = true` kekal aktif dalam `app/build.gradle.kts` serta tambah peraturan selamat dalam `app/proguard-rules.pro` jika menambah kelas model baharu.
 6. **Format Penghantaran (Wajib `.sh` dalam `.zip`):** Sediakan fail skrip `.sh` (berformat `base64` agar selamat di Termux) dan **bungkus ke dalam fail `.zip`** (cth: `update_soalan.zip`) supaya paparan chat kekal bersih tanpa kod panjang terpapar. Sertakan arahan Termux ringkas (masuk folder, `git pull`, `unzip -o`, jalankan skrip, `git push`).
 
@@ -46,18 +46,18 @@ Jika soalan memerlukan **gambar vektor** (medan pilihan `"gambar"` dalam JSON):
 
 ```json
 {
-  "kategori": "rbt",
-  "sub_kategori": "bengkel",
-  "tajuk": "Keselamatan Bengkel & Alatan",
+  "kategori": "sejarah",
+  "sub_kategori": "negara",
+  "tajuk": "Identiti & Kemerdekaan",
   "soalan": [
     {
-      "id": "RBB-001",
+      "id": "SJN-001",
       "tahap": 2,
-      "gambar": "rbt_mudah_terbakar",
-      "soalan": "Apakah maksud simbol keselamatan bengkel yang ditunjukkan dalam rajah di atas?",
-      "pilihan": ["Bahan mudah terbakar", "Kawasan lantai licin", "Bahan beracun", "Kawasan larangan masuk"],
+      "gambar": "sej_jalur_gemilang",
+      "soalan": "Apakah nama rasmi bagi bendera kebangsaan Malaysia yang ditunjukkan dalam rajah di atas?",
+      "pilihan": ["Jalur Gemilang", "Sang Saka", "Bintang Utara", "Panji Malaya"],
       "jawapan_index": 0,
-      "nota_ilmu": "Simbol api di dalam segi tiga kuning menandakan bahan mudah terbakar."
+      "nota_ilmu": "Bendera Malaysia dinamakan secara rasmi sebagai 'Jalur Gemilang' pada 31 Ogos 1997."
     }
   ]
 }
@@ -70,12 +70,14 @@ Kod awalan ID standard:
 - **Kategori Bahasa Melayu (`bm/`):** `BMT` (tatabahasa), `BMP` (peribahasa), `BMK` (kosa_kata), `BME` (ejaan).
 - **Kategori English (`english/`):** `ENG` (grammar), `ENV` (vocabulary), `ENI` (idioms), `ENS` (social).
 - **Kategori RBT (`rbt/`):** `RBB` (bengkel), `RBR` (rekabentuk), `RBP` (pertanian), `RBK` (koding).
+- **Kategori Sejarah (`sejarah/`):** `SJA` (asas), `SJM` (melaka), `SJN` (negara), `SJW` (warisan).
 
-Kunci gambar vektor tersedia dalam `QuestionVectorArt.kt`:
-- Keselamatan Bengkel: `rbt_mudah_terbakar`, `rbt_beracun`, `rbt_voltan_tinggi`, `rbt_pemadam_api`
-- Mata Jahitan Asas: `rbt_jahitan_jelujur`, `rbt_jahitan_kia`, `rbt_jahitan_insang_pari`
-- Simbol Carta Alir: `rbt_carta_terminal`, `rbt_carta_proses`, `rbt_carta_pilihan`
-- Simbol Litar Elektronik: `rbt_litar_sel_kering`, `rbt_litar_suis`, `rbt_litar_led`, `rbt_litar_perintang`
+Kunci gambar vektor tersedia dalam `QuestionVectorArt.kt` (22 vektor):
+- **RBT Keselamatan Bengkel:** `rbt_mudah_terbakar`, `rbt_beracun`, `rbt_voltan_tinggi`, `rbt_pemadam_api`
+- **RBT Mata Jahitan Asas:** `rbt_jahitan_jelujur`, `rbt_jahitan_kia`, `rbt_jahitan_insang_pari`
+- **RBT Simbol Carta Alir:** `rbt_carta_terminal`, `rbt_carta_proses`, `rbt_carta_pilihan`
+- **RBT Simbol Litar Elektronik:** `rbt_litar_sel_kering`, `rbt_litar_suis`, `rbt_litar_led`, `rbt_litar_perintang`
+- **Sejarah & Warisan:** `sej_jalur_gemilang`, `sej_bunga_raya`, `sej_keris`, `sej_a_famosa`, `sej_batu_bersurat`, `sej_alat_batu`, `sej_kapal_layar`, `sej_tengkolok_diraja`
 
 Syarat medan:
 - `tahap`: `1` (Tahun 1–3) atau `2` (Tahun 4–6).
@@ -91,7 +93,7 @@ Syarat medan:
 | Laluan Fail | Kategori | Sub-Kategori | Versi | Jumlah Soalan | ID Terakhir |
 | :--- | :--- | :--- | :---: | :---: | :---: |
 | `bank_soalan/agama/adab.json` | agama | adab | v1 | 30 | `ADB-030` |
-| `bank_soalan/agama/akidah.json` | agama | akidah | v2 | 30 | `AKD-030` |
+| `bank_soalan/agama/akidah.json` | agama | akidah | v1 | 30 | `AKD-030` |
 | `bank_soalan/agama/ibadah.json` | agama | ibadah | v1 | 30 | `IBD-030` |
 | `bank_soalan/agama/quran_jawi.json` | agama | quran_jawi | v1 | 30 | `QRJ-030` |
 | `bank_soalan/agama/sirah.json` | agama | sirah | v1 | 30 | `SRH-030` |
@@ -115,4 +117,8 @@ Syarat medan:
 | `bank_soalan/sains/bahan.json` | sains | bahan | v1 | 30 | `SBH-030` |
 | `bank_soalan/sains/hidupan.json` | sains | hidupan | v1 | 30 | `SHD-030` |
 | `bank_soalan/sains/manusia.json` | sains | manusia | v1 | 30 | `SMN-030` |
+| `bank_soalan/sejarah/asas.json` | sejarah | asas | v1 | 30 | `SJA-030` |
+| `bank_soalan/sejarah/melaka.json` | sejarah | melaka | v1 | 30 | `SJM-030` |
+| `bank_soalan/sejarah/negara.json` | sejarah | negara | v1 | 30 | `SJN-030` |
+| `bank_soalan/sejarah/warisan.json` | sejarah | warisan | v1 | 30 | `SJW-030` |
 <!-- AUTO_FOLDER_MAP_END -->
