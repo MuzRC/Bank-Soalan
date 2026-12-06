@@ -21,6 +21,7 @@ import androidx.compose.material3.NavigationBarItem
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
@@ -30,6 +31,8 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.core.content.ContextCompat
 import com.muz.banksoalan.audio.SoundEngine
+import com.muz.banksoalan.data.ApkDownloadProgress
+import com.muz.banksoalan.data.ApkDownloadStatus
 import com.muz.banksoalan.data.ApkUpdateInfo
 import com.muz.banksoalan.data.DevSecurityManager
 import com.muz.banksoalan.data.ProfileRepository
@@ -47,6 +50,8 @@ import com.muz.banksoalan.ui.screens.QuizSetupScreen
 import com.muz.banksoalan.ui.screens.SettingsScreen
 import com.muz.banksoalan.ui.screens.SubCategoryScreen
 import com.muz.banksoalan.ui.theme.BankSoalanTheme
+import kotlinx.coroutines.delay
+import java.io.File
 
 class MainActivity : ComponentActivity() {
     private lateinit var soundEngine: SoundEngine
@@ -55,22 +60,22 @@ class MainActivity : ComponentActivity() {
     private lateinit var updateManager: UpdateManager
     private lateinit var devSecurityManager: DevSecurityManager
 
-    private val isApkDownloadingState = mutableStateOf(false)
+    private val apkDownloadProgressState = mutableStateOf(ApkDownloadProgress())
 
     private val downloadCompleteReceiver = object : BroadcastReceiver() {
         override fun onReceive(context: Context?, intent: Intent?) {
             val completedId = intent?.getLongExtra(DownloadManager.EXTRA_DOWNLOAD_ID, -1L) ?: -1L
             val pendingId = updateManager.getPendingDownloadId()
             if (completedId != -1L && completedId == pendingId) {
-                isApkDownloadingState.value = false
-                val apkFile = updateManager.getPendingApkFile()
-                updateManager.clearPendingDownload()
-                if (apkFile != null) {
+                val updated = updateManager.syncCurrentDownloadState()
+                apkDownloadProgressState.value = updated
+                val apkFile = updated.downloadedFile
+                if (updated.status == ApkDownloadStatus.COMPLETED && apkFile != null) {
                     val launched = updateManager.launchApkInstaller(this@MainActivity, apkFile)
                     if (!launched) {
                         Toast.makeText(
                             this@MainActivity,
-                            "Muat turun selesai, tetapi gagal membuka pemasang APK.",
+                            "Muat turun selesai. Tekan butang 'Pasang APK Sekarang' di tab Tetapan.",
                             Toast.LENGTH_LONG
                         ).show()
                     }
@@ -87,6 +92,8 @@ class MainActivity : ComponentActivity() {
         updateManager = UpdateManager(this, questionRepository)
         devSecurityManager = DevSecurityManager(this)
 
+        apkDownloadProgressState.value = updateManager.syncCurrentDownloadState()
+
         ContextCompat.registerReceiver(
             this,
             downloadCompleteReceiver,
@@ -102,10 +109,28 @@ class MainActivity : ComponentActivity() {
                     questionRepository = questionRepository,
                     updateManager = updateManager,
                     devSecurityManager = devSecurityManager,
-                    isApkDownloading = isApkDownloadingState.value,
+                    apkDownloadProgress = apkDownloadProgressState.value,
+                    onRefreshDownloadProgress = {
+                        apkDownloadProgressState.value = updateManager.syncCurrentDownloadState()
+                    },
                     onStartApkDownload = { info ->
-                        isApkDownloadingState.value = true
                         updateManager.startBackgroundApkDownload(info)
+                        apkDownloadProgressState.value = ApkDownloadProgress(
+                            status = ApkDownloadStatus.DOWNLOADING,
+                            progressPercent = -1,
+                            versionName = info.versionName,
+                            versionCode = info.versionCode
+                        )
+                    },
+                    onInstallApk = { apkFile ->
+                        val launched = updateManager.launchApkInstaller(this@MainActivity, apkFile)
+                        if (!launched) {
+                            Toast.makeText(
+                                this@MainActivity,
+                                "Gagal membuka pemasang APK. Sila cuba semula.",
+                                Toast.LENGTH_LONG
+                            ).show()
+                        }
                     }
                 )
             }
@@ -114,6 +139,9 @@ class MainActivity : ComponentActivity() {
 
     override fun onResume() {
         super.onResume()
+        if (::updateManager.isInitialized) {
+            apkDownloadProgressState.value = updateManager.syncCurrentDownloadState()
+        }
         if (::soundEngine.isInitialized && soundEngine.bgmEnabled) {
             soundEngine.startBgm()
         }
@@ -145,8 +173,10 @@ fun BankSoalanApp(
     questionRepository: QuestionRepository,
     updateManager: UpdateManager,
     devSecurityManager: DevSecurityManager,
-    isApkDownloading: Boolean,
-    onStartApkDownload: (ApkUpdateInfo) -> Unit
+    apkDownloadProgress: ApkDownloadProgress,
+    onRefreshDownloadProgress: () -> Unit,
+    onStartApkDownload: (ApkUpdateInfo) -> Unit,
+    onInstallApk: (File) -> Unit
 ) {
     var selectedTab by remember { mutableIntStateOf(0) }
     var selectedMainCategory by remember { mutableStateOf<MainCategory?>(null) }
@@ -165,6 +195,14 @@ fun BankSoalanApp(
 
     var bgmEnabled by remember { mutableStateOf(soundEngine.bgmEnabled) }
     var sfxEnabled by remember { mutableStateOf(soundEngine.sfxEnabled) }
+
+    // Kemas kini bar kemajuan secara masa nyata semasa muat turun APK sedang berjalan
+    LaunchedEffect(apkDownloadProgress.status) {
+        while (apkDownloadProgress.status == ApkDownloadStatus.DOWNLOADING) {
+            delay(450L)
+            onRefreshDownloadProgress()
+        }
+    }
 
     val isPlayingQuiz = selectedTab == 0 && selectedSubCategory != null && activeSessionConfig != null
 
@@ -190,6 +228,7 @@ fun BankSoalanApp(
                         selected = selectedTab == 1,
                         onClick = {
                             soundEngine.playClick()
+                            onRefreshDownloadProgress()
                             selectedTab = 1
                         },
                         icon = {
@@ -364,8 +403,9 @@ fun BankSoalanApp(
                     updateManager = updateManager,
                     questionRepository = questionRepository,
                     devSecurityManager = devSecurityManager,
-                    isApkDownloading = isApkDownloading,
+                    apkDownloadProgress = apkDownloadProgress,
                     onStartApkDownload = onStartApkDownload,
+                    onInstallApk = onInstallApk,
                     onPlayClick = { soundEngine.playClick() }
                 )
             }

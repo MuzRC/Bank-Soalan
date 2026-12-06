@@ -27,6 +27,7 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.rounded.CheckCircle
 import androidx.compose.material.icons.rounded.CloudDownload
 import androidx.compose.material.icons.rounded.Code
 import androidx.compose.material.icons.rounded.Download
@@ -46,6 +47,7 @@ import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
+import androidx.compose.material3.LinearProgressIndicator
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.OutlinedTextField
@@ -72,6 +74,8 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.muz.banksoalan.BuildConfig
+import com.muz.banksoalan.data.ApkDownloadProgress
+import com.muz.banksoalan.data.ApkDownloadStatus
 import com.muz.banksoalan.data.ApkUpdateInfo
 import com.muz.banksoalan.data.DevSecurityManager
 import com.muz.banksoalan.data.QuestionRepository
@@ -83,6 +87,7 @@ import com.muz.banksoalan.ui.theme.MintGreen
 import com.muz.banksoalan.ui.theme.SkyBlue
 import com.muz.banksoalan.ui.theme.WarmOrange
 import kotlinx.coroutines.launch
+import java.io.File
 
 @Composable
 fun SettingsScreen(
@@ -93,8 +98,9 @@ fun SettingsScreen(
     updateManager: UpdateManager,
     questionRepository: QuestionRepository,
     devSecurityManager: DevSecurityManager,
-    isApkDownloading: Boolean,
+    apkDownloadProgress: ApkDownloadProgress,
     onStartApkDownload: (ApkUpdateInfo) -> Unit,
+    onInstallApk: (File) -> Unit,
     onPlayClick: () -> Unit
 ) {
     val context = LocalContext.current
@@ -106,6 +112,10 @@ fun SettingsScreen(
 
     var showPinDialog by remember { mutableStateOf(false) }
     var showDevMenuDialog by remember { mutableStateOf(false) }
+
+    val isApkDownloading = apkDownloadProgress.status == ApkDownloadStatus.DOWNLOADING
+    val isApkReadyToInstall = apkDownloadProgress.status == ApkDownloadStatus.COMPLETED &&
+        apkDownloadProgress.downloadedFile != null
 
     Column(modifier = Modifier.fillMaxSize()) {
         // Header Tab 2
@@ -142,7 +152,7 @@ fun SettingsScreen(
                 .padding(18.dp),
             verticalArrangement = Arrangement.spacedBy(16.dp)
         ) {
-            // 1. Bahagian Kemaskini Manual (APK Latar Belakang + Auto-Install + OTA Bank Soalan)
+            // 1. Bahagian Kemas Kini Manual (OTA Bank Soalan + Bar Kemajuan Muat Turun + Pasang APK Sekarang)
             Card(
                 modifier = Modifier.fillMaxWidth(),
                 shape = RoundedCornerShape(22.dp),
@@ -161,14 +171,14 @@ fun SettingsScreen(
                         )
                         Spacer(modifier = Modifier.width(8.dp))
                         Text(
-                            text = "Kemaskini Aplikasi & Bank Soalan",
+                            text = "Kemas Kini Aplikasi & Bank Soalan",
                             style = MaterialTheme.typography.titleMedium,
                             fontWeight = FontWeight.ExtraBold
                         )
                     }
 
                     Text(
-                        text = "Semak versi APK baharu serta segerakkan soalan terkini secara automatik. Muat turun APK berjalan di latar belakang walaupun skrin dimatikan dan terus membuka pemasang apabila selesai.",
+                        text = "Semak versi APK baharu serta segerakkan soalan terkini secara automatik. Muat turun APK berjalan di latar belakang walaupun skrin dimatikan.",
                         style = MaterialTheme.typography.bodyMedium
                     )
 
@@ -177,7 +187,7 @@ fun SettingsScreen(
                             onPlayClick()
                             if (!isCheckingUpdate) {
                                 isCheckingUpdate = true
-                                updateStatusText = "Menyemak kemaskini di GitHub..."
+                                updateStatusText = "Menyemak kemas kini di GitHub..."
                                 scope.launch {
                                     val result = updateManager.checkAllUpdates()
                                     isCheckingUpdate = false
@@ -185,7 +195,7 @@ fun SettingsScreen(
                                         updateStatusText = res.summaryMessage
                                         pendingApkInfo = res.apkUpdate
                                     }.onFailure { err ->
-                                        updateStatusText = err.message ?: "Gagal menyemak kemaskini."
+                                        updateStatusText = err.message ?: "Gagal menyemak kemas kini."
                                     }
                                 }
                             }
@@ -208,7 +218,7 @@ fun SettingsScreen(
                         } else {
                             Icon(imageVector = Icons.Rounded.Refresh, contentDescription = null)
                             Spacer(modifier = Modifier.width(8.dp))
-                            Text("Semak Kemaskini Manual", fontWeight = FontWeight.ExtraBold)
+                            Text("Semak Kemas Kini Manual", fontWeight = FontWeight.ExtraBold)
                         }
                     }
 
@@ -229,27 +239,145 @@ fun SettingsScreen(
                         }
                     }
 
-                    pendingApkInfo?.let { apk ->
+                    // A. Paparan Bar Kemajuan Semasa Muat Turun APK Berjalan
+                    if (isApkDownloading) {
                         Column(
                             modifier = Modifier
                                 .fillMaxWidth()
                                 .clip(RoundedCornerShape(16.dp))
-                                .background(Color(0xFFFFF8E1))
+                                .background(Color(0xFFE3F2FD))
+                                .border(1.5.dp, SkyBlue, RoundedCornerShape(16.dp))
                                 .padding(14.dp),
                             verticalArrangement = Arrangement.spacedBy(8.dp)
                         ) {
-                            Text(
-                                text = "Versi Baharu v${apk.versionName} Tersedia!",
-                                style = MaterialTheme.typography.titleMedium,
-                                color = WarmOrange,
-                                fontWeight = FontWeight.ExtraBold
-                            )
-                            if (apk.releaseNotes.isNotBlank()) {
+                            Row(
+                                modifier = Modifier.fillMaxWidth(),
+                                horizontalArrangement = Arrangement.SpaceBetween,
+                                verticalAlignment = Alignment.CenterVertically
+                            ) {
                                 Text(
-                                    text = apk.releaseNotes,
-                                    style = MaterialTheme.typography.bodyMedium
+                                    text = if (apkDownloadProgress.versionName.isNotBlank()) {
+                                        "Memuat turun v${apkDownloadProgress.versionName}..."
+                                    } else {
+                                        "Memuat turun kemas kini APK..."
+                                    },
+                                    style = MaterialTheme.typography.titleMedium,
+                                    color = DeepSkyBlue,
+                                    fontWeight = FontWeight.ExtraBold,
+                                    fontSize = 14.sp
+                                )
+                                Text(
+                                    text = if (apkDownloadProgress.progressPercent >= 0) {
+                                        "${apkDownloadProgress.progressPercent}%"
+                                    } else {
+                                        "Menyambung..."
+                                    },
+                                    color = DeepSkyBlue,
+                                    fontWeight = FontWeight.ExtraBold,
+                                    fontSize = 14.sp
                                 )
                             }
+
+                            if (apkDownloadProgress.progressPercent >= 0) {
+                                LinearProgressIndicator(
+                                    progress = { (apkDownloadProgress.progressPercent / 100f).coerceIn(0f, 1f) },
+                                    modifier = Modifier
+                                        .fillMaxWidth()
+                                        .height(10.dp)
+                                        .clip(RoundedCornerShape(8.dp)),
+                                    color = DeepSkyBlue,
+                                    trackColor = Color.White
+                                )
+                            } else {
+                                LinearProgressIndicator(
+                                    modifier = Modifier
+                                        .fillMaxWidth()
+                                        .height(10.dp)
+                                        .clip(RoundedCornerShape(8.dp)),
+                                    color = DeepSkyBlue,
+                                    trackColor = Color.White
+                                )
+                            }
+
+                            val sizeText = if (apkDownloadProgress.totalBytes > 0L) {
+                                "${UpdateManager.formatBytes(apkDownloadProgress.bytesDownloaded)} / ${UpdateManager.formatBytes(apkDownloadProgress.totalBytes)}"
+                            } else if (apkDownloadProgress.bytesDownloaded > 0L) {
+                                "${UpdateManager.formatBytes(apkDownloadProgress.bytesDownloaded)} dimuat turun"
+                            } else {
+                                "Menyediakan fail muat turun..."
+                            }
+                            Text(
+                                text = "$sizeText • Berjalan di latar belakang walaupun skrin dimatikan.",
+                                style = MaterialTheme.typography.bodyMedium,
+                                fontSize = 12.sp,
+                                color = Color(0xFF455A64)
+                            )
+                        }
+                    }
+
+                    // B. Paparan Selesai Muat Turun + Butang 'Pasang APK Sekarang'
+                    if (isApkReadyToInstall) {
+                        val readyFile = apkDownloadProgress.downloadedFile!!
+                        Column(
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .clip(RoundedCornerShape(16.dp))
+                                .background(Color(0xFFE8F5E9))
+                                .border(1.5.dp, MintGreen, RoundedCornerShape(16.dp))
+                                .padding(14.dp),
+                            verticalArrangement = Arrangement.spacedBy(8.dp)
+                        ) {
+                            Row(
+                                modifier = Modifier.fillMaxWidth(),
+                                verticalAlignment = Alignment.CenterVertically,
+                                horizontalArrangement = Arrangement.SpaceBetween
+                            ) {
+                                Row(verticalAlignment = Alignment.CenterVertically) {
+                                    Icon(
+                                        imageVector = Icons.Rounded.CheckCircle,
+                                        contentDescription = "Selesai",
+                                        tint = MintGreen,
+                                        modifier = Modifier.size(22.dp)
+                                    )
+                                    Spacer(modifier = Modifier.width(6.dp))
+                                    Text(
+                                        text = "Muat Turun Selesai!",
+                                        style = MaterialTheme.typography.titleMedium,
+                                        color = Color(0xFF1B5E20),
+                                        fontWeight = FontWeight.ExtraBold,
+                                        fontSize = 15.sp
+                                    )
+                                }
+                                Text(
+                                    text = "100%",
+                                    color = Color(0xFF1B5E20),
+                                    fontWeight = FontWeight.ExtraBold,
+                                    fontSize = 14.sp
+                                )
+                            }
+
+                            LinearProgressIndicator(
+                                progress = { 1f },
+                                modifier = Modifier
+                                    .fillMaxWidth()
+                                    .height(10.dp)
+                                    .clip(RoundedCornerShape(8.dp)),
+                                color = MintGreen,
+                                trackColor = Color.White
+                            )
+
+                            val verLabel = if (apkDownloadProgress.versionName.isNotBlank()) {
+                                "v${apkDownloadProgress.versionName} "
+                            } else {
+                                ""
+                            }
+                            Text(
+                                text = "Fail APK ${verLabel}(${UpdateManager.formatBytes(readyFile.length())}) sedia dipasang pada peranti anda.",
+                                style = MaterialTheme.typography.bodyMedium,
+                                fontSize = 13.sp,
+                                color = Color(0xFF2E7D32)
+                            )
+
                             Button(
                                 onClick = {
                                     onPlayClick()
@@ -261,21 +389,97 @@ fun SettingsScreen(
                                         ).show()
                                         updateManager.openInstallPermissionSettings(context)
                                     } else {
-                                        onStartApkDownload(apk)
-                                        updateStatusText = "Muat turun APK v${apk.versionName} sedang berjalan di latar belakang. Pemasang akan dibuka automatik apabila selesai."
+                                        onInstallApk(readyFile)
                                     }
                                 },
-                                enabled = !isApkDownloading,
-                                modifier = Modifier.fillMaxWidth(),
+                                modifier = Modifier
+                                    .fillMaxWidth()
+                                    .height(52.dp),
                                 shape = RoundedCornerShape(14.dp),
-                                colors = ButtonDefaults.buttonColors(containerColor = WarmOrange)
+                                colors = ButtonDefaults.buttonColors(containerColor = MintGreen)
                             ) {
                                 Icon(imageVector = Icons.Rounded.Download, contentDescription = null)
                                 Spacer(modifier = Modifier.width(8.dp))
                                 Text(
-                                    text = if (isApkDownloading) "Sedang Muat Turun..." else "Muat Turun & Pasang Sekarang",
+                                    text = "Pasang APK Sekarang",
+                                    fontWeight = FontWeight.ExtraBold,
+                                    fontSize = 15.sp
+                                )
+                            }
+                        }
+                    }
+
+                    // C. Paparan Ralat Muat Turun (Jika Gagal)
+                    if (apkDownloadProgress.status == ApkDownloadStatus.FAILED && !apkDownloadProgress.errorMessage.isNullOrBlank()) {
+                        Box(
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .clip(RoundedCornerShape(14.dp))
+                                .background(Color(0xFFFFEBEE))
+                                .border(1.dp, Color(0xFFEF9A9A), RoundedCornerShape(14.dp))
+                                .padding(12.dp)
+                        ) {
+                            Text(
+                                text = apkDownloadProgress.errorMessage,
+                                style = MaterialTheme.typography.bodyMedium,
+                                color = Color(0xFFC62828),
+                                fontWeight = FontWeight.Bold
+                            )
+                        }
+                    }
+
+                    // D. Kad Versi Baharu Tersedia (Dipaparkan apabila belum dimuat turun untuk versi tersebut)
+                    pendingApkInfo?.let { apk ->
+                        val sameVersionAlreadyReady = isApkReadyToInstall &&
+                            apkDownloadProgress.versionCode == apk.versionCode
+                        if (!sameVersionAlreadyReady) {
+                            Column(
+                                modifier = Modifier
+                                    .fillMaxWidth()
+                                    .clip(RoundedCornerShape(16.dp))
+                                    .background(Color(0xFFFFF8E1))
+                                    .padding(14.dp),
+                                verticalArrangement = Arrangement.spacedBy(8.dp)
+                            ) {
+                                Text(
+                                    text = "Versi Baharu v${apk.versionName} Tersedia!",
+                                    style = MaterialTheme.typography.titleMedium,
+                                    color = WarmOrange,
                                     fontWeight = FontWeight.ExtraBold
                                 )
+                                if (apk.releaseNotes.isNotBlank()) {
+                                    Text(
+                                        text = apk.releaseNotes,
+                                        style = MaterialTheme.typography.bodyMedium
+                                    )
+                                }
+                                Button(
+                                    onClick = {
+                                        onPlayClick()
+                                        if (!updateManager.canRequestInstallPackages()) {
+                                            Toast.makeText(
+                                                context,
+                                                "Sila benarkan pemasangan aplikasi daripada sumber ini terlebih dahulu.",
+                                                Toast.LENGTH_LONG
+                                            ).show()
+                                            updateManager.openInstallPermissionSettings(context)
+                                        } else {
+                                            onStartApkDownload(apk)
+                                            updateStatusText = "Muat turun APK v${apk.versionName} dimulakan. Kemajuan dipaparkan di bawah."
+                                        }
+                                    },
+                                    enabled = !isApkDownloading,
+                                    modifier = Modifier.fillMaxWidth(),
+                                    shape = RoundedCornerShape(14.dp),
+                                    colors = ButtonDefaults.buttonColors(containerColor = WarmOrange)
+                                ) {
+                                    Icon(imageVector = Icons.Rounded.Download, contentDescription = null)
+                                    Spacer(modifier = Modifier.width(8.dp))
+                                    Text(
+                                        text = if (isApkDownloading) "Sedang Memuat Turun..." else "Muat Turun Kemas Kini APK",
+                                        fontWeight = FontWeight.ExtraBold
+                                    )
+                                }
                             }
                         }
                     }
@@ -348,7 +552,7 @@ fun SettingsScreen(
                         color = DeepSkyBlue
                     )
                     Text(
-                        text = "Terima kasih kerana menggunakan aplikasi Bank Soalan ini! Semoga ia menjadi teman belajar yang menyeronokkan dan bermanfaat buat anak-anak kita. Jika terdapat sebarang kesilapan fakta, ejaan, atau masalah teknikal, sila hubungi pembangun aplikasi (app dev) di GitHub dengan meninggalkan komen.",
+                        text = "Terima kasih kerana menggunakan aplikasi Bank Soalan ini! Semoga ia menjadi teman belajar yang menyeronokkan dan bermanfaat buat anak-anak kita. Jika terdapat sebarang kesilapan fakta, ejaan, atau masalah teknikal, sila hubungi pembangun aplikasi di GitHub dengan meninggalkan komen.",
                         style = MaterialTheme.typography.bodyMedium,
                         lineHeight = 21.sp
                     )
@@ -571,7 +775,6 @@ private fun DevMenuDialog(
                 modifier = Modifier.verticalScroll(rememberScrollState()),
                 verticalArrangement = Arrangement.spacedBy(12.dp)
             ) {
-                // Pemilih Sub-Kategori JSON
                 Text(
                     text = "Pilih Sub-Kategori:",
                     fontWeight = FontWeight.Bold,
@@ -605,7 +808,6 @@ private fun DevMenuDialog(
                     }
                 }
 
-                // Info fail semasa
                 Box(
                     modifier = Modifier
                         .fillMaxWidth()
@@ -660,7 +862,7 @@ private fun DevMenuDialog(
                         val deleted = questionRepository.resetOverride(selectedSub.jsonRelativePath)
                         refreshTick += 1
                         statusMessage = if (deleted) {
-                            "Fail kemaskini tempatan dipadam. Kembali ke bank soalan asal."
+                            "Fail kemas kini tempatan dipadam. Kembali ke bank soalan asal."
                         } else {
                             "Sedang menggunakan bank soalan asal."
                         }
