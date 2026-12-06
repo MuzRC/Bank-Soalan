@@ -281,7 +281,35 @@ object AchievementCatalog {
         AchievementDef("tatabahasa_arab_correct_10", "tatabahasa_arab", "Bijak Kata Asas", "Jawab 10 soalan Anggota Badan & Kata Asas dengan betul.", "📘", "Lencana Kata Arab", AchievementMetric.TOTAL_CORRECT, 10),
         AchievementDef("tatabahasa_arab_streak_5", "tatabahasa_arab", "Fasih Berbual", "Capai 5 jawapan betul berturut-turut dalam Anggota Badan & Kata Asas.", "✨", "Kilau Fasih", AchievementMetric.BEST_STREAK, 5),
         AchievementDef("tatabahasa_arab_sessions_3", "tatabahasa_arab", "Rajin Berlatih Arab", "Tamatkan 3 sesi kuiz Anggota Badan & Kata Asas.", "🏆", "Piala Kata Arab", AchievementMetric.SESSIONS_COMPLETED, 3),
-        AchievementDef("tatabahasa_arab_correct_30", "tatabahasa_arab", "Juara Kata Asas Arab", "Kumpul 30 jawapan betul dalam Anggota Badan & Kata Asas.", "👑", "Mahkota Fasih", AchievementMetric.TOTAL_CORRECT, 30)
+        AchievementDef("tatabahasa_arab_correct_30", "tatabahasa_arab", "Juara Kata Asas Arab", "Kumpul 30 jawapan betul dalam Anggota Badan & Kata Asas.", "👑", "Mahkota Fasih", AchievementMetric.TOTAL_CORRECT, 30),
+
+        // --- PJPK: PERGERAKAN & KECERGASAN ---
+        AchievementDef("kecergasan_welcome", "kecergasan", "Mula Cergas", "Sedia memulakan aktiviti pergerakan dan kecergasan!", "🤸", "Lencana Cergas", AchievementMetric.PROFILE_READY, 1),
+        AchievementDef("kecergasan_correct_10", "kecergasan", "Badan Aktif", "Jawab 10 soalan Pergerakan & Kecergasan dengan betul.", "💪", "Otot Kuat", AchievementMetric.TOTAL_CORRECT, 10),
+        AchievementDef("kecergasan_streak_5", "kecergasan", "Stamina Mantap", "Capai 5 jawapan betul berturut-turut dalam Kecergasan.", "⚡", "Kilat Stamina", AchievementMetric.BEST_STREAK, 5),
+        AchievementDef("kecergasan_sessions_3", "kecergasan", "Bintang SEGAK", "Tamatkan 3 sesi kuiz Pergerakan & Kecergasan.", "🏆", "Piala SEGAK", AchievementMetric.SESSIONS_COMPLETED, 3),
+        AchievementDef("kecergasan_correct_30", "kecergasan", "Juara Kecergasan", "Kumpul 30 jawapan betul dalam Pergerakan & Kecergasan.", "👑", "Mahkota Cergas", AchievementMetric.TOTAL_CORRECT, 30),
+
+        // --- PJPK: PERMAINAN & SUKAN ---
+        AchievementDef("sukan_welcome", "sukan", "Atlet Cilik", "Sedia mempelajari peraturan permainan dan semangat kesukanan!", "⚽", "Bola Semangat", AchievementMetric.PROFILE_READY, 1),
+        AchievementDef("sukan_correct_10", "sukan", "Pemain Cemerlang", "Jawab 10 soalan Permainan & Sukan dengan betul.", "🏸", "Raket Emas", AchievementMetric.TOTAL_CORRECT, 10),
+        AchievementDef("sukan_streak_5", "sukan", "Pantas di Padang", "Capai 5 jawapan betul berturut-turut dalam Permainan & Sukan.", "🔥", "Obor Sukan", AchievementMetric.BEST_STREAK, 5),
+        AchievementDef("sukan_sessions_3", "sukan", "Olahragawan Muda", "Tamatkan 3 sesi kuiz Permainan & Sukan.", "🏅", "Pingat Sukan", AchievementMetric.SESSIONS_COMPLETED, 3),
+        AchievementDef("sukan_correct_30", "sukan", "Juara Sukan", "Kumpul 30 jawapan betul dalam Permainan & Sukan.", "👑", "Mahkota Sukan", AchievementMetric.TOTAL_CORRECT, 30),
+
+        // --- PJPK: PEMAKANAN & KESIHATAN DIRI ---
+        AchievementDef("kesihatan_welcome", "kesihatan", "Gaya Hidup Sihat", "Sedia mengamalkan pemakanan seimbang dan kesihatan diri!", "🥗", "Pinggan Sihat", AchievementMetric.PROFILE_READY, 1),
+        AchievementDef("kesihatan_correct_10", "kesihatan", "Bijak Nutrisi", "Jawab 10 soalan Pemakanan & Kesihatan Diri dengan betul.", "🍎", "Buah Nutrisi", AchievementMetric.TOTAL_CORRECT, 10),
+        AchievementDef("kesihatan_streak_5", "kesihatan", "Celik Kesihatan", "Capai 5 jawapan betul berturut-turut dalam Kesihatan Diri.", "🌟", "Bintang Sihat", AchievementMetric.BEST_STREAK, 5),
+        AchievementDef("kesihatan_sessions_3", "kesihatan", "Duta Sihat", "Tamatkan 3 sesi kuiz Pemakanan & Kesihatan Diri.", "🏆", "Piala Kesihatan", AchievementMetric.SESSIONS_COMPLETED, 3),
+        AchievementDef("kesihatan_correct_30", "kesihatan", "Juara Kesihatan Diri", "Kumpul 30 jawapan betul dalam Pemakanan & Kesihatan Diri.", "👑", "Mahkota Nutrisi", AchievementMetric.TOTAL_CORRECT, 30),
+
+        // --- PJPK: KESELAMATAN & PERTOLONGAN CEMAS ---
+        AchievementDef("keselamatan_welcome", "keselamatan", "Penyelamat Cilik", "Sedia mempelajari keselamatan harian dan pertolongan cemas!", "⛑️", "Topi Selamat", AchievementMetric.PROFILE_READY, 1),
+        AchievementDef("keselamatan_correct_10", "keselamatan", "Peka Selamat", "Jawab 10 soalan Keselamatan & Pertolongan Cemas dengan betul.", "🩹", "Lencana Cemas", AchievementMetric.TOTAL_CORRECT, 10),
+        AchievementDef("keselamatan_streak_5", "keselamatan", "Tindakan Pantas", "Capai 5 jawapan betul berturut-turut dalam Keselamatan.", "✨", "Kilau Selamat", AchievementMetric.BEST_STREAK, 5),
+        AchievementDef("keselamatan_sessions_3", "keselamatan", "Wira Pertolongan Cemas", "Tamatkan 3 sesi kuiz Keselamatan & Pertolongan Cemas.", "🏆", "Piala Selamat", AchievementMetric.SESSIONS_COMPLETED, 3),
+        AchievementDef("keselamatan_correct_30", "keselamatan", "Juara Keselamatan", "Kumpul 30 jawapan betul dalam Keselamatan & Pertolongan Cemas.", "👑", "Mahkota Selamat", AchievementMetric.TOTAL_CORRECT, 30)
     )
 
     // =========================================================================
@@ -351,7 +379,15 @@ object AchievementCatalog {
         AchievementDef("lt_arab_streak_15", "", "Streak Emas Bahasa Arab", "Capai 15 jawapan betul berturut-turut dalam mana-mana topik Bahasa Arab.", "⚡", "Kilat Bahasa Arab", AchievementMetric.CATEGORY_BEST_STREAK, 15, "arab", true),
         AchievementDef("lt_arab_perfect_5", "", "Sempurna Bahasa Arab", "Capai skor penuh 100% sebanyak 5 kali dalam kuiz Bahasa Arab.", "💯", "Fasih Sempurna", AchievementMetric.CATEGORY_PERFECT_SESSIONS, 5, "arab", true),
         AchievementDef("lt_arab_all_topics", "", "Pakar Semua Topik Arab", "Kumpul sekurang-kurangnya 30 betul bagi setiap 4 sub-topik Bahasa Arab.", "🕌", "Munsyi Bahasa Arab", AchievementMetric.CATEGORY_ALL_SUBTOPICS_30, 4, "arab", true),
-        AchievementDef("lt_arab_correct_500", "", "Legenda Bahasa Arab", "Kumpul 500 jawapan betul merentas semua topik Bahasa Arab.", "💎", "Legenda Arab", AchievementMetric.CATEGORY_TOTAL_CORRECT, 500, "arab", true)
+        AchievementDef("lt_arab_correct_500", "", "Legenda Bahasa Arab", "Kumpul 500 jawapan betul merentas semua topik Bahasa Arab.", "💎", "Legenda Arab", AchievementMetric.CATEGORY_TOTAL_CORRECT, 500, "arab", true),
+
+        // 9. PJPK (4 Sub-Topik)
+        AchievementDef("lt_pjpk_correct_100", "", "Cendekiawan PJPK", "Kumpul 100 jawapan betul merentas semua topik PJPK.", "🏃", "Cendekiawan PJPK", AchievementMetric.CATEGORY_TOTAL_CORRECT, 100, "pjpk", true),
+        AchievementDef("lt_pjpk_sessions_15", "", "Tekun Bersukan & Sihat", "Tamatkan 15 sesi kuiz merentas semua topik PJPK.", "🏅", "Atlet Tekun", AchievementMetric.CATEGORY_SESSIONS_COMPLETED, 15, "pjpk", true),
+        AchievementDef("lt_pjpk_streak_15", "", "Streak Emas PJPK", "Capai 15 jawapan betul berturut-turut dalam mana-mana topik PJPK.", "🔥", "Obor Emas", AchievementMetric.CATEGORY_BEST_STREAK, 15, "pjpk", true),
+        AchievementDef("lt_pjpk_perfect_5", "", "Sempurna PJPK", "Capai skor penuh 100% sebanyak 5 kali dalam kuiz PJPK.", "💯", "Cergas Sempurna", AchievementMetric.CATEGORY_PERFECT_SESSIONS, 5, "pjpk", true),
+        AchievementDef("lt_pjpk_all_topics", "", "Pakar Semua Topik PJPK", "Kumpul sekurang-kurangnya 30 betul bagi setiap 4 sub-topik PJPK.", "🏆", "Ikon Sihat & Cergas", AchievementMetric.CATEGORY_ALL_SUBTOPICS_30, 4, "pjpk", true),
+        AchievementDef("lt_pjpk_correct_500", "", "Legenda PJPK", "Kumpul 500 jawapan betul merentas semua topik PJPK.", "💎", "Legenda PJPK", AchievementMetric.CATEGORY_TOTAL_CORRECT, 500, "pjpk", true)
     )
 
     val allAchievements: List<AchievementDef> = subTopicAchievements + longTermCategoryAchievements

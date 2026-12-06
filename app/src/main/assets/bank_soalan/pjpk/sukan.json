@@ -1,0 +1,397 @@
+{
+  "kategori": "pjpk",
+  "sub_kategori": "sukan",
+  "tajuk": "Permainan & Sukan",
+  "soalan": [
+    {
+      "id": "PJS-001",
+      "tahap": 1,
+      "soalan": "Berapakah bilangan pemain bagi satu pasukan bola sepak di atas padang semasa perlawanan rasmi?",
+      "pilihan": [
+        "5 orang",
+        "7 orang",
+        "11 orang",
+        "15 orang"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Satu pasukan bola sepak terdiri daripada 11 orang pemain, termasuk seorang penjaga gol."
+    },
+    {
+      "id": "PJS-002",
+      "tahap": 1,
+      "soalan": "Apakah peralatan utama yang digunakan untuk memukul bulu tangkis dalam permainan badminton?",
+      "pilihan": [
+        "Kayu hoki",
+        "Raket",
+        "Bet pingpong",
+        "Sarung tangan"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Permainan badminton menggunakan raket dan bulu tangkis yang dimainkan merentasi jaring."
+    },
+    {
+      "id": "PJS-003",
+      "tahap": 1,
+      "soalan": "Dalam permainan bola sepak, pemain manakah yang dibenarkan memegang bola dengan tangan di dalam kawasan penalti?",
+      "pilihan": [
+        "Penyerang",
+        "Penjaga gol",
+        "Pemain tengah",
+        "Semua pemain"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Hanya penjaga gol dibenarkan menangkap bola menggunakan tangan di dalam kotak penalti pasukannya sendiri."
+    },
+    {
+      "id": "PJS-004",
+      "tahap": 1,
+      "soalan": "Apakah yang patut kita lakukan kepada pasukan lawan selepas tamat sesuatu perlawanan sukan?",
+      "pilihan": [
+        "Mengejek pasukan yang kalah",
+        "Bersalaman dan mengucapkan tahniah dengan semangat kesukanan",
+        "Berlari meninggalkan padang dengan marah",
+        "Menyembunyikan bola"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Semangat kesukanan mengajar kita menerima kemenangan secara rendah diri dan menerima kekalahan dengan hati terbuka."
+    },
+    {
+      "id": "PJS-005",
+      "tahap": 1,
+      "soalan": "Dalam permainan tradisional 'Galah Panjang', apakah tugas utama kumpulan yang menyerang?",
+      "pilihan": [
+        "Melepasi setiap garisan pertahanan tanpa disentuh oleh pihak lawan",
+        "Duduk di dalam bulatan",
+        "Membaling guli ke lubang",
+        "Memusingkan gasing"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Galah Panjang melatih ketangkasan, kelajuan berlari, dan kerjasama berpasukan."
+    },
+    {
+      "id": "PJS-006",
+      "tahap": 1,
+      "soalan": "Apakah nama acara sukan sekolah yang melibatkan larian paling pantas dalam jarak pendek seperti 100 meter?",
+      "pilihan": [
+        "Lari pecut",
+        "Lompat tinggi",
+        "Lontar peluru",
+        "Merentas desa"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Lari pecut (100m dan 200m) memerlukan kelajuan maksimum dari garisan permulaan hingga garisan penamat."
+    },
+    {
+      "id": "PJS-007",
+      "tahap": 1,
+      "soalan": "Siapakah pegawai yang mengadili dan meniup wisel bagi mengawal peraturan dalam perlawanan bola sepak?",
+      "pilihan": [
+        "Pengadil",
+        "Penonton",
+        "Jurugambar",
+        "Pemandu bas"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Pemain wajib menghormati dan mematuhi keputusan pengadil sepanjang perlawanan."
+    },
+    {
+      "id": "PJS-008",
+      "tahap": 1,
+      "soalan": "Apakah bahagian tubuh yang digunakan untuk menimbang bola dalam permainan tradisional 'Sepak Raga'?",
+      "pilihan": [
+        "Kaki, paha, dan kepala (bukan tangan)",
+        "Kedua-dua belah tangan",
+        "Siku sahaja",
+        "Jari tangan"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Bola sepak raga diperbuat daripada rotan dan ditimbang secara berkumpulan tanpa menggunakan tangan."
+    },
+    {
+      "id": "PJS-009",
+      "tahap": 1,
+      "soalan": "Dalam acara lari berganti-ganti (4 × 100 meter), apakah objek berbentuk silinder yang diserahkan kepada rakan sepasukan?",
+      "pilihan": [
+        "Baton",
+        "Raket",
+        "Wisel",
+        "Bola kecil"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Penyerahan baton yang kemas di dalam zon pertukaran amat penting untuk memenangi acara lari berganti-ganti."
+    },
+    {
+      "id": "PJS-010",
+      "tahap": 1,
+      "soalan": "Permainan 'Batu Seremban' menggunakan objek kecil seperti batu licin atau pundi kain. Apakah kemahiran utama yang dilatih?",
+      "pilihan": [
+        "Koordinasi mata dan tangan",
+        "Kelajuan berlari",
+        "Kekuatan menendang",
+        "Kemahiran berenang"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Batu Seremban ialah permainan tradisional yang sangat baik untuk melatih tumpuan dan koordinasi mata-tangan."
+    },
+    {
+      "id": "PJS-011",
+      "tahap": 1,
+      "soalan": "Dalam sukan bola jaring, apakah cara utama untuk menggerakkan bola ke arah gol lawan?",
+      "pilihan": [
+        "Menghantar dan menangkap bola antara rakan sepasukan",
+        "Menendang bola dengan kaki",
+        "Berlari sambil memegang bola tanpa berhenti",
+        "Memukul bola dengan kayu"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Pemain bola jaring tidak dibenarkan berlari sambil memegang bola, sebaliknya mesti membuat hantaran kepada rakan."
+    },
+    {
+      "id": "PJS-012",
+      "tahap": 1,
+      "soalan": "Apakah warna kad yang dilayangkan oleh pengadil bola sepak sebagai amaran pertama bagi kesalahan serius?",
+      "pilihan": [
+        "Kad hijau",
+        "Kad kuning",
+        "Kad biru",
+        "Kad putih"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Kad kuning ialah amaran, manakala kad merah (atau dua kad kuning) bermaksud pemain diperintah keluar padang."
+    },
+    {
+      "id": "PJS-013",
+      "tahap": 1,
+      "soalan": "Apakah nama acara olahraga yang menguji keupayaan peserta melompat sejauh mungkin ke dalam kawasan berpasir?",
+      "pilihan": [
+        "Lompat jauh",
+        "Lompat tinggi",
+        "Lontar peluru",
+        "Lari berpagar"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Peserta lompat jauh berlari landas, melonjak di papan lonjak, layang di udara, dan mendarat di dalam petak pasir."
+    },
+    {
+      "id": "PJS-014",
+      "tahap": 1,
+      "soalan": "Dalam permainan pingpong, di atas permukaan apakah permainan ini dijalankan?",
+      "pilihan": [
+        "Meja khas berjaring",
+        "Padang rumput luas",
+        "Kolam renang",
+        "Gelanggang pasir"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Pingpong (tenis meja) dimainkan di atas meja khas menggunakan bet dan bola pingpong yang ringan."
+    },
+    {
+      "id": "PJS-015",
+      "tahap": 1,
+      "soalan": "Apakah tujuan utama mengadakan Hari Sukan Sekolah setiap tahun?",
+      "pilihan": [
+        "Mencungkil bakat, memupuk perpaduan rumah sukan, dan membudayakan gaya hidup sihat",
+        "Mencari gaduh antara rumah sukan",
+        "Mengelakkan murid belajar",
+        "Menunjukkan sikap sombong"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Hari Sukan Sekolah mengeratkan kerjasama antara rakan pelbagai kaum serta menggalakkan murid aktif bersukan."
+    },
+    {
+      "id": "PJS-016",
+      "tahap": 2,
+      "soalan": "Berapakah bilangan pemain bagi satu pasukan 'Bola Jaring' di dalam gelanggang semasa perlawanan?",
+      "pilihan": [
+        "5 orang",
+        "7 orang",
+        "9 orang",
+        "11 orang"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Satu pasukan bola jaring ada 7 posisi: GS, GA, WA, C, WD, GD, dan GK."
+    },
+    {
+      "id": "PJS-017",
+      "tahap": 2,
+      "soalan": "Dalam permainan bola jaring, posisi manakah yang dibenarkan menjaringkan gol?",
+      "pilihan": [
+        "Penjaring Gol (GS) dan Penyerang Gol (GA) sahaja",
+        "Semua 7 orang pemain",
+        "Penjaga Gol (GK) sahaja",
+        "Pemain Tengah (C) sahaja"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Hanya GS (Goal Shooter) dan GA (Goal Attack) dibenarkan masuk ke dalam bulatan gol lawan untuk menjaringkan gol."
+    },
+    {
+      "id": "PJS-018",
+      "tahap": 2,
+      "soalan": "Berapakah bilangan pemain dalam satu regu bagi sukan tradisional 'Sepak Takraw'?",
+      "pilihan": [
+        "2 orang",
+        "3 orang",
+        "5 orang",
+        "6 orang"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Satu regu sepak takraw terdiri daripada 3 orang pemain: Tekong (pembuat servis), Apit Kiri, dan Apit Kanan."
+    },
+    {
+      "id": "PJS-019",
+      "tahap": 2,
+      "soalan": "Dalam sukan badminton moden (sistem kiraan mata BWF), berapakah mata yang diperlukan untuk memenangi satu set?",
+      "pilihan": [
+        "11 mata",
+        "15 mata",
+        "21 mata",
+        "30 mata"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Satu set badminton dimenangi apabila pemain mencapai 21 mata dengan kelebihan sekurang-kurangnya 2 mata (maksimum 30 mata)."
+    },
+    {
+      "id": "PJS-020",
+      "tahap": 2,
+      "soalan": "Dalam sukan hoki padang, bahagian kayu hoki manakah yang dibenarkan untuk memukul dan mengawal bola?",
+      "pilihan": [
+        "Bahagian permukaan rata (kiri) sahaja",
+        "Bahagian melengkung belakang sahaja",
+        "Mana-mana bahagian kayu",
+        "Hujung pemegang kayu"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Menggunakan bahagian belakang (bulat) kayu hoki ialah satu kesalahan dalam peraturan permainan hoki."
+    },
+    {
+      "id": "PJS-021",
+      "tahap": 2,
+      "soalan": "Apakah maksud kategori 'Permainan Serangan' dalam Pendidikan Jasmani KSSR?",
+      "pilihan": [
+        "Permainan berpasukan yang cuba memasuki kawasan lawan untuk menjaringkan gol seperti bola sepak, bola keranjang, dan hoki",
+        "Permainan memukul bola merentasi jaring sahaja",
+        "Permainan membaling dart",
+        "Permainan lari seorang diri"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Dalam PJ KSSR, sukan dibahagikan kepada kategori Serangan (contohnya: bola sepak), Jaring (contohnya: badminton), dan Memadang (contohnya: kriket/sofbol)."
+    },
+    {
+      "id": "PJS-022",
+      "tahap": 2,
+      "soalan": "Manakah antara berikut tergolong dalam kategori 'Permainan Jaring'?",
+      "pilihan": [
+        "Badminton, bola tampar, pingpong, dan sepak takraw",
+        "Bola sepak dan ragbi",
+        "Lompat jauh dan lontar peluru",
+        "Sofbol dan kriket"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Permainan kategori jaring memisahkan kedua-dua pihak dengan jaring di tengah gelanggang."
+    },
+    {
+      "id": "PJS-023",
+      "tahap": 2,
+      "soalan": "Apakah acara balapan dan acara padang dalam sukan olahraga?",
+      "pilihan": [
+        "Balapan melibatkan larian di trek, manakala padang melibatkan lompatan dan lontaran",
+        "Balapan dimainkan di dalam air",
+        "Padang hanya melibatkan larian pecut",
+        "Tiada perbezaan antara kedua-duanya"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Contoh acara balapan ialah 100m, 400m, dan 4×100m; contoh acara padang ialah lompat jauh, lompat tinggi, dan lontar peluru."
+    },
+    {
+      "id": "PJS-024",
+      "tahap": 2,
+      "soalan": "Dalam acara lari pecut, apakah tiga arahan rasmi pelepas sebelum tembakan atau tiupan wisel permulaan?",
+      "pilihan": [
+        "'Ke garisan', 'Sedia', 'Mula' (tembakan/wisel)",
+        "'Satu', 'Dua', 'Berhenti'",
+        "'Lompat', 'Duduk', 'Lari'",
+        "'Mula', 'Sedia', 'Tamat'"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Ketika arahan 'Ke garisan', pelari bersedia di blok mula; ketika 'Sedia', pinggul diangkat sedikit sebelum memecut saat wisel dibunyikan."
+    },
+    {
+      "id": "PJS-025",
+      "tahap": 2,
+      "soalan": "Berapakah bilangan pemain di dalam gelanggang bagi satu pasukan 'Bola Tampar'?",
+      "pilihan": [
+        "3 orang",
+        "5 orang",
+        "6 orang",
+        "11 orang"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Satu pasukan bola tampar terdiri daripada 6 orang pemain yang dibenarkan membuat maksimum 3 sentuhan sebelum menghantar bola melepasi jaring."
+    },
+    {
+      "id": "PJS-026",
+      "tahap": 2,
+      "soalan": "Apakah nama teknik menyangga bola tampar dari bawah menggunakan kedua-dua lengan yang dirapatkan?",
+      "pilihan": [
+        "Menyangga (digging)",
+        "Menanduk",
+        "Menendang",
+        "Melontar"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Teknik menyangga digunakan untuk menerima servis atau pukulan kencang lawan dalam permainan bola tampar."
+    },
+    {
+      "id": "PJS-027",
+      "tahap": 2,
+      "soalan": "Berapakah bilangan pemain di dalam gelanggang bagi satu pasukan 'Bola Keranjang'?",
+      "pilihan": [
+        "5 orang",
+        "7 orang",
+        "9 orang",
+        "11 orang"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Satu pasukan bola keranjang mempunyai 5 orang pemain di dalam gelanggang dengan kemahiran asas mengelecek, menghantar, dan menjaring."
+    },
+    {
+      "id": "PJS-028",
+      "tahap": 2,
+      "soalan": "Dalam permainan badminton, apakah nama pukulan tinggi jauh ke bahagian belakang gelanggang lawan?",
+      "pilihan": [
+        "Pukulan lob",
+        "Pukulan smesy",
+        "Pukulan jaring",
+        "Servis rendah"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Pukulan lob menolak lawan jauh ke belakang gelanggang, manakala pukulan smesy ialah pukulan kencang menjunam untuk mematikan bulu tangkis."
+    },
+    {
+      "id": "PJS-029",
+      "tahap": 2,
+      "soalan": "Apakah nama badan sukan peringkat sekolah rendah dan menengah yang menganjurkan kejohanan sukan peringkat daerah, negeri, dan kebangsaan di Malaysia?",
+      "pilihan": [
+        "MSSM (Majlis Sukan Sekolah Malaysia)",
+        "JPJ",
+        "DBP",
+        "POS Malaysia"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "MSSM (serta MSSD di peringkat daerah dan MSSN di peringkat negeri) menjadi pentas utama mencungkil bakat atlet muda negara."
+    },
+    {
+      "id": "PJS-030",
+      "tahap": 2,
+      "soalan": "Apakah perbuatan yang bertentangan dengan nilai murni dan semangat kesukanan?",
+      "pilihan": [
+        "Menipu dalam permainan dan sengaja mencederakan lawan",
+        "Menghormati keputusan pengadil",
+        "Bekerjasama dengan rakan sepasukan",
+        "Mengucapkan tahniah kepada pemenang"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Bermain secara bersih, jujur, dan adil (fair play) lebih mulia daripada kemenangan yang dicapai melalui penipuan."
+    }
+  ]
+}

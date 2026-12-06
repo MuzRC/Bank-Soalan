@@ -1,0 +1,401 @@
+{
+  "kategori": "pjpk",
+  "sub_kategori": "kesihatan",
+  "tajuk": "Pemakanan & Kesihatan Diri",
+  "soalan": [
+    {
+      "id": "PJH-001",
+      "tahap": 1,
+      "gambar": "pjpk_pinggan_sihat",
+      "soalan": "Berdasarkan konsep Pinggan Sihat Malaysia dalam rajah di atas ('Suku-Suku Separuh'), bahagian SEPARUH pinggan (berwarna hijau) hendaklah diisi dengan makanan apa?",
+      "pilihan": [
+        "Sayur-sayuran dan buah-buahan",
+        "Gula dan garam",
+        "Nasi sahaja",
+        "Aiskrim dan kek"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Pinggan Sihat Malaysia menyarankan separuh pinggan diisi sayur-sayuran dan buah-buahan, suku karbohidrat (nasi/roti), dan suku protein (ikan/ayam/telur)."
+    },
+    {
+      "id": "PJH-002",
+      "tahap": 2,
+      "gambar": "pjpk_piramid_makanan",
+      "soalan": "Mengikut Piramid Makanan Malaysia 2020 (KKM) dalam rajah di atas, kumpulan makanan apakah yang berada di ARAS 1 (tapak hijau paling luas) dan perlu dimakan paling banyak?",
+      "pilihan": [
+        "Sayur-sayuran dan buah-buahan",
+        "Lemak, minyak, gula, dan garam",
+        "Daging dan ayam sahaja",
+        "Makanan ringan"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Dalam Piramid Makanan Malaysia 2020, sayur-sayuran dan buah-buahan diletakkan di Aras 1 (tapak paling luas) kerana kaya dengan vitamin, mineral, dan serat."
+    },
+    {
+      "id": "PJH-003",
+      "tahap": 2,
+      "gambar": "pjpk_piramid_makanan",
+      "soalan": "Berdasarkan Piramid Makanan Malaysia dalam rajah di atas, kumpulan makanan di ARAS 4 (puncak paling kecil berwarna merah) hendaklah dihadkan pengambilannya. Apakah kumpulan itu?",
+      "pilihan": [
+        "Lemak, minyak, gula, dan garam",
+        "Sayur-sayuran hijau",
+        "Air kosong",
+        "Buah-buahan segar"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Pengambilan lemak, minyak, gula, dan garam secara berlebihan boleh meningkatkan risiko obesiti, kencing manis, dan tekanan darah tinggi."
+    },
+    {
+      "id": "PJH-004",
+      "tahap": 1,
+      "gambar": "pjpk_pinggan_sihat",
+      "soalan": "Dalam panduan Pinggan Sihat Malaysia ('Suku-Suku Separuh') pada rajah di atas, apakah dua kumpulan makanan yang mengisi dua bahagian SUKU?",
+      "pilihan": [
+        "Suku karbohidrat (nasi/mi/roti) dan suku protein (ikan/ayam/telur/kekacang)",
+        "Suku coklat dan suku gula-gula",
+        "Suku garam dan suku minyak",
+        "Suku keropok dan suku air bergas"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Gabungan suku karbohidrat, suku protein, dan separuh sayur serta buah menjadikan hidangan kita lengkap dan seimbang."
+    },
+    {
+      "id": "PJH-005",
+      "tahap": 1,
+      "soalan": "Berapa kalikah kita digalakkan mandi setiap hari untuk menjaga kebersihan tubuh badan?",
+      "pilihan": [
+        "Sekali seminggu",
+        "Sekurang-kurangnya dua kali sehari (pagi dan petang)",
+        "Sebulan sekali",
+        "Apabila hari hujan sahaja"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Mandi menggunakan sabun sekurang-kurangnya dua kali sehari membuang peluh, kotoran, dan kuman serta mengelakkan bau badan."
+    },
+    {
+      "id": "PJH-006",
+      "tahap": 1,
+      "soalan": "Mengapakah kita perlu memotong kuku tangan dan kaki apabila sudah panjang?",
+      "pilihan": [
+        "Mengelakkan kotoran dan kuman terperangkap di bawah kuku",
+        "Supaya jari menjadi pendek",
+        "Supaya tidak boleh menulis",
+        "Kerana kuku berwarna putih"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Kuku yang panjang mudah memerangkap kekotoran dan telur cacing yang boleh masuk ke dalam badan ketika kita makan."
+    },
+    {
+      "id": "PJH-007",
+      "tahap": 1,
+      "soalan": "Berapakah tempoh masa yang disarankan untuk menggosok tangan dengan sabun bagi menyingkirkan kuman secara berkesan?",
+      "pilihan": [
+        "2 saat sahaja",
+        "Sekurang-kurangnya 20 saat dengan 7 langkah mencuci tangan",
+        "1 saat tanpa sabun",
+        "Tidak perlu menggunakan air"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Membasuh tangan dengan sabun selama 20 saat meliputi tapak tangan, celah jari, kuku, dan pergelangan tangan amat berkesan mencegah jangkitan kuman."
+    },
+    {
+      "id": "PJH-008",
+      "tahap": 1,
+      "soalan": "Mengapakah sarapan pagi amat penting bagi murid sekolah sebelum memulakan pembelajaran?",
+      "pilihan": [
+        "Membekalkan tenaga untuk fokus dan cerdas di dalam kelas",
+        "Supaya cepat mengantuk",
+        "Supaya tidak perlu makan tengah hari",
+        "Kerana semua kedai tutup"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Murid yang mengambil sarapan pagi berkhasiat mempunyai tumpuan dan daya ingatan yang lebih baik semasa belajar."
+    },
+    {
+      "id": "PJH-009",
+      "tahap": 1,
+      "soalan": "Berapa jamkah waktu tidur malam yang mencukupi bagi kanak-kanak sekolah rendah (umur 6 hingga 12 tahun)?",
+      "pilihan": [
+        "3 hingga 4 jam",
+        "9 hingga 11 jam",
+        "1 jam sahaja",
+        "18 jam sehari"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Tidur yang cukup antara 9 hingga 11 jam membantu tumbesaran badan, memulihkan tenaga, dan menguatkan daya ingatan."
+    },
+    {
+      "id": "PJH-010",
+      "tahap": 1,
+      "soalan": "Apakah barang penjagaan diri yang TIDAK boleh dikongsi dengan orang lain demi kebersihan dan kesihatan?",
+      "pilihan": [
+        "Berus gigi, sikat rambut, dan tuala mandi",
+        "Bola sepak di padang",
+        "Meja kantin",
+        "Papan tulis kelas"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Berkongsi berus gigi, sikat, atau tuala boleh memindahkan kuman, kutu kepala, dan jangkitan kulit."
+    },
+    {
+      "id": "PJH-011",
+      "tahap": 1,
+      "soalan": "Apakah yang perlu dilakukan apabila kita berasa marah atau kecewa?",
+      "pilihan": [
+        "Menarik nafas panjang untuk bertenang dan berbincang secara baik",
+        "Memukul rakan di sebelah",
+        "Membaling kerusi di dalam kelas",
+        "Menjerit tanpa henti"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Mengawal emosi dengan menarik nafas dalam-dalam atau meluahkan perasaan kepada ibu bapa dan guru ialah tanda kesihatan mental yang baik."
+    },
+    {
+      "id": "PJH-012",
+      "tahap": 1,
+      "soalan": "Apakah amalan yang betul apabila kita sedang batuk atau selesema di tempat awam?",
+      "pilihan": [
+        "Menutup mulut dan hidung dengan tisu atau bahagian dalam siku, serta memakai pelitup muka",
+        "Batuk terus ke arah muka rakan",
+        "Meludah di atas lantai",
+        "Tidak membasuh tangan"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Etika batuk dan bersin yang betul mencegah penyebaran virus selesema kepada rakan dan keluarga."
+    },
+    {
+      "id": "PJH-013",
+      "tahap": 1,
+      "soalan": "Manakah antara berikut merupakan pilihan snek sihat untuk waktu rehat?",
+      "pilihan": [
+        "Buah-buahan potong, roti gandum penuh, dan susu segar",
+        "Gula-gula berwarna dan air bergas",
+        "Keropok bergaram tinggi sahaja",
+        "Coklat manis berlebihan"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Snek berkhasiat membekalkan vitamin, kalsium, dan tenaga yang tahan lama tanpa merosakkan gigi."
+    },
+    {
+      "id": "PJH-014",
+      "tahap": 1,
+      "soalan": "Apakah fungsi utama susu, keju, dan ikan bilis yang kaya dengan mineral kalsium untuk kanak-kanak?",
+      "pilihan": [
+        "Menguatkan tulang dan gigi",
+        "Menukar warna rambut",
+        "Menjadikan badan lemah",
+        "Menambahkan rasa mengantuk"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Kalsium amat diperlukan oleh kanak-kanak yang sedang membesar untuk membina tulang dan gigi yang kuat."
+    },
+    {
+      "id": "PJH-015",
+      "tahap": 1,
+      "soalan": "Berapa gelaskah air kosong yang disarankan untuk diminum setiap hari bagi mengekalkan penghidratan badan?",
+      "pilihan": [
+        "1 gelas sahaja",
+        "6 hingga 8 gelas sehari",
+        "Tidak perlu minum air",
+        "Setengah gelas seminggu"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Minum 6 hingga 8 gelas air kosong setiap hari membantu melancarkan peredaran darah dan mengelakkan dehidrasi."
+    },
+    {
+      "id": "PJH-016",
+      "tahap": 2,
+      "soalan": "Apakah cara paling mudah untuk memeriksa sama ada makanan yang hendak dibeli masih selamat dan belum rosak?",
+      "pilihan": [
+        "Amalkan kaedah 'Lihat, Hidu, dan Rasa' serta semak tarikh luput",
+        "Terus makan tanpa melihat bungkusan",
+        "Membeli tin makanan yang kemek dan berkarat",
+        "Memilih makanan yang dihinggapi lalat"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Kaedah 'Lihat, Hidu, Rasa' (KKM) dan menyemak tarikh luput melindungi kita daripada keracunan makanan."
+    },
+    {
+      "id": "PJH-017",
+      "tahap": 2,
+      "soalan": "Apakah maksud 'sentuhan tidak selamat' dalam pendidikan kesihatan reproduktif dan keselamatan diri (PEERS)?",
+      "pilihan": [
+        "Sentuhan yang membuatkan kita berasa tidak selesa, takut, atau menyentuh bahagian sulit badan tanpa sebab perubatan",
+        "Ibu memeluk anak sebelum ke sekolah",
+        "Guru bersalaman ketika majlis penyampaian hadiah",
+        "Doktor memeriksa pesakit ditemani ibu bapa"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Jika berlaku sentuhan tidak selamat, katakan 'TIDAK!', segera lari ke tempat selamat, dan laporkan kepada ibu bapa atau guru yang dipercayai."
+    },
+    {
+      "id": "PJH-018",
+      "tahap": 2,
+      "soalan": "Apakah langkah yang betul apabila menghadapi tekanan (stres) akibat kerja sekolah atau peperiksaan?",
+      "pilihan": [
+        "Menyusun jadual waktu belajar, berehat secukupnya, bersenam, dan berbincang dengan ibu bapa atau guru kaunseling",
+        "Memendam perasaan seorang diri sambil menangis sepanjang malam",
+        "Meninggalkan semua kerja sekolah",
+        "Bermain gajet hingga pagi"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Pengurusan masa yang teratur, rehat berkualiti, dan sokongan keluarga membantu mengawal stres dengan sihat."
+    },
+    {
+      "id": "PJH-019",
+      "tahap": 2,
+      "soalan": "Apakah perbezaan antara penyakit BERJANGKIT dengan penyakit TIDAK BERJANGKIT?",
+      "pilihan": [
+        "Penyakit berjangkit merebak melalui kuman (seperti demam denggi dan selesema), manakala tidak berjangkit berpunca daripada gaya hidup atau keturunan (seperti kencing manis)",
+        "Kedua-duanya merebak melalui nyamuk",
+        "Penyakit tidak berjangkit merebak melalui batuk",
+        "Tiada sebarang perbezaan"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Amalan kebersihan dan vaksinasi mencegah penyakit berjangkit, manakala pemakanan seimbang dan senaman mencegah penyakit tidak berjangkit."
+    },
+    {
+      "id": "PJH-020",
+      "tahap": 2,
+      "soalan": "Apakah penyakit kulit berjangkit yang menyebabkan rasa gatal-gatal teruk di celah jari dan badan akibat hama halus?",
+      "pilihan": [
+        "Kudis buta (skabies)",
+        "Sakit gigi",
+        "Rabun jauh",
+        "Demam kuning"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Kudis buta dan kurap mudah merebak melalui sentuhan kulit atau perkongsian pakaian dan cadar yang tidak bersih."
+    },
+    {
+      "id": "PJH-021",
+      "tahap": 2,
+      "soalan": "Apakah fungsi utama vitamin C yang banyak terdapat dalam buah jambu batu, oren, dan betik?",
+      "pilihan": [
+        "Meningkatkan sistem pertahanan badan (imuniti) dan menjaga kesihatan gusi",
+        "Menggantikan karbohidrat",
+        "Menguatkan bunyi suara",
+        "Meningkatkan lemak badan"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Kekurangan vitamin C boleh menyebabkan gusi mudah berdarah (penyakit skurvi) dan badan cepat dijangkiti selesema."
+    },
+    {
+      "id": "PJH-022",
+      "tahap": 2,
+      "soalan": "Apakah maksud 'akil baligh' bagi murid yang melangkah ke alam remaja?",
+      "pilihan": [
+        "Peringkat perubahan fizikal dan emosi daripada zaman kanak-kanak menuju alam dewasa",
+        "Waktu tamat persekolahan rendah",
+        "Penyakit kulit bermusim",
+        "Kenaikan berat beg sekolah"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Semasa akil baligh, penjagaan kebersihan diri, pemakaian pakaian bersih, dan pengurusan emosi menjadi semakin penting."
+    },
+    {
+      "id": "PJH-023",
+      "tahap": 2,
+      "soalan": "Mengapakah kita perlu mengehadkan masa skrin (telefon pintar, tablet, dan televisyen) pada waktu malam?",
+      "pilihan": [
+        "Cahaya skrin mengganggu kualiti tidur, meletihkan mata, dan mengurangkan aktiviti fizikal",
+        "Kerana elektrik akan habis",
+        "Kerana skrin menjadi berat",
+        "Supaya telefon tidak berbunyi"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Rehatkan mata dengan peraturan 20-20-20 dan elakkan melihat skrin sekurang-kurangnya satu jam sebelum tidur."
+    },
+    {
+      "id": "PJH-024",
+      "tahap": 2,
+      "soalan": "Apakah tindakan yang patut diambil jika melihat rakan dibuli di sekolah?",
+      "pilihan": [
+        "Segera melaporkan kepada guru atau guru disiplin dan memberi sokongan kepada mangsa",
+        "Ikut mentertawakan rakan yang dibuli",
+        "Merakam video untuk disebarkan",
+        "Membiarkan sahaja tanpa peduli"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Buli merosakkan emosi dan keselamatan murid; melaporkan perbuatan buli kepada pihak sekolah ialah tindakan yang berani dan bertanggungjawab."
+    },
+    {
+      "id": "PJH-025",
+      "tahap": 2,
+      "soalan": "Apakah jenis makanan yang perlu dielakkan oleh seseorang jika tin makanannya kelihatan kemek teruk, kembung, atau berkarat?",
+      "pilihan": [
+        "Semua makanan dalam tin yang rosak kerana berisiko dicemari bakteria berbahaya",
+        "Hanya tin berwarna merah",
+        "Hanya tin berisi buah-buahan",
+        "Tiada masalah asalkan dicuci"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Tin yang kembung atau bocor menandakan pembiakan bakteria berbahaya di dalamnya dan tidak selamat dimakan."
+    },
+    {
+      "id": "PJH-026",
+      "tahap": 2,
+      "soalan": "Apakah fungsi utama serat (pelawas) yang terdapat dalam sayur-sayuran, buah-buahan, dan bijirin penuh?",
+      "pilihan": [
+        "Melancarkan pergerakan usus dan mencegah sembelit",
+        "Mewarnakan darah",
+        "Menambahkan kolesterol",
+        "Menggantikan oksigen"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Pengambilan serat mencukupi bersama air kosong memastikan sistem pencernaan sentiasa sihat."
+    },
+    {
+      "id": "PJH-027",
+      "tahap": 2,
+      "soalan": "Apakah punca utama penularan penyakit Penyakit Tangan, Kaki dan Mulut (HFMD) dalam kalangan kanak-kanak?",
+      "pilihan": [
+        "Sentuhan langsung dengan cecair hidung, air liur, lepuh, atau permukaan mainan yang tercemar virus",
+        "Terlalu banyak membaca buku",
+        "Minum air masak",
+        "Tidur awal setiap malam"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Menjaga kebersihan tangan dan mencuci alat mainan secara kerap amat penting untuk mencegah jangkitan HFMD."
+    },
+    {
+      "id": "PJH-028",
+      "tahap": 2,
+      "soalan": "Mengapakah kanak-kanak perlu menerima suntikan imunisasi (vaksin) mengikut jadual KKM?",
+      "pilihan": [
+        "Membina antibodi bagi melindungi tubuh daripada penyakit berjangkit berbahaya seperti campak, polio, dan batuk kering",
+        "Menjadikan kanak-kanak lebih tinggi serta-merta",
+        "Menggantikan keperluan mandi",
+        "Supaya tidak perlu makan sayur"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Imunisasi merangsang sistem pertahanan badan mengenali dan melawan kuman penyakit berbahaya sejak awal."
+    },
+    {
+      "id": "PJH-029",
+      "tahap": 2,
+      "soalan": "Apakah ciri persahabatan yang sihat dalam kalangan murid sekolah?",
+      "pilihan": [
+        "Saling menghormati, jujur, menasihati ke arah kebaikan, dan tidak memaksa melakukan perkara salah",
+        "Memaksa rakan meniru jawapan peperiksaan",
+        "Mengejek kelemahan rakan",
+        "Mengajak rakan ponteng kelas"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Rakan sebaya yang positif membantu membentuk akhlak mulia, keyakinan diri, dan kecemerlangan pelajaran."
+    },
+    {
+      "id": "PJH-030",
+      "tahap": 2,
+      "soalan": "Apakah tujuan membaca Label Maklumat Pemakanan pada bungkusan makanan sebelum membeli?",
+      "pilihan": [
+        "Mengetahui kandungan tenaga, gula, garam, dan lemak supaya dapat memilih makanan lebih sihat",
+        "Mencari gambar kartun paling cantik",
+        "Mengira jumlah huruf pada plastik",
+        "Memilih bungkusan paling berat"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Membaca label pemakanan dan memilih produk berlogo 'Pilihan Lebih Sihat' membantu kita mengawal pengambilan gula dan garam harian."
+    }
+  ]
+}

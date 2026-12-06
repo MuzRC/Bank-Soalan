@@ -396,6 +396,51 @@ object CategoryCatalog {
                     accentColor = SoftPurple
                 )
             )
+        ),
+        MainCategory(
+            id = "pjpk",
+            title = "PJPK",
+            subtitle = "Pendidikan Jasmani & Kesihatan KSSR (Tahun 1 - 6)",
+            emoji = "🏃",
+            accentColor = Color(0xFF2E7D32),
+            subCategories = listOf(
+                SubCategory(
+                    id = "kecergasan",
+                    parentId = "pjpk",
+                    title = "Pergerakan & Kecergasan",
+                    subtitle = "Lokomotor, Memanaskan Badan, Imbangan, SEGAK & Daya Tahan",
+                    emoji = "🤸",
+                    jsonRelativePath = "pjpk/kecergasan.json",
+                    accentColor = Color(0xFF2E7D32)
+                ),
+                SubCategory(
+                    id = "sukan",
+                    parentId = "pjpk",
+                    title = "Permainan & Sukan",
+                    subtitle = "Bola Sepak, Badminton, Bola Jaring, Olahraga & Semangat Sukan",
+                    emoji = "⚽",
+                    jsonRelativePath = "pjpk/sukan.json",
+                    accentColor = SkyBlue
+                ),
+                SubCategory(
+                    id = "kesihatan",
+                    parentId = "pjpk",
+                    title = "Pemakanan & Kesihatan Diri",
+                    subtitle = "Piramid Makanan, Pinggan Sihat, Kebersihan & Pengurusan Emosi",
+                    emoji = "🥗",
+                    jsonRelativePath = "pjpk/kesihatan.json",
+                    accentColor = MintGreen
+                ),
+                SubCategory(
+                    id = "keselamatan",
+                    parentId = "pjpk",
+                    title = "Keselamatan & Pertolongan Cemas",
+                    subtitle = "Keselamatan Jalan Raya, Air, Bahaya Rokok/Vape & Rawatan Awal",
+                    emoji = "⛑️",
+                    jsonRelativePath = "pjpk/keselamatan.json",
+                    accentColor = Color(0xFFD32F2F)
+                )
+            )
         )
     )
 }

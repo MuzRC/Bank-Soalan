@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="180dp"
+    android:height="130dp"
+    android:viewportWidth="180"
+    android:viewportHeight="130">
+    <!-- Aras 4 (Puncak): Lemak, Minyak, Gula & Garam (Merah Lembut) -->
+    <path
+        android:fillColor="#EF5350"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2.5"
+        android:pathData="M90,10 L108,38 L72,38 Z" />
+    <!-- Aras 3: Ikan, Ayam, Daging, Kekacang & Susu (Biru / Ungu Lembut) -->
+    <path
+        android:fillColor="#42A5F5"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2.5"
+        android:pathData="M72,38 L108,38 L126,66 L54,66 Z" />
+    <!-- Aras 2: Nasi, Mi, Roti, Bijirin & Ubi (Kuning Keemasan) -->
+    <path
+        android:fillColor="#FFCA28"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2.5"
+        android:pathData="M54,66 L126,66 L144,94 L36,94 Z" />
+    <!-- Aras 1 (Tapak - Paling Luas, KKM 2020): Sayur-sayuran & Buah-buahan (Hijau Segar) -->
+    <path
+        android:fillColor="#43A047"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2.5"
+        android:pathData="M36,94 L144,94 L162,122 L18,122 Z" />
+    <!-- Ikon ringkas hiasan di setiap aras -->
+    <!-- Daun kecil di Aras 1 -->
+    <path
+        android:fillColor="#E8F5E9"
+        android:pathData="M62,108 C62,101 72,100 76,108 C72,115 62,115 62,108 Z M104,108m-6,0a6,6 0,1 1,12 0a6,6 0,1 1,-12 0" />
+    <!-- Mangkuk bijirin kecil di Aras 2 -->
+    <path
+        android:fillColor="#FFF8E1"
+        android:pathData="M78,76 L102,76 C102,86 96,89 90,89 C84,89 78,86 78,76 Z" />
+    <!-- Ikan ringkas di Aras 3 -->
+    <path
+        android:fillColor="#E3F2FD"
+        android:pathData="M76,52 C82,45 94,45 100,52 C94,59 82,59 76,52 Z M100,52 L108,46 L108,58 Z" />
+    <!-- Titisan minyak kecil di Aras 4 -->
+    <path
+        android:fillColor="#FFEBEE"
+        android:pathData="M90,20 C93,26 95,29 95,31 A5,5 0 1,1 85,31 C85,29 87,26 90,20 Z" />
+</vector>

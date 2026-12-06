@@ -1,0 +1,397 @@
+{
+  "kategori": "pjpk",
+  "sub_kategori": "kecergasan",
+  "tajuk": "Pergerakan & Kecergasan",
+  "soalan": [
+    {
+      "id": "PJK-001",
+      "tahap": 1,
+      "soalan": "Apakah yang perlu kita lakukan sebelum memulakan aktiviti sukan atau senaman?",
+      "pilihan": [
+        "Terus berlari dengan sangat laju",
+        "Melakukan aktiviti memanaskan badan",
+        "Makan nasi dengan banyak",
+        "Tidur di atas padang"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Aktiviti memanaskan badan menyediakan otot dan sendi untuk bersenam serta mengurangkan risiko kecederaan."
+    },
+    {
+      "id": "PJK-002",
+      "tahap": 1,
+      "soalan": "Manakah antara berikut merupakan contoh pergerakan LOKOMOTOR (berpindah dari satu tempat ke tempat lain)?",
+      "pilihan": [
+        "Berlari dan melompat",
+        "Membongkok di tempat sama",
+        "Memusingkan pinggang",
+        "Menggelengkan kepala"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Pergerakan lokomotor melibatkan perpindahan badan dari satu tempat ke tempat lain seperti berjalan, berlari, dan melompat."
+    },
+    {
+      "id": "PJK-003",
+      "tahap": 1,
+      "soalan": "Manakah antara berikut merupakan contoh pergerakan BUKAN LOKOMOTOR (bergerak di tempat yang sama)?",
+      "pilihan": [
+        "Berjalan kaki",
+        "Meregangkan tangan dan membongkok",
+        "Berlari pecut",
+        "Melompat jauh"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Pergerakan bukan lokomotor dilakukan tanpa mengubah kedudukan tempat seperti meregang, membongkok, dan mengilas badan."
+    },
+    {
+      "id": "PJK-004",
+      "tahap": 1,
+      "soalan": "Apakah aktiviti yang perlu dilakukan selepas selesai bersenam supaya degupan jantung kembali tenang?",
+      "pilihan": [
+        "Menyejukkan badan (regangan ringan)",
+        "Terus duduk diam tanpa bergerak",
+        "Berlari lebih laju lagi",
+        "Melompat tinggi"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Menyejukkan badan membantu menurunkan kadar denyutan jantung secara perlahan-lahan dan mengurangkan lenguh otot."
+    },
+    {
+      "id": "PJK-005",
+      "tahap": 1,
+      "soalan": "Apakah pakaian yang paling sesuai dipakai semasa kelas Pendidikan Jasmani di padang?",
+      "pilihan": [
+        "Baju tidur dan selipar",
+        "Baju sukan, seluar trek, dan kasut sukan bertutup",
+        "Baju kurung dan kasut bertumit",
+        "Jaket tebal dan but hujan"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Pakaian sukan yang selesa dan menyerap peluh bersama kasut sukan melindungi kaki serta memudahkan pergerakan."
+    },
+    {
+      "id": "PJK-006",
+      "tahap": 1,
+      "soalan": "Apakah yang berlaku kepada kadar degupan jantung kita apabila kita bersenam cergas?",
+      "pilihan": [
+        "Berhenti berdegup",
+        "Berdegup lebih pantas",
+        "Berdegup lebih perlahan",
+        "Tiada sebarang perubahan"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Semasa bersenam, jantung berdegup lebih pantas untuk mengepam darah yang membawa oksigen ke otot-otot badan."
+    },
+    {
+      "id": "PJK-007",
+      "tahap": 1,
+      "soalan": "Apakah nama kebolehan mengekalkan kedudukan badan supaya tidak terjatuh ketika berdiri dengan sebelah kaki?",
+      "pilihan": [
+        "Kelajuan",
+        "Imbangan",
+        "Kekuatan",
+        "Kelenturan"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Imbangan yang baik membolehkan kita mengawal kestabilan tubuh sama ada ketika pegun ataupun sedang bergerak."
+    },
+    {
+      "id": "PJK-008",
+      "tahap": 1,
+      "soalan": "Bagaimanakah cara mendarat yang selamat selepas melompat dari tempat rendah?",
+      "pilihan": [
+        "Mendarat dengan kaki lurus dan keras",
+        "Mendarat dengan kedua-dua bebola kaki sambil membengkokkan lutut",
+        "Mendarat menggunakan tangan dahulu",
+        "Mendarat dengan tumit sahaja"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Membengkokkan lutut semasa mendarat membantu menyerap daya hentakan supaya sendi lutut tidak tercedera."
+    },
+    {
+      "id": "PJK-009",
+      "tahap": 1,
+      "soalan": "Apakah contoh pergerakan yang meniru cara haiwan seperti katak bergerak?",
+      "pilihan": [
+        "Merayap perlahan",
+        "Melompat dengan kedua-dua belah kaki serentak",
+        "Berjalan mengundur",
+        "Berpusing di tempat sama"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Lompatan katak melatih kekuatan otot kaki dan koordinasi badan murid Tahap 1."
+    },
+    {
+      "id": "PJK-010",
+      "tahap": 1,
+      "soalan": "Manakah antara berikut merupakan kemahiran manipulasi alatan dalam Pendidikan Jasmani?",
+      "pilihan": [
+        "Membaling, menangkap, dan menendang bola",
+        "Tidur di atas tikar",
+        "Membaca buku cerita",
+        "Berdiri tegak sahaja"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Kemahiran manipulasi alatan melibatkan penggunaan tangan atau kaki untuk mengawal objek seperti bola, gelung, atau pundi kacang."
+    },
+    {
+      "id": "PJK-011",
+      "tahap": 1,
+      "soalan": "Apakah kebaikan bersenam sekurang-kurangnya tiga kali seminggu?",
+      "pilihan": [
+        "Badan menjadi cergas, sihat, dan kuat",
+        "Badan menjadi sangat lemah",
+        "Mudah mendapat demam",
+        "Menjadikan kita malas belajar"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Senaman berkala menguatkan jantung, otot, dan tulang serta menjadikan minda lebih segar untuk belajar."
+    },
+    {
+      "id": "PJK-012",
+      "tahap": 1,
+      "soalan": "Apakah minuman yang paling baik diminum untuk menggantikan peluh selepas bersenam?",
+      "pilihan": [
+        "Minuman bergas manis",
+        "Air kosong yang bersih",
+        "Kopi pekat",
+        "Sirap pekat"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Air kosong menggantikan cecair badan yang hilang melalui peluh tanpa menambah gula berlebihan."
+    },
+    {
+      "id": "PJK-013",
+      "tahap": 1,
+      "soalan": "Apakah contoh aktiviti pergerakan berirama yang menyeronokkan di sekolah?",
+      "pilihan": [
+        "Senamrobik mengikut rentak muzik",
+        "Duduk diam di dalam kelas",
+        "Berbaris tanpa bergerak",
+        "Menulis karangan"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Senamrobik menggabungkan pergerakan lokomotor dan bukan lokomotor mengikut rentak muzik untuk meningkatkan kecergasan."
+    },
+    {
+      "id": "PJK-014",
+      "tahap": 1,
+      "soalan": "Apakah postur duduk yang betul ketika belajar di atas kerusi?",
+      "pilihan": [
+        "Membongkok rapat ke meja",
+        "Duduk tegak dengan belakang disokong oleh penyandar kerusi",
+        "Berbaring di atas meja",
+        "Menyilang kaki di atas meja"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Postur duduk yang tegak menjaga kesihatan tulang belakang supaya tidak mudah sakit atau membongkok."
+    },
+    {
+      "id": "PJK-015",
+      "tahap": 1,
+      "soalan": "Apakah aktiviti melompat menggunakan tali panjang atau pendek yang melatih daya tahan jantung?",
+      "pilihan": [
+        "Lompat tali (skipping)",
+        "Catur",
+        "Congkak",
+        "Melukis"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Lompat tali melatih koordinasi tangan-kaki, ketangkasan, dan kecergasan jantung."
+    },
+    {
+      "id": "PJK-016",
+      "tahap": 2,
+      "soalan": "Apakah maksud 'kapasiti aerobik' (daya tahan kardiovaskular)?",
+      "pilihan": [
+        "Keupayaan jantung dan peparu membekalkan oksigen semasa melakukan aktiviti dalam tempoh yang lama",
+        "Keupayaan mengangkat benda berat sekali sahaja",
+        "Keupayaan melompat sekali dengan tinggi",
+        "Keupayaan menahan nafas di darat"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Aktiviti seperti berjoging, berenang, dan berbasikal meningkatkan daya tahan kardiovaskular (jantung dan peparu)."
+    },
+    {
+      "id": "PJK-017",
+      "tahap": 2,
+      "soalan": "Apakah nama komponen kecergasan yang membolehkan sendi dan otot diregangkan sejauh mungkin tanpa kecederaan?",
+      "pilihan": [
+        "Kelenturan (fleksibiliti)",
+        "Kelajuan",
+        "Kuasa letupan",
+        "Masa tindak balas"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Kelenturan yang baik diuji melalui aktiviti Jangkauan Melunjur dan dapat ditingkatkan dengan senaman regangan."
+    },
+    {
+      "id": "PJK-018",
+      "tahap": 2,
+      "soalan": "Apakah nama ujian kecergasan fizikal kebangsaan yang dijalankan ke atas murid Tahun 4 hingga Tingkatan 5 di sekolah Malaysia?",
+      "pilihan": [
+        "Ujian SEGAK",
+        "Ujian Memandu",
+        "Ujian Renang",
+        "Ujian Muzik"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "SEGAK ialah singkatan bagi Standard Kecergasan Fizikal Kebangsaan Untuk Murid Sekolah Malaysia."
+    },
+    {
+      "id": "PJK-019",
+      "tahap": 2,
+      "soalan": "Manakah antara berikut merupakan salah satu daripada 4 aktiviti bateri Ujian SEGAK di sekolah?",
+      "pilihan": [
+        "Naik Turun Bangku, Tekan Tubi, Ringkuk Tubi Separa, dan Jangkauan Melunjur",
+        "Bola sepak dan badminton",
+        "Berenang 100 meter",
+        "Memanjat pokok"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Empat aktiviti Ujian SEGAK ialah Naik Turun Bangku (3 minit), Tekan Tubi, Ringkuk Tubi Separa, dan Jangkauan Melunjur."
+    },
+    {
+      "id": "PJK-020",
+      "tahap": 2,
+      "soalan": "Dalam Ujian SEGAK, aktiviti 'Ringkuk Tubi Separa' bertujuan menguji kecergasan bahagian badan yang mana?",
+      "pilihan": [
+        "Daya tahan otot abdomen (perut)",
+        "Kelenturan jari",
+        "Kekuatan leher",
+        "Kelajuan berlari"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Ringkuk Tubi Separa menguji daya tahan otot abdomen, manakala Tekan Tubi menguji daya tahan otot tangan dan bahu."
+    },
+    {
+      "id": "PJK-021",
+      "tahap": 2,
+      "soalan": "Apakah bahagian tubuh yang biasa dirasa menggunakan hujung jari telunjuk dan jari tengah untuk mengira kadar nadi?",
+      "pilihan": [
+        "Pergelangan tangan (arteri radial) atau sisi leher (arteri karotid)",
+        "Hujung rambut",
+        "Tapak kaki",
+        "Kuku jari"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Gunakan hujung jari telunjuk dan jari tengah (elakkan ibu jari kerana ibu jari mempunyai denyutan nadinya sendiri)."
+    },
+    {
+      "id": "PJK-022",
+      "tahap": 2,
+      "soalan": "Apakah yang diukur oleh Indeks Jisim Badan (BMI)?",
+      "pilihan": [
+        "Komposisi badan berdasarkan berat (kg) dan tinggi (m)",
+        "Kelajuan larian 100 meter",
+        "Panjang lompatan jauh",
+        "Bilangan waktu tidur"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "BMI membantu memantau sama ada berat badan seseorang berada dalam kategori kurang berat, normal, berisiko berat berlebihan, atau obes."
+    },
+    {
+      "id": "PJK-023",
+      "tahap": 2,
+      "soalan": "Apakah maksud 'ketangkasan' (agility) dalam sukan seperti badminton dan bola sepak?",
+      "pilihan": [
+        "Kebolehan menukar arah pergerakan badan dengan pantas dan terkawal",
+        "Kebolehan berdiri tegak tanpa bergerak",
+        "Kebolehan duduk lama",
+        "Kebolehan mengangkat batu berat"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Latihan lari ulang-alik (shuttle run) dan lari zig-zag mengelilingi kon amat baik untuk meningkatkan ketangkasan."
+    },
+    {
+      "id": "PJK-024",
+      "tahap": 2,
+      "soalan": "Dalam gimnastik asas, apakah maksud 'hambur dan pendaratan'?",
+      "pilihan": [
+        "Melonjak badan ke udara dengan tolakan tangan atau kaki lalu mendarat dengan stabil",
+        "Berjalan perlahan di atas rumput",
+        "Duduk bersila",
+        "Membaling bola ke dinding"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Aktiviti gimnastik seperti hambur arnab dan guling hadapan perlu dilakukan di atas tilam gimnastik di bawah pengawasan guru."
+    },
+    {
+      "id": "PJK-025",
+      "tahap": 2,
+      "soalan": "Apakah faktor utama yang mempengaruhi kestabilan imbangan sesuatu objek atau tubuh manusia?",
+      "pilihan": [
+        "Keluasan tapak sokongan dan ketinggian pusat graviti",
+        "Warna pakaian sukan",
+        "Panjang rambut",
+        "Waktu pagi atau petang"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Semakin luas tapak sokongan (contohnya membuka kaki selebar bahu) dan semakin rendah pusat graviti, semakin stabil imbangan badan."
+    },
+    {
+      "id": "PJK-026",
+      "tahap": 2,
+      "soalan": "Apakah perbezaan antara regangan DINAMIK dengan regangan STATIK?",
+      "pilihan": [
+        "Regangan dinamik dilakukan secara bergerak sebelum bersenam, manakala regangan statik ditahan setempat selepas bersenam",
+        "Kedua-duanya dilakukan sambil tidur",
+        "Regangan statik memerlukan bola",
+        "Tiada sebarang perbezaan"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Regangan dinamik (seperti hayunan kaki dan putaran lengan) sesuai ketika memanaskan badan, manakala regangan statik sesuai ketika menyejukkan badan."
+    },
+    {
+      "id": "PJK-027",
+      "tahap": 2,
+      "soalan": "Berapakah tempoh aktiviti fizikal harian yang disarankan untuk kanak-kanak dan remaja sekolah supaya kekal sihat?",
+      "pilihan": [
+        "Sekurang-kurangnya 60 minit sehari",
+        "5 minit sebulan",
+        "Tidak perlu bersenam langsung",
+        "10 saat sehari"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Pertubuhan Kesihatan Sedunia (WHO) dan KKM menggalakkan kanak-kanak aktif secara fizikal sekurang-kurangnya 60 minit setiap hari."
+    },
+    {
+      "id": "PJK-028",
+      "tahap": 2,
+      "soalan": "Apakah maksud 'koordinasi' dalam kemahiran sukan?",
+      "pilihan": [
+        "Keselarasan pergerakan antara mata, tangan, dan kaki untuk melakukan tugas dengan tepat",
+        "Kekuatan suara ketika bersorak",
+        "Berat badan yang tinggi",
+        "Ketinggian badan seseorang"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Koordinasi mata-tangan amat penting ketika memukul bulu tangkis dalam badminton atau menangkap bola dalam bola jaring."
+    },
+    {
+      "id": "PJK-029",
+      "tahap": 2,
+      "soalan": "Apakah maksud prinsip latihan 'FITT' dalam merancang jadual senaman?",
+      "pilihan": [
+        "Kekerapan (Frequency), Intensiti (Intensity), Masa (Time), dan Jenis (Type)",
+        "Lari, Lompat, Duduk, dan Tidur",
+        "Makan, Minum, Rehat, dan Main",
+        "Cepat, Tinggi, Kuat, dan Berat"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Prinsip FITT membantu kita menyusun senaman yang seimbang dari segi kekerapan, tahap kesukaran, tempoh masa, dan jenis aktiviti."
+    },
+    {
+      "id": "PJK-030",
+      "tahap": 2,
+      "soalan": "Mengapakah kita perlu mengelakkan daripada terus minum air berais yang terlalu sejuk secara mendadak sebaik berhenti berlari pecut?",
+      "pilihan": [
+        "Boleh menyebabkan ketidakselesaan perut; sebaiknya teguk air kosong biasa sedikit demi sedikit setelah pernafasan tenang",
+        "Kerana air sejuk berwarna putih",
+        "Kerana gelas akan pecah",
+        "Kerana air tidak boleh diminum selepas bersenam"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Minum air kosong bersuhu bilik atau sejuk sederhana secara berperingkat membantu tubuh menyerap cecair dengan selesa."
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="180dp"
+    android:height="130dp"
+    android:viewportWidth="180"
+    android:viewportHeight="130">
+    <!-- Garpu di kiri -->
+    <path
+        android:strokeColor="#78909C"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:pathData="M24,30 L24,52 M18,30 L18,46 M30,30 L30,46 M18,46 Q24,54 30,46 M24,52 L24,104" />
+    <!-- Sudu di kanan -->
+    <path
+        android:fillColor="#90A4AE"
+        android:pathData="M156,28 C163,28 166,38 164,48 C162,54 150,54 148,48 C146,38 149,28 156,28 Z" />
+    <path
+        android:strokeColor="#78909C"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:pathData="M156,52 L156,104" />
+    <!-- Bingkai luar pinggan -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:strokeColor="#CFD8DC"
+        android:strokeWidth="4"
+        android:pathData="M90,65m-52,0a52,52 0,1 1,104 0a52,52 0,1 1,-104 0" />
+    <!-- Separuh Kanan (1/2): Sayur & Buah (Hijau) -->
+    <path
+        android:fillColor="#66BB6A"
+        android:pathData="M90,19 A46,46 0 0,1 90,111 Z" />
+    <!-- Suku Kiri Atas (1/4): Karbohidrat / Nasi & Bijirin (Kuning) -->
+    <path
+        android:fillColor="#FFD54F"
+        android:pathData="M90,65 L90,19 A46,46 0 0,0 44,65 Z" />
+    <!-- Suku Kiri Bawah (1/4): Protein / Ikan, Ayam & Kekacang (Biru / Oren Lembut) -->
+    <path
+        android:fillColor="#FF8A65"
+        android:pathData="M90,65 L44,65 A46,46 0 0,0 90,111 Z" />
+    <!-- Garisan pembahagi putih (Suku-Suku Separuh) -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3.5"
+        android:pathData="M90,17 L90,113 M42,65 L90,65" />
+    <!-- Bingkai dalam kemas -->
+    <path
+        android:strokeColor="#B0BEC5"
+        android:strokeWidth="2"
+        android:pathData="M90,65m-46,0a46,46 0,1 1,92 0a46,46 0,1 1,-92 0" />
+</vector>

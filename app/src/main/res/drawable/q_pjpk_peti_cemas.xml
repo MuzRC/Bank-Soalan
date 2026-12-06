@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="150dp"
+    android:height="130dp"
+    android:viewportWidth="150"
+    android:viewportHeight="130">
+    <!-- Pemegang peti -->
+    <path
+        android:strokeColor="#2E7D32"
+        android:strokeWidth="6"
+        android:strokeLineCap="round"
+        android:pathData="M56,34 L56,22 Q56,16 62,16 L88,16 Q94,16 94,22 L94,34" />
+    <!-- Kotak peti pertolongan cemas -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:strokeColor="#2E7D32"
+        android:strokeWidth="5"
+        android:pathData="M24,34 L126,34 Q134,34 134,42 L134,108 Q134,116 126,116 L24,116 Q16,116 16,108 L16,42 Q16,34 24,34 Z" />
+    <!-- Bulatan hijau latar -->
+    <path
+        android:fillColor="#43A047"
+        android:pathData="M75,75m-28,0a28,28 0,1 1,56 0a28,28 0,1 1,-56 0" />
+    <!-- Palang putih pertolongan cemas -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M68,56 L82,56 L82,68 L94,68 L94,82 L82,82 L82,94 L68,94 L68,82 L56,82 L56,68 L68,68 Z" />
+</vector>

@@ -43,6 +43,14 @@ object QuestionVectorArt {
             "sej_kapal_layar" -> R.drawable.q_sej_kapal_layar
             "sej_tengkolok_diraja" -> R.drawable.q_sej_tengkolok_diraja
 
+            // PJPK: Pemakanan Sihat & Keselamatan
+            "pjpk_piramid_makanan" -> R.drawable.q_pjpk_piramid_makanan
+            "pjpk_pinggan_sihat" -> R.drawable.q_pjpk_pinggan_sihat
+            "pjpk_lintasan_belang" -> R.drawable.q_pjpk_lintasan_belang
+            "pjpk_dilarang_berenang" -> R.drawable.q_pjpk_dilarang_berenang
+            "pjpk_peti_cemas" -> R.drawable.q_pjpk_peti_cemas
+            "pjpk_larangan_merokok" -> R.drawable.q_pjpk_larangan_merokok
+
             else -> null
         }
     }

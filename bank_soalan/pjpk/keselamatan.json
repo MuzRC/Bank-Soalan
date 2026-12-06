@@ -1,0 +1,401 @@
+{
+  "kategori": "pjpk",
+  "sub_kategori": "keselamatan",
+  "tajuk": "Keselamatan & Pertolongan Cemas",
+  "soalan": [
+    {
+      "id": "PJL-001",
+      "tahap": 1,
+      "gambar": "pjpk_lintasan_belang",
+      "soalan": "Apakah maksud papan tanda keselamatan jalan raya yang ditunjukkan dalam rajah di atas?",
+      "pilihan": [
+        "Kawasan lintasan pejalan kaki (lintasan belang)",
+        "Kawasan bermain bola",
+        "Tempat meletak kereta",
+        "Laluan kereta api"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Gunakan lintasan belang atau jejantas ketika melintas jalan, serta sentiasa lihat kanan, kiri, dan kanan semula sebelum melintas."
+    },
+    {
+      "id": "PJL-002",
+      "tahap": 1,
+      "gambar": "pjpk_dilarang_berenang",
+      "soalan": "Apakah maksud papan tanda keselamatan air yang ditunjukkan dalam rajah di atas?",
+      "pilihan": [
+        "Dilarang berenang di kawasan ini kerana berbahaya",
+        "Kolam renang percuma",
+        "Tempat memancing ikan",
+        "Kawasan pertandingan renang"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Tanda bulatan merah berpalang bermaksud larangan keras. Jangan sekali-kali mandi atau berenang di lombong, sungai deras, atau kawasan bertanda larangan."
+    },
+    {
+      "id": "PJL-003",
+      "tahap": 1,
+      "gambar": "pjpk_peti_cemas",
+      "soalan": "Apakah nama peralatan keselamatan dalam rajah di atas yang wajib ada di rumah, sekolah, dan dalam kenderaan?",
+      "pilihan": [
+        "Peti Pertolongan Cemas",
+        "Kotak pensel",
+        "Bekas makanan",
+        "Kotak mainan"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Peti Pertolongan Cemas menyimpan ubat antiseptik, plaster, kain kasa, dan pembalut untuk rawatan awal kecederaan ringan."
+    },
+    {
+      "id": "PJL-004",
+      "tahap": 1,
+      "gambar": "pjpk_larangan_merokok",
+      "soalan": "Apakah maksud tanda larangan dalam rajah di atas yang sering dilihat di hospital, restoran, dan kawasan sekolah?",
+      "pilihan": [
+        "Dilarang merokok dan menggunakan rokok elektronik (vape)",
+        "Kawasan menjual rokok",
+        "Tempat menyalakan api unggun",
+        "Bilik rehat pemandu"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Asap rokok dan wap vape mengandungi bahan kimia beracun yang merosakkan peparu perokok serta orang di sekeliling (perokok pasif)."
+    },
+    {
+      "id": "PJL-005",
+      "tahap": 1,
+      "soalan": "Apakah nombor talian kecemasan kebangsaan Malaysia (MERS) untuk menghubungi polis, bomba, atau ambulans?",
+      "pilihan": [
+        "999",
+        "123",
+        "555",
+        "888"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Dail 999 hanya apabila berlaku kecemasan sebenar seperti kebakaran, kemalangan, atau ancaman jenayah. Jangan buat panggilan palsu."
+    },
+    {
+      "id": "PJL-006",
+      "tahap": 1,
+      "soalan": "Apakah peralatan keselamatan yang WAJIB dipakai di kepala ketika menunggang basikal atau membonceng motosikal?",
+      "pilihan": [
+        "Topi keledar yang diikat kemas",
+        "Topi kertas",
+        "Tuala basah",
+        "Cermin mata gelap sahaja"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Topi keledar melindungi kepala daripada kecederaan parah sekiranya terjatuh atau berlaku kemalangan jalan raya."
+    },
+    {
+      "id": "PJL-007",
+      "tahap": 1,
+      "soalan": "Apakah yang wajib kita pakai setiap kali menaiki kereta, sama ada duduk di tempat duduk hadapan ataupun belakang?",
+      "pilihan": [
+        "Tali pinggang keledar",
+        "Jaket keselamatan air",
+        "Sarung tangan getah",
+        "Kasut but"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Memakai tali pinggang keledar menahan badan daripada tercampak ke hadapan apabila kereta membrek mengejut."
+    },
+    {
+      "id": "PJL-008",
+      "tahap": 1,
+      "soalan": "Apakah tindakan yang betul apabila orang yang tidak dikenali menawarkan gula-gula atau mengajak menaiki keretanya?",
+      "pilihan": [
+        "Menolak dengan tegas, segera beredar ke tempat ramai orang, dan memberitahu ibu bapa atau guru",
+        "Terus mengikutnya kerana mendapat hadiah",
+        "Menerima gula-gula itu dan bersembunyi",
+        "Memberikan alamat rumah"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Jangan sekali-kali menerima makanan atau mengikut orang yang tidak dikenali tanpa kebenaran ibu bapa."
+    },
+    {
+      "id": "PJL-009",
+      "tahap": 1,
+      "soalan": "Apakah alatan keselamatan yang wajib dipakai apabila menaiki bot atau melakukan aktiviti di kawasan air dalam?",
+      "pilihan": [
+        "Jaket keselamatan (life jacket)",
+        "Baju hujan plastik",
+        "Selipar getah",
+        "Beg sekolah"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Jaket keselamatan membantu badan kekal terapung di permukaan air walaupun seseorang itu tidak pandai berenang."
+    },
+    {
+      "id": "PJL-010",
+      "tahap": 1,
+      "soalan": "Apakah langkah keselamatan yang betul ketika melintas jalan raya?",
+      "pilihan": [
+        "Berhenti di tepi jalan, lihat kanan, kiri, dan kanan semula sebelum melintas apabila jalan selamat",
+        "Berlari melintas sambil melihat telefon",
+        "Melintas di belakang bas yang sedang mengundur",
+        "Melintas ketika lampu isyarat pejalan kaki merah"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Sentiasa patuhi lampu isyarat pejalan kaki dan elakkan melintas secara mengejut di celah kenderaan."
+    },
+    {
+      "id": "PJL-011",
+      "tahap": 1,
+      "soalan": "Apakah yang perlu dilakukan jika pakaian kamu atau rakan terkena api semasa kecemasan?",
+      "pilihan": [
+        "Berhenti, Baring, dan Berguling (Stop, Drop, Roll)",
+        "Berlari sekuat hati mencari angin",
+        "Melompat tinggi di tempat sama",
+        "Menyembunyikan diri di bawah katil"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Berlari akan menyemarakkan lagi api kerana tiupan angin. Teknik 'Berhenti, Baring, dan Berguling' memadamkan api pada pakaian dengan cepat."
+    },
+    {
+      "id": "PJL-012",
+      "tahap": 1,
+      "soalan": "Di manakah ubat-ubatan dan bahan pencuci kimia di rumah perlu disimpan?",
+      "pilihan": [
+        "Di dalam kabinet berkunci atau tempat tinggi yang tidak mudah dicapai oleh kanak-kanak kecil",
+        "Di dalam peti sejuk bersama minuman",
+        "Di atas lantai ruang tamu",
+        "Di dalam kotak alat tulis"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Menyimpan ubat dan cecair pencuci di tempat selamat mengelakkan kanak-kanak tersalah minum atau termakan racun."
+    },
+    {
+      "id": "PJL-013",
+      "tahap": 1,
+      "soalan": "Apakah maksud lampu isyarat berwarna MERAH di jalan raya?",
+      "pilihan": [
+        "Berhenti",
+        "Jalan terus dengan laju",
+        "Bersedia untuk memecut",
+        "Belok kiri sahaja"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Lampu merah bermaksud berhenti, kuning bermaksud bersedia untuk berhenti, dan hijau bermaksud jalan jika selamat."
+    },
+    {
+      "id": "PJL-014",
+      "tahap": 1,
+      "soalan": "Apakah bahaya bermain di tepi jalan raya atau di kawasan longkang besar ketika hujan lebat?",
+      "pilihan": [
+        "Berisiko dilanggar kenderaan atau dihanyutkan arus air deras",
+        "Pakaian menjadi bersih",
+        "Mendapat ramai kawan",
+        "Tiada sebarang bahaya"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Air longkang dan parit menjadi sangat deras dan dalam semasa hujan lebat; elakkan bermain berhampiran kawasan tersebut."
+    },
+    {
+      "id": "PJL-015",
+      "tahap": 1,
+      "soalan": "Apakah yang patut dilakukan apabila mendengar bunyi loceng kecemasan kebakaran di sekolah?",
+      "pilihan": [
+        "Beratur dengan tenang tanpa membawa beg berat dan segera keluar mengikut laluan kecemasan ke tempat berkumpul",
+        "Berlari sambil menolak rakan lain",
+        "Menyorok di dalam tandas",
+        "Kembali ke kelas untuk mengambil mainan"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Latihan kebakaran di sekolah melatih murid bergerak pantas, tenang, dan teratur ke padang atau tempat berkumpul selamat."
+    },
+    {
+      "id": "PJL-016",
+      "tahap": 2,
+      "soalan": "Apakah rawatan awal paling tepat sekiranya jari atau tangan melecur ringan akibat terkena air panas?",
+      "pilihan": [
+        "Alirkan air paip biasa yang sejuk pada bahagian melecur selama 10 hingga 20 minit",
+        "Sapukan ubat gigi, kicap, atau mentega",
+        "Pecahkan gelembung air dengan jarum",
+        "Letakkan garam kasar pada luka"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Air mengalir menyejukkan tisu kulit yang melecur. Jangan sapu ubat gigi atau mentega kerana ia memerangkap haba dan menyebabkan jangkitan."
+    },
+    {
+      "id": "PJL-017",
+      "tahap": 2,
+      "soalan": "Apakah maksud prinsip rawatan awal 'R.I.C.E.' untuk kecederaan terseliuh buku lali semasa bersukan?",
+      "pilihan": [
+        "Rehat (Rest), Ais (Ice), Balutan Tekanan (Compression), dan Tinggikan (Elevation)",
+        "Lari, Lompat, Cuci, dan Makan",
+        "Rendam, Ikat, Cat, dan Elak",
+        "Rehat, Intai, Cari, dan Eja"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Prinsip R.I.C.E. (Rehat, tuam Ais berbalut kain, Balutan tekanan lembut, dan Tinggikan anggota) mengurangkan bengkak dan kesakitan terseliuh."
+    },
+    {
+      "id": "PJL-018",
+      "tahap": 2,
+      "soalan": "Bagaimanakah cara rawatan awal yang BETUL apabila hidung mengalami pendarahan ringan (hidung berdarah)?",
+      "pilihan": [
+        "Duduk tegak, tundukkan kepala sedikit ke hadapan, picit bahagian lembut hidung selama 10 minit dan bernafas melalui mulut",
+        "Dongakkan kepala ke belakang supaya darah masuk ke tekak",
+        "Berbaring telentang dengan segera",
+        "Menghembus hidung sekuat hati"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Menundukkan kepala sedikit ke hadapan mengelakkan darah mengalir masuk ke kerongkong dan saluran pernafasan."
+    },
+    {
+      "id": "PJL-019",
+      "tahap": 2,
+      "soalan": "Apakah bahan berbahaya di dalam rokok dan cecair vape yang menyebabkan ketagihan teruk?",
+      "pilihan": [
+        "Nikotin",
+        "Vitamin A",
+        "Kalsium",
+        "Oksigen"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Nikotin menyebabkan ketagihan kuat serta menjejaskan perkembangan otak kanak-kanak dan remaja. Katakan 'TIDAK' kepada rokok, vape, dan dadah."
+    },
+    {
+      "id": "PJL-020",
+      "tahap": 2,
+      "soalan": "Apakah maksud 'perokok pasif'?",
+      "pilihan": [
+        "Orang yang tidak merokok tetapi menyedut asap rokok daripada perokok di sekelilingnya",
+        "Orang yang merokok setiap hari",
+        "Orang yang menjual rokok",
+        "Orang yang melarang rokok"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Perokok pasif turut berisiko tinggi menghidap penyakit asma, jangkitan peparu, dan penyakit jantung akibat asap rokok basi."
+    },
+    {
+      "id": "PJL-021",
+      "tahap": 2,
+      "soalan": "Apakah langkah pertama yang perlu dilakukan apabila merawat luka calar kecil yang berdarah sedikit?",
+      "pilihan": [
+        "Cuci tangan dahulu, bersihkan luka dengan air bersih dan antiseptik, kemudian tampal plaster bersih",
+        "Sapukan tanah pada luka",
+        "Biarkan luka kotor tanpa dicuci",
+        "Balut dengan kertas surat khabar"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Membersihkan luka dan menutupnya dengan plaster atau kain kasa steril mencegah kuman masuk dan mempercepat penyembuhan."
+    },
+    {
+      "id": "PJL-022",
+      "tahap": 2,
+      "soalan": "Apakah bahaya utama menghidu bahan inhalan (seperti gam, petrol, dan penyembur cat)?",
+      "pilihan": [
+        "Merosakkan sel otak secara kekal, merosakkan peparu, dan boleh membawa maut",
+        "Menajamkan ingatan",
+        "Menghilangkan rasa lapar",
+        "Menguatkan otot tangan"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Penyalahgunaan bahan inhalan, alkohol, dan dadah amat berbahaya kepada sistem saraf dan masa depan generasi muda."
+    },
+    {
+      "id": "PJL-023",
+      "tahap": 2,
+      "soalan": "Jika terlihat seseorang hampir lemas di sungai atau kolam, apakah langkah menyelamat paling selamat bagi seorang kanak-kanak?",
+      "pilihan": [
+        "Jangan terus terjun; segera jerit meminta bantuan orang dewasa dan hulurkan objek terapung (seperti pelampung atau kayu panjang) dari tebing",
+        "Terus terjun ke dalam air dalam tanpa pelampung",
+        "Mendiamkan diri dan pulang ke rumah",
+        "Melihat sahaja sambil ketawa"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Terjun tanpa kemahiran menyelamat boleh menyebabkan penyelamat turut lemas. Sentiasa utamakan keselamatan diri dengan kaedah 'Hulur atau Baling' dan panggil bantuan."
+    },
+    {
+      "id": "PJL-024",
+      "tahap": 2,
+      "soalan": "Apakah peraturan keselamatan yang betul apabila menunggang basikal di jalan raya pada waktu petang atau senja?",
+      "pilihan": [
+        "Pakai topi keledar, pakaian berwarna cerah, pasangkan lampu serta pemantul cahaya, dan kayuh di lorong kiri mengikut arus trafik",
+        "Menunggang melawan arus trafik tanpa lampu",
+        "Berlumba bersebelahan di tengah jalan",
+        "Melepaskan kedua-dua tangan dari hendal"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Pakaian cerah, lampu basikal, dan pemantul cahaya memudahkan pemandu kereta melihat penunggang basikal dari jauh."
+    },
+    {
+      "id": "PJL-025",
+      "tahap": 2,
+      "soalan": "Apakah bahaya berkongsi maklumat peribadi (seperti alamat rumah, nama sekolah, dan kata laluan) dengan orang tidak dikenali di internet?",
+      "pilihan": [
+        "Berisiko menjadi mangsa penipuan siber, buli siber, atau ancaman keselamatan fizikal",
+        "Menjadikan telefon lebih laju",
+        "Menambah markah peperiksaan",
+        "Tiada sebarang risiko"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Keselamatan siber sama pentingnya dengan keselamatan fizikal; sentiasa rahsiakan maklumat peribadi dan minta panduan ibu bapa."
+    },
+    {
+      "id": "PJL-026",
+      "tahap": 2,
+      "soalan": "Apakah kegunaan 'kain anduh segi tiga' di dalam peti pertolongan cemas?",
+      "pilihan": [
+        "Mengampu lengan yang patah atau terseliuh serta membalut luka",
+        "Mengelap lantai basah",
+        "Sebagai alas meja",
+        "Mengikat beg sekolah"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Kain anduh segi tiga amat serba guna dalam pertolongan cemas untuk menyokong anggota tercedera supaya tidak banyak bergerak."
+    },
+    {
+      "id": "PJL-027",
+      "tahap": 2,
+      "soalan": "Mengapakah kita tidak boleh mengambil ubat milik orang lain walaupun mempunyai simptom demam atau batuk yang hampir sama?",
+      "pilihan": [
+        "Setiap orang memerlukan dos dan jenis ubat berbeza mengikut umur, berat badan, dan alahan masing-masing",
+        "Kerana warna pil berbeza",
+        "Kerana ubat orang lain rasanya pahit",
+        "Kerana botol ubat itu kecil"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Ubat hendaklah diambil mengikut preskripsi doktor atau nasihat ahli farmasi serta diawasi oleh ibu bapa."
+    },
+    {
+      "id": "PJL-028",
+      "tahap": 2,
+      "soalan": "Apakah yang perlu dilakukan apabila berlaku kejadian ribut petir ketika sedang bermain bola di padang terbuka?",
+      "pilihan": [
+        "Segera berhenti bermain dan berlindung di dalam bangunan tertutup (elakkan berteduh di bawah pokok besar)",
+        "Terus bermain di tengah padang",
+        "Berdiri di bawah pokok paling tinggi",
+        "Memegang tiang gol besi"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Kawasan padang terbuka dan pokok tinggi mudah disambar petir. Masuk ke dalam bangunan kekal sehingga ribut petir reda."
+    },
+    {
+      "id": "PJL-029",
+      "tahap": 2,
+      "soalan": "Apakah tujuan utama rawatan 'Pertolongan Cemas' diberikan kepada mangsa kemalangan?",
+      "pilihan": [
+        "Menyelamatkan nyawa, mengelakkan kecederaan bertambah parah, dan membantu pemulihan sementara menunggu bantuan perubatan tiba",
+        "Menggantikan rawatan doktor di hospital sepenuhnya",
+        "Menunjukkan kepandaian di hadapan orang ramai",
+        "Membiarkan mangsa tanpa bantuan"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Pertolongan cemas ialah bantuan awal yang cepat dan tepat sebelum mangsa menerima rawatan doktor atau paramedik."
+    },
+    {
+      "id": "PJL-030",
+      "tahap": 2,
+      "soalan": "Apakah tindakan yang wajar dilakukan apabila rakan sebaya mengajak kamu mencuba rokok elektronik (vape) dengan alasan 'sekali sahaja'?",
+      "pilihan": [
+        "Menolak dengan tegas ('Tidak, saya sayangkan kesihatan saya'), segera menjauhkan diri, dan memaklumkan kepada ibu bapa atau guru",
+        "Mencubanya sekali supaya tidak diejek",
+        "Menyimpannya di dalam beg sekolah",
+        "Membeli satu lagi untuk rakan lain"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Kemahiran berkata 'TIDAK' terhadap pengaruh negatif rakan sebaya ialah benteng terbaik melindungi diri daripada ketagihan."
+    }
+  ]
+}
