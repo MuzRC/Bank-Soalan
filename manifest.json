@@ -30,6 +30,30 @@
       "count": 30,
       "lastId": "SRH-030",
       "sha256": "52528cdcbdb3fac2d69dade231312a7f4699a15411d267ef3552bee3166fdb76"
+    },
+    "sains/angkasa.json": {
+      "version": 1,
+      "count": 30,
+      "lastId": "SAK-030",
+      "sha256": "64b95875acfe6d29519aad5310e1edeee6cd601209cd13877f4df57de4d66204"
+    },
+    "sains/bahan.json": {
+      "version": 1,
+      "count": 30,
+      "lastId": "SBH-030",
+      "sha256": "6ebc5d48546832989960bf409bf2e4a9b2319876ef34626561e0c7b48bed541d"
+    },
+    "sains/hidupan.json": {
+      "version": 1,
+      "count": 30,
+      "lastId": "SHD-030",
+      "sha256": "1a78338f0131f4f72c2c7102e6c3b1c5e83499aead5e738a29bcf3352bef0344"
+    },
+    "sains/manusia.json": {
+      "version": 1,
+      "count": 30,
+      "lastId": "SMN-030",
+      "sha256": "a76743ff6b728bcddb72a9ffa484547651f0fc9934bdf502d38f7fb0beb4dd36"
     }
   }
 }
