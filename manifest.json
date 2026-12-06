@@ -2,22 +2,22 @@
   "updatedAt": "2026-12-06",
   "files": {
     "agama/adab.json": {
-      "version": 1,
-      "count": 30,
-      "lastId": "ADB-030",
-      "sha256": "20bda6370b200c2b6f3feac4179370ab33ecbb24bc44cb80657b24c11412a48b"
-    },
-    "agama/akidah.json": {
       "version": 2,
       "count": 30,
+      "lastId": "ADB-030",
+      "sha256": "d0267f122471932fda0ac33c65595a6d8c6f6684c68d9d30389a50a8e0a2d93e"
+    },
+    "agama/akidah.json": {
+      "version": 3,
+      "count": 30,
       "lastId": "AKD-030",
-      "sha256": "39a9f1b37320da4aa5aadfd5cb2e02edb551905e1a6a32dc37ad072579529f2b"
+      "sha256": "730e089961d1b733bbff9e2c5714382eb7c7e47d31857de35aa083c8018b01f0"
     },
     "agama/ibadah.json": {
-      "version": 1,
+      "version": 2,
       "count": 30,
       "lastId": "IBD-030",
-      "sha256": "c34031e1804cf9ef0c092a601fdc56fbcb9d71957400c09adb1a97904b46bbf4"
+      "sha256": "bed023c6bf009e445f7b38883e6908036e67223eebd0ee99ee8317f3d9a4b94e"
     },
     "agama/quran_jawi.json": {
       "version": 1,
@@ -32,10 +32,10 @@
       "sha256": "52528cdcbdb3fac2d69dade231312a7f4699a15411d267ef3552bee3166fdb76"
     },
     "bm/ejaan.json": {
-      "version": 1,
+      "version": 2,
       "count": 30,
       "lastId": "BME-030",
-      "sha256": "93603ca93b5a8962b8b58263e60eb4d5f5eb757d7f4c2f737c67a34acddd2d1e"
+      "sha256": "695c210289aaf7e1e1ae25aa48c451f66b7d47faf7c78d73aa28388062f97c09"
     },
     "bm/kosa_kata.json": {
       "version": 1,
@@ -44,28 +44,28 @@
       "sha256": "856f51c9760f850ed1fa9367147a2ecfa67c1532a4111d221e5c4232885b04e8"
     },
     "bm/peribahasa.json": {
-      "version": 1,
+      "version": 2,
       "count": 30,
       "lastId": "BMP-030",
-      "sha256": "aa29712d05b32d69a1072f6533b20bff12818227f31e3220cdd0a2b620e7debc"
+      "sha256": "323103cd74719bf299d37a0deedf9105514c9d1f4638d794468d9dc827f4c5c0"
     },
     "bm/tatabahasa.json": {
-      "version": 1,
+      "version": 2,
       "count": 30,
       "lastId": "BMT-030",
-      "sha256": "f7f37f4f86e3289acce5039cea35a59f98fc0d5d42721888a5cb269e2165fa08"
+      "sha256": "6ab05bc566c91b1fd0daf82c542611702727ff462a10a69d973a44bf7c5bbeb5"
     },
     "english/grammar.json": {
-      "version": 1,
+      "version": 2,
       "count": 30,
       "lastId": "ENG-030",
-      "sha256": "1e709c4f8f2aee7745c55a5a2cca1ea863738eed13690d185fd83afca15c99f0"
+      "sha256": "87faa493386d3d21bff15d404db73175bccb038b5bd4c330262db0f3a11a4677"
     },
     "english/idioms.json": {
-      "version": 1,
+      "version": 2,
       "count": 30,
       "lastId": "ENI-030",
-      "sha256": "95d32e44566562a3b23ef175f19f7043c2b2f6c3bb056365612fea002a9d92fe"
+      "sha256": "54afb1d88dae0db9103d53c8c5c4ac7122544d522cfebd96adaeb724af2739fd"
     },
     "english/social.json": {
       "version": 1,
@@ -74,106 +74,106 @@
       "sha256": "f8632eed2bf2bdc5353e5e626731225077823dffaa3879c0dfb54eecaf4e6a8e"
     },
     "english/vocabulary.json": {
-      "version": 1,
+      "version": 2,
       "count": 30,
       "lastId": "ENV-030",
-      "sha256": "0cebc844ee5a5180c324d021efce5fc47b7c57dea027a7466da19f27951e36b7"
+      "sha256": "878342c073c59e7865bcf0145d7d9207fe7a54d8db559988dab514e3afeb3742"
     },
     "matematik/bentuk.json": {
-      "version": 1,
+      "version": 2,
       "count": 30,
       "lastId": "MBT-030",
-      "sha256": "efb19f6558d49779ef155a7d85d17cc35c8f83c16afcf20387d5c250d4fb061f"
+      "sha256": "f3b1bca54a1e171b9c1d2247f12f95c14b94fcda86bad3c3c5527925fa69e264"
     },
     "matematik/operasi.json": {
-      "version": 1,
+      "version": 2,
       "count": 30,
       "lastId": "MOP-030",
-      "sha256": "58490c5f96784b344cefc398408e060565a4fb2b2df1e45528800b04ba44f9c4"
+      "sha256": "77feee26ece3ec19ef037be068d9e0cca04ba54cc509080967512814b2760e23"
     },
     "matematik/pecahan.json": {
-      "version": 1,
+      "version": 2,
       "count": 30,
       "lastId": "MPC-030",
-      "sha256": "f952d9d1f92a1d569a128c0163eef655de09195bc5db06470e00b4f8f5d77906"
+      "sha256": "eb1c7745ad610a486c665df45a130cfc00990d19261ca7c19c135fb1307b4f24"
     },
     "matematik/ukuran.json": {
-      "version": 1,
+      "version": 2,
       "count": 30,
       "lastId": "MUK-030",
-      "sha256": "c0be502af95bcd56c358fbf48fec827e7bad01e4fbb76708da267493db774ba2"
+      "sha256": "3e2b5190dda5029e3cf2fd29ed4f050c1ebc51f62104d7bd03d4d2f1997c9c81"
     },
     "rbt/bengkel.json": {
-      "version": 1,
+      "version": 2,
       "count": 30,
       "lastId": "RBB-030",
-      "sha256": "84844df4b46979b2266a1abc690c65aa639561e5ede4c9d41922ff90913d8865"
+      "sha256": "1627eef0cb09c1703bb5555517d74410865d2e46f082677048688cacddca3b66"
     },
     "rbt/koding.json": {
-      "version": 1,
+      "version": 2,
       "count": 30,
       "lastId": "RBK-030",
-      "sha256": "5c7d824511709e2f5d92799a8218f8236c7fdb10ff808be628e0e88083a651ad"
+      "sha256": "ef0c30aa83c1f4813260c0fb4ac161b2fa120ad515ac149833baa737aeb74b0c"
     },
     "rbt/pertanian.json": {
-      "version": 1,
+      "version": 2,
       "count": 30,
       "lastId": "RBP-030",
-      "sha256": "6b65bd9686150e37d8531e85aaa48f3e3b0f2eefdd387610a2ef3b8fe8fa8737"
+      "sha256": "bcc5f6948adf8ce8178b377e6b1e51e7ceb547150bb86d4b80ba1906aa8c3460"
     },
     "rbt/rekabentuk.json": {
-      "version": 1,
+      "version": 2,
       "count": 30,
       "lastId": "RBR-030",
-      "sha256": "33439cf9fd4c83f2d686762ad2489194f1efdb01257787696afcc673120a4109"
+      "sha256": "c67331aa41a47805b6aafda27c41e45b14e1b03b5f92a38709a8fe93882cba94"
     },
     "sains/angkasa.json": {
-      "version": 1,
+      "version": 2,
       "count": 30,
       "lastId": "SAK-030",
-      "sha256": "64b95875acfe6d29519aad5310e1edeee6cd601209cd13877f4df57de4d66204"
+      "sha256": "2c0afef3d530451249a31ec34f321f30bcc581a696d9d3097d315de10e4ddff0"
     },
     "sains/bahan.json": {
-      "version": 1,
+      "version": 2,
       "count": 30,
       "lastId": "SBH-030",
-      "sha256": "6ebc5d48546832989960bf409bf2e4a9b2319876ef34626561e0c7b48bed541d"
+      "sha256": "87e735a2f8e992e458d12167fbcf6f446c81836c72241116f8f79575544204d9"
     },
     "sains/hidupan.json": {
-      "version": 1,
+      "version": 2,
       "count": 30,
       "lastId": "SHD-030",
-      "sha256": "1a78338f0131f4f72c2c7102e6c3b1c5e83499aead5e738a29bcf3352bef0344"
+      "sha256": "1db98a5db046e5602ac8701168055652532cf753607e360aabf42953099d7c1b"
     },
     "sains/manusia.json": {
-      "version": 1,
+      "version": 2,
       "count": 30,
       "lastId": "SMN-030",
-      "sha256": "a76743ff6b728bcddb72a9ffa484547651f0fc9934bdf502d38f7fb0beb4dd36"
+      "sha256": "438cafac77413d852fcdc9a30b851a1aa796e09a7e6b3defc8e4ea77ae91c638"
     },
     "sejarah/asas.json": {
-      "version": 1,
+      "version": 2,
       "count": 30,
       "lastId": "SJA-030",
-      "sha256": "15033e3c7463a0f5bc93e47b74927693666f642bfa6a047118534633b695a805"
+      "sha256": "c6e2a585468ac34d13d404d569ebe417c2d870908bfb1fa020af0fafb4c432d9"
     },
     "sejarah/melaka.json": {
-      "version": 1,
+      "version": 2,
       "count": 30,
       "lastId": "SJM-030",
-      "sha256": "e6be2ea265c4276ddfe8f3791958d1c408be072702d47649015dec417facc054"
+      "sha256": "5fec8c1dc51dd2632a3a6933b366e92bfa4132974400aca1dda45f933f824cff"
     },
     "sejarah/negara.json": {
-      "version": 1,
+      "version": 2,
       "count": 30,
       "lastId": "SJN-030",
-      "sha256": "e4a01b6cacad4f6df6a5b897e85687c156169d45b9b94aab3a19762929c59f2e"
+      "sha256": "a76a4763e4978f299cf4485422e27563e49a9b1c2ca7dbf78b23fa956a6fbe93"
     },
     "sejarah/warisan.json": {
-      "version": 1,
+      "version": 2,
       "count": 30,
       "lastId": "SJW-030",
-      "sha256": "1815ebf26ebdc84e36e6f53d48301adc1189b38fd3cb73db655d61404b2f2e8d"
+      "sha256": "3dd5c2990825467060ec93e1ff60d5141d171b0beb5a9ef82b3a800763cd124d"
     }
   }
 }
