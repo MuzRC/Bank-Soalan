@@ -1,10 +1,10 @@
 {
-  "versionCode": 30,
-  "versionName": "1.0.30",
-  "latestVersion": "1.0.30",
-  "apkUrl": "https://github.com/MuzRC/Bank-Soalan/releases/download/v1.0.30/BankSoalan-v1.0.30-signed.apk",
-  "downloadUrl": "https://github.com/MuzRC/Bank-Soalan/releases/download/v1.0.30/BankSoalan-v1.0.30-signed.apk",
+  "versionCode": 33,
+  "versionName": "1.0.33",
+  "latestVersion": "1.0.33",
+  "apkUrl": "https://github.com/MuzRC/Bank-Soalan/releases/download/v1.0.33/BankSoalan-v1.0.33-signed.apk",
+  "downloadUrl": "https://github.com/MuzRC/Bank-Soalan/releases/download/v1.0.33/BankSoalan-v1.0.33-signed.apk",
   "size": 1374237,
-  "releaseNotes": "- Kategori baru Sejarah kini dibuka dengan 4 sub-kategori menarik dan 120 soalan mencabar.\n- Tambahan 8 ilustrasi vektor bertema sejarah yang ceria dan menarik untuk soalan.\n- Sistem pencapaian (*achievement*) baru untuk diraikan apabila anak-anak berjaya menjawab kuiz.\n- Panduan AI yang ditambah baik untuk membantu anak-anak sepanjang sesi pembelajaran.",
+  "releaseNotes": "- Memperkenalkan 42 pingat legenda baharu untuk pencapaian jangka masa panjang yang lebih mengujakan.\n- Menambah tab pilihan pada antara muka profil untuk memudahkan anak-anak menyemak pencapaian mereka.\n- Menyertakan panduan AI baharu untuk pengalaman pembelajaran yang lebih menyeronokkan dan pintar.\n- Penambahbaikan pada paparan profil untuk pengalaman navigasi yang lebih lancar dan mesra pengguna.",
   "updatedAt": "2026-12-06"
 }
