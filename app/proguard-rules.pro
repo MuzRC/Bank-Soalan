@@ -3,6 +3,7 @@
 
 # Lindungi model data daripada dipotong oleh R8
 -keep class com.muz.banksoalan.model.** { *; }
+-keep class com.muz.banksoalan.data.** { *; }
 
 # Pastikan Kotlin metadata selamat jika perlu
 -keepclassmembers class * {

@@ -1,0 +1,703 @@
+package com.muz.banksoalan.ui.screens
+
+import android.content.Intent
+import android.net.Uri
+import android.widget.Toast
+import androidx.activity.compose.rememberLauncherForActivityResult
+import androidx.activity.result.contract.ActivityResultContracts
+import androidx.compose.foundation.background
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.text.KeyboardOptions
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.rounded.CloudDownload
+import androidx.compose.material.icons.rounded.Code
+import androidx.compose.material.icons.rounded.Download
+import androidx.compose.material.icons.rounded.Lock
+import androidx.compose.material.icons.rounded.OpenInNew
+import androidx.compose.material.icons.rounded.Refresh
+import androidx.compose.material.icons.rounded.RestartAlt
+import androidx.compose.material.icons.rounded.Settings
+import androidx.compose.material.icons.rounded.Upload
+import androidx.compose.material.icons.rounded.VolumeUp
+import androidx.compose.material3.AlertDialog
+import androidx.compose.material3.Button
+import androidx.compose.material3.ButtonDefaults
+import androidx.compose.material3.Card
+import androidx.compose.material3.CardDefaults
+import androidx.compose.material3.CircularProgressIndicator
+import androidx.compose.material3.HorizontalDivider
+import androidx.compose.material3.Icon
+import androidx.compose.material3.IconButton
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedButton
+import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.Switch
+import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Brush
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.input.KeyboardType
+import androidx.compose.ui.text.input.PasswordVisualTransformation
+import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import com.muz.banksoalan.BuildConfig
+import com.muz.banksoalan.data.ApkUpdateInfo
+import com.muz.banksoalan.data.DevSecurityManager
+import com.muz.banksoalan.data.QuestionRepository
+import com.muz.banksoalan.data.UpdateManager
+import com.muz.banksoalan.model.CategoryCatalog
+import com.muz.banksoalan.model.SubCategory
+import com.muz.banksoalan.ui.theme.DeepSkyBlue
+import com.muz.banksoalan.ui.theme.MintGreen
+import com.muz.banksoalan.ui.theme.SkyBlue
+import com.muz.banksoalan.ui.theme.WarmOrange
+import kotlinx.coroutines.launch
+
+@Composable
+fun SettingsScreen(
+    bgmEnabled: Boolean,
+    sfxEnabled: Boolean,
+    onToggleBgm: (Boolean) -> Unit,
+    onToggleSfx: (Boolean) -> Unit,
+    updateManager: UpdateManager,
+    questionRepository: QuestionRepository,
+    devSecurityManager: DevSecurityManager,
+    isApkDownloading: Boolean,
+    onStartApkDownload: (ApkUpdateInfo) -> Unit,
+    onPlayClick: () -> Unit
+) {
+    val context = LocalContext.current
+    val scope = rememberCoroutineScope()
+
+    var isCheckingUpdate by remember { mutableStateOf(false) }
+    var updateStatusText by remember { mutableStateOf<String?>(null) }
+    var pendingApkInfo by remember { mutableStateOf<ApkUpdateInfo?>(null) }
+
+    var showPinDialog by remember { mutableStateOf(false) }
+    var showDevMenuDialog by remember { mutableStateOf(false) }
+
+    Column(modifier = Modifier.fillMaxSize()) {
+        // Header Tab 2
+        Box(
+            modifier = Modifier
+                .fillMaxWidth()
+                .clip(RoundedCornerShape(bottomStart = 28.dp, bottomEnd = 28.dp))
+                .background(
+                    Brush.horizontalGradient(
+                        colors = listOf(SkyBlue, DeepSkyBlue)
+                    )
+                )
+                .padding(horizontal = 20.dp, vertical = 22.dp)
+        ) {
+            Column {
+                Text(
+                    text = "Info & Tetapan",
+                    style = MaterialTheme.typography.headlineMedium,
+                    color = Color.White
+                )
+                Spacer(modifier = Modifier.height(4.dp))
+                Text(
+                    text = "Versi Semasa: v${BuildConfig.VERSION_NAME} (Build ${BuildConfig.VERSION_CODE})",
+                    style = MaterialTheme.typography.bodyMedium,
+                    color = Color.White.copy(alpha = 0.92f)
+                )
+            }
+        }
+
+        Column(
+            modifier = Modifier
+                .fillMaxSize()
+                .verticalScroll(rememberScrollState())
+                .padding(18.dp),
+            verticalArrangement = Arrangement.spacedBy(16.dp)
+        ) {
+            // 1. Bahagian Kemaskini Manual (APK Latar Belakang + Auto-Install + OTA Bank Soalan)
+            Card(
+                modifier = Modifier.fillMaxWidth(),
+                shape = RoundedCornerShape(22.dp),
+                colors = CardDefaults.cardColors(containerColor = Color.White),
+                elevation = CardDefaults.cardElevation(defaultElevation = 4.dp)
+            ) {
+                Column(
+                    modifier = Modifier.padding(18.dp),
+                    verticalArrangement = Arrangement.spacedBy(12.dp)
+                ) {
+                    Row(verticalAlignment = Alignment.CenterVertically) {
+                        Icon(
+                            imageVector = Icons.Rounded.CloudDownload,
+                            contentDescription = null,
+                            tint = SkyBlue
+                        )
+                        Spacer(modifier = Modifier.width(8.dp))
+                        Text(
+                            text = "Kemaskini Aplikasi & Bank Soalan",
+                            style = MaterialTheme.typography.titleMedium,
+                            fontWeight = FontWeight.ExtraBold
+                        )
+                    }
+
+                    Text(
+                        text = "Semak versi APK baharu serta segerakkan soalan terkini secara automatik. Muat turun APK berjalan di latar belakang walaupun skrin dimatikan dan terus membuka pemasang apabila selesai.",
+                        style = MaterialTheme.typography.bodyMedium
+                    )
+
+                    Button(
+                        onClick = {
+                            onPlayClick()
+                            if (!isCheckingUpdate) {
+                                isCheckingUpdate = true
+                                updateStatusText = "Menyemak kemaskini di GitHub..."
+                                scope.launch {
+                                    val result = updateManager.checkAllUpdates()
+                                    isCheckingUpdate = false
+                                    result.onSuccess { res ->
+                                        updateStatusText = res.summaryMessage
+                                        pendingApkInfo = res.apkUpdate
+                                    }.onFailure { err ->
+                                        updateStatusText = err.message ?: "Gagal menyemak kemaskini."
+                                    }
+                                }
+                            }
+                        },
+                        enabled = !isCheckingUpdate && !isApkDownloading,
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .height(50.dp),
+                        shape = RoundedCornerShape(16.dp),
+                        colors = ButtonDefaults.buttonColors(containerColor = SkyBlue)
+                    ) {
+                        if (isCheckingUpdate) {
+                            CircularProgressIndicator(
+                                modifier = Modifier.size(20.dp),
+                                color = Color.White,
+                                strokeWidth = 2.5.dp
+                            )
+                            Spacer(modifier = Modifier.width(10.dp))
+                            Text("Menyemak...", fontWeight = FontWeight.Bold)
+                        } else {
+                            Icon(imageVector = Icons.Rounded.Refresh, contentDescription = null)
+                            Spacer(modifier = Modifier.width(8.dp))
+                            Text("Semak Kemaskini Manual", fontWeight = FontWeight.ExtraBold)
+                        }
+                    }
+
+                    if (!updateStatusText.isNullOrBlank()) {
+                        Box(
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .clip(RoundedCornerShape(14.dp))
+                                .background(Color(0xFFF3F8FC))
+                                .padding(12.dp)
+                        ) {
+                            Text(
+                                text = updateStatusText!!,
+                                style = MaterialTheme.typography.bodyMedium,
+                                color = DeepSkyBlue,
+                                fontWeight = FontWeight.Medium
+                            )
+                        }
+                    }
+
+                    // Jika ada APK baharu tersedia
+                    pendingApkInfo?.let { apk ->
+                        Column(
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .clip(RoundedCornerShape(16.dp))
+                                .background(Color(0xFFFFF8E1))
+                                .padding(14.dp),
+                            verticalArrangement = Arrangement.spacedBy(8.dp)
+                        ) {
+                            Text(
+                                text = "Versi Baharu v${apk.versionName} Tersedia!",
+                                style = MaterialTheme.typography.titleMedium,
+                                color = WarmOrange,
+                                fontWeight = FontWeight.ExtraBold
+                            )
+                            if (apk.releaseNotes.isNotBlank()) {
+                                Text(
+                                    text = apk.releaseNotes,
+                                    style = MaterialTheme.typography.bodyMedium
+                                )
+                            }
+                            Button(
+                                onClick = {
+                                    onPlayClick()
+                                    if (!updateManager.canRequestInstallPackages()) {
+                                        Toast.makeText(
+                                            context,
+                                            "Sila benarkan pemasangan aplikasi daripada sumber ini terlebih dahulu.",
+                                            Toast.LENGTH_LONG
+                                        ).show()
+                                        updateManager.openInstallPermissionSettings(context)
+                                    } else {
+                                        onStartApkDownload(apk)
+                                        updateStatusText = "Muat turun APK v${apk.versionName} sedang berjalan di latar belakang. Pemasang akan dibuka automatik apabila selesai."
+                                    }
+                                },
+                                enabled = !isApkDownloading,
+                                modifier = Modifier.fillMaxWidth(),
+                                shape = RoundedCornerShape(14.dp),
+                                colors = ButtonDefaults.buttonColors(containerColor = WarmOrange)
+                            ) {
+                                Icon(imageVector = Icons.Rounded.Download, contentDescription = null)
+                                Spacer(modifier = Modifier.width(8.dp))
+                                Text(
+                                    text = if (isApkDownloading) "Sedang Muat Turun..." else "Muat Turun & Pasang Sekarang",
+                                    fontWeight = FontWeight.ExtraBold
+                                )
+                            }
+                        }
+                    }
+                }
+            }
+
+            // 2. Tetapan Bunyi (BGM & SFX)
+            Card(
+                modifier = Modifier.fillMaxWidth(),
+                shape = RoundedCornerShape(22.dp),
+                colors = CardDefaults.cardColors(containerColor = Color.White),
+                elevation = CardDefaults.cardElevation(defaultElevation = 4.dp)
+            ) {
+                Column(
+                    modifier = Modifier.padding(18.dp),
+                    verticalArrangement = Arrangement.spacedBy(10.dp)
+                ) {
+                    Row(verticalAlignment = Alignment.CenterVertically) {
+                        Icon(
+                            imageVector = Icons.Rounded.VolumeUp,
+                            contentDescription = null,
+                            tint = MintGreen
+                        )
+                        Spacer(modifier = Modifier.width(8.dp))
+                        Text(
+                            text = "Tetapan Bunyi",
+                            style = MaterialTheme.typography.titleMedium,
+                            fontWeight = FontWeight.ExtraBold
+                        )
+                    }
+                    Row(
+                        modifier = Modifier.fillMaxWidth(),
+                        verticalAlignment = Alignment.CenterVertically,
+                        horizontalArrangement = Arrangement.SpaceBetween
+                    ) {
+                        Text("Muzik Latar Lembut (BGM)", style = MaterialTheme.typography.bodyLarge)
+                        Switch(checked = bgmEnabled, onCheckedChange = onToggleBgm)
+                    }
+                    Row(
+                        modifier = Modifier.fillMaxWidth(),
+                        verticalAlignment = Alignment.CenterVertically,
+                        horizontalArrangement = Arrangement.SpaceBetween
+                    ) {
+                        Text("Kesan Bunyi (SFX)", style = MaterialTheme.typography.bodyLarge)
+                        Switch(checked = sfxEnabled, onCheckedChange = onToggleSfx)
+                    }
+                }
+            }
+
+            // 3. Kredit kepada Pencipta + Pautan GitHub
+            Card(
+                modifier = Modifier.fillMaxWidth(),
+                shape = RoundedCornerShape(22.dp),
+                colors = CardDefaults.cardColors(containerColor = Color.White),
+                elevation = CardDefaults.cardElevation(defaultElevation = 4.dp)
+            ) {
+                Column(
+                    modifier = Modifier.padding(18.dp),
+                    verticalArrangement = Arrangement.spacedBy(10.dp)
+                ) {
+                    Text(
+                        text = "Kredit Pencipta",
+                        style = MaterialTheme.typography.titleMedium,
+                        fontWeight = FontWeight.ExtraBold
+                    )
+                    Text(
+                        text = "Dibangunkan oleh: MuzRC",
+                        style = MaterialTheme.typography.bodyLarge,
+                        fontWeight = FontWeight.ExtraBold,
+                        color = DeepSkyBlue
+                    )
+                    Text(
+                        text = "Terima kasih kerana menggunakan aplikasi Bank Soalan ini! Semoga ia menjadi teman belajar yang menyeronokkan dan bermanfaat buat anak-anak kita. Jika terdapat sebarang kesilapan fakta, ejaan, atau masalah teknikal, sila hubungi pembangun aplikasi (app dev) di GitHub dengan meninggalkan komen.",
+                        style = MaterialTheme.typography.bodyMedium,
+                        lineHeight = 21.sp
+                    )
+                    OutlinedButton(
+                        onClick = {
+                            onPlayClick()
+                            val intent = Intent(Intent.ACTION_VIEW, Uri.parse(UpdateManager.GITHUB_REPO_URL))
+                            context.startActivity(intent)
+                        },
+                        modifier = Modifier.fillMaxWidth(),
+                        shape = RoundedCornerShape(14.dp)
+                    ) {
+                        Icon(
+                            imageVector = Icons.Rounded.OpenInNew,
+                            contentDescription = null,
+                            modifier = Modifier.size(18.dp)
+                        )
+                        Spacer(modifier = Modifier.width(8.dp))
+                        Text(
+                            text = "Buka GitHub (MuzRC/Bank-Soalan)",
+                            fontWeight = FontWeight.Bold
+                        )
+                    }
+                }
+            }
+
+            // 4. Bahagian Bawah Sekali: Ikon Gear Kecil untuk Dev Menu (Disulitkan PIN)
+            Row(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .padding(top = 4.dp, bottom = 12.dp),
+                horizontalArrangement = Arrangement.Center,
+                verticalAlignment = Alignment.CenterVertically
+            ) {
+                IconButton(
+                    onClick = {
+                        onPlayClick()
+                        showPinDialog = true
+                    },
+                    modifier = Modifier
+                        .size(38.dp)
+                        .clip(CircleShape)
+                        .background(Color(0xFFECEFF1))
+                ) {
+                    Icon(
+                        imageVector = Icons.Rounded.Settings,
+                        contentDescription = "Dev Menu",
+                        tint = Color(0xFF78909C),
+                        modifier = Modifier.size(18.dp)
+                    )
+                }
+            }
+        }
+    }
+
+    // Dialog PIN Berenkripsi (Default 0404)
+    if (showPinDialog) {
+        DevPinDialog(
+            devSecurityManager = devSecurityManager,
+            onDismiss = { showPinDialog = false },
+            onUnlocked = {
+                showPinDialog = false
+                showDevMenuDialog = true
+            }
+        )
+    }
+
+    // Dialog Dev Menu (Download, Upload & Reset JSON + Tukar PIN)
+    if (showDevMenuDialog) {
+        DevMenuDialog(
+            questionRepository = questionRepository,
+            devSecurityManager = devSecurityManager,
+            onDismiss = { showDevMenuDialog = false }
+        )
+    }
+}
+
+@Composable
+private fun DevPinDialog(
+    devSecurityManager: DevSecurityManager,
+    onDismiss: () -> Unit,
+    onUnlocked: () -> Unit
+) {
+    var pinInput by remember { mutableStateOf("") }
+    var errorMsg by remember { mutableStateOf<String?>(null) }
+
+    AlertDialog(
+        onDismissRequest = onDismiss,
+        icon = {
+            Icon(
+                imageVector = Icons.Rounded.Lock,
+                contentDescription = null,
+                tint = SkyBlue
+            )
+        },
+        title = { Text("Akses Dev Menu", fontWeight = FontWeight.ExtraBold) },
+        text = {
+            Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                Text(
+                    text = "Masukkan kod PIN pembangun (disulitkan SHA-256).",
+                    style = MaterialTheme.typography.bodyMedium
+                )
+                OutlinedTextField(
+                    value = pinInput,
+                    onValueChange = {
+                        if (it.length <= 12) {
+                            pinInput = it
+                            errorMsg = null
+                        }
+                    },
+                    label = { Text("Kod PIN") },
+                    singleLine = true,
+                    visualTransformation = PasswordVisualTransformation(),
+                    keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.NumberPassword),
+                    isError = errorMsg != null,
+                    modifier = Modifier.fillMaxWidth()
+                )
+                if (errorMsg != null) {
+                    Text(
+                        text = errorMsg!!,
+                        color = Color(0xFFD32F2F),
+                        fontSize = 12.sp,
+                        fontWeight = FontWeight.Bold
+                    )
+                }
+            }
+        },
+        confirmButton = {
+            Button(
+                onClick = {
+                    if (devSecurityManager.verifyPin(pinInput)) {
+                        onUnlocked()
+                    } else {
+                        errorMsg = "Kod PIN salah!"
+                    }
+                },
+                shape = RoundedCornerShape(12.dp)
+            ) {
+                Text("Masuk")
+            }
+        },
+        dismissButton = {
+            TextButton(onClick = onDismiss) {
+                Text("Batal")
+            }
+        }
+    )
+}
+
+@Composable
+private fun DevMenuDialog(
+    questionRepository: QuestionRepository,
+    devSecurityManager: DevSecurityManager,
+    onDismiss: () -> Unit
+) {
+    val context = LocalContext.current
+    val allSubs: List<SubCategory> = remember {
+        CategoryCatalog.mainCategories.flatMap { it.subCategories }
+    }
+    var selectedSub by remember { mutableStateOf(allSubs.first()) }
+    var refreshTick by remember { mutableIntStateOf(0) }
+    var statusMessage by remember { mutableStateOf<String?>(null) }
+
+    var newPinInput by remember { mutableStateOf("") }
+
+    val currentBank = remember(selectedSub.jsonRelativePath, refreshTick) {
+        questionRepository.loadQuestionBank(selectedSub.jsonRelativePath)
+    }
+    val hasOverride = remember(selectedSub.jsonRelativePath, refreshTick) {
+        questionRepository.hasOverride(selectedSub.jsonRelativePath)
+    }
+
+    // Launcher Download (Eksport JSON ke storan pilihan / Download)
+    val exportLauncher = rememberLauncherForActivityResult(
+        contract = ActivityResultContracts.CreateDocument("application/json")
+    ) { uri ->
+        if (uri != null) {
+            try {
+                val raw = questionRepository.getRawJson(selectedSub.jsonRelativePath)
+                context.contentResolver.openOutputStream(uri)?.use { out ->
+                    out.write(raw.toByteArray(Charsets.UTF_8))
+                }
+                statusMessage = "Berjaya muat turun / eksport ${selectedSub.id}.json (${currentBank.soalan.size} soalan)."
+            } catch (e: Exception) {
+                statusMessage = "Gagal eksport JSON: ${e.message}"
+            }
+        }
+    }
+
+    // Launcher Upload (Import & Validasi JSON baharu)
+    val importLauncher = rememberLauncherForActivityResult(
+        contract = ActivityResultContracts.OpenDocument()
+    ) { uri ->
+        if (uri != null) {
+            try {
+                val raw = context.contentResolver.openInputStream(uri)
+                    ?.bufferedReader(Charsets.UTF_8)
+                    ?.use { it.readText() }
+                    ?: throw IllegalStateException("Tidak dapat membaca fail.")
+                val result = questionRepository.validateAndSaveOverride(selectedSub.jsonRelativePath, raw)
+                result.onSuccess { count ->
+                    refreshTick += 1
+                    statusMessage = "Berjaya muat naik! $count soalan sah disimpan untuk ${selectedSub.title}."
+                }.onFailure { err ->
+                    statusMessage = err.message ?: "Format JSON tidak sah."
+                }
+            } catch (e: Exception) {
+                statusMessage = "Gagal baca fail: ${e.message}"
+            }
+        }
+    }
+
+    AlertDialog(
+        onDismissRequest = onDismiss,
+        icon = {
+            Icon(
+                imageVector = Icons.Rounded.Code,
+                contentDescription = null,
+                tint = WarmOrange
+            )
+        },
+        title = { Text("Dev Menu — Pengurus JSON", fontWeight = FontWeight.ExtraBold) },
+        text = {
+            Column(
+                modifier = Modifier.verticalScroll(rememberScrollState()),
+                verticalArrangement = Arrangement.spacedBy(12.dp)
+            ) {
+                // Info sub-kategori semasa
+                Box(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .clip(RoundedCornerShape(14.dp))
+                        .background(Color(0xFFF3EFE6))
+                        .padding(12.dp)
+                ) {
+                    Column {
+                        Text(
+                            text = "Fail Aktif: ${selectedSub.jsonRelativePath}",
+                            fontWeight = FontWeight.Bold,
+                            fontSize = 13.sp
+                        )
+                        Text(
+                            text = "Sumber: ${currentBank.sourceLabel}",
+                            fontSize = 12.sp,
+                            color = DeepSkyBlue
+                        )
+                        Text(
+                            text = "Jumlah Soalan: ${currentBank.soalan.size}",
+                            fontSize = 12.sp,
+                            fontWeight = FontWeight.Bold,
+                            color = MintGreen
+                        )
+                    }
+                }
+
+                // Butang Download JSON
+                Button(
+                    onClick = { exportLauncher.launch("${selectedSub.id}.json") },
+                    modifier = Modifier.fillMaxWidth(),
+                    shape = RoundedCornerShape(14.dp),
+                    colors = ButtonDefaults.buttonColors(containerColor = SkyBlue)
+                ) {
+                    Icon(imageVector = Icons.Rounded.Download, contentDescription = null)
+                    Spacer(modifier = Modifier.width(8.dp))
+                    Text("Download JSON Semasa", fontWeight = FontWeight.Bold)
+                }
+
+                // Butang Upload JSON
+                Button(
+                    onClick = { importLauncher.launch(arrayOf("application/json", "text/plain", "*/*")) },
+                    modifier = Modifier.fillMaxWidth(),
+                    shape = RoundedCornerShape(14.dp),
+                    colors = ButtonDefaults.buttonColors(containerColor = MintGreen)
+                ) {
+                    Icon(imageVector = Icons.Rounded.Upload, contentDescription = null)
+                    Spacer(modifier = Modifier.width(8.dp))
+                    Text("Upload JSON Baharu", fontWeight = FontWeight.Bold)
+                }
+
+                // Butang Reset ke Bank Asal
+                OutlinedButton(
+                    onClick = {
+                        val deleted = questionRepository.resetOverride(selectedSub.jsonRelativePath)
+                        refreshTick += 1
+                        statusMessage = if (deleted) {
+                            "Fail kemaskini tempatan dipadam. Kembali ke bank soalan asal."
+                        } else {
+                            "Sedang menggunakan bank soalan asal."
+                        }
+                    },
+                    enabled = hasOverride,
+                    modifier = Modifier.fillMaxWidth(),
+                    shape = RoundedCornerShape(14.dp)
+                ) {
+                    Icon(imageVector = Icons.Rounded.RestartAlt, contentDescription = null)
+                    Spacer(modifier = Modifier.width(8.dp))
+                    Text("Reset ke Bank Asal", fontWeight = FontWeight.Bold)
+                }
+
+                if (!statusMessage.isNullOrBlank()) {
+                    Text(
+                        text = statusMessage!!,
+                        fontSize = 12.sp,
+                        fontWeight = FontWeight.Bold,
+                        color = DeepSkyBlue,
+                        textAlign = TextAlign.Start
+                    )
+                }
+
+                HorizontalDivider()
+
+                // Tukar PIN Dev Menu
+                Text(
+                    text = "Keselamatan PIN Dev",
+                    fontWeight = FontWeight.Bold,
+                    fontSize = 13.sp
+                )
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    verticalAlignment = Alignment.CenterVertically,
+                    horizontalArrangement = Arrangement.spacedBy(8.dp)
+                ) {
+                    OutlinedTextField(
+                        value = newPinInput,
+                        onValueChange = { if (it.length <= 12) newPinInput = it },
+                        label = { Text("PIN Baharu") },
+                        singleLine = true,
+                        visualTransformation = PasswordVisualTransformation(),
+                        keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.NumberPassword),
+                        modifier = Modifier.weight(1f)
+                    )
+                    Button(
+                        onClick = {
+                            if (devSecurityManager.updatePin(newPinInput)) {
+                                newPinInput = ""
+                                statusMessage = "PIN Dev berjaya dikemas kini & disulitkan."
+                            } else {
+                                statusMessage = "PIN mestilah sekurang-kurangnya 4 aksara."
+                            }
+                        },
+                        shape = RoundedCornerShape(12.dp)
+                    ) {
+                        Text("Tukar")
+                    }
+                }
+            }
+        },
+        confirmButton = {
+            TextButton(onClick = onDismiss) {
+                Text("Tutup")
+            }
+        }
+    )
+}

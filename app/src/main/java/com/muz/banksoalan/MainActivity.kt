@@ -1,6 +1,12 @@
 package com.muz.banksoalan
 
+import android.app.DownloadManager
+import android.content.BroadcastReceiver
+import android.content.Context
+import android.content.Intent
+import android.content.IntentFilter
 import android.os.Bundle
+import android.widget.Toast
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.compose.foundation.layout.Box
@@ -22,9 +28,13 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
+import androidx.core.content.ContextCompat
 import com.muz.banksoalan.audio.SoundEngine
+import com.muz.banksoalan.data.ApkUpdateInfo
+import com.muz.banksoalan.data.DevSecurityManager
 import com.muz.banksoalan.data.ProfileRepository
 import com.muz.banksoalan.data.QuestionRepository
+import com.muz.banksoalan.data.UpdateManager
 import com.muz.banksoalan.model.CategoryCatalog
 import com.muz.banksoalan.model.MainCategory
 import com.muz.banksoalan.model.QuizQuestion
@@ -34,7 +44,7 @@ import com.muz.banksoalan.ui.screens.CategoryScreen
 import com.muz.banksoalan.ui.screens.ProfileHubScreen
 import com.muz.banksoalan.ui.screens.QuizPlayScreen
 import com.muz.banksoalan.ui.screens.QuizSetupScreen
-import com.muz.banksoalan.ui.screens.SettingsPlaceholderScreen
+import com.muz.banksoalan.ui.screens.SettingsScreen
 import com.muz.banksoalan.ui.screens.SubCategoryScreen
 import com.muz.banksoalan.ui.theme.BankSoalanTheme
 
@@ -42,19 +52,61 @@ class MainActivity : ComponentActivity() {
     private lateinit var soundEngine: SoundEngine
     private lateinit var profileRepository: ProfileRepository
     private lateinit var questionRepository: QuestionRepository
+    private lateinit var updateManager: UpdateManager
+    private lateinit var devSecurityManager: DevSecurityManager
+
+    private val isApkDownloadingState = mutableStateOf(false)
+
+    private val downloadCompleteReceiver = object : BroadcastReceiver() {
+        override fun onReceive(context: Context?, intent: Intent?) {
+            val completedId = intent?.getLongExtra(DownloadManager.EXTRA_DOWNLOAD_ID, -1L) ?: -1L
+            val pendingId = updateManager.getPendingDownloadId()
+            if (completedId != -1L && completedId == pendingId) {
+                isApkDownloadingState.value = false
+                val apkFile = updateManager.getPendingApkFile()
+                updateManager.clearPendingDownload()
+                if (apkFile != null) {
+                    val launched = updateManager.launchApkInstaller(this@MainActivity, apkFile)
+                    if (!launched) {
+                        Toast.makeText(
+                            this@MainActivity,
+                            "Muat turun selesai, tetapi gagal membuka pemasang APK.",
+                            Toast.LENGTH_LONG
+                        ).show()
+                    }
+                }
+            }
+        }
+    }
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         soundEngine = SoundEngine(this)
         profileRepository = ProfileRepository(this)
         questionRepository = QuestionRepository(this)
+        updateManager = UpdateManager(this, questionRepository)
+        devSecurityManager = DevSecurityManager(this)
+
+        ContextCompat.registerReceiver(
+            this,
+            downloadCompleteReceiver,
+            IntentFilter(DownloadManager.ACTION_DOWNLOAD_COMPLETE),
+            ContextCompat.RECEIVER_EXPORTED
+        )
 
         setContent {
             BankSoalanTheme {
                 BankSoalanApp(
                     soundEngine = soundEngine,
                     profileRepository = profileRepository,
-                    questionRepository = questionRepository
+                    questionRepository = questionRepository,
+                    updateManager = updateManager,
+                    devSecurityManager = devSecurityManager,
+                    isApkDownloading = isApkDownloadingState.value,
+                    onStartApkDownload = { info ->
+                        isApkDownloadingState.value = true
+                        updateManager.startBackgroundApkDownload(info)
+                    }
                 )
             }
         }
@@ -76,6 +128,10 @@ class MainActivity : ComponentActivity() {
 
     override fun onDestroy() {
         super.onDestroy()
+        try {
+            unregisterReceiver(downloadCompleteReceiver)
+        } catch (_: Exception) {
+        }
         if (::soundEngine.isInitialized) {
             soundEngine.release()
         }
@@ -86,7 +142,11 @@ class MainActivity : ComponentActivity() {
 fun BankSoalanApp(
     soundEngine: SoundEngine,
     profileRepository: ProfileRepository,
-    questionRepository: QuestionRepository
+    questionRepository: QuestionRepository,
+    updateManager: UpdateManager,
+    devSecurityManager: DevSecurityManager,
+    isApkDownloading: Boolean,
+    onStartApkDownload: (ApkUpdateInfo) -> Unit
 ) {
     var selectedTab by remember { mutableIntStateOf(0) }
     var selectedMainCategory by remember { mutableStateOf<MainCategory?>(null) }
@@ -281,7 +341,7 @@ fun BankSoalanApp(
                     }
                 }
             } else {
-                SettingsPlaceholderScreen(
+                SettingsScreen(
                     bgmEnabled = bgmEnabled,
                     sfxEnabled = sfxEnabled,
                     onToggleBgm = { enabled ->
@@ -292,7 +352,13 @@ fun BankSoalanApp(
                         sfxEnabled = enabled
                         soundEngine.sfxEnabled = enabled
                         if (enabled) soundEngine.playClick()
-                    }
+                    },
+                    updateManager = updateManager,
+                    questionRepository = questionRepository,
+                    devSecurityManager = devSecurityManager,
+                    isApkDownloading = isApkDownloading,
+                    onStartApkDownload = onStartApkDownload,
+                    onPlayClick = { soundEngine.playClick() }
                 )
             }
         }
