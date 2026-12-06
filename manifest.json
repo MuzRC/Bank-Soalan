@@ -31,6 +31,30 @@
       "lastId": "SRH-030",
       "sha256": "52528cdcbdb3fac2d69dade231312a7f4699a15411d267ef3552bee3166fdb76"
     },
+    "bm/ejaan.json": {
+      "version": 1,
+      "count": 30,
+      "lastId": "BME-030",
+      "sha256": "93603ca93b5a8962b8b58263e60eb4d5f5eb757d7f4c2f737c67a34acddd2d1e"
+    },
+    "bm/kosa_kata.json": {
+      "version": 1,
+      "count": 30,
+      "lastId": "BMK-030",
+      "sha256": "856f51c9760f850ed1fa9367147a2ecfa67c1532a4111d221e5c4232885b04e8"
+    },
+    "bm/peribahasa.json": {
+      "version": 1,
+      "count": 30,
+      "lastId": "BMP-030",
+      "sha256": "aa29712d05b32d69a1072f6533b20bff12818227f31e3220cdd0a2b620e7debc"
+    },
+    "bm/tatabahasa.json": {
+      "version": 1,
+      "count": 30,
+      "lastId": "BMT-030",
+      "sha256": "f7f37f4f86e3289acce5039cea35a59f98fc0d5d42721888a5cb269e2165fa08"
+    },
     "matematik/bentuk.json": {
       "version": 1,
       "count": 30,
