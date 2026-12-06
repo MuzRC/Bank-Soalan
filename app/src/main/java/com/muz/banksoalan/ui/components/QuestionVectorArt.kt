@@ -3,7 +3,8 @@ package com.muz.banksoalan.ui.components
 import com.muz.banksoalan.R
 
 object QuestionVectorArt {
-    fun getDrawableRes(imageKey: String): Int? {
+    fun resolve(imageKey: String?): Int? {
+        if (imageKey == null) return null
         return when (imageKey) {
             // RBT: Keselamatan Bengkel
             "rbt_mudah_terbakar" -> R.drawable.q_rbt_mudah_terbakar
