@@ -1,10 +1,10 @@
 {
-  "versionCode": 7,
-  "versionName": "1.0.7",
-  "latestVersion": "1.0.7",
-  "apkUrl": "https://github.com/MuzRC/Bank-Soalan/releases/download/v1.0.7/BankSoalan-v1.0.7-signed.apk",
-  "downloadUrl": "https://github.com/MuzRC/Bank-Soalan/releases/download/v1.0.7/BankSoalan-v1.0.7-signed.apk",
-  "size": 1174005,
-  "releaseNotes": "- Penambahan 30 soalan baru berkaitan topik akidah.\n- Pengenalan tetapan sesi baharu untuk pengalaman kuiz yang lebih menarik.\n- Penambahbaikan enjin kuiz supaya soalan dipaparkan secara rawak.\n- Animasi menarik semasa menjawab kuiz untuk keceriaan anak-anak.\n- Antaramuka permainan kuiz dan skrin tetapan yang baharu serta lebih mudah digunakan.",
+  "versionCode": 10,
+  "versionName": "1.0.10",
+  "latestVersion": "1.0.10",
+  "apkUrl": "https://github.com/MuzRC/Bank-Soalan/releases/download/v1.0.10/BankSoalan-v1.0.10-signed.apk",
+  "downloadUrl": "https://github.com/MuzRC/Bank-Soalan/releases/download/v1.0.10/BankSoalan-v1.0.10-signed.apk",
+  "size": 1210925,
+  "releaseNotes": "- Menambah halaman tetapan baharu dengan pelbagai pilihan penyesuaian aplikasi.\n- Memperkenalkan ciri semakan kemas kini automatik di latar belakang untuk memastikan aplikasi sentiasa terkini.\n- Membolehkan kandungan soalan dikemas kini dengan lebih pantas dan lancar tanpa perlu memuat turun aplikasi baharu.\n- Menambah maklumat penghargaan dan kredit pembangun.\n- Meningkatkan kestabilan aplikasi serta prestasi keseluruhan untuk pengalaman pembelajaran yang lebih baik.",
   "updatedAt": "2026-12-06"
 }
