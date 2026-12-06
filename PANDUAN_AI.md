@@ -9,18 +9,16 @@ Fail ini ialah panduan rasmi untuk mana-mana AI yang membantu membangunkan aplik
 2. **Jangan ubah fail `manifest.json` secara manual.** GitHub Actions (`update-manifest.yml`) akan mengira versi, jumlah soalan, hash SHA-256, dan mengemas kini jadual folder dalam fail ini secara automatik setiap kali fail JSON di dalam `bank_soalan/` dikemas kini.
 3. **Semak zon Peta Folder Automatik di bawah** sebelum menjana soalan baharu supaya ID soalan tidak bertindih dan sambung terus dari ID terakhir.
 4. **Gaya Bahasa Soalan:** Bahasa Melayu yang ringkas, tepat fakta, dan mesra kanak-kanak sekolah rendah (Tahun 1 hingga Tahun 6). Wajib sertakan `nota_ilmu` yang pendek dan mendidik.
-5. **Format Penghantaran:** Sediakan fail dalam bentuk skrip `.sh` (berformat `base64` agar selamat di Termux) berserta arahan Termux ringkas (masuk folder, `git pull`, jalankan skrip, `git push`, trigger workflow).
+5. **R8 Minify & Shrink Resources Wajib Aktif:** Pastikan `isMinifyEnabled = true` dan `isShrinkResources = true` kekal aktif dalam `app/build.gradle.kts` serta tambah peraturan selamat dalam `app/proguard-rules.pro` jika menambah kelas model baharu.
+6. **Format Penghantaran (Wajib `.sh` dalam `.zip`):** Sediakan fail skrip `.sh` (berformat `base64` agar selamat di Termux) dan **bungkus ke dalam fail `.zip`** (cth: `banksoalan_fasa2.zip`) supaya paparan chat kekal bersih tanpa kod panjang terpapar. Sertakan arahan Termux ringkas (masuk folder, `git pull`, `unzip -o`, jalankan skrip, `git push`).
 
 ---
 
 ## 2. Aliran Kerja Termux Standard (Rujukan Untuk AI)
-Setiap kali menghantar skrip kemas kini (cth: `update_soalan.sh`), sertakan arahan Termux mengikut turutan ini:
+Setiap kali menghantar fail `.zip` kemas kini (cth: `update_soalan.zip` yang mengandungi `update_soalan.sh`), sertakan arahan Termux mengikut turutan ini:
 
 ```bash
-cd ~/Bank-Soalan && git pull --rebase
-chmod +x ~/storage/downloads/NAMA_SKRIP.sh
-bash ~/storage/downloads/NAMA_SKRIP.sh
-git add . && git commit -m "kemaskini: penerangan ringkas" && git push origin main
+cd ~/Bank-Soalan && git pull --rebase && unzip -o ~/storage/downloads/NAMA_FAIL.zip -d ~/Bank-Soalan && chmod +x NAMA_SKRIP.sh && bash NAMA_SKRIP.sh && rm -f NAMA_SKRIP.sh && git add . && git commit -m "kemaskini: penerangan ringkas" && git push origin main
 ```
 
 Nota Workflow:
