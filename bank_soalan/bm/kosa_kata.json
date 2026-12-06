@@ -1,0 +1,397 @@
+{
+  "kategori": "bm",
+  "sub_kategori": "kosa_kata",
+  "tajuk": "Sinonim & Antonim",
+  "soalan": [
+    {
+      "id": "BMK-001",
+      "tahap": 1,
+      "soalan": "Apakah perkataan SEERTI (sinonim) bagi 'gembira'?",
+      "pilihan": [
+        "Sedih",
+        "Riang",
+        "Marah",
+        "Takut"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Sinonim bagi 'gembira' ialah riang, seronok, dan suka hati."
+    },
+    {
+      "id": "BMK-002",
+      "tahap": 1,
+      "soalan": "Apakah perkataan BERLAWAN (antonim) bagi 'tinggi'?",
+      "pilihan": [
+        "Besar",
+        "Rendah",
+        "Panjang",
+        "Gemuk"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Antonim bagi 'tinggi' ialah rendah, manakala antonim bagi 'panjang' ialah pendek."
+    },
+    {
+      "id": "BMK-003",
+      "tahap": 1,
+      "soalan": "Apakah perkataan SEERTI (sinonim) bagi 'cantik'?",
+      "pilihan": [
+        "Hodoh",
+        "Indah",
+        "Kotor",
+        "Lama"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Sinonim bagi 'cantik' ialah indah, jelita, dan molek."
+    },
+    {
+      "id": "BMK-004",
+      "tahap": 1,
+      "soalan": "Apakah perkataan BERLAWAN (antonim) bagi 'rajin'?",
+      "pilihan": [
+        "Tekun",
+        "Malas",
+        "Bijak",
+        "Cepat"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Lawan kepada sikap 'rajin' ialah 'malas'."
+    },
+    {
+      "id": "BMK-005",
+      "tahap": 1,
+      "soalan": "Apakah perkataan SEERTI (sinonim) bagi 'pantas'?",
+      "pilihan": [
+        "Perlahan",
+        "Laju",
+        "Lemah",
+        "Berat"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'Pantas' membawa maksud yang sama dengan laju, cepat, dan tangkas."
+    },
+    {
+      "id": "BMK-006",
+      "tahap": 1,
+      "soalan": "Apakah perkataan BERLAWAN (antonim) bagi 'bersih'?",
+      "pilihan": [
+        "Suci",
+        "Kotor",
+        "Harum",
+        "Kemas"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Antonim bagi 'bersih' ialah 'kotor'."
+    },
+    {
+      "id": "BMK-007",
+      "tahap": 1,
+      "soalan": "Apakah perkataan SEERTI (sinonim) bagi 'bijak'?",
+      "pilihan": [
+        "Pandai",
+        "Lalai",
+        "Cuai",
+        "Malas"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "'Bijak' seerti dengan pandai, cerdik, dan pintar."
+    },
+    {
+      "id": "BMK-008",
+      "tahap": 1,
+      "soalan": "Apakah perkataan BERLAWAN (antonim) bagi 'panas'?",
+      "pilihan": [
+        "Hangat",
+        "Sejuk",
+        "Kering",
+        "Terang"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Lawan bagi suhu 'panas' ialah 'sejuk'."
+    },
+    {
+      "id": "BMK-009",
+      "tahap": 1,
+      "soalan": "Apakah perkataan SEERTI (sinonim) bagi 'sahabat'?",
+      "pilihan": [
+        "Musuh",
+        "Kawan",
+        "Lawan",
+        "Jiran"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'Sahabat' seerti dengan kawan, rakan, dan teman."
+    },
+    {
+      "id": "BMK-010",
+      "tahap": 1,
+      "soalan": "Apakah perkataan BERLAWAN (antonim) bagi 'siang'?",
+      "pilihan": [
+        "Pagi",
+        "Malam",
+        "Petang",
+        "Cerah"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Antonim bagi 'siang' ialah 'malam'."
+    },
+    {
+      "id": "BMK-011",
+      "tahap": 1,
+      "soalan": "Apakah perkataan SEERTI (sinonim) bagi 'tolong'?",
+      "pilihan": [
+        "Bantu",
+        "Halang",
+        "Tolak",
+        "Biarkan"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "'Tolong' mempunyai maksud yang sama dengan 'bantu'."
+    },
+    {
+      "id": "BMK-012",
+      "tahap": 1,
+      "soalan": "Apakah perkataan BERLAWAN (antonim) bagi 'keras'?",
+      "pilihan": [
+        "Kukuh",
+        "Lembut",
+        "Tebal",
+        "Berat"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Lawan bagi 'keras' (seperti batu) ialah 'lembut' (seperti kapas)."
+    },
+    {
+      "id": "BMK-013",
+      "tahap": 1,
+      "soalan": "Apakah perkataan BERLAWAN (antonim) bagi 'tajam'?",
+      "pilihan": [
+        "Runcing",
+        "Tumpul",
+        "Licin",
+        "Kasar"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Pisau yang tidak tajam dipanggil 'tumpul'."
+    },
+    {
+      "id": "BMK-014",
+      "tahap": 1,
+      "soalan": "Apakah perkataan SEERTI (sinonim) bagi 'lazat'?",
+      "pilihan": [
+        "Tawar",
+        "Sedap",
+        "Pahit",
+        "Masam"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'Lazat' seerti dengan sedap dan enak (digunakan untuk makanan)."
+    },
+    {
+      "id": "BMK-015",
+      "tahap": 1,
+      "soalan": "Apakah perkataan BERLAWAN (antonim) bagi 'jauh'?",
+      "pilihan": [
+        "Luas",
+        "Dekat",
+        "Dalam",
+        "Tinggi"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Antonim bagi 'jauh' ialah 'dekat' atau 'hampir'."
+    },
+    {
+      "id": "BMK-016",
+      "tahap": 2,
+      "soalan": "Apakah perkataan SEERTI (sinonim) bagi 'gigih'?",
+      "pilihan": [
+        "Putus asa",
+        "Tekun",
+        "Lalai",
+        "Sombong"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'Gigih' bermaksud tekun, bersungguh-sungguh, dan tidak mudah mengalah."
+    },
+    {
+      "id": "BMK-017",
+      "tahap": 2,
+      "soalan": "Apakah perkataan BERLAWAN (antonim) bagi 'cermat'?",
+      "pilihan": [
+        "Teliti",
+        "Cuai",
+        "Hati-hati",
+        "Kemas"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Lawan kepada sikap 'cermat' (berhati-hati) ialah 'cuai' (lalai)."
+    },
+    {
+      "id": "BMK-018",
+      "tahap": 2,
+      "soalan": "Apakah perkataan SEERTI (sinonim) bagi 'faedah'?",
+      "pilihan": [
+        "Kerugian",
+        "Manfaat",
+        "Bahaya",
+        "Masalah"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'Faedah' seerti dengan manfaat, kebaikan, dan guna."
+    },
+    {
+      "id": "BMK-019",
+      "tahap": 2,
+      "soalan": "Apakah perkataan BERLAWAN (antonim) bagi 'angkuh'?",
+      "pilihan": [
+        "Sombong",
+        "Rendah diri",
+        "Garang",
+        "Kasar"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'Angkuh' bermaksud sombong; lawannya ialah 'rendah diri' atau 'tawaduk'."
+    },
+    {
+      "id": "BMK-020",
+      "tahap": 2,
+      "soalan": "Apakah perkataan SEERTI (sinonim) bagi 'cekal'?",
+      "pilihan": [
+        "Tabah",
+        "Lemah",
+        "Penakut",
+        "Gelisah"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "'Cekal' bermaksud tabah dan kuat semangat dalam menghadapi cabaran."
+    },
+    {
+      "id": "BMK-021",
+      "tahap": 2,
+      "soalan": "Apakah perkataan BERLAWAN (antonim) bagi 'jernih' (untuk air sungai)?",
+      "pilihan": [
+        "Bersih",
+        "Keruh",
+        "Sejuk",
+        "Cetek"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Air yang bersih dan terang dipanggil 'jernih', manakala air yang kotor berlumpur dipanggil 'keruh'."
+    },
+    {
+      "id": "BMK-022",
+      "tahap": 2,
+      "soalan": "Apakah perkataan SEERTI (sinonim) bagi 'nyaman'?",
+      "pilihan": [
+        "Panas",
+        "Segar",
+        "Hapak",
+        "Rimas"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Udara di kawasan tanah tinggi terasa 'nyaman' (segar dan menyelesakan)."
+    },
+    {
+      "id": "BMK-023",
+      "tahap": 2,
+      "soalan": "Apakah perkataan BERLAWAN (antonim) bagi 'moden'?",
+      "pilihan": [
+        "Canggih",
+        "Tradisional",
+        "Baharu",
+        "Maju"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Lawan bagi 'moden' ialah 'tradisional' atau 'kuno'."
+    },
+    {
+      "id": "BMK-024",
+      "tahap": 2,
+      "soalan": "Apakah perkataan SEERTI (sinonim) bagi 'menghormati'?",
+      "pilihan": [
+        "Mengejek",
+        "Memuliakan",
+        "Melupakan",
+        "Menjauhi"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'Menghormati' seerti dengan memuliakan dan menyanjungi."
+    },
+    {
+      "id": "BMK-025",
+      "tahap": 2,
+      "soalan": "Apakah perkataan BERLAWAN (antonim) bagi 'sempit'?",
+      "pilihan": [
+        "Kecil",
+        "Luas",
+        "Pendek",
+        "Nipis"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Antonim bagi jalan atau ruang yang 'sempit' ialah 'luas' atau 'lebar'."
+    },
+    {
+      "id": "BMK-026",
+      "tahap": 2,
+      "soalan": "Apakah perkataan SEERTI (sinonim) bagi 'waspada'?",
+      "pilihan": [
+        "Berhati-hati",
+        "Leka",
+        "Terburu-buru",
+        "Bimbang"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "'Waspada' bermaksud sentiasa berhati-hati dan berjaga-jaga."
+    },
+    {
+      "id": "BMK-027",
+      "tahap": 2,
+      "soalan": "Apakah perkataan BERLAWAN (antonim) bagi 'curam' (untuk lereng bukit)?",
+      "pilihan": [
+        "Tinggi",
+        "Landai",
+        "Licin",
+        "Berbatu"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Cerun yang hampir tegak dipanggil 'curam', manakala cerun yang tidak curam dan rata sedikit dipanggil 'landai'."
+    },
+    {
+      "id": "BMK-028",
+      "tahap": 2,
+      "soalan": "Apakah perkataan SEERTI (sinonim) bagi 'teladan'?",
+      "pilihan": [
+        "Contoh",
+        "Halangan",
+        "Denda",
+        "Teguran"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "'Teladan' bermaksud contoh atau ikutan yang baik."
+    },
+    {
+      "id": "BMK-029",
+      "tahap": 2,
+      "soalan": "Apakah perkataan BERLAWAN (antonim) bagi 'boros'?",
+      "pilihan": [
+        "Membazir",
+        "Jimat",
+        "Kaya",
+        "Murah"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'Boros' bermaksud suka berbelanja secara berlebihan; lawannya ialah 'jimat' atau 'cermat'."
+    },
+    {
+      "id": "BMK-030",
+      "tahap": 2,
+      "soalan": "Apakah perkataan SEERTI (sinonim) bagi 'muafakat'?",
+      "pilihan": [
+        "Perselisihan",
+        "Sepakat",
+        "Pertandingan",
+        "Perpisahan"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'Muafakat' bermaksud sepakat, setuju, dan bekerjasama mencapai satu keputusan bersama."
+    }
+  ]
+}

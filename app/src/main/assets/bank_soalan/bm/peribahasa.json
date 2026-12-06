@@ -1,0 +1,397 @@
+{
+  "kategori": "bm",
+  "sub_kategori": "peribahasa",
+  "tajuk": "Simpulan Bahasa & Peribahasa",
+  "soalan": [
+    {
+      "id": "BMP-001",
+      "tahap": 1,
+      "soalan": "Apakah maksud simpulan bahasa 'ulat buku'?",
+      "pilihan": [
+        "Ulat yang tinggal di dalam buku",
+        "Orang yang sangat rajin membaca buku",
+        "Orang yang suka merosakkan buku",
+        "Orang yang menjual buku"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'Ulat buku' bermaksud seseorang yang amat gemar dan tekun membaca buku."
+    },
+    {
+      "id": "BMP-002",
+      "tahap": 1,
+      "soalan": "Apakah maksud simpulan bahasa 'ringan tulang'?",
+      "pilihan": [
+        "Badan yang kurus",
+        "Rajin bekerja dan suka menolong",
+        "Malas melakukan kerja",
+        "Suka bersenam"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Orang yang 'ringan tulang' sangat rajin bekerja dan pantas membantu tanpa disuruh."
+    },
+    {
+      "id": "BMP-003",
+      "tahap": 1,
+      "soalan": "Apakah maksud simpulan bahasa 'berat tulang'?",
+      "pilihan": [
+        "Badan yang sangat berat",
+        "Orang yang malas bekerja",
+        "Orang yang sangat kuat",
+        "Orang yang rajin belajar"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'Berat tulang' ialah lawan kepada 'ringan tulang', iaitu orang yang pemalas."
+    },
+    {
+      "id": "BMP-004",
+      "tahap": 1,
+      "soalan": "Apakah maksud simpulan bahasa 'buah tangan'?",
+      "pilihan": [
+        "Buah yang dipegang di tangan",
+        "Hadiah atau ole-ole yang dibawa semasa menziarahi seseorang",
+        "Hasil lukisan tangan",
+        "Buah-buahan di pasar"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Membawa 'buah tangan' seperti kuih atau buah-buahan apabila melawat saudara adalah amalan yang baik."
+    },
+    {
+      "id": "BMP-005",
+      "tahap": 1,
+      "soalan": "Apakah maksud simpulan bahasa 'anak emas'?",
+      "pilihan": [
+        "Anak yang memakai rantai emas",
+        "Anak atau pekerja yang sangat disayangi",
+        "Anak yang suka mengumpul emas",
+        "Anak bongsu sahaja"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'Anak emas' bermaksud orang yang paling disayangi oleh ibu bapa, guru, atau majikan."
+    },
+    {
+      "id": "BMP-006",
+      "tahap": 1,
+      "soalan": "Apakah maksud simpulan bahasa 'murah hati'?",
+      "pilihan": [
+        "Suka memberi bantuan dan pemurah",
+        "Kedekut",
+        "Cepat marah",
+        "Mudah menangis"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Orang yang 'murah hati' suka bersedekah dan tidak berkira untuk membantu orang susah."
+    },
+    {
+      "id": "BMP-007",
+      "tahap": 1,
+      "soalan": "Apakah maksud simpulan bahasa 'tangkai jering'?",
+      "pilihan": [
+        "Suka makan sayur jering",
+        "Orang yang sangat kedekut",
+        "Orang yang sangat pemurah",
+        "Orang yang panjang tangan"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'Tangkai jering' bermaksud orang yang sangat kedekut atau bakhil."
+    },
+    {
+      "id": "BMP-008",
+      "tahap": 1,
+      "soalan": "Apakah maksud simpulan bahasa 'panjang tangan'?",
+      "pilihan": [
+        "Tangan yang sangat panjang",
+        "Orang yang suka mencuri",
+        "Orang yang suka menolong",
+        "Orang yang pandai melukis"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'Panjang tangan' merujuk kepada sifat buruk seseorang yang suka mengambil barang orang lain tanpa izin (mencuri)."
+    },
+    {
+      "id": "BMP-009",
+      "tahap": 1,
+      "soalan": "Apakah maksud simpulan bahasa 'kaki ayam'?",
+      "pilihan": [
+        "Suka makan sup kaki ayam",
+        "Berjalan tanpa memakai kasut atau selipar",
+        "Berlari dengan sangat laju",
+        "Memelihara ayam di rumah"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Berkaki ayam bermaksud tidak memakai alas kaki seperti kasut atau selipar."
+    },
+    {
+      "id": "BMP-010",
+      "tahap": 1,
+      "soalan": "Apakah maksud simpulan bahasa 'makan angin'?",
+      "pilihan": [
+        "Menarik nafas panjang",
+        "Bersiar-siar atau melancong untuk berehat",
+        "Makan di luar rumah",
+        "Berdiri di tepi kipas"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Semasa cuti sekolah, banyak keluarga pergi 'makan angin' ke pantai atau tempat pelancongan."
+    },
+    {
+      "id": "BMP-011",
+      "tahap": 1,
+      "soalan": "Apakah maksud simpulan bahasa 'ambil berat'?",
+      "pilihan": [
+        "Mengangkat benda yang berat",
+        "Memberi perhatian dan mengambil peduli",
+        "Tidak mempedulikan orang lain",
+        "Membeli barang berat"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Ibu bapa sentiasa 'ambil berat' tentang pelajaran dan kesihatan anak-anak mereka."
+    },
+    {
+      "id": "BMP-012",
+      "tahap": 1,
+      "soalan": "Apakah maksud simpulan bahasa 'alas perut'?",
+      "pilihan": [
+        "Tali pinggang",
+        "Makan sedikit untuk menahan rasa lapar sementara waktu",
+        "Makan sehingga terlalu kenyang",
+        "Sakit perut"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Adik makan dua keping roti sebagai 'alas perut' sebelum pergi ke sekolah."
+    },
+    {
+      "id": "BMP-013",
+      "tahap": 1,
+      "soalan": "Apakah maksud simpulan bahasa 'cahaya mata'?",
+      "pilihan": [
+        "Cermin mata baharu",
+        "Anak yang dikasihi",
+        "Mata yang terang",
+        "Lampu tidur"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'Cahaya mata' ialah panggilan indah bagi anak yang dilahirkan dalam sesebuah keluarga."
+    },
+    {
+      "id": "BMP-014",
+      "tahap": 1,
+      "soalan": "Apakah maksud simpulan bahasa 'kaki bangku'?",
+      "pilihan": [
+        "Kaki kerusi kayu",
+        "Orang yang tidak pandai bermain bola sepak",
+        "Orang yang suka duduk di bangku",
+        "Pemain bola yang hebat"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'Kaki bangku' bermaksud seseorang yang tidak mahir bermain bola sepak."
+    },
+    {
+      "id": "BMP-015",
+      "tahap": 1,
+      "soalan": "Apakah maksud simpulan bahasa 'besar hati'?",
+      "pilihan": [
+        "Sombong",
+        "Berasa sangat gembira atau bangga",
+        "Berasa sedih",
+        "Berasa takut"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'Besar hati' bermaksud gembira dan bangga, manakala 'besar kepala' pula bermaksud sombong atau degil."
+    },
+    {
+      "id": "BMP-016",
+      "tahap": 2,
+      "soalan": "Apakah maksud simpulan bahasa 'otak cair'?",
+      "pilihan": [
+        "Sakit kepala",
+        "Sangat cerdik dan cepat memahami pelajaran",
+        "Pelupa",
+        "Malas berfikir"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'Otak cair' merujuk kepada murid yang pintar dan mudah menangkap apa yang diajar oleh guru."
+    },
+    {
+      "id": "BMP-017",
+      "tahap": 2,
+      "soalan": "Apakah maksud simpulan bahasa 'mandi peluh'?",
+      "pilihan": [
+        "Mandi selepas bersenam",
+        "Bekerja keras dengan bersungguh-sungguh sehingga berpeluh",
+        "Tidak mahu mandi",
+        "Berenang di sungai"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Petani itu sanggup 'mandi peluh' di kebun demi mencari rezeki halal untuk keluarganya."
+    },
+    {
+      "id": "BMP-018",
+      "tahap": 2,
+      "soalan": "Apakah maksud simpulan bahasa 'ada jalan'?",
+      "pilihan": [
+        "Jalan raya yang luas",
+        "Ada cara atau ikhtiar untuk menyelesaikan masalah",
+        "Sesat di dalam hutan",
+        "Berjalan kaki ke sekolah"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'Ada jalan' bermaksud masih ada kaedah atau peluang untuk mengatasi sesuatu kesulitan."
+    },
+    {
+      "id": "BMP-019",
+      "tahap": 2,
+      "soalan": "Apakah maksud peribahasa 'Bagai aur dengan tebing'?",
+      "pilihan": [
+        "Sentiasa bergaduh",
+        "Hidup saling bantu-membantu dan bekerjasama",
+        "Sangat takut",
+        "Sangat rajin menabung"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Buluh (aur) menguatkan tebing sungai, manakala tebing tempat aur tumbuh; ia melambangkan semangat kerjasama erat."
+    },
+    {
+      "id": "BMP-020",
+      "tahap": 2,
+      "soalan": "Apakah maksud peribahasa 'Sedikit-sedikit, lama-lama jadi bukit'?",
+      "pilihan": [
+        "Mendaki bukit yang tinggi",
+        "Usaha atau simpanan yang kecil jika dilakukan berterusan akan menjadi banyak",
+        "Membuang sampah di bukit",
+        "Membeli tanah di bukit"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Peribahasa ini mengajar kita tentang kebaikan menabung dan bersabar dalam menuntut ilmu sedikit demi sedikit."
+    },
+    {
+      "id": "BMP-021",
+      "tahap": 2,
+      "soalan": "Apakah maksud peribahasa 'Seperti katak di bawah tempurung'?",
+      "pilihan": [
+        "Haiwan yang pandai melompat",
+        "Orang yang cetek pengetahuan kerana tidak mengambil tahu perkembangan luar",
+        "Orang yang sangat bijaksana",
+        "Orang yang suka bersembunyi"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Kita perlu rajin membaca dan meneroka ilmu supaya tidak menjadi 'seperti katak di bawah tempurung'."
+    },
+    {
+      "id": "BMP-022",
+      "tahap": 2,
+      "soalan": "Apakah maksud peribahasa 'Melentur buluh biarlah dari rebungnya'?",
+      "pilihan": [
+        "Memasak gulai rebung",
+        "Mendidik anak-anak hendaklah bermula sejak mereka masih kecil lagi",
+        "Menanam pokok buluh di kebun",
+        "Memotong buluh yang sudah tua"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Rebung (buluh muda) mudah dilentur berbanding buluh tua; begitulah kanak-kanak lebih mudah dididik sejak kecil."
+    },
+    {
+      "id": "BMP-023",
+      "tahap": 2,
+      "soalan": "Apakah maksud peribahasa 'Bersatu kita teguh, bercerai kita roboh'?",
+      "pilihan": [
+        "Membina rumah yang kukuh",
+        "Jika bermuafakat kita menjadi kuat, jika berpecah belah kita akan lemah",
+        "Berjalan bersendirian lebih laju",
+        "Tidak perlu berkawan"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Perpaduan dan kerjasama dalam pasukan atau masyarakat membawa kejayaan dan kekuatan."
+    },
+    {
+      "id": "BMP-024",
+      "tahap": 2,
+      "soalan": "Apakah maksud simpulan bahasa 'gulung tikar'?",
+      "pilihan": [
+        "Mengemas ruang tamu",
+        "Perniagaan yang mengalami kerugian besar sehingga terpaksa ditutup (muflis)",
+        "Bersiap untuk tidur",
+        "Pergi berkelah di pantai"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'Gulung tikar' digunakan untuk menggambarkan kedai atau syarikat yang terpaksa ditutup kerana rugi."
+    },
+    {
+      "id": "BMP-025",
+      "tahap": 2,
+      "soalan": "Apakah maksud simpulan bahasa 'langkah kanan'?",
+      "pilihan": [
+        "Berjalan dengan kaki kanan",
+        "Bernasib baik atau bertuah",
+        "Bernasib malang",
+        "Berlari dengan pantas"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Contoh: 'Langkah kanan' kamu hari ini, baru sahaja sampai, makanan sudah pun siap terhidang."
+    },
+    {
+      "id": "BMP-026",
+      "tahap": 2,
+      "soalan": "Apakah maksud peribahasa 'Di mana ada kemahuan, di situ ada jalan'?",
+      "pilihan": [
+        "Jika kita bersungguh-sungguh mahukan sesuatu, pasti ada cara untuk mencapainya",
+        "Semua jalan menuju ke bandar",
+        "Orang malas akan berjaya",
+        "Kita tidak perlu berusaha"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Keazaman yang kuat dan usaha yang tidak putus asa pasti membuka jalan menuju kejayaan."
+    },
+    {
+      "id": "BMP-027",
+      "tahap": 2,
+      "soalan": "Apakah maksud peribahasa 'Sediakan payung sebelum hujan'?",
+      "pilihan": [
+        "Membawa payung ke sekolah setiap hari",
+        "Sentiasa bersedia dan berwaspada sebelum ditimpa kesusahan",
+        "Bermain di dalam hujan",
+        "Menjual payung pada musim panas"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Menyimpan wang tabungan untuk kecemasan adalah contoh sikap 'sediakan payung sebelum hujan'."
+    },
+    {
+      "id": "BMP-028",
+      "tahap": 2,
+      "soalan": "Apakah maksud simpulan bahasa 'hati batu'?",
+      "pilihan": [
+        "Sangat penyayang",
+        "Degil dan sukar menerima nasihat",
+        "Sangat berani",
+        "Cepat merajuk"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'Hati batu' bermaksud seseorang yang sangat keras hati, degil, atau tidak berperasaan belas kasihan."
+    },
+    {
+      "id": "BMP-029",
+      "tahap": 2,
+      "soalan": "Apakah maksud peribahasa 'Bagai kacang lupakan kulit'?",
+      "pilihan": [
+        "Suka makan kacang goreng",
+        "Orang yang tidak mengenang budi atau jasa orang yang pernah menolongnya",
+        "Orang yang sangat bersyukur",
+        "Orang yang suka bercucuk tanam"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Kita hendaklah sentiasa mengenang jasa ibu bapa dan guru serta jangan bersikap 'bagai kacang lupakan kulit'."
+    },
+    {
+      "id": "BMP-030",
+      "tahap": 2,
+      "soalan": "Apakah maksud simpulan bahasa 'cakar ayam'?",
+      "pilihan": [
+        "Ayam mengais tanah",
+        "Tulisan tangan yang sangat buruk dan sukar dibaca",
+        "Lukisan gambar ayam",
+        "Berlari lintang-pukang"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Murid perlu menulis dengan kemas supaya tulisan tidak kelihatan seperti 'cakar ayam'."
+    }
+  ]
+}

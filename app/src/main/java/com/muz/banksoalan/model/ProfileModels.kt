@@ -130,7 +130,35 @@ object AchievementCatalog {
         AchievementDef("bentuk_correct_10", "bentuk", "Pakar Bentuk", "Jawab 10 soalan Bentuk & Ruang dengan betul.", "🔷", "Permata Geometri", AchievementMetric.TOTAL_CORRECT, 10),
         AchievementDef("bentuk_streak_5", "bentuk", "Mata Tajam", "Capai 5 jawapan betul berturut-turut dalam Bentuk.", "✨", "Kilau Sudut", AchievementMetric.BEST_STREAK, 5),
         AchievementDef("bentuk_sessions_3", "bentuk", "Pereka Muda", "Tamatkan 3 sesi kuiz Bentuk & Ruang.", "🏆", "Piala Geometri", AchievementMetric.SESSIONS_COMPLETED, 3),
-        AchievementDef("bentuk_correct_30", "bentuk", "Juara Geometri", "Kumpul 30 jawapan betul dalam Bentuk & Ruang.", "👑", "Mahkota Ruang", AchievementMetric.TOTAL_CORRECT, 30)
+        AchievementDef("bentuk_correct_30", "bentuk", "Juara Geometri", "Kumpul 30 jawapan betul dalam Bentuk & Ruang.", "👑", "Mahkota Ruang", AchievementMetric.TOTAL_CORRECT, 30),
+
+        // --- BAHASA MELAYU: TATABAHASA ---
+        AchievementDef("tatabahasa_welcome", "tatabahasa", "Munsyi Cilik", "Sedia memantapkan tatabahasa Bahasa Melayu!", "📝", "Buku Bahasa", AchievementMetric.PROFILE_READY, 1),
+        AchievementDef("tatabahasa_correct_10", "tatabahasa", "Bijak Ayat", "Jawab 10 soalan Tatabahasa dengan betul.", "📖", "Lencana Ayat", AchievementMetric.TOTAL_CORRECT, 10),
+        AchievementDef("tatabahasa_streak_5", "tatabahasa", "Tepat Tatabahasa", "Capai 5 jawapan betul berturut-turut dalam Tatabahasa.", "⚡", "Kilat Bahasa", AchievementMetric.BEST_STREAK, 5),
+        AchievementDef("tatabahasa_sessions_3", "tatabahasa", "Pejuang Bahasa", "Tamatkan 3 sesi kuiz Tatabahasa.", "🏆", "Piala Tatabahasa", AchievementMetric.SESSIONS_COMPLETED, 3),
+        AchievementDef("tatabahasa_correct_30", "tatabahasa", "Juara Tatabahasa", "Kumpul 30 jawapan betul dalam Tatabahasa.", "👑", "Mahkota Bahasa", AchievementMetric.TOTAL_CORRECT, 30),
+
+        // --- BAHASA MELAYU: SIMPULAN BAHASA & PERIBAHASA ---
+        AchievementDef("peribahasa_welcome", "peribahasa", "Pujangga Muda", "Sedia meneroka keindahan simpulan bahasa & peribahasa!", "💬", "Sinar Kata", AchievementMetric.PROFILE_READY, 1),
+        AchievementDef("peribahasa_correct_10", "peribahasa", "Pintar Kiasan", "Jawab 10 soalan Simpulan Bahasa & Peribahasa dengan betul.", "🌺", "Bunga Bahasa", AchievementMetric.TOTAL_CORRECT, 10),
+        AchievementDef("peribahasa_streak_5", "peribahasa", "Otak Cair", "Capai 5 jawapan betul berturut-turut dalam Peribahasa.", "🔥", "Api Pujangga", AchievementMetric.BEST_STREAK, 5),
+        AchievementDef("peribahasa_sessions_3", "peribahasa", "Ulat Buku", "Tamatkan 3 sesi kuiz Simpulan Bahasa & Peribahasa.", "🏅", "Pingat Ulat Buku", AchievementMetric.SESSIONS_COMPLETED, 3),
+        AchievementDef("peribahasa_correct_30", "peribahasa", "Juara Peribahasa", "Kumpul 30 jawapan betul dalam Simpulan Bahasa & Peribahasa.", "👑", "Mahkota Pujangga", AchievementMetric.TOTAL_CORRECT, 30),
+
+        // --- BAHASA MELAYU: SINONIM & ANTONIM ---
+        AchievementDef("kosa_kata_welcome", "kosa_kata", "Pemburu Kata", "Sedia memperkaya kosa kata sinonim & antonim!", "🔄", "Roda Kata", AchievementMetric.PROFILE_READY, 1),
+        AchievementDef("kosa_kata_correct_10", "kosa_kata", "Kaya Bahasa", "Jawab 10 soalan Sinonim & Antonim dengan betul.", "💎", "Permata Kata", AchievementMetric.TOTAL_CORRECT, 10),
+        AchievementDef("kosa_kata_streak_5", "kosa_kata", "Lancar Bicara", "Capai 5 jawapan betul berturut-turut dalam Sinonim & Antonim.", "🌟", "Bintang Kata", AchievementMetric.BEST_STREAK, 5),
+        AchievementDef("kosa_kata_sessions_3", "kosa_kata", "Kamus Bergerak", "Tamatkan 3 sesi kuiz Sinonim & Antonim.", "🏆", "Piala Kosa Kata", AchievementMetric.SESSIONS_COMPLETED, 3),
+        AchievementDef("kosa_kata_correct_30", "kosa_kata", "Juara Kosa Kata", "Kumpul 30 jawapan betul dalam Sinonim & Antonim.", "👑", "Mahkota Kosa Kata", AchievementMetric.TOTAL_CORRECT, 30),
+
+        // --- BAHASA MELAYU: EJAAN & IMBUHAN ---
+        AchievementDef("ejaan_welcome", "ejaan", "Penulis Cilik", "Sedia menguasai ejaan tepat DBP & imbuhan!", "✍️", "Pena Emas", AchievementMetric.PROFILE_READY, 1),
+        AchievementDef("ejaan_correct_10", "ejaan", "Tepat Ejaan", "Jawab 10 soalan Ejaan & Imbuhan dengan betul.", "✅", "Lencana Ejaan", AchievementMetric.TOTAL_CORRECT, 10),
+        AchievementDef("ejaan_streak_5", "ejaan", "Pakar Imbuhan", "Capai 5 jawapan betul berturut-turut dalam Ejaan & Imbuhan.", "✨", "Kilau Ejaan", AchievementMetric.BEST_STREAK, 5),
+        AchievementDef("ejaan_sessions_3", "ejaan", "Penyunting Muda", "Tamatkan 3 sesi kuiz Ejaan & Imbuhan.", "🏆", "Piala Ejaan", AchievementMetric.SESSIONS_COMPLETED, 3),
+        AchievementDef("ejaan_correct_30", "ejaan", "Juara Ejaan & Imbuhan", "Kumpul 30 jawapan betul dalam Ejaan & Imbuhan.", "👑", "Mahkota Ejaan", AchievementMetric.TOTAL_CORRECT, 30)
     )
 
     fun forSubCategory(subCategoryId: String): List<AchievementDef> {

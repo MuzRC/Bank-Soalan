@@ -8,7 +8,7 @@ Fail ini ialah panduan rasmi untuk mana-mana AI yang membantu membangunkan aplik
 1. **JANGAN jana sebarang fail kod atau skrip tanpa arahan eksplisit daripada pengguna.** Bincang dahulu jika diminta atau jika ada perkara yang perlu disahkan.
 2. **Jangan ubah fail `manifest.json` secara manual.** GitHub Actions (`update-manifest.yml`) akan mengira versi, jumlah soalan, hash SHA-256, dan mengemas kini jadual folder dalam fail ini secara automatik setiap kali fail JSON di dalam `bank_soalan/` dikemas kini.
 3. **Semak zon Peta Folder Automatik di bawah** sebelum menjana soalan baharu supaya ID soalan tidak bertindih dan sambung terus dari ID terakhir.
-4. **Gaya Bahasa Soalan:** Bahasa Melayu yang ringkas, tepat fakta (mengikut sukatan KSSR / KAFA Malaysia), dan mesra kanak-kanak sekolah rendah (Tahun 1 hingga Tahun 6). Wajib sertakan `nota_ilmu` yang pendek dan mendidik (tunjukkan langkah pengiraan ringkas bagi Matematik).
+4. **Gaya Bahasa Soalan:** Bahasa Melayu yang ringkas, tepat fakta (mengikut sukatan KSSR / KAFA / DBP Malaysia), dan mesra kanak-kanak sekolah rendah (Tahun 1 hingga Tahun 6). Wajib sertakan `nota_ilmu` yang pendek dan mendidik (tunjukkan langkah pengiraan ringkas bagi Matematik).
 5. **R8 Minify & Shrink Resources Wajib Aktif:** Pastikan `isMinifyEnabled = true` dan `isShrinkResources = true` kekal aktif dalam `app/build.gradle.kts` serta tambah peraturan selamat dalam `app/proguard-rules.pro` jika menambah kelas model baharu.
 6. **Format Penghantaran (Wajib `.sh` dalam `.zip`):** Sediakan fail skrip `.sh` (berformat `base64` agar selamat di Termux) dan **bungkus ke dalam fail `.zip`** (cth: `update_soalan.zip`) supaya paparan chat kekal bersih tanpa kod panjang terpapar. Sertakan arahan Termux ringkas (masuk folder, `git pull`, `unzip -o`, jalankan skrip, `git push`).
 
@@ -41,17 +41,17 @@ Jika pengguna meminta menambah sub-kategori baharu (bukan sekadar menambah soala
 
 ```json
 {
-  "kategori": "matematik",
-  "sub_kategori": "operasi",
-  "tajuk": "Operasi Asas",
+  "kategori": "bm",
+  "sub_kategori": "tatabahasa",
+  "tajuk": "Tatabahasa Bahasa Melayu",
   "soalan": [
     {
-      "id": "MOP-001",
+      "id": "BMT-001",
       "tahap": 1,
-      "soalan": "Berapakah hasil tambah 15 + 12?",
-      "pilihan": ["25", "27", "28", "37"],
-      "jawapan_index": 1,
-      "nota_ilmu": "15 + 12 = 27."
+      "soalan": "Manakah antara berikut merupakan Kata Nama Khas?",
+      "pilihan": ["sekolah", "kucing", "Si Comel", "meja"],
+      "jawapan_index": 2,
+      "nota_ilmu": "Kata Nama Khas merujuk kepada nama khusus dan dimulakan dengan huruf besar."
     }
   ]
 }
@@ -74,6 +74,11 @@ Kod awalan ID standard:
   - `pecahan.json` → `MPC-001`, ...
   - `ukuran.json` → `MUK-001`, ...
   - `bentuk.json` → `MBT-001`, ...
+- **Kategori Bahasa Melayu (`bm/`):**
+  - `tatabahasa.json` → `BMT-001`, ...
+  - `peribahasa.json` → `BMP-001`, ...
+  - `kosa_kata.json` → `BMK-001`, ...
+  - `ejaan.json` → `BME-001`, ...
 
 Syarat medan:
 - `tahap`: `1` (Tahun 1–3) atau `2` (Tahun 4–6).
@@ -88,10 +93,14 @@ Syarat medan:
 | Laluan Fail | Kategori | Sub-Kategori | Versi | Jumlah Soalan | ID Terakhir |
 | :--- | :--- | :--- | :---: | :---: | :---: |
 | `bank_soalan/agama/adab.json` | agama | adab | v1 | 30 | `ADB-030` |
-| `bank_soalan/agama/akidah.json` | agama | akidah | v2 | 30 | `AKD-030` |
+| `bank_soalan/agama/akidah.json` | agama | akidah | v1 | 30 | `AKD-030` |
 | `bank_soalan/agama/ibadah.json` | agama | ibadah | v1 | 30 | `IBD-030` |
 | `bank_soalan/agama/quran_jawi.json` | agama | quran_jawi | v1 | 30 | `QRJ-030` |
 | `bank_soalan/agama/sirah.json` | agama | sirah | v1 | 30 | `SRH-030` |
+| `bank_soalan/bm/ejaan.json` | bm | ejaan | v1 | 30 | `BME-030` |
+| `bank_soalan/bm/kosa_kata.json` | bm | kosa_kata | v1 | 30 | `BMK-030` |
+| `bank_soalan/bm/peribahasa.json` | bm | peribahasa | v1 | 30 | `BMP-030` |
+| `bank_soalan/bm/tatabahasa.json` | bm | tatabahasa | v1 | 30 | `BMT-030` |
 | `bank_soalan/matematik/bentuk.json` | matematik | bentuk | v1 | 30 | `MBT-030` |
 | `bank_soalan/matematik/operasi.json` | matematik | operasi | v1 | 30 | `MOP-030` |
 | `bank_soalan/matematik/pecahan.json` | matematik | pecahan | v1 | 30 | `MPC-030` |

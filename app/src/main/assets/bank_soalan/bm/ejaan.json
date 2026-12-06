@@ -1,0 +1,397 @@
+{
+  "kategori": "bm",
+  "sub_kategori": "ejaan",
+  "tajuk": "Ejaan & Imbuhan",
+  "soalan": [
+    {
+      "id": "BME-001",
+      "tahap": 1,
+      "soalan": "Pilih ejaan yang BETUL mengikut Kamus Dewan.",
+      "pilihan": [
+        "basikal",
+        "basikel",
+        "besikal",
+        "basikil"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Ejaan yang betul ialah 'basikal'."
+    },
+    {
+      "id": "BME-002",
+      "tahap": 1,
+      "soalan": "Pilih ejaan yang BETUL bagi tempat belajar murid.",
+      "pilihan": [
+        "sekoloh",
+        "sekolah",
+        "skolah",
+        "sikolah"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Ejaan yang tepat ialah 'sekolah'."
+    },
+    {
+      "id": "BME-003",
+      "tahap": 1,
+      "soalan": "Adik sedang _______ basikal di halaman rumah. (kata dasar: kayuh)",
+      "pilihan": [
+        "berkayuh",
+        "mengayuh",
+        "dikayuh",
+        "terkayuh"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Imbuhan 'meN-' + 'kayuh' menjadi 'mengayuh' (huruf 'k' digugurkan)."
+    },
+    {
+      "id": "BME-004",
+      "tahap": 1,
+      "soalan": "Kakak _______ lantai rumah sehingga bersih. (kata dasar: sapu)",
+      "pilihan": [
+        "mensapu",
+        "menyapu",
+        "besapu",
+        "disapu"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Imbuhan 'meN-' + 'sapu' menjadi 'menyapu' (huruf 's' digugurkan dan diganti dengan 'ny')."
+    },
+    {
+      "id": "BME-005",
+      "tahap": 1,
+      "soalan": "Pilih ejaan yang BETUL bagi nama makanan tradisional.",
+      "pilihan": [
+        "mi goreng",
+        "mee goreng",
+        "mih goreng",
+        "miegoreng"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Menurut ejaan rasmi DBP, ejaan yang betul ialah 'mi goreng' (bukan mee)."
+    },
+    {
+      "id": "BME-006",
+      "tahap": 1,
+      "soalan": "Bapa _______ pokok bunga di tepi pagar. (kata dasar: tanam)",
+      "pilihan": [
+        "mentanam",
+        "menanam",
+        "tertanam",
+        "bertanam"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Imbuhan 'meN-' + 'tanam' menjadi 'menanam' (huruf 't' digugurkan)."
+    },
+    {
+      "id": "BME-007",
+      "tahap": 1,
+      "soalan": "Pilih ejaan yang BETUL bagi buah berwarna kuning dan masam manis.",
+      "pilihan": [
+        "nenas",
+        "nanas",
+        "nanaas",
+        "nenes"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Ejaan rasmi DBP yang betul ialah 'nanas' (dengan dua huruf 'a')."
+    },
+    {
+      "id": "BME-008",
+      "tahap": 1,
+      "soalan": "Burung-burung itu sedang _______ tinggi di angkasa.",
+      "pilihan": [
+        "beterbangan",
+        "berterbangan",
+        "terbangan",
+        "menerbang"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Imbuhan apitan 'ber-...-an' + 'terbang' menunjukkan banyak burung terbang bersama-sama -> 'berterbangan'."
+    },
+    {
+      "id": "BME-009",
+      "tahap": 1,
+      "soalan": "Pilih ejaan kata majmuk yang BETUL.",
+      "pilihan": [
+        "terima kasih",
+        "terimakasih",
+        "trima kasih",
+        "terima-kasih"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Kebanyakan kata majmuk dieja terpisah seperti 'terima kasih', 'tengah hari', dan 'jalan raya'."
+    },
+    {
+      "id": "BME-010",
+      "tahap": 1,
+      "soalan": "Ibu _______ baju sekolah saya setiap malam. (kata dasar: gosok)",
+      "pilihan": [
+        "mengosok",
+        "menggosok",
+        "bergosok",
+        "digosok"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Imbuhan 'meng-' + 'gosok' mengekalkan huruf 'g', maka dieja dengan dua 'g' -> 'menggosok'."
+    },
+    {
+      "id": "BME-011",
+      "tahap": 1,
+      "soalan": "Pilih ejaan yang BETUL bagi alat menulis.",
+      "pilihan": [
+        "pensil",
+        "pensel",
+        "pincil",
+        "pansel"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Ejaan rasmi Bahasa Melayu ialah 'pensel' (huruf 'e', bukan 'i')."
+    },
+    {
+      "id": "BME-012",
+      "tahap": 1,
+      "soalan": "Pilih kata ganda penuh yang BETUL ejaannya.",
+      "pilihan": [
+        "rama rama",
+        "rama-rama",
+        "ramarama",
+        "berama-rama"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Kata ganda wajib menggunakan tanda sempang (-) seperti 'rama-rama', 'kupu-kupu', dan 'kanak-kanak'."
+    },
+    {
+      "id": "BME-013",
+      "tahap": 1,
+      "soalan": "Kucing itu _______ ikan goreng di atas meja. (kata dasar: curi)",
+      "pilihan": [
+        "menyuri",
+        "mencuri",
+        "bercuri",
+        "dicuri"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Imbuhan 'men-' + 'curi' menjadi 'mencuri' (huruf 'c' dikekalkan)."
+    },
+    {
+      "id": "BME-014",
+      "tahap": 1,
+      "soalan": "Pilih ejaan yang BETUL bagi nama hari ketujuh dalam minggu.",
+      "pilihan": [
+        "Ahad",
+        "Ahat",
+        "Ahadd",
+        "Ehad"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Nama hari dimulakan dengan huruf besar dan ejaan yang betul ialah 'Ahad'."
+    },
+    {
+      "id": "BME-015",
+      "tahap": 1,
+      "soalan": "Aiman _______ pintu biliknya sebelum keluar. (kata dasar: kunci)",
+      "pilihan": [
+        "mengunci",
+        "mengkunci",
+        "berkunci",
+        "dikunci"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Imbuhan 'meN-' + 'kunci' menggugurkan huruf 'k' -> 'mengunci'."
+    },
+    {
+      "id": "BME-016",
+      "tahap": 2,
+      "soalan": "Pilih kata majmuk mantap yang WAJIB dieja rapat (satu perkataan).",
+      "pilihan": [
+        "kerjasama",
+        "tengahhari",
+        "alattulis",
+        "jalanraya"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "'Kerjasama' ialah antara 15 kata majmuk mantap DBP yang dieja rapat (cth lain: matahari, olahraga, tanggungjawab, antarabangsa)."
+    },
+    {
+      "id": "BME-017",
+      "tahap": 2,
+      "soalan": "Pilih ejaan yang BETUL mengikut DBP.",
+      "pilihan": [
+        "istihat",
+        "istirehat",
+        "istirahat",
+        "isterihat"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Ejaan rasmi DBP yang tepat ialah 'istirahat' (bukan istirehat)."
+    },
+    {
+      "id": "BME-018",
+      "tahap": 2,
+      "soalan": "Pilih ejaan yang BETUL bagi kata pinjaman ini.",
+      "pilihan": [
+        "komputer",
+        "kompiuter",
+        "komputor",
+        "kamputer"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Ejaan rasmi yang tepat ialah 'komputer'."
+    },
+    {
+      "id": "BME-019",
+      "tahap": 2,
+      "soalan": "Cikgu meminta murid-murid _______ buku latihan di atas meja guru. (kata dasar: letak)",
+      "pilihan": [
+        "meletak",
+        "meletakkan",
+        "terletak",
+        "berletak"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Apitan 'me-...-kan' ('meletakkan') diikuti oleh objek ('buku latihan')."
+    },
+    {
+      "id": "BME-020",
+      "tahap": 2,
+      "soalan": "Pilih ejaan yang BETUL bagi perkataan ini.",
+      "pilihan": [
+        "ibubapa",
+        "ibu bapa",
+        "ibu-bapa",
+        "ibubapak"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'Ibu bapa' ialah kata majmuk yang dieja terpisah."
+    },
+    {
+      "id": "BME-021",
+      "tahap": 2,
+      "soalan": "Ayah _______ cat baharu pada dinding ruang tamu. (kata dasar: cat)",
+      "pilihan": [
+        "mencat",
+        "mengecat",
+        "mengcat",
+        "bercat"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Kata dasar satu suku kata seperti 'cat', 'pam', dan 'pos' menerima imbuhan 'menge-' -> 'mengecat', 'mengepam', 'mengepos'."
+    },
+    {
+      "id": "BME-022",
+      "tahap": 2,
+      "soalan": "Pilih ejaan yang BETUL bagi perkataan ini.",
+      "pilihan": [
+        "kueh",
+        "kuih",
+        "kuwih",
+        "koeh"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Ejaan rasmi Bahasa Melayu yang betul ialah 'kuih'."
+    },
+    {
+      "id": "BME-023",
+      "tahap": 2,
+      "soalan": "Semua penduduk kampung _______ membersihkan surau pada pagi Ahad.",
+      "pilihan": [
+        "bergotong-royong",
+        "bergotongroyong",
+        "menggotong-royong",
+        "digotong-royong"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "'Gotong-royong' ialah kata ganda berentak yang dieja dengan tanda sempang -> 'bergotong-royong'."
+    },
+    {
+      "id": "BME-024",
+      "tahap": 2,
+      "soalan": "Pilih ejaan yang BETUL bagi kata majmuk mantap ini.",
+      "pilihan": [
+        "tanggung jawab",
+        "tanggungjawab",
+        "tanggung-jawab",
+        "tangungjawab"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'Tanggungjawab' termasuk dalam senarai kata majmuk mantap yang dieja rapat."
+    },
+    {
+      "id": "BME-025",
+      "tahap": 2,
+      "soalan": "Adik _______ hadiah tempat pertama dalam pertandingan bercerita. (kata dasar: menang)",
+      "pilihan": [
+        "memenang",
+        "memenangi",
+        "dimenangkan",
+        "bermenang"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Kata kerja 'memenangi' digunakan apabila diikuti oleh objek yang dimenangi ('hadiah tempat pertama')."
+    },
+    {
+      "id": "BME-026",
+      "tahap": 2,
+      "soalan": "Pilih ejaan yang BETUL bagi perkataan ini.",
+      "pilihan": [
+        "khabar",
+        "kabar",
+        "khobar",
+        "khaber"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Ejaan yang betul ialah 'khabar' (cth: Apa khabar?, surat khabar)."
+    },
+    {
+      "id": "BME-027",
+      "tahap": 2,
+      "soalan": "Pilih ejaan yang BETUL bagi perkataan ini.",
+      "pilihan": [
+        "kafe",
+        "kefei",
+        "kafey",
+        "kafee"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Ejaan rasmi Bahasa Melayu bagi tempat minum dan makan ringan ialah 'kafe'."
+    },
+    {
+      "id": "BME-028",
+      "tahap": 2,
+      "soalan": "Pengawas sekolah _______ murid yang lewat datang ke sekolah. (kata dasar: catat)",
+      "pilihan": [
+        "mencatat",
+        "menyatat",
+        "mengecatat",
+        "bercatat"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Imbuhan 'men-' + 'catat' mengekalkan huruf 'c' -> 'mencatat'."
+    },
+    {
+      "id": "BME-029",
+      "tahap": 2,
+      "soalan": "Pilih ejaan yang BETUL bagi 'di' sebagai kata sendi nama tempat.",
+      "pilihan": [
+        "dirumah",
+        "di rumah",
+        "di-rumah",
+        "derumah"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'di' sebagai kata sendi nama tempat dieja terpisah ('di rumah', 'di sekolah'), manakala 'di-' sebagai imbuhan kata kerja dieja rapat ('ditulis', 'dimakan')."
+    },
+    {
+      "id": "BME-030",
+      "tahap": 2,
+      "soalan": "Pilih ejaan yang BETUL bagi kata kerja berimbuhan pasif.",
+      "pilihan": [
+        "di baca",
+        "dibaca",
+        "di-baca",
+        "debaca"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'di-' yang bergabung dengan kata kerja ('baca') ialah imbuhan awalan pasif, maka wajib dieja rapat sebagai 'dibaca'."
+    }
+  ]
+}

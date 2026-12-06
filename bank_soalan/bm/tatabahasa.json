@@ -1,0 +1,397 @@
+{
+  "kategori": "bm",
+  "sub_kategori": "tatabahasa",
+  "tajuk": "Tatabahasa Bahasa Melayu",
+  "soalan": [
+    {
+      "id": "BMT-001",
+      "tahap": 1,
+      "soalan": "Manakah antara berikut merupakan Kata Nama Khas?",
+      "pilihan": [
+        "sekolah",
+        "kucing",
+        "Si Comel",
+        "meja"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Kata Nama Khas merujuk kepada nama khusus bagi orang, haiwan, tempat, atau benda dan sentiasa dimulakan dengan huruf besar (cth: Si Comel, Sabah)."
+    },
+    {
+      "id": "BMT-002",
+      "tahap": 1,
+      "soalan": "Ibu sedang _______ nasi di dapur.",
+      "pilihan": [
+        "memasak",
+        "membaca",
+        "melompat",
+        "menjahit"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Kata kerja 'memasak' paling sesuai digunakan untuk perbuatan menyediakan nasi di dapur."
+    },
+    {
+      "id": "BMT-003",
+      "tahap": 1,
+      "soalan": "Ayah membeli se_______ kereta baharu berwarna biru.",
+      "pilihan": [
+        "ekor",
+        "buah",
+        "batang",
+        "keping"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Penjodoh bilangan 'buah' digunakan untuk benda yang besar dan berbentuk seperti kereta, rumah, buku, dan meja."
+    },
+    {
+      "id": "BMT-004",
+      "tahap": 1,
+      "soalan": "Adik membela dua _______ kucing yang sangat comel.",
+      "pilihan": [
+        "orang",
+        "buah",
+        "ekor",
+        "biji"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Penjodoh bilangan 'ekor' digunakan khusus untuk semua jenis haiwan."
+    },
+    {
+      "id": "BMT-005",
+      "tahap": 1,
+      "soalan": "Bunga mawar itu berbau sangat _______.",
+      "pilihan": [
+        "masin",
+        "wangi",
+        "tumpul",
+        "bising"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'Wangi' ialah Kata Adjektif pancaindera bau yang menerangkan bau harum bunga."
+    },
+    {
+      "id": "BMT-006",
+      "tahap": 1,
+      "soalan": "_______ nama guru kelas kamu?",
+      "pilihan": [
+        "Di manakah",
+        "Siapakah",
+        "Bilakah",
+        "Berapakah"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Kata tanya 'Siapakah' digunakan untuk menanyakan orang atau nama seseorang."
+    },
+    {
+      "id": "BMT-007",
+      "tahap": 1,
+      "soalan": "Ali _______ Abu pergi ke padang untuk bermain bola sepak.",
+      "pilihan": [
+        "tetapi",
+        "dan",
+        "atau",
+        "kerana"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Kata hubung 'dan' digunakan untuk menggabungkan dua perkara atau orang yang sama kedudukannya."
+    },
+    {
+      "id": "BMT-008",
+      "tahap": 1,
+      "soalan": "Buku cerita itu terletak _______ atas meja belajar.",
+      "pilihan": [
+        "ke",
+        "di",
+        "dari",
+        "daripada"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Kata sendi nama 'di' digunakan khusus untuk menunjukkan tempat atau kedudukan sesuatu benda."
+    },
+    {
+      "id": "BMT-009",
+      "tahap": 1,
+      "soalan": "Kakak memotong sayur menggunakan se_______ pisau yang tajam.",
+      "pilihan": [
+        "batang",
+        "bilah",
+        "helai",
+        "kuntum"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Penjodoh bilangan 'bilah' digunakan untuk benda yang tajam dan runcing seperti pisau, gunting, kapak, dan parang."
+    },
+    {
+      "id": "BMT-010",
+      "tahap": 1,
+      "soalan": "_______, cantiknya lukisan pemandangan ini!",
+      "pilihan": [
+        "Aduh",
+        "Wah",
+        "Cis",
+        "Eh"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Kata seru 'Wah' digunakan untuk menyatakan perasaan kagum atau hairan terhadap sesuatu yang cantik atau hebat."
+    },
+    {
+      "id": "BMT-011",
+      "tahap": 1,
+      "soalan": "Aminah tidak hadir ke sekolah _______ dia demam panas.",
+      "pilihan": [
+        "sambil",
+        "kerana",
+        "atau",
+        "lalu"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Kata hubung 'kerana' digunakan untuk menerangkan sebab sesuatu perkara berlaku."
+    },
+    {
+      "id": "BMT-012",
+      "tahap": 1,
+      "soalan": "“_______ tolong tutup pintu itu,” kata Cikgu Aini kepada muridnya.",
+      "pilihan": [
+        "Jangan",
+        "Sila",
+        "Usah",
+        "Minta"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Kata perintah 'Sila' digunakan untuk mempersilakan atau menyuruh seseorang melakukan sesuatu dengan sopan."
+    },
+    {
+      "id": "BMT-013",
+      "tahap": 1,
+      "soalan": "Keluarga saya akan bercuti _______ Kota Kinabalu pada hujung minggu ini.",
+      "pilihan": [
+        "di",
+        "ke",
+        "pada",
+        "oleh"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Kata sendi nama 'ke' digunakan untuk menunjukkan arah atau tempat yang dituju."
+    },
+    {
+      "id": "BMT-014",
+      "tahap": 1,
+      "soalan": "Nenek memakai se_______ baju kurung baharu pada Hari Raya.",
+      "pilihan": [
+        "pasang",
+        "pucuk",
+        "utas",
+        "tangkai"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Penjodoh bilangan 'pasang' digunakan untuk benda yang berpasangan seperti baju kurung, kasut, dan stoking."
+    },
+    {
+      "id": "BMT-015",
+      "tahap": 1,
+      "soalan": "“_______ akan menyertai pertandingan melukis itu,” kata Danial dan Faris.",
+      "pilihan": [
+        "Saya",
+        "Kami",
+        "Beliau",
+        "Baginda"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Kata ganti nama diri pertama 'Kami' merujuk kepada diri sendiri bersama rakan (tidak termasuk pendengar)."
+    },
+    {
+      "id": "BMT-016",
+      "tahap": 2,
+      "soalan": "Meja belajar yang kukuh itu diperbuat _______ kayu jati.",
+      "pilihan": [
+        "dari",
+        "daripada",
+        "pada",
+        "kepada"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'Daripada' digunakan untuk punca/asal bahan, orang, dan perbandingan; manakala 'dari' digunakan untuk arah, tempat, dan masa (ATM)."
+    },
+    {
+      "id": "BMT-017",
+      "tahap": 2,
+      "soalan": "Perhimpunan mingguan sekolah bermula _______ pukul 7:30 pagi.",
+      "pilihan": [
+        "di",
+        "pada",
+        "ke",
+        "dalam"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Kata sendi nama 'pada' digunakan di hadapan kata nama yang menunjukkan waktu atau masa."
+    },
+    {
+      "id": "BMT-018",
+      "tahap": 2,
+      "soalan": "Sultan itu amat disayangi oleh rakyat kerana _______ seorang pemerintah yang adil.",
+      "pilihan": [
+        "beliau",
+        "baginda",
+        "patik",
+        "beta"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Kata ganti nama diri ketiga 'Baginda' digunakan khusus untuk merujuk kepada raja, sultan, atau rasul."
+    },
+    {
+      "id": "BMT-019",
+      "tahap": 2,
+      "soalan": "Kakak mendengar radio _______ mengulang kaji pelajaran di biliknya.",
+      "pilihan": [
+        "walaupun",
+        "sambil",
+        "supaya",
+        "jika"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Kata hubung 'sambil' digunakan untuk menggabungkan dua perbuatan yang dilakukan serentak."
+    },
+    {
+      "id": "BMT-020",
+      "tahap": 2,
+      "soalan": "Ayah memetik se_______ kelapa muda untuk dihidangkan kepada tetamu.",
+      "pilihan": [
+        "sisir",
+        "tandan",
+        "gugus",
+        "rumpun"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Penjodoh bilangan 'tandan' digunakan untuk buah yang bertangkai banyak pada satu tangkai besar seperti kelapa, pisang, dan kelapa sawit."
+    },
+    {
+      "id": "BMT-021",
+      "tahap": 2,
+      "soalan": "Baju itu _______ mahal, tetapi sangat selesa dipakai.",
+      "pilihan": [
+        "bukan",
+        "tidak",
+        "jangan",
+        "tiada"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Kata nafi 'tidak' digunakan di hadapan kata kerja dan kata adjektif (mahal), manakala 'bukan' di hadapan kata nama dan frasa sendi nama."
+    },
+    {
+      "id": "BMT-022",
+      "tahap": 2,
+      "soalan": "Lelaki yang memakai baju biru itu _______ abang saya.",
+      "pilihan": [
+        "tidak",
+        "bukan",
+        "jangan",
+        "usah"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Kata nafi 'bukan' digunakan kerana perkataan selepasnya ialah frasa nama ('abang saya')."
+    },
+    {
+      "id": "BMT-023",
+      "tahap": 2,
+      "soalan": "Kita mestilah rajin membaca buku _______ ilmu pengetahuan kita semakin bertambah.",
+      "pilihan": [
+        "tetapi",
+        "supaya",
+        "melainkan",
+        "kecuali"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Kata hubung 'supaya' (atau 'agar') digunakan untuk menyatakan tujuan atau harapan."
+    },
+    {
+      "id": "BMT-024",
+      "tahap": 2,
+      "soalan": "Surat jemputan itu telah diserahkan _______ Encik Roslan semalam.",
+      "pilihan": [
+        "ke",
+        "kepada",
+        "di",
+        "pada"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Kata sendi nama 'kepada' digunakan di hadapan kata nama yang merujuk kepada manusia, haiwan, atau institusi."
+    },
+    {
+      "id": "BMT-025",
+      "tahap": 2,
+      "soalan": "Encik Rahman ialah guru besar sekolah kami. _______ sangat tegas tetapi penyayang.",
+      "pilihan": [
+        "Dia",
+        "Beliau",
+        "Mereka",
+        "Baginda"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Kata ganti nama diri ketiga 'Beliau' digunakan sebagai tanda hormat untuk orang yang dihormati seperti guru, doktor, dan ibu bapa."
+    },
+    {
+      "id": "BMT-026",
+      "tahap": 2,
+      "soalan": "Manakah antara berikut merupakan Ayat Pasif?",
+      "pilihan": [
+        "Adik menendang bola itu.",
+        "Bola itu ditendang oleh adik.",
+        "Adik sedang bermain bola.",
+        "Siapakah yang menendang bola itu?"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Ayat pasif mengutamakan objek ('Bola itu') sebagai subjek ayat dan biasanya menggunakan kata kerja berimbuhan 'di-' diikuti 'oleh'."
+    },
+    {
+      "id": "BMT-027",
+      "tahap": 2,
+      "soalan": "Di belakang rumah nenek terdapat beberapa _______ serai yang hidup subur.",
+      "pilihan": [
+        "jambak",
+        "rumpun",
+        "kawan",
+        "berkas"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Penjodoh bilangan 'rumpun' digunakan untuk tumbuhan yang tumbuh berkelompok rapat seperti serai, buluh, tebu, dan lalang."
+    },
+    {
+      "id": "BMT-028",
+      "tahap": 2,
+      "soalan": "_______ hari hujan lebat, pasukan pengakap itu tetap meneruskan latihan.",
+      "pilihan": [
+        "Kerana",
+        "Walaupun",
+        "Supaya",
+        "Sambil"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Kata hubung 'Walaupun' digunakan untuk menunjukkan maksud pertentangan keadaan."
+    },
+    {
+      "id": "BMT-029",
+      "tahap": 2,
+      "soalan": "Pilih ayat yang menggunakan kata pemeri 'ialah' dengan BETUL.",
+      "pilihan": [
+        "Hadiah itu ialah untuk ibu.",
+        "Hobi saya ialah membaca buku cerita.",
+        "Rumah itu ialah sangat besar.",
+        "Dia ialah sedang tidur."
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Kata pemeri 'ialah' hadir di hadapan frasa nama, manakala 'adalah' hadir di hadapan frasa adjektif dan frasa sendi nama."
+    },
+    {
+      "id": "BMT-030",
+      "tahap": 2,
+      "soalan": "Pilih ayat yang betul tatabahasanya.",
+      "pilihan": [
+        "Semua murid-murid diminta beratur.",
+        "Semua murid diminta beratur di tapak perhimpunan.",
+        "Para-para guru sedang bermesyuarat.",
+        "Pelbagai jenis-jenis kuih dijual di situ."
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Kata bilangan jamak seperti 'semua', 'para', dan 'pelbagai' tidak perlu diikuti dengan kata ganda (elakkan 'semua murid-murid')."
+    }
+  ]
+}

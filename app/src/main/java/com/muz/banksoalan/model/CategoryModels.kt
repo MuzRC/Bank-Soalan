@@ -171,6 +171,51 @@ object CategoryCatalog {
                     accentColor = SkyBlue
                 )
             )
+        ),
+        MainCategory(
+            id = "bm",
+            title = "Bahasa Melayu",
+            subtitle = "Bahasa Melayu Sekolah Rendah KSSR (Tahun 1 - 6)",
+            emoji = "📚",
+            accentColor = SoftPurple,
+            subCategories = listOf(
+                SubCategory(
+                    id = "tatabahasa",
+                    parentId = "bm",
+                    title = "Tatabahasa",
+                    subtitle = "Kata Nama, Kata Kerja, Penjodoh Bilangan, Kata Hubung & Sendi",
+                    emoji = "📝",
+                    jsonRelativePath = "bm/tatabahasa.json",
+                    accentColor = SoftPurple
+                ),
+                SubCategory(
+                    id = "peribahasa",
+                    parentId = "bm",
+                    title = "Simpulan Bahasa & Peribahasa",
+                    subtitle = "Simpulan Bahasa Popular & Peribahasa Sekolah Rendah",
+                    emoji = "💬",
+                    jsonRelativePath = "bm/peribahasa.json",
+                    accentColor = Color(0xFFEC407A)
+                ),
+                SubCategory(
+                    id = "kosa_kata",
+                    parentId = "bm",
+                    title = "Sinonim & Antonim",
+                    subtitle = "Kata Seerti, Kata Berlawan & Perbendaharaan Kata",
+                    emoji = "🔄",
+                    jsonRelativePath = "bm/kosa_kata.json",
+                    accentColor = MintGreen
+                ),
+                SubCategory(
+                    id = "ejaan",
+                    parentId = "bm",
+                    title = "Ejaan & Imbuhan",
+                    subtitle = "Ejaan Tepat DBP, Kata Majmuk, Kata Ganda & Imbuhan",
+                    emoji = "✍️",
+                    jsonRelativePath = "bm/ejaan.json",
+                    accentColor = WarmOrange
+                )
+            )
         )
     )
 }
