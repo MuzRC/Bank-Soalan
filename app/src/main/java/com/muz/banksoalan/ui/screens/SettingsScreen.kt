@@ -31,6 +31,7 @@ import androidx.compose.material.icons.rounded.CheckCircle
 import androidx.compose.material.icons.rounded.CloudDownload
 import androidx.compose.material.icons.rounded.Code
 import androidx.compose.material.icons.rounded.Download
+import androidx.compose.material.icons.rounded.History
 import androidx.compose.material.icons.rounded.Lock
 import androidx.compose.material.icons.rounded.OpenInNew
 import androidx.compose.material.icons.rounded.Refresh
@@ -78,6 +79,7 @@ import com.muz.banksoalan.data.ApkDownloadProgress
 import com.muz.banksoalan.data.ApkDownloadStatus
 import com.muz.banksoalan.data.ApkUpdateInfo
 import com.muz.banksoalan.data.DevSecurityManager
+import com.muz.banksoalan.data.LastUpdateRecord
 import com.muz.banksoalan.data.QuestionRepository
 import com.muz.banksoalan.data.UpdateManager
 import com.muz.banksoalan.model.CategoryCatalog
@@ -109,6 +111,8 @@ fun SettingsScreen(
     var isCheckingUpdate by remember { mutableStateOf(false) }
     var updateStatusText by remember { mutableStateOf<String?>(null) }
     var pendingApkInfo by remember { mutableStateOf<ApkUpdateInfo?>(null) }
+    var lastUpdateRecord by remember { mutableStateOf(updateManager.loadLastUpdateRecord()) }
+    var showAllSyncedTopics by remember { mutableStateOf(false) }
 
     var showPinDialog by remember { mutableStateOf(false) }
     var showDevMenuDialog by remember { mutableStateOf(false) }
@@ -152,7 +156,7 @@ fun SettingsScreen(
                 .padding(18.dp),
             verticalArrangement = Arrangement.spacedBy(16.dp)
         ) {
-            // 1. Bahagian Kemas Kini Manual (OTA Bank Soalan + Bar Kemajuan Muat Turun + Pasang APK Sekarang)
+            // 1. Bahagian Kemas Kini Manual (OTA Bank Soalan + Nota Keluaran Terakhir + Bar Kemajuan + Pasang APK)
             Card(
                 modifier = Modifier.fillMaxWidth(),
                 shape = RoundedCornerShape(22.dp),
@@ -194,6 +198,8 @@ fun SettingsScreen(
                                     result.onSuccess { res ->
                                         updateStatusText = res.summaryMessage
                                         pendingApkInfo = res.apkUpdate
+                                        lastUpdateRecord = res.lastUpdateRecord
+                                        showAllSyncedTopics = false
                                     }.onFailure { err ->
                                         updateStatusText = err.message ?: "Gagal menyemak kemas kini."
                                     }
@@ -237,6 +243,18 @@ fun SettingsScreen(
                                 fontWeight = FontWeight.Medium
                             )
                         }
+                    }
+
+                    // Kotak Kemas Kini Terakhir (Kekal dipaparkan walaupun aplikasi sudah terkini & ketika luar talian)
+                    if (lastUpdateRecord.hasData) {
+                        LastUpdateSummaryBox(
+                            record = lastUpdateRecord,
+                            showAllTopics = showAllSyncedTopics,
+                            onToggleShowAllTopics = {
+                                onPlayClick()
+                                showAllSyncedTopics = !showAllSyncedTopics
+                            }
+                        )
                     }
 
                     // A. Paparan Bar Kemajuan Semasa Muat Turun APK Berjalan
@@ -428,7 +446,7 @@ fun SettingsScreen(
                         }
                     }
 
-                    // D. Kad Versi Baharu Tersedia (Dipaparkan apabila belum dimuat turun untuk versi tersebut)
+                    // D. Kad Versi Baharu Tersedia
                     pendingApkInfo?.let { apk ->
                         val sameVersionAlreadyReady = isApkReadyToInstall &&
                             apkDownloadProgress.versionCode == apk.versionCode
@@ -625,6 +643,154 @@ fun SettingsScreen(
             devSecurityManager = devSecurityManager,
             onDismiss = { showDevMenuDialog = false }
         )
+    }
+}
+
+@Composable
+private fun LastUpdateSummaryBox(
+    record: LastUpdateRecord,
+    showAllTopics: Boolean,
+    onToggleShowAllTopics: () -> Unit
+) {
+    Column(
+        modifier = Modifier
+            .fillMaxWidth()
+            .clip(RoundedCornerShape(16.dp))
+            .background(Color(0xFFFBF8F1))
+            .border(1.dp, Color(0xFFE7DFCF), RoundedCornerShape(16.dp))
+            .padding(14.dp),
+        verticalArrangement = Arrangement.spacedBy(8.dp)
+    ) {
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            Icon(
+                imageVector = Icons.Rounded.History,
+                contentDescription = null,
+                tint = DeepSkyBlue,
+                modifier = Modifier.size(18.dp)
+            )
+            Spacer(modifier = Modifier.width(6.dp))
+            Text(
+                text = "Kemas Kini Terakhir",
+                style = MaterialTheme.typography.titleMedium,
+                fontWeight = FontWeight.ExtraBold,
+                fontSize = 14.sp,
+                color = DeepSkyBlue
+            )
+        }
+
+        if (record.apkVersionName.isNotBlank()) {
+            val buildLabel = if (record.apkVersionCode > 0) " (Build ${record.apkVersionCode})" else ""
+            val dateSuffix = if (record.apkUpdatedAt.isNotBlank()) " • ${record.apkUpdatedAt}" else ""
+            Text(
+                text = "Aplikasi: v${record.apkVersionName}$buildLabel$dateSuffix",
+                style = MaterialTheme.typography.bodyMedium,
+                fontWeight = FontWeight.Bold,
+                fontSize = 13.sp,
+                color = Color(0xFF263238)
+            )
+        }
+
+        if (record.apkReleaseNotes.isNotBlank()) {
+            Column(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .clip(RoundedCornerShape(12.dp))
+                    .background(Color.White)
+                    .padding(10.dp),
+                verticalArrangement = Arrangement.spacedBy(3.dp)
+            ) {
+                Text(
+                    text = "Nota Keluaran",
+                    fontSize = 11.sp,
+                    fontWeight = FontWeight.ExtraBold,
+                    color = WarmOrange
+                )
+                Text(
+                    text = record.apkReleaseNotes,
+                    style = MaterialTheme.typography.bodyMedium,
+                    fontSize = 12.sp,
+                    lineHeight = 18.sp,
+                    color = Color(0xFF37474F)
+                )
+            }
+        }
+
+        HorizontalDivider(color = Color(0xFFE7DFCF))
+
+        Text(
+            text = "Segerakan Bank Soalan (OTA)",
+            fontSize = 12.sp,
+            fontWeight = FontWeight.ExtraBold,
+            color = MintGreen
+        )
+
+        val bankCountLine = buildString {
+            if (record.totalManifestFiles > 0) {
+                append("${record.totalManifestFiles} fail sub-topik")
+                if (record.totalManifestQuestions > 0) {
+                    append(" (${record.totalManifestQuestions} soalan)")
+                }
+            }
+            if (record.lastCheckedAt.isNotBlank()) {
+                if (isNotEmpty()) append(" • ")
+                append("Disemak pada ${record.lastCheckedAt}")
+            }
+        }
+        if (bankCountLine.isNotEmpty()) {
+            Text(
+                text = bankCountLine,
+                style = MaterialTheme.typography.bodyMedium,
+                fontSize = 12.sp,
+                color = Color(0xFF546E7A)
+            )
+        }
+
+        if (record.lastSyncedSubTopics.isNotEmpty()) {
+            val syncedHeader = if (record.lastSyncedAt.isNotBlank()) {
+                "Sub-topik Terkini Dikemas Kini (${record.lastSyncedSubTopics.size} fail • ${record.lastSyncedAt}):"
+            } else {
+                "Sub-topik Terkini Dikemas Kini (${record.lastSyncedSubTopics.size} fail):"
+            }
+            Text(
+                text = syncedHeader,
+                fontSize = 12.sp,
+                fontWeight = FontWeight.Bold,
+                color = Color(0xFF37474F)
+            )
+
+            val visibleTopics = if (showAllTopics || record.lastSyncedSubTopics.size <= 5) {
+                record.lastSyncedSubTopics
+            } else {
+                record.lastSyncedSubTopics.take(5)
+            }
+
+            Column(verticalArrangement = Arrangement.spacedBy(2.dp)) {
+                visibleTopics.forEach { topic ->
+                    Text(
+                        text = "• $topic",
+                        fontSize = 12.sp,
+                        color = Color(0xFF455A64)
+                    )
+                }
+            }
+
+            if (record.lastSyncedSubTopics.size > 5) {
+                Text(
+                    text = if (showAllTopics) {
+                        "Sembunyikan senarai"
+                    } else {
+                        "Lihat semua ${record.lastSyncedSubTopics.size} sub-topik..."
+                    },
+                    fontSize = 12.sp,
+                    fontWeight = FontWeight.ExtraBold,
+                    color = SkyBlue,
+                    modifier = Modifier
+                        .clip(RoundedCornerShape(8.dp))
+                        .clickable(onClick = onToggleShowAllTopics)
+                        .padding(vertical = 2.dp)
+                )
+            }
+        }
     }
 }
 

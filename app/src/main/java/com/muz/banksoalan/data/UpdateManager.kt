@@ -9,13 +9,18 @@ import android.os.Environment
 import android.provider.Settings
 import androidx.core.content.FileProvider
 import com.muz.banksoalan.BuildConfig
+import com.muz.banksoalan.model.CategoryCatalog
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
+import org.json.JSONArray
 import org.json.JSONObject
 import java.io.File
 import java.net.HttpURLConnection
 import java.net.URL
+import java.text.SimpleDateFormat
+import java.util.Date
 import java.util.Locale
+import java.util.TimeZone
 
 data class ApkUpdateInfo(
     val versionCode: Int,
@@ -25,12 +30,30 @@ data class ApkUpdateInfo(
     val updatedAt: String
 )
 
+data class LastUpdateRecord(
+    val apkVersionCode: Int = 0,
+    val apkVersionName: String = "",
+    val apkReleaseNotes: String = "",
+    val apkUpdatedAt: String = "",
+    val lastCheckedAt: String = "",
+    val totalManifestFiles: Int = 0,
+    val totalManifestQuestions: Int = 0,
+    val manifestUpdatedAt: String = "",
+    val lastSyncedAt: String = "",
+    val lastSyncedSubTopics: List<String> = emptyList()
+) {
+    val hasData: Boolean
+        get() = apkVersionName.isNotBlank() || lastCheckedAt.isNotBlank() || lastSyncedSubTopics.isNotEmpty()
+}
+
 data class UpdateCheckResult(
     val apkUpdate: ApkUpdateInfo?,
     val apkUpToDate: Boolean,
     val syncedQuestionFiles: Int,
+    val syncedSubTopics: List<String>,
     val totalManifestFiles: Int,
-    val summaryMessage: String
+    val summaryMessage: String,
+    val lastUpdateRecord: LastUpdateRecord
 )
 
 enum class ApkDownloadStatus {
@@ -58,14 +81,81 @@ class UpdateManager(
     private val appContext = context.applicationContext
     private val prefs = appContext.getSharedPreferences(PREFS_UPDATE, Context.MODE_PRIVATE)
 
+    fun loadLastUpdateRecord(): LastUpdateRecord {
+        val syncedList = mutableListOf<String>()
+        val rawSynced = prefs.getString(KEY_LAST_SYNCED_TOPICS_JSON, null)
+        if (!rawSynced.isNullOrBlank()) {
+            try {
+                val arr = JSONArray(rawSynced)
+                for (i in 0 until arr.length()) {
+                    val item = arr.optString(i, "").trim()
+                    if (item.isNotEmpty()) syncedList.add(item)
+                }
+            } catch (_: Exception) {
+            }
+        }
+        return LastUpdateRecord(
+            apkVersionCode = prefs.getInt(KEY_LAST_APK_VERSION_CODE, 0),
+            apkVersionName = prefs.getString(KEY_LAST_APK_VERSION_NAME, "") ?: "",
+            apkReleaseNotes = prefs.getString(KEY_LAST_APK_RELEASE_NOTES, "") ?: "",
+            apkUpdatedAt = prefs.getString(KEY_LAST_APK_UPDATED_AT, "") ?: "",
+            lastCheckedAt = prefs.getString(KEY_LAST_CHECKED_AT, "") ?: "",
+            totalManifestFiles = prefs.getInt(KEY_LAST_TOTAL_MANIFEST_FILES, 0),
+            totalManifestQuestions = prefs.getInt(KEY_LAST_TOTAL_MANIFEST_QUESTIONS, 0),
+            manifestUpdatedAt = prefs.getString(KEY_LAST_MANIFEST_UPDATED_AT, "") ?: "",
+            lastSyncedAt = prefs.getString(KEY_LAST_SYNCED_AT, "") ?: "",
+            lastSyncedSubTopics = syncedList
+        )
+    }
+
+    private fun saveLastUpdateRecord(record: LastUpdateRecord) {
+        val arr = JSONArray()
+        record.lastSyncedSubTopics.forEach { arr.put(it) }
+        prefs.edit()
+            .putInt(KEY_LAST_APK_VERSION_CODE, record.apkVersionCode)
+            .putString(KEY_LAST_APK_VERSION_NAME, record.apkVersionName)
+            .putString(KEY_LAST_APK_RELEASE_NOTES, record.apkReleaseNotes)
+            .putString(KEY_LAST_APK_UPDATED_AT, record.apkUpdatedAt)
+            .putString(KEY_LAST_CHECKED_AT, record.lastCheckedAt)
+            .putInt(KEY_LAST_TOTAL_MANIFEST_FILES, record.totalManifestFiles)
+            .putInt(KEY_LAST_TOTAL_MANIFEST_QUESTIONS, record.totalManifestQuestions)
+            .putString(KEY_LAST_MANIFEST_UPDATED_AT, record.manifestUpdatedAt)
+            .putString(KEY_LAST_SYNCED_AT, record.lastSyncedAt)
+            .putString(KEY_LAST_SYNCED_TOPICS_JSON, arr.toString())
+            .apply()
+    }
+
+    private fun resolveSubTopicDisplayName(relativePath: String): String {
+        val normalized = relativePath.trim().removePrefix("bank_soalan/")
+        for (main in CategoryCatalog.mainCategories) {
+            for (sub in main.subCategories) {
+                if (sub.jsonRelativePath.equals(normalized, ignoreCase = true)) {
+                    return "${main.title} — ${sub.title}"
+                }
+            }
+        }
+        return normalized.removeSuffix(".json")
+    }
+
     suspend fun checkAllUpdates(): Result<UpdateCheckResult> = withContext(Dispatchers.IO) {
         try {
+            val previousRecord = loadLastUpdateRecord()
+            val nowFormatted = formatCurrentLocalTimestamp()
+
             // 1. Semak OTA Bank Soalan (manifest.json)
             var syncedCount = 0
             var totalManifestFiles = 0
+            var totalManifestQuestions = 0
+            var manifestUpdatedAt = previousRecord.manifestUpdatedAt
+            val newlySyncedTopics = mutableListOf<String>()
+
             try {
                 val manifestRaw = fetchUrlText(MANIFEST_RAW_URL)
                 val manifestObj = JSONObject(manifestRaw)
+                val rawManifestDate = manifestObj.optString("updatedAt", manifestObj.optString("generatedAt", ""))
+                if (rawManifestDate.isNotBlank()) {
+                    manifestUpdatedAt = formatRemoteTimestamp(rawManifestDate)
+                }
                 val filesObj = manifestObj.optJSONObject("files")
                 if (filesObj != null) {
                     val keys = filesObj.keys()
@@ -75,6 +165,9 @@ class UpdateManager(
                         val entry = filesObj.getJSONObject(relPath)
                         val remoteVersion = entry.optInt("version", 1)
                         val remoteSha = entry.optString("sha256", "")
+                        val remoteQCount = entry.optInt("count", entry.optInt("questionCount", 0))
+                        totalManifestQuestions += remoteQCount
+
                         val localVersion = prefs.getInt("qver_$relPath", 0)
                         val localSha = prefs.getString("qsha_$relPath", "") ?: ""
 
@@ -91,6 +184,7 @@ class UpdateManager(
                                     .putString("qsha_$relPath", remoteSha)
                                     .apply()
                                 syncedCount += 1
+                                newlySyncedTopics.add(resolveSubTopicDisplayName(relPath))
                             }
                         }
                     }
@@ -103,10 +197,17 @@ class UpdateManager(
             val versionRaw = fetchUrlText(VERSION_RAW_URL)
             val vObj = JSONObject(versionRaw)
             val remoteCode = vObj.optInt("versionCode", 0)
-            val remoteName = vObj.optString("versionName", "1.0.0")
+            val remoteName = vObj.optString("versionName", BuildConfig.VERSION_NAME)
             val apkUrl = vObj.optString("apkUrl", vObj.optString("downloadUrl", ""))
-            val notes = vObj.optString("releaseNotes", "")
-            val updatedAt = vObj.optString("updatedAt", "")
+            val notes = vObj.optString("releaseNotes", "").trim()
+                .ifEmpty { vObj.optString("notes", "").trim() }
+                .ifEmpty { vObj.optString("changelog", "").trim() }
+            val rawUpdatedAt = vObj.optString("updatedAt", "").trim()
+            val formattedApkUpdatedAt = if (rawUpdatedAt.isNotEmpty()) {
+                formatRemoteTimestamp(rawUpdatedAt)
+            } else {
+                previousRecord.apkUpdatedAt
+            }
 
             val hasNewApk = remoteCode > BuildConfig.VERSION_CODE && apkUrl.isNotBlank()
             val apkInfo = if (hasNewApk) {
@@ -115,11 +216,36 @@ class UpdateManager(
                     versionName = remoteName,
                     apkUrl = apkUrl,
                     releaseNotes = notes,
-                    updatedAt = updatedAt
+                    updatedAt = formattedApkUpdatedAt
                 )
             } else {
                 null
             }
+
+            val finalSyncedTopics = if (newlySyncedTopics.isNotEmpty()) {
+                newlySyncedTopics.sorted()
+            } else {
+                previousRecord.lastSyncedSubTopics
+            }
+            val finalSyncedAt = if (newlySyncedTopics.isNotEmpty()) {
+                nowFormatted
+            } else {
+                previousRecord.lastSyncedAt
+            }
+
+            val updatedRecord = LastUpdateRecord(
+                apkVersionCode = if (remoteCode > 0) remoteCode else BuildConfig.VERSION_CODE,
+                apkVersionName = remoteName.ifBlank { BuildConfig.VERSION_NAME },
+                apkReleaseNotes = notes.ifBlank { previousRecord.apkReleaseNotes },
+                apkUpdatedAt = formattedApkUpdatedAt,
+                lastCheckedAt = nowFormatted,
+                totalManifestFiles = if (totalManifestFiles > 0) totalManifestFiles else previousRecord.totalManifestFiles,
+                totalManifestQuestions = if (totalManifestQuestions > 0) totalManifestQuestions else previousRecord.totalManifestQuestions,
+                manifestUpdatedAt = manifestUpdatedAt,
+                lastSyncedAt = finalSyncedAt,
+                lastSyncedSubTopics = finalSyncedTopics
+            )
+            saveLastUpdateRecord(updatedRecord)
 
             val summary = buildString {
                 if (apkInfo != null) {
@@ -139,8 +265,10 @@ class UpdateManager(
                     apkUpdate = apkInfo,
                     apkUpToDate = apkInfo == null,
                     syncedQuestionFiles = syncedCount,
+                    syncedSubTopics = newlySyncedTopics.sorted(),
                     totalManifestFiles = totalManifestFiles,
-                    summaryMessage = summary
+                    summaryMessage = summary,
+                    lastUpdateRecord = updatedRecord
                 )
             )
         } catch (e: Exception) {
@@ -294,7 +422,6 @@ class UpdateManager(
                         versionCode = readyVersionCode
                     )
                 } else {
-                    // Aplikasi sudah dikemas kini ke versi ini -> bersihkan fail APK lama
                     readyFile.delete()
                     clearReadyApk()
                 }
@@ -390,6 +517,36 @@ class UpdateManager(
         }
     }
 
+    private fun formatCurrentLocalTimestamp(): String {
+        val fmt = SimpleDateFormat("dd/MM/yyyy, HH:mm", Locale.US)
+        return fmt.format(Date())
+    }
+
+    private fun formatRemoteTimestamp(raw: String): String {
+        val patterns = listOf(
+            "yyyy-MM-dd'T'HH:mm:ss'Z'",
+            "yyyy-MM-dd'T'HH:mm:ss.SSS'Z'",
+            "yyyy-MM-dd'T'HH:mm:ssXXX",
+            "yyyy-MM-dd HH:mm:ss"
+        )
+        for (pattern in patterns) {
+            try {
+                val parser = SimpleDateFormat(pattern, Locale.US).apply {
+                    if (pattern.endsWith("'Z'") || pattern == "yyyy-MM-dd HH:mm:ss") {
+                        timeZone = TimeZone.getTimeZone("UTC")
+                    }
+                }
+                val parsed = parser.parse(raw)
+                if (parsed != null) {
+                    val out = SimpleDateFormat("dd/MM/yyyy, HH:mm", Locale.US)
+                    return out.format(parsed)
+                }
+            } catch (_: Exception) {
+            }
+        }
+        return raw
+    }
+
     companion object {
         private const val PREFS_UPDATE = "bank_soalan_update_prefs"
         private const val KEY_PENDING_DOWNLOAD_ID = "pending_download_id"
@@ -400,6 +557,17 @@ class UpdateManager(
         private const val KEY_READY_APK_FILENAME = "ready_apk_filename"
         private const val KEY_READY_APK_VERSION_NAME = "ready_apk_version_name"
         private const val KEY_READY_APK_VERSION_CODE = "ready_apk_version_code"
+
+        private const val KEY_LAST_APK_VERSION_CODE = "last_apk_version_code"
+        private const val KEY_LAST_APK_VERSION_NAME = "last_apk_version_name"
+        private const val KEY_LAST_APK_RELEASE_NOTES = "last_apk_release_notes"
+        private const val KEY_LAST_APK_UPDATED_AT = "last_apk_updated_at"
+        private const val KEY_LAST_CHECKED_AT = "last_checked_at"
+        private const val KEY_LAST_TOTAL_MANIFEST_FILES = "last_total_manifest_files"
+        private const val KEY_LAST_TOTAL_MANIFEST_QUESTIONS = "last_total_manifest_questions"
+        private const val KEY_LAST_MANIFEST_UPDATED_AT = "last_manifest_updated_at"
+        private const val KEY_LAST_SYNCED_AT = "last_synced_at"
+        private const val KEY_LAST_SYNCED_TOPICS_JSON = "last_synced_topics_json"
 
         const val GITHUB_REPO_URL = "https://github.com/MuzRC/Bank-Soalan"
         const val GITHUB_ISSUES_URL = "https://github.com/MuzRC/Bank-Soalan/issues"
