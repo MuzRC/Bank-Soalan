@@ -1,0 +1,397 @@
+{
+  "kategori": "arab",
+  "sub_kategori": "alam",
+  "tajuk": "Haiwan, Buah & Warna",
+  "soalan": [
+    {
+      "id": "ARA-001",
+      "tahap": 1,
+      "soalan": "Apakah maksud nama haiwan 'قِطٌّ'?",
+      "pilihan": [
+        "Kucing",
+        "Arnab",
+        "Ikan",
+        "Ayam"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "'Qittun' (قِطٌّ) bermaksud kucing."
+    },
+    {
+      "id": "ARA-002",
+      "tahap": 1,
+      "soalan": "Apakah maksud perkataan 'سَمَكٌ'?",
+      "pilihan": [
+        "Burung",
+        "Ikan",
+        "Katak",
+        "Ketam"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'Samakun' (سَمَكٌ) bermaksud ikan."
+    },
+    {
+      "id": "ARA-003",
+      "tahap": 1,
+      "soalan": "Apakah maksud perkataan 'طَائِرٌ'?",
+      "pilihan": [
+        "Ikan",
+        "Burung",
+        "Kambing",
+        "Kuda"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'Ta'irun' (طَائِرٌ) bermaksud burung."
+    },
+    {
+      "id": "ARA-004",
+      "tahap": 1,
+      "soalan": "Apakah maksud nama haiwan 'أَسَدٌ'?",
+      "pilihan": [
+        "Gajah",
+        "Singa",
+        "Rusa",
+        "Monyet"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'Asadun' (أَسَدٌ) bermaksud singa."
+    },
+    {
+      "id": "ARA-005",
+      "tahap": 1,
+      "soalan": "Apakah perkataan Bahasa Arab bagi 'gajah'?",
+      "pilihan": [
+        "فِيلٌ",
+        "أَسَدٌ",
+        "قِطٌّ",
+        "أَرْنَبٌ"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "'Filun' (فِيلٌ) bermaksud gajah, sebagaimana nama Surah Al-Fil."
+    },
+    {
+      "id": "ARA-006",
+      "tahap": 1,
+      "soalan": "Apakah maksud nama haiwan 'بَقَرَةٌ'?",
+      "pilihan": [
+        "Kambing",
+        "Lembu betina",
+        "Itik",
+        "Unta"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'Baqaratun' (بَقَرَةٌ) bermaksud lembu betina, sebagaimana nama Surah Al-Baqarah."
+    },
+    {
+      "id": "ARA-007",
+      "tahap": 1,
+      "soalan": "Apakah maksud perkataan 'دَجَاجَةٌ'?",
+      "pilihan": [
+        "Ayam betina",
+        "Burung merpati",
+        "Angsa",
+        "Arnab"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "'Dajajatun' (دَجَاجَةٌ) bermaksud ayam betina."
+    },
+    {
+      "id": "ARA-008",
+      "tahap": 1,
+      "soalan": "Apakah maksud perkataan 'أَرْنَبٌ'?",
+      "pilihan": [
+        "Tupai",
+        "Arnab",
+        "Kura-kura",
+        "Tikus"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'Arnabun' (أَرْنَبٌ) bermaksud arnab; perkataan Bahasa Melayu 'arnab' dipinjam terus daripada Bahasa Arab."
+    },
+    {
+      "id": "ARA-009",
+      "tahap": 1,
+      "soalan": "Apakah maksud nama buah 'تُفَّاحٌ'?",
+      "pilihan": [
+        "Pisang",
+        "Epal",
+        "Anggur",
+        "Oren"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'Tuffahun' (تُفَّاحٌ) bermaksud buah epal."
+    },
+    {
+      "id": "ARA-010",
+      "tahap": 1,
+      "soalan": "Apakah perkataan Bahasa Arab bagi buah 'pisang'?",
+      "pilihan": [
+        "مَوْزٌ",
+        "عِنَبٌ",
+        "تُفَّاحٌ",
+        "تَمْرٌ"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "'Mauzun' (مَوْزٌ) bermaksud buah pisang."
+    },
+    {
+      "id": "ARA-011",
+      "tahap": 1,
+      "soalan": "Apakah maksud nama buah 'بُرْتُقَالٌ'?",
+      "pilihan": [
+        "Betik",
+        "Oren",
+        "Mangga",
+        "Tembikai"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'Burtuqalun' (بُرْتُقَالٌ) bermaksud buah oren atau limau manis."
+    },
+    {
+      "id": "ARA-012",
+      "tahap": 1,
+      "soalan": "Apakah maksud nama buah 'عِنَبٌ'?",
+      "pilihan": [
+        "Epal",
+        "Anggur",
+        "Nanas",
+        "Kurma"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'Inabun' (عِنَبٌ) bermaksud buah anggur."
+    },
+    {
+      "id": "ARA-013",
+      "tahap": 1,
+      "soalan": "Apakah maksud warna 'أَحْمَرُ'?",
+      "pilihan": [
+        "Merah",
+        "Biru",
+        "Hijau",
+        "Kuning"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "'Ahmaru' (أَحْمَرُ) bermaksud warna merah."
+    },
+    {
+      "id": "ARA-014",
+      "tahap": 1,
+      "soalan": "Apakah maksud warna 'أَزْرَقُ'?",
+      "pilihan": [
+        "Hitam",
+        "Biru",
+        "Putih",
+        "Perang"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'Azraqu' (أَزْرَقُ) bermaksud warna biru."
+    },
+    {
+      "id": "ARA-015",
+      "tahap": 1,
+      "soalan": "Apakah perkataan Bahasa Arab bagi warna 'hijau'?",
+      "pilihan": [
+        "أَحْمَرُ",
+        "أَخْضَرُ",
+        "أَصْفَرُ",
+        "أَبْيَضُ"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'Akhdaru' (أَخْضَرُ) bermaksud warna hijau."
+    },
+    {
+      "id": "ARA-016",
+      "tahap": 2,
+      "soalan": "Apakah maksud warna 'أَصْفَرُ'?",
+      "pilihan": [
+        "Kuning",
+        "Ungu",
+        "Merah jambu",
+        "Kelabu"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "'Asfaru' (أَصْفَرُ) bermaksud warna kuning."
+    },
+    {
+      "id": "ARA-017",
+      "tahap": 2,
+      "soalan": "Apakah maksud warna 'أَبْيَضُ'?",
+      "pilihan": [
+        "Hitam",
+        "Putih",
+        "Biru",
+        "Jingga"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'Abyadu' (أَبْيَضُ) bermaksud warna putih."
+    },
+    {
+      "id": "ARA-018",
+      "tahap": 2,
+      "soalan": "Apakah perkataan Bahasa Arab bagi warna 'hitam'?",
+      "pilihan": [
+        "أَبْيَضُ",
+        "أَسْوَدُ",
+        "أَزْرَقُ",
+        "أَخْضَرُ"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'Aswadu' (أَسْوَدُ) bermaksud warna hitam, contohnya Hajarul Aswad (batu hitam di Kaabah)."
+    },
+    {
+      "id": "ARA-019",
+      "tahap": 2,
+      "soalan": "Apakah maksud warna 'بُنِّيٌّ'?",
+      "pilihan": [
+        "Perang (coklat)",
+        "Merah jambu",
+        "Kuning",
+        "Biru muda"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "'Bunniyyun' (بُنِّيٌّ) bermaksud warna perang atau coklat, berasal daripada perkataan biji kopi (بُنٌّ)."
+    },
+    {
+      "id": "ARA-020",
+      "tahap": 2,
+      "soalan": "Apakah maksud warna 'وَرْدِيٌّ'?",
+      "pilihan": [
+        "Merah jambu",
+        "Hijau tua",
+        "Hitam",
+        "Putih"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "'Wardiyyun' (وَرْدِيٌّ) bermaksud warna merah jambu, diambil daripada perkataan bunga mawar (وَرْدَةٌ)."
+    },
+    {
+      "id": "ARA-021",
+      "tahap": 2,
+      "soalan": "Apakah maksud nama buah 'بِطِّيخٌ'?",
+      "pilihan": [
+        "Tembikai",
+        "Rambutan",
+        "Durian",
+        "Nanas"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "'Bittikhun' (بِطِّيخٌ) bermaksud buah tembikai."
+    },
+    {
+      "id": "ARA-022",
+      "tahap": 2,
+      "soalan": "Apakah maksud nama buah 'أَنَانَاسٌ'?",
+      "pilihan": [
+        "Epal",
+        "Nanas",
+        "Mangga",
+        "Betik"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'Ananasun' (أَنَانَاسٌ) bermaksud buah nanas."
+    },
+    {
+      "id": "ARA-023",
+      "tahap": 2,
+      "soalan": "Apakah maksud nama buah 'تَمْرٌ' yang sangat digemari ketika berbuka puasa?",
+      "pilihan": [
+        "Kurma",
+        "Kismis",
+        "Delima",
+        "Tin"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "'Tamrun' (تَمْرٌ) bermaksud buah kurma."
+    },
+    {
+      "id": "ARA-024",
+      "tahap": 2,
+      "soalan": "Apakah maksud nama sayur 'جَزَرٌ'?",
+      "pilihan": [
+        "Kubis",
+        "Lobak merah",
+        "Timun",
+        "Bayam"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'Jazarun' (جَزَرٌ) bermaksud lobak merah."
+    },
+    {
+      "id": "ARA-025",
+      "tahap": 2,
+      "soalan": "Apakah maksud nama sayur 'خِيَارٌ'?",
+      "pilihan": [
+        "Timun",
+        "Tomato",
+        "Cili",
+        "Terung"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "'Khiyarun' (خِيَارٌ) bermaksud timun."
+    },
+    {
+      "id": "ARA-026",
+      "tahap": 2,
+      "soalan": "Apakah maksud nama haiwan 'زَرَافَةٌ'?",
+      "pilihan": [
+        "Zirafah",
+        "Kuda belang",
+        "Harimau",
+        "Badak sumbu"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "'Zarafatun' (زَرَافَةٌ) bermaksud zirafah yang berleher panjang."
+    },
+    {
+      "id": "ARA-027",
+      "tahap": 2,
+      "soalan": "Apakah perkataan Bahasa Arab bagi haiwan padang pasir 'unta'?",
+      "pilihan": [
+        "جَمَلٌ",
+        "فِيلٌ",
+        "بَقَرَةٌ",
+        "أَسَدٌ"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "'Jamalun' (جَمَلٌ) bermaksud unta."
+    },
+    {
+      "id": "ARA-028",
+      "tahap": 2,
+      "soalan": "Apakah maksud nama serangga 'نَمْلَةٌ'?",
+      "pilihan": [
+        "Lebah",
+        "Semut",
+        "Rama-rama",
+        "Nyamuk"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'Namlatun' (نَمْلَةٌ) bermaksud semut, sebagaimana nama Surah An-Naml."
+    },
+    {
+      "id": "ARA-029",
+      "tahap": 2,
+      "soalan": "Apakah maksud nama serangga 'نَحْلَةٌ'?",
+      "pilihan": [
+        "Semut",
+        "Lebah",
+        "Lalat",
+        "Belalang"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'Nahlatun' (نَحْلَةٌ) bermaksud lebah penghasil madu, sebagaimana nama Surah An-Nahl."
+    },
+    {
+      "id": "ARA-030",
+      "tahap": 2,
+      "soalan": "Apakah maksud nama serangga 'فَرَاشَةٌ'?",
+      "pilihan": [
+        "Rama-rama",
+        "Labah-labah",
+        "Kumbang",
+        "Lipas"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "'Farasyatun' (فَرَاشَةٌ) bermaksud rama-rama yang bersayap indah."
+    }
+  ]
+}

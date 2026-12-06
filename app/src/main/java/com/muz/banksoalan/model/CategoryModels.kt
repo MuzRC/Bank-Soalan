@@ -351,6 +351,51 @@ object CategoryCatalog {
                     accentColor = SoftPurple
                 )
             )
+        ),
+        MainCategory(
+            id = "arab",
+            title = "Bahasa Arab",
+            subtitle = "Bahasa Arab Sekolah Rendah KSSR & KAFA (Tahun 1 - 6)",
+            emoji = "🌙",
+            accentColor = Color(0xFF00796B),
+            subCategories = listOf(
+                SubCategory(
+                    id = "nombor",
+                    parentId = "arab",
+                    title = "Nombor & Masa",
+                    subtitle = "Nombor 1 - 100, Hari dalam Seminggu, Waktu & Bulan Asas",
+                    emoji = "🔢",
+                    jsonRelativePath = "arab/nombor.json",
+                    accentColor = Color(0xFF00796B)
+                ),
+                SubCategory(
+                    id = "sekolah",
+                    parentId = "arab",
+                    title = "Keluarga & Sekolah",
+                    subtitle = "Ahli Keluarga, Peralatan Kelas, Tempat di Sekolah & Pekerjaan",
+                    emoji = "🎒",
+                    jsonRelativePath = "arab/sekolah.json",
+                    accentColor = SkyBlue
+                ),
+                SubCategory(
+                    id = "alam",
+                    parentId = "arab",
+                    title = "Haiwan, Buah & Warna",
+                    subtitle = "Nama Haiwan, Buah-buahan, Sayur-sayuran & Warna Asas",
+                    emoji = "🍎",
+                    jsonRelativePath = "arab/alam.json",
+                    accentColor = WarmOrange
+                ),
+                SubCategory(
+                    id = "tatabahasa_arab",
+                    parentId = "arab",
+                    title = "Anggota Badan & Kata Asas",
+                    subtitle = "Anggota Badan, Kata Ganti Nama, Kata Tunjuk & Ucapan Harian",
+                    emoji = "🗣️",
+                    jsonRelativePath = "arab/tatabahasa.json",
+                    accentColor = SoftPurple
+                )
+            )
         )
     )
 }

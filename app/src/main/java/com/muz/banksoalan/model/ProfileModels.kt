@@ -253,7 +253,35 @@ object AchievementCatalog {
         AchievementDef("warisan_correct_10", "warisan", "Penjaga Budaya", "Jawab 10 soalan Tokoh & Warisan Malaysia dengan betul.", "🪁", "Wau Bulan", AchievementMetric.TOTAL_CORRECT, 10),
         AchievementDef("warisan_streak_5", "warisan", "Wira Tanah Air", "Capai 5 jawapan betul berturut-turut dalam Warisan.", "✨", "Kilau Warisan", AchievementMetric.BEST_STREAK, 5),
         AchievementDef("warisan_sessions_3", "warisan", "Duta Budaya", "Tamatkan 3 sesi kuiz Tokoh & Warisan Malaysia.", "🏆", "Piala Warisan", AchievementMetric.SESSIONS_COMPLETED, 3),
-        AchievementDef("warisan_correct_30", "warisan", "Juara Warisan", "Kumpul 30 jawapan betul dalam Tokoh & Warisan Malaysia.", "👑", "Mahkota Warisan", AchievementMetric.TOTAL_CORRECT, 30)
+        AchievementDef("warisan_correct_30", "warisan", "Juara Warisan", "Kumpul 30 jawapan betul dalam Tokoh & Warisan Malaysia.", "👑", "Mahkota Warisan", AchievementMetric.TOTAL_CORRECT, 30),
+
+        // --- BAHASA ARAB: NOMBOR & MASA ---
+        AchievementDef("nombor_welcome", "nombor", "Langkah Pertama Nombor Arab", "Sedia mempelajari nombor dan masa dalam Bahasa Arab!", "🔢", "Angka Arab", AchievementMetric.PROFILE_READY, 1),
+        AchievementDef("nombor_correct_10", "nombor", "Bijak Bilangan", "Jawab 10 soalan Nombor & Masa Bahasa Arab dengan betul.", "⏱️", "Lencana Masa", AchievementMetric.TOTAL_CORRECT, 10),
+        AchievementDef("nombor_streak_5", "nombor", "Pantas Mengira Arab", "Capai 5 jawapan betul berturut-turut dalam Nombor & Masa.", "⚡", "Kilat Bilangan", AchievementMetric.BEST_STREAK, 5),
+        AchievementDef("nombor_sessions_3", "nombor", "Tekun Bilangan", "Tamatkan 3 sesi kuiz Nombor & Masa Bahasa Arab.", "🏆", "Piala Bilangan", AchievementMetric.SESSIONS_COMPLETED, 3),
+        AchievementDef("nombor_correct_30", "nombor", "Juara Nombor & Masa", "Kumpul 30 jawapan betul dalam Nombor & Masa Bahasa Arab.", "👑", "Mahkota Masa", AchievementMetric.TOTAL_CORRECT, 30),
+
+        // --- BAHASA ARAB: KELUARGA & SEKOLAH ---
+        AchievementDef("sekolah_welcome", "sekolah", "Sahabat Sekolah Arab", "Sedia mengenali ahli keluarga, sekolah dan pekerjaan!", "🎒", "Beg Ilmu", AchievementMetric.PROFILE_READY, 1),
+        AchievementDef("sekolah_correct_10", "sekolah", "Celik Perbendaharaan", "Jawab 10 soalan Keluarga & Sekolah dengan betul.", "🏫", "Lencana Madrasah", AchievementMetric.TOTAL_CORRECT, 10),
+        AchievementDef("sekolah_streak_5", "sekolah", "Ingatan Mantap", "Capai 5 jawapan betul berturut-turut dalam Keluarga & Sekolah.", "🔥", "Semangat Madrasah", AchievementMetric.BEST_STREAK, 5),
+        AchievementDef("sekolah_sessions_3", "sekolah", "Murid Cemerlang", "Tamatkan 3 sesi kuiz Keluarga & Sekolah Bahasa Arab.", "🏅", "Pingat Madrasah", AchievementMetric.SESSIONS_COMPLETED, 3),
+        AchievementDef("sekolah_correct_30", "sekolah", "Juara Keluarga & Sekolah", "Kumpul 30 jawapan betul dalam Keluarga & Sekolah.", "👑", "Mahkota Madrasah", AchievementMetric.TOTAL_CORRECT, 30),
+
+        // --- BAHASA ARAB: HAIWAN, BUAH & WARNA ---
+        AchievementDef("alam_welcome", "alam", "Pencinta Alam Arab", "Sedia mengenali haiwan, buah-buahan dan warna dalam Bahasa Arab!", "🍎", "Buah Ilmu", AchievementMetric.PROFILE_READY, 1),
+        AchievementDef("alam_correct_10", "alam", "Pintar Warna & Alam", "Jawab 10 soalan Haiwan, Buah & Warna dengan betul.", "🎨", "Palet Arab", AchievementMetric.TOTAL_CORRECT, 10),
+        AchievementDef("alam_streak_5", "alam", "Lancar Kosa Kata", "Capai 5 jawapan betul berturut-turut dalam Haiwan, Buah & Warna.", "🌟", "Bintang Alam", AchievementMetric.BEST_STREAK, 5),
+        AchievementDef("alam_sessions_3", "alam", "Penjelajah Kosa Kata", "Tamatkan 3 sesi kuiz Haiwan, Buah & Warna.", "🏆", "Piala Alam Arab", AchievementMetric.SESSIONS_COMPLETED, 3),
+        AchievementDef("alam_correct_30", "alam", "Juara Alam Arab", "Kumpul 30 jawapan betul dalam Haiwan, Buah & Warna.", "👑", "Mahkota Alam Arab", AchievementMetric.TOTAL_CORRECT, 30),
+
+        // --- BAHASA ARAB: ANGGOTA BADAN & KATA ASAS ---
+        AchievementDef("tatabahasa_arab_welcome", "tatabahasa_arab", "Penutur Cilik Arab", "Sedia menguasai anggota badan, kata ganti nama dan ucapan harian!", "🗣️", "Suara Fasih", AchievementMetric.PROFILE_READY, 1),
+        AchievementDef("tatabahasa_arab_correct_10", "tatabahasa_arab", "Bijak Kata Asas", "Jawab 10 soalan Anggota Badan & Kata Asas dengan betul.", "📘", "Lencana Kata Arab", AchievementMetric.TOTAL_CORRECT, 10),
+        AchievementDef("tatabahasa_arab_streak_5", "tatabahasa_arab", "Fasih Berbual", "Capai 5 jawapan betul berturut-turut dalam Anggota Badan & Kata Asas.", "✨", "Kilau Fasih", AchievementMetric.BEST_STREAK, 5),
+        AchievementDef("tatabahasa_arab_sessions_3", "tatabahasa_arab", "Rajin Berlatih Arab", "Tamatkan 3 sesi kuiz Anggota Badan & Kata Asas.", "🏆", "Piala Kata Arab", AchievementMetric.SESSIONS_COMPLETED, 3),
+        AchievementDef("tatabahasa_arab_correct_30", "tatabahasa_arab", "Juara Kata Asas Arab", "Kumpul 30 jawapan betul dalam Anggota Badan & Kata Asas.", "👑", "Mahkota Fasih", AchievementMetric.TOTAL_CORRECT, 30)
     )
 
     // =========================================================================
@@ -315,7 +343,15 @@ object AchievementCatalog {
         AchievementDef("lt_sejarah_streak_15", "", "Streak Emas Sejarah", "Capai 15 jawapan betul berturut-turut dalam mana-mana topik Sejarah.", "🔥", "Wira Sejarah", AchievementMetric.CATEGORY_BEST_STREAK, 15, "sejarah", true),
         AchievementDef("lt_sejarah_perfect_5", "", "Sempurna Sejarah", "Capai skor penuh 100% sebanyak 5 kali dalam kuiz Sejarah.", "💯", "Fakta Sempurna", AchievementMetric.CATEGORY_PERFECT_SESSIONS, 5, "sejarah", true),
         AchievementDef("lt_sejarah_all_topics", "", "Pakar Semua Topik Sejarah", "Kumpul sekurang-kurangnya 30 betul bagi setiap 4 sub-topik Sejarah.", "🇲🇾", "Sejarawan Cilik", AchievementMetric.CATEGORY_ALL_SUBTOPICS_30, 4, "sejarah", true),
-        AchievementDef("lt_sejarah_correct_500", "", "Legenda Sejarah", "Kumpul 500 jawapan betul merentas semua topik Sejarah.", "💎", "Legenda Sejarah", AchievementMetric.CATEGORY_TOTAL_CORRECT, 500, "sejarah", true)
+        AchievementDef("lt_sejarah_correct_500", "", "Legenda Sejarah", "Kumpul 500 jawapan betul merentas semua topik Sejarah.", "💎", "Legenda Sejarah", AchievementMetric.CATEGORY_TOTAL_CORRECT, 500, "sejarah", true),
+
+        // 8. BAHASA ARAB (4 Sub-Topik)
+        AchievementDef("lt_arab_correct_100", "", "Cendekiawan Bahasa Arab", "Kumpul 100 jawapan betul merentas semua topik Bahasa Arab.", "🌙", "Cendekiawan Arab", AchievementMetric.CATEGORY_TOTAL_CORRECT, 100, "arab", true),
+        AchievementDef("lt_arab_sessions_15", "", "Tekun Bahasa Arab", "Tamatkan 15 sesi kuiz merentas semua topik Bahasa Arab.", "📖", "Tekun Bahasa Arab", AchievementMetric.CATEGORY_SESSIONS_COMPLETED, 15, "arab", true),
+        AchievementDef("lt_arab_streak_15", "", "Streak Emas Bahasa Arab", "Capai 15 jawapan betul berturut-turut dalam mana-mana topik Bahasa Arab.", "⚡", "Kilat Bahasa Arab", AchievementMetric.CATEGORY_BEST_STREAK, 15, "arab", true),
+        AchievementDef("lt_arab_perfect_5", "", "Sempurna Bahasa Arab", "Capai skor penuh 100% sebanyak 5 kali dalam kuiz Bahasa Arab.", "💯", "Fasih Sempurna", AchievementMetric.CATEGORY_PERFECT_SESSIONS, 5, "arab", true),
+        AchievementDef("lt_arab_all_topics", "", "Pakar Semua Topik Arab", "Kumpul sekurang-kurangnya 30 betul bagi setiap 4 sub-topik Bahasa Arab.", "🕌", "Munsyi Bahasa Arab", AchievementMetric.CATEGORY_ALL_SUBTOPICS_30, 4, "arab", true),
+        AchievementDef("lt_arab_correct_500", "", "Legenda Bahasa Arab", "Kumpul 500 jawapan betul merentas semua topik Bahasa Arab.", "💎", "Legenda Arab", AchievementMetric.CATEGORY_TOTAL_CORRECT, 500, "arab", true)
     )
 
     val allAchievements: List<AchievementDef> = subTopicAchievements + longTermCategoryAchievements

@@ -1,0 +1,397 @@
+{
+  "kategori": "arab",
+  "sub_kategori": "nombor",
+  "tajuk": "Nombor & Masa",
+  "soalan": [
+    {
+      "id": "ARN-001",
+      "tahap": 1,
+      "soalan": "Apakah maksud nombor Arab 'وَاحِدٌ'?",
+      "pilihan": [
+        "Satu (1)",
+        "Dua (2)",
+        "Tiga (3)",
+        "Empat (4)"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "'Wahidun' (وَاحِدٌ) bermaksud satu (1)."
+    },
+    {
+      "id": "ARN-002",
+      "tahap": 1,
+      "soalan": "Apakah maksud nombor Arab 'اِثْنَانِ'?",
+      "pilihan": [
+        "Satu (1)",
+        "Dua (2)",
+        "Lima (5)",
+        "Enam (6)"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'Ithnani' (اِثْنَانِ) bermaksud dua (2)."
+    },
+    {
+      "id": "ARN-003",
+      "tahap": 1,
+      "soalan": "Apakah perkataan Bahasa Arab bagi nombor tiga (3)?",
+      "pilihan": [
+        "وَاحِدٌ",
+        "ثَلَاثَةٌ",
+        "سَبْعَةٌ",
+        "تِسْعَةٌ"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'Thalathatun' (ثَلَاثَةٌ) bermaksud tiga (3)."
+    },
+    {
+      "id": "ARN-004",
+      "tahap": 1,
+      "soalan": "Apakah maksud nombor Arab 'أَرْبَعَةٌ'?",
+      "pilihan": [
+        "Tiga (3)",
+        "Empat (4)",
+        "Lapan (8)",
+        "Sepuluh (10)"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'Arba'atun' (أَرْبَعَةٌ) bermaksud empat (4)."
+    },
+    {
+      "id": "ARN-005",
+      "tahap": 1,
+      "soalan": "Apakah perkataan Bahasa Arab bagi nombor lima (5)?",
+      "pilihan": [
+        "خَمْسَةٌ",
+        "سِتَّةٌ",
+        "أَرْبَعَةٌ",
+        "عَشَرَةٌ"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "'Khamsatun' (خَمْسَةٌ) bermaksud lima (5)."
+    },
+    {
+      "id": "ARN-006",
+      "tahap": 1,
+      "soalan": "Apakah maksud nombor Arab 'سِتَّةٌ'?",
+      "pilihan": [
+        "Lima (5)",
+        "Enam (6)",
+        "Tujuh (7)",
+        "Sembilan (9)"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'Sittatun' (سِتَّةٌ) bermaksud enam (6)."
+    },
+    {
+      "id": "ARN-007",
+      "tahap": 1,
+      "soalan": "Apakah perkataan Bahasa Arab bagi nombor tujuh (7)?",
+      "pilihan": [
+        "سَبْعَةٌ",
+        "ثَمَانِيَةٌ",
+        "تِسْعَةٌ",
+        "خَمْسَةٌ"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "'Sab'atun' (سَبْعَةٌ) bermaksud tujuh (7)."
+    },
+    {
+      "id": "ARN-008",
+      "tahap": 1,
+      "soalan": "Apakah maksud nombor Arab 'ثَمَانِيَةٌ'?",
+      "pilihan": [
+        "Enam (6)",
+        "Tujuh (7)",
+        "Lapan (8)",
+        "Sembilan (9)"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "'Thamaniyatun' (ثَمَانِيَةٌ) bermaksud lapan (8)."
+    },
+    {
+      "id": "ARN-009",
+      "tahap": 1,
+      "soalan": "Apakah maksud nombor Arab 'تِسْعَةٌ'?",
+      "pilihan": [
+        "Tujuh (7)",
+        "Lapan (8)",
+        "Sembilan (9)",
+        "Sepuluh (10)"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "'Tis'atun' (تِسْعَةٌ) bermaksud sembilan (9)."
+    },
+    {
+      "id": "ARN-010",
+      "tahap": 1,
+      "soalan": "Apakah perkataan Bahasa Arab bagi nombor sepuluh (10)?",
+      "pilihan": [
+        "سَبْعَةٌ",
+        "ثَمَانِيَةٌ",
+        "تِسْعَةٌ",
+        "عَشَرَةٌ"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "'Asyaratun' (عَشَرَةٌ) bermaksud sepuluh (10)."
+    },
+    {
+      "id": "ARN-011",
+      "tahap": 1,
+      "soalan": "Apakah maksud 'يَوْمُ الْإِثْنَيْنِ'?",
+      "pilihan": [
+        "Hari Ahad",
+        "Hari Isnin",
+        "Hari Jumaat",
+        "Hari Sabtu"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'Yaumul-ithnain' (يَوْمُ الْإِثْنَيْنِ) bermaksud Hari Isnin."
+    },
+    {
+      "id": "ARN-012",
+      "tahap": 1,
+      "soalan": "Apakah perkataan Bahasa Arab bagi Hari Jumaat?",
+      "pilihan": [
+        "يَوْمُ الْأَحَدِ",
+        "يَوْمُ الْجُمُعَةِ",
+        "يَوْمُ السَّبْتِ",
+        "يَوْمُ الْخَمِيسِ"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'Yaumul-jumu'ah' (يَوْمُ الْجُمُعَةِ) bermaksud Hari Jumaat."
+    },
+    {
+      "id": "ARN-013",
+      "tahap": 1,
+      "soalan": "Apakah maksud 'يَوْمُ الْأَحَدِ'?",
+      "pilihan": [
+        "Hari Ahad",
+        "Hari Selasa",
+        "Hari Rabu",
+        "Hari Khamis"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "'Yaumul-ahad' (يَوْمُ الْأَحَدِ) bermaksud Hari Ahad."
+    },
+    {
+      "id": "ARN-014",
+      "tahap": 1,
+      "soalan": "Apakah maksud perkataan 'صَبَاحٌ'?",
+      "pilihan": [
+        "Waktu pagi",
+        "Waktu malam",
+        "Waktu petang",
+        "Tengah malam"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "'Sabahun' (صَبَاحٌ) bermaksud waktu pagi."
+    },
+    {
+      "id": "ARN-015",
+      "tahap": 1,
+      "soalan": "Apakah maksud perkataan 'لَيْلٌ'?",
+      "pilihan": [
+        "Waktu pagi",
+        "Waktu siang",
+        "Waktu malam",
+        "Waktu tengah hari"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "'Lailun' (لَيْلٌ) bermaksud waktu malam, manakala 'naharun' (نَهَارٌ) bermaksud waktu siang."
+    },
+    {
+      "id": "ARN-016",
+      "tahap": 2,
+      "soalan": "Apakah maksud nombor Arab 'أَحَدَ عَشَرَ'?",
+      "pilihan": [
+        "Sebelas (11)",
+        "Dua belas (12)",
+        "Tiga belas (13)",
+        "Dua puluh (20)"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "'Ahada asyara' (أَحَدَ عَشَرَ) bermaksud sebelas (11)."
+    },
+    {
+      "id": "ARN-017",
+      "tahap": 2,
+      "soalan": "Apakah perkataan Bahasa Arab bagi nombor lima belas (15)?",
+      "pilihan": [
+        "خَمْسَةٌ",
+        "خَمْسَةَ عَشَرَ",
+        "خَمْسُونَ",
+        "أَرْبَعَةَ عَشَرَ"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'Khamsata asyara' (خَمْسَةَ عَشَرَ) bermaksud lima belas (15)."
+    },
+    {
+      "id": "ARN-018",
+      "tahap": 2,
+      "soalan": "Apakah maksud nombor Arab 'عِشْرُونَ'?",
+      "pilihan": [
+        "Sepuluh (10)",
+        "Dua belas (12)",
+        "Dua puluh (20)",
+        "Tiga puluh (30)"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "'Isyruna' (عِشْرُونَ) bermaksud dua puluh (20)."
+    },
+    {
+      "id": "ARN-019",
+      "tahap": 2,
+      "soalan": "Apakah perkataan Bahasa Arab bagi nombor tiga puluh (30)?",
+      "pilihan": [
+        "ثَلَاثَةٌ",
+        "ثَلَاثَةَ عَشَرَ",
+        "ثَلَاثُونَ",
+        "أَرْبَعُونَ"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "'Thalathuna' (ثَلَاثُونَ) bermaksud tiga puluh (30)."
+    },
+    {
+      "id": "ARN-020",
+      "tahap": 2,
+      "soalan": "Apakah maksud nombor Arab 'خَمْسُونَ'?",
+      "pilihan": [
+        "Lima (5)",
+        "Lima belas (15)",
+        "Lima puluh (50)",
+        "Enam puluh (60)"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "'Khamsuna' (خَمْسُونَ) bermaksud lima puluh (50)."
+    },
+    {
+      "id": "ARN-021",
+      "tahap": 2,
+      "soalan": "Apakah maksud nombor Arab 'سَبْعُونَ'?",
+      "pilihan": [
+        "Tujuh belas (17)",
+        "Enam puluh (60)",
+        "Tujuh puluh (70)",
+        "Lapan puluh (80)"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "'Sab'una' (سَبْعُونَ) bermaksud tujuh puluh (70)."
+    },
+    {
+      "id": "ARN-022",
+      "tahap": 2,
+      "soalan": "Apakah perkataan Bahasa Arab bagi nombor sembilan puluh (90)?",
+      "pilihan": [
+        "تِسْعَةٌ",
+        "ثَمَانُونَ",
+        "تِسْعُونَ",
+        "مِائَةٌ"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "'Tis'una' (تِسْعُونَ) bermaksud sembilan puluh (90)."
+    },
+    {
+      "id": "ARN-023",
+      "tahap": 2,
+      "soalan": "Apakah maksud nombor Arab 'مِائَةٌ'?",
+      "pilihan": [
+        "Lima puluh (50)",
+        "Lapan puluh (80)",
+        "Seratus (100)",
+        "Seribu (1,000)"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "'Mi'atun' (مِائَةٌ) bermaksud seratus (100)."
+    },
+    {
+      "id": "ARN-024",
+      "tahap": 2,
+      "soalan": "Apakah maksud 'يَوْمُ الثُّلَاثَاءِ'?",
+      "pilihan": [
+        "Hari Isnin",
+        "Hari Selasa",
+        "Hari Rabu",
+        "Hari Khamis"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'Yaumuth-thulatha'' (يَوْمُ الثُّلَاثَاءِ) bermaksud Hari Selasa."
+    },
+    {
+      "id": "ARN-025",
+      "tahap": 2,
+      "soalan": "Apakah maksud 'يَوْمُ الْأَرْبِعَاءِ'?",
+      "pilihan": [
+        "Hari Selasa",
+        "Hari Rabu",
+        "Hari Khamis",
+        "Hari Sabtu"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'Yaumul-arbi'a'' (يَوْمُ الْأَرْبِعَاءِ) bermaksud Hari Rabu."
+    },
+    {
+      "id": "ARN-026",
+      "tahap": 2,
+      "soalan": "Apakah perkataan Bahasa Arab bagi Hari Khamis?",
+      "pilihan": [
+        "يَوْمُ الْخَمِيسِ",
+        "يَوْمُ الْجُمُعَةِ",
+        "يَوْمُ السَّبْتِ",
+        "يَوْمُ الْإِثْنَيْنِ"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "'Yaumul-khamis' (يَوْمُ الْخَمِيسِ) bermaksud Hari Khamis."
+    },
+    {
+      "id": "ARN-027",
+      "tahap": 2,
+      "soalan": "Apakah maksud 'يَوْمُ السَّبْتِ'?",
+      "pilihan": [
+        "Hari Jumaat",
+        "Hari Sabtu",
+        "Hari Ahad",
+        "Hari Isnin"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'Yaumus-sabti' (يَوْمُ السَّبْتِ) bermaksud Hari Sabtu."
+    },
+    {
+      "id": "ARN-028",
+      "tahap": 2,
+      "soalan": "Apakah maksud perkataan 'أُسْبُوعٌ'?",
+      "pilihan": [
+        "Sehari",
+        "Seminggu",
+        "Sebulan",
+        "Setahun"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'Usbu'un' (أُسْبُوعٌ) bermaksud seminggu (tujuh hari)."
+    },
+    {
+      "id": "ARN-029",
+      "tahap": 2,
+      "soalan": "Apakah maksud perkataan 'شَهْرٌ'?",
+      "pilihan": [
+        "Jam",
+        "Minggu",
+        "Bulan",
+        "Tahun"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "'Syahrun' (شَهْرٌ) bermaksud bulan, contohnya 'Syahru Ramadan' (شَهْرُ رَمَضَانَ)."
+    },
+    {
+      "id": "ARN-030",
+      "tahap": 2,
+      "soalan": "Apakah perkataan Bahasa Arab bagi 'tahun'?",
+      "pilihan": [
+        "يَوْمٌ",
+        "سَاعَةٌ",
+        "شَهْرٌ",
+        "سَنَةٌ"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "'Sanatun' (سَنَةٌ) bermaksud tahun, manakala 'sa'atun' (سَاعَةٌ) bermaksud jam."
+    }
+  ]
+}

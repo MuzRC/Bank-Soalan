@@ -1,0 +1,397 @@
+{
+  "kategori": "arab",
+  "sub_kategori": "sekolah",
+  "tajuk": "Keluarga & Sekolah",
+  "soalan": [
+    {
+      "id": "ARS-001",
+      "tahap": 1,
+      "soalan": "Apakah maksud perkataan 'أَبٌ' dalam Bahasa Melayu?",
+      "pilihan": [
+        "Bapa",
+        "Ibu",
+        "Datuk",
+        "Abang"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "'Abun' (أَبٌ) bermaksud bapa atau ayah."
+    },
+    {
+      "id": "ARS-002",
+      "tahap": 1,
+      "soalan": "Apakah maksud perkataan 'أُمٌّ'?",
+      "pilihan": [
+        "Kakak",
+        "Ibu",
+        "Nenek",
+        "Ibu saudara"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'Ummun' (أُمٌّ) bermaksud ibu."
+    },
+    {
+      "id": "ARS-003",
+      "tahap": 1,
+      "soalan": "Apakah maksud perkataan 'أَخٌ'?",
+      "pilihan": [
+        "Saudara lelaki (Abang atau adik lelaki)",
+        "Saudara perempuan",
+        "Datuk",
+        "Bapa saudara"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "'Akhun' (أَخٌ) bermaksud saudara lelaki, sama ada abang atau adik lelaki."
+    },
+    {
+      "id": "ARS-004",
+      "tahap": 1,
+      "soalan": "Apakah perkataan Bahasa Arab bagi saudara perempuan (kakak atau adik perempuan)?",
+      "pilihan": [
+        "أَخٌ",
+        "أُخْتٌ",
+        "أَبٌ",
+        "جَدٌّ"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'Ukhtun' (أُخْتٌ) bermaksud saudara perempuan, sama ada kakak atau adik perempuan."
+    },
+    {
+      "id": "ARS-005",
+      "tahap": 1,
+      "soalan": "Apakah maksud perkataan 'جَدٌّ'?",
+      "pilihan": [
+        "Bapa",
+        "Datuk",
+        "Nenek",
+        "Sepupu"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'Jaddun' (جَدٌّ) bermaksud datuk."
+    },
+    {
+      "id": "ARS-006",
+      "tahap": 1,
+      "soalan": "Apakah maksud perkataan 'جَدَّةٌ'?",
+      "pilihan": [
+        "Ibu",
+        "Nenek",
+        "Kakak",
+        "Guru perempuan"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'Jaddatun' (جَدَّةٌ) bermaksud nenek."
+    },
+    {
+      "id": "ARS-007",
+      "tahap": 1,
+      "soalan": "Apakah maksud peralatan sekolah 'كِتَابٌ'?",
+      "pilihan": [
+        "Pen",
+        "Buku",
+        "Beg",
+        "Kerusi"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'Kitabun' (كِتَابٌ) bermaksud buku."
+    },
+    {
+      "id": "ARS-008",
+      "tahap": 1,
+      "soalan": "Apakah maksud perkataan 'قَلَمٌ'?",
+      "pilihan": [
+        "Pen",
+        "Pemadam",
+        "Pembaris",
+        "Meja"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "'Qalamun' (قَلَمٌ) bermaksud pen."
+    },
+    {
+      "id": "ARS-009",
+      "tahap": 1,
+      "soalan": "Apakah perkataan Bahasa Arab bagi 'pensel'?",
+      "pilihan": [
+        "قَلَمُ الرَّصَاصِ",
+        "مِسْطَرَةٌ",
+        "مِمْحَاةٌ",
+        "حَقِيبَةٌ"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "'Qalamur-rasasi' (قَلَمُ الرَّصَاصِ) bermaksud pensel."
+    },
+    {
+      "id": "ARS-010",
+      "tahap": 1,
+      "soalan": "Apakah maksud perkataan 'مِمْحَاةٌ'?",
+      "pilihan": [
+        "Pembaris",
+        "Pemadam",
+        "Pengasah pensel",
+        "Buku tulis"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'Mimhatun' (مِمْحَاةٌ) bermaksud pemadam."
+    },
+    {
+      "id": "ARS-011",
+      "tahap": 1,
+      "soalan": "Apakah maksud perkataan 'مِسْطَرَةٌ'?",
+      "pilihan": [
+        "Pembaris",
+        "Beg sekolah",
+        "Papan tulis",
+        "Pen"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "'Mistaratun' (مِسْطَرَةٌ) bermaksud pembaris."
+    },
+    {
+      "id": "ARS-012",
+      "tahap": 1,
+      "soalan": "Apakah perkataan Bahasa Arab bagi 'beg'?",
+      "pilihan": [
+        "كِتَابٌ",
+        "حَقِيبَةٌ",
+        "كُرْسِيٌّ",
+        "مَكْتَبٌ"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'Haqibatun' (حَقِيبَةٌ) bermaksud beg."
+    },
+    {
+      "id": "ARS-013",
+      "tahap": 1,
+      "soalan": "Apakah maksud perkataan 'مَكْتَبٌ'?",
+      "pilihan": [
+        "Kerusi",
+        "Meja",
+        "Tingkap",
+        "Pintu"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'Maktabun' (مَكْتَبٌ) bermaksud meja atau pejabat."
+    },
+    {
+      "id": "ARS-014",
+      "tahap": 1,
+      "soalan": "Apakah maksud perkataan 'كُرْسِيٌّ'?",
+      "pilihan": [
+        "Meja",
+        "Kerusi",
+        "Lampu",
+        "Kipas"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'Kursiyyun' (كُرْسِيٌّ) bermaksud kerusi."
+    },
+    {
+      "id": "ARS-015",
+      "tahap": 1,
+      "soalan": "Apakah perkataan Bahasa Arab bagi 'sekolah'?",
+      "pilihan": [
+        "مَدْرَسَةٌ",
+        "بَيْتٌ",
+        "مَسْجِدٌ",
+        "سُوقٌ"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "'Madrasatun' (مَدْرَسَةٌ) bermaksud sekolah."
+    },
+    {
+      "id": "ARS-016",
+      "tahap": 2,
+      "soalan": "Apakah maksud perkataan 'سَبُّورَةٌ' di dalam bilik darjah?",
+      "pilihan": [
+        "Papan tulis",
+        "Rak buku",
+        "Langsir",
+        "Tong sampah"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "'Sabburatun' (سَبُّورَةٌ) bermaksud papan tulis atau papan hitam."
+    },
+    {
+      "id": "ARS-017",
+      "tahap": 2,
+      "soalan": "Apakah maksud perkataan 'فَصْلٌ' di sekolah?",
+      "pilihan": [
+        "Padang",
+        "Bilik darjah",
+        "Kantin",
+        "Pejabat"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'Faslun' (فَصْلٌ) bermaksud bilik darjah atau kelas."
+    },
+    {
+      "id": "ARS-018",
+      "tahap": 2,
+      "soalan": "Apakah tempat di sekolah yang dipanggil 'مَكْتَبَةٌ'?",
+      "pilihan": [
+        "Kantin",
+        "Perpustakaan",
+        "Makmal",
+        "Surau"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'Maktabatun' (مَكْتَبَةٌ) bermaksud perpustakaan tempat murid membaca dan meminjam buku."
+    },
+    {
+      "id": "ARS-019",
+      "tahap": 2,
+      "soalan": "Apakah maksud perkataan 'مَطْعَمٌ'?",
+      "pilihan": [
+        "Kantin atau restoran",
+        "Bilik guru",
+        "Tandas",
+        "Perpustakaan"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "'Mat'amun' (مَطْعَمٌ) bermaksud kantin, dewan makan, atau restoran."
+    },
+    {
+      "id": "ARS-020",
+      "tahap": 2,
+      "soalan": "Apakah maksud perkataan 'مُصَلًّى' di kawasan sekolah?",
+      "pilihan": [
+        "Surau",
+        "Padang permainan",
+        "Bilik muzik",
+        "Dewan"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "'Musallan' (مُصَلًّى) bermaksud surau atau tempat menunaikan solat."
+    },
+    {
+      "id": "ARS-021",
+      "tahap": 2,
+      "soalan": "Apakah maksud perkataan 'مَلْعَبٌ'?",
+      "pilihan": [
+        "Bilik darjah",
+        "Padang permainan",
+        "Perpustakaan",
+        "Kantin"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'Mal'abun' (مَلْعَبٌ) bermaksud padang permainan atau gelanggang sukan."
+    },
+    {
+      "id": "ARS-022",
+      "tahap": 2,
+      "soalan": "Apakah maksud perkataan 'مُعَلِّمٌ'?",
+      "pilihan": [
+        "Guru lelaki",
+        "Murid lelaki",
+        "Doktor lelaki",
+        "Petani"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "'Mu'allimun' (مُعَلِّمٌ) bermaksud guru lelaki."
+    },
+    {
+      "id": "ARS-023",
+      "tahap": 2,
+      "soalan": "Apakah perkataan Bahasa Arab bagi 'guru perempuan'?",
+      "pilihan": [
+        "مُعَلِّمٌ",
+        "مُعَلِّمَةٌ",
+        "تِلْمِيذَةٌ",
+        "طَبِيبَةٌ"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'Mu'allimatun' (مُعَلِّمَةٌ) bermaksud guru perempuan; tanda ta marbutah (ة) di hujung menunjukkan muannas (perempuan)."
+    },
+    {
+      "id": "ARS-024",
+      "tahap": 2,
+      "soalan": "Apakah maksud perkataan 'تِلْمِيذٌ'?",
+      "pilihan": [
+        "Guru besar",
+        "Murid lelaki",
+        "Pengawal keselamatan",
+        "Tukang kebun"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'Tilmizun' (تِلْمِيذٌ) bermaksud murid lelaki, manakala 'tilmizatun' (تِلْمِيذَةٌ) bermaksud murid perempuan."
+    },
+    {
+      "id": "ARS-025",
+      "tahap": 2,
+      "soalan": "Apakah maksud pekerjaan 'طَبِيبٌ'?",
+      "pilihan": [
+        "Doktor lelaki",
+        "Juruterbang",
+        "Anggota polis",
+        "Jurutera"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "'Tabibun' (طَبِيبٌ) bermaksud doktor lelaki yang merawat pesakit."
+    },
+    {
+      "id": "ARS-026",
+      "tahap": 2,
+      "soalan": "Apakah maksud pekerjaan 'شُرْطِيٌّ'?",
+      "pilihan": [
+        "Anggota bomba",
+        "Anggota polis",
+        "Nelayan",
+        "Peniaga"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'Syurtiyyun' (شُرْطِيٌّ) bermaksud anggota polis yang menjaga keamanan."
+    },
+    {
+      "id": "ARS-027",
+      "tahap": 2,
+      "soalan": "Apakah maksud pekerjaan 'فَلَّاحٌ'?",
+      "pilihan": [
+        "Petani",
+        "Tukang masak",
+        "Pemandu",
+        "Doktor gigi"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "'Fallahun' (فَلَّاحٌ) bermaksud petani yang bercucuk tanam."
+    },
+    {
+      "id": "ARS-028",
+      "tahap": 2,
+      "soalan": "Apakah maksud pekerjaan 'طَيَّارٌ'?",
+      "pilihan": [
+        "Kelasi kapal",
+        "Juruterbang",
+        "Pemandu bas",
+        "Mekanik"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'Tayyarun' (طَيَّارٌ) bermaksud juruterbang yang mengemudi kapal terbang."
+    },
+    {
+      "id": "ARS-029",
+      "tahap": 2,
+      "soalan": "Apakah maksud pekerjaan 'مُمَرِّضَةٌ'?",
+      "pilihan": [
+        "Guru perempuan",
+        "Jururawat perempuan",
+        "Tukang jahit",
+        "Peniaga perempuan"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'Mumarridatun' (مُمَرِّضَةٌ) bermaksud jururawat perempuan yang membantu doktor menjaga pesakit."
+    },
+    {
+      "id": "ARS-030",
+      "tahap": 2,
+      "soalan": "Apakah maksud panggilan ahli keluarga 'عَمٌّ'?",
+      "pilihan": [
+        "Bapa saudara sebelah bapa",
+        "Datuk",
+        "Abang sulung",
+        "Ibu saudara"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "'Ammun' (عَمٌّ) bermaksud bapa saudara sebelah bapa, manakala 'khalun' (خَالٌ) bermaksud bapa saudara sebelah ibu."
+    }
+  ]
+}

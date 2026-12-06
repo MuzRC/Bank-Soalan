@@ -1,0 +1,397 @@
+{
+  "kategori": "arab",
+  "sub_kategori": "tatabahasa",
+  "tajuk": "Anggota Badan & Kata Asas",
+  "soalan": [
+    {
+      "id": "ART-001",
+      "tahap": 1,
+      "soalan": "Apakah maksud anggota badan 'رَأْسٌ'?",
+      "pilihan": [
+        "Kepala",
+        "Tangan",
+        "Kaki",
+        "Perut"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "'Ra'sun' (رَأْسٌ) bermaksud kepala."
+    },
+    {
+      "id": "ART-002",
+      "tahap": 1,
+      "soalan": "Apakah maksud anggota badan 'عَيْنٌ'?",
+      "pilihan": [
+        "Hidung",
+        "Mata",
+        "Telinga",
+        "Mulut"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'Ainun' (عَيْنٌ) bermaksud mata."
+    },
+    {
+      "id": "ART-003",
+      "tahap": 1,
+      "soalan": "Apakah maksud anggota badan 'أَنْفٌ'?",
+      "pilihan": [
+        "Mata",
+        "Hidung",
+        "Pipi",
+        "Dagu"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'Anfun' (أَنْفٌ) bermaksud hidung."
+    },
+    {
+      "id": "ART-004",
+      "tahap": 1,
+      "soalan": "Apakah maksud anggota badan 'أُذُنٌ'?",
+      "pilihan": [
+        "Telinga",
+        "Mulut",
+        "Rambut",
+        "Leher"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "'Uzunun' (أُذُنٌ) bermaksud telinga."
+    },
+    {
+      "id": "ART-005",
+      "tahap": 1,
+      "soalan": "Apakah perkataan Bahasa Arab bagi 'mulut'?",
+      "pilihan": [
+        "عَيْنٌ",
+        "أَنْفٌ",
+        "فَمٌ",
+        "يَدٌ"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "'Famun' (فَمٌ) bermaksud mulut."
+    },
+    {
+      "id": "ART-006",
+      "tahap": 1,
+      "soalan": "Apakah maksud anggota badan 'يَدٌ'?",
+      "pilihan": [
+        "Kaki",
+        "Tangan",
+        "Bahu",
+        "Lutut"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'Yadun' (يَدٌ) bermaksud tangan."
+    },
+    {
+      "id": "ART-007",
+      "tahap": 1,
+      "soalan": "Apakah maksud anggota badan 'رِجْلٌ'?",
+      "pilihan": [
+        "Tangan",
+        "Kaki",
+        "Kepala",
+        "Jari"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'Rijlun' (رِجْلٌ) bermaksud kaki."
+    },
+    {
+      "id": "ART-008",
+      "tahap": 1,
+      "soalan": "Apakah maksud perkataan 'شَعْرٌ'?",
+      "pilihan": [
+        "Rambut",
+        "Gigi",
+        "Lidah",
+        "Kuku"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "'Sya'run' (شَعْرٌ) bermaksud rambut."
+    },
+    {
+      "id": "ART-009",
+      "tahap": 1,
+      "soalan": "Apakah maksud kata ganti nama 'أَنَا'?",
+      "pilihan": [
+        "Saya",
+        "Kamu",
+        "Dia",
+        "Mereka"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "'Ana' (أَنَا) bermaksud saya, digunakan oleh lelaki dan perempuan."
+    },
+    {
+      "id": "ART-010",
+      "tahap": 1,
+      "soalan": "Apakah maksud kata ganti nama 'أَنْتَ'?",
+      "pilihan": [
+        "Saya",
+        "Kamu (seorang lelaki)",
+        "Kamu (seorang perempuan)",
+        "Kami"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'Anta' (أَنْتَ) berbaris atas pada huruf ta bermaksud kamu bagi seorang lelaki."
+    },
+    {
+      "id": "ART-011",
+      "tahap": 1,
+      "soalan": "Apakah maksud kata ganti nama 'أَنْتِ'?",
+      "pilihan": [
+        "Kamu (seorang lelaki)",
+        "Kamu (seorang perempuan)",
+        "Dia (lelaki)",
+        "Dia (perempuan)"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'Anti' (أَنْتِ) berbaris bawah pada huruf ta bermaksud kamu bagi seorang perempuan."
+    },
+    {
+      "id": "ART-012",
+      "tahap": 1,
+      "soalan": "Apakah maksud kata ganti nama 'هُوَ'?",
+      "pilihan": [
+        "Dia (seorang lelaki)",
+        "Dia (seorang perempuan)",
+        "Saya",
+        "Kami"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "'Huwa' (هُوَ) bermaksud dia bagi seorang lelaki."
+    },
+    {
+      "id": "ART-013",
+      "tahap": 1,
+      "soalan": "Apakah maksud kata ganti nama 'هِيَ'?",
+      "pilihan": [
+        "Dia (seorang lelaki)",
+        "Dia (seorang perempuan)",
+        "Kamu (lelaki)",
+        "Saya"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'Hiya' (هِيَ) bermaksud dia bagi seorang perempuan."
+    },
+    {
+      "id": "ART-014",
+      "tahap": 1,
+      "soalan": "Apabila rakan mengucapkan 'صَبَاحَ الْخَيْرِ' (Selamat pagi), apakah jawapan yang sesuai?",
+      "pilihan": [
+        "صَبَاحَ النُّورِ",
+        "مَعَ السَّلَامَةِ",
+        "شُكْرًا",
+        "عَفْوًا"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Ucapan 'Sabahal-khair' (صَبَاحَ الْخَيْرِ) dijawab dengan 'Sabahan-nur' (صَبَاحَ النُّورِ) yang bermaksud selamat pagi juga."
+    },
+    {
+      "id": "ART-015",
+      "tahap": 1,
+      "soalan": "Apakah jawapan sopan dalam Bahasa Arab apabila seseorang mengucapkan 'شُكْرًا' (Terima kasih)?",
+      "pilihan": [
+        "عَفْوًا",
+        "صَبَاحَ الْخَيْرِ",
+        "أَيْنَ",
+        "نَعَمْ"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "'Syukran' (شُكْرًا) bermaksud terima kasih, dan jawapannya ialah 'Afwan' (عَفْوًا) yang bermaksud sama-sama."
+    },
+    {
+      "id": "ART-016",
+      "tahap": 2,
+      "soalan": "Apakah maksud kata tunjuk 'هٰذَا'?",
+      "pilihan": [
+        "Ini (untuk kata nama muzakkar / lelaki)",
+        "Ini (untuk kata nama muannas / perempuan)",
+        "Itu (untuk kata nama lelaki)",
+        "Di sana"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "'Haza' (هٰذَا) bermaksud 'ini' bagi kata nama muzakkar (tiada tanda ta marbutah ة), contohnya 'هٰذَا قَلَمٌ'."
+    },
+    {
+      "id": "ART-017",
+      "tahap": 2,
+      "soalan": "Apakah maksud kata tunjuk 'هٰذِهِ'?",
+      "pilihan": [
+        "Ini (untuk kata nama muzakkar / lelaki)",
+        "Ini (untuk kata nama muannas / perempuan)",
+        "Itu (untuk kata nama perempuan)",
+        "Kami"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'Hazihi' (هٰذِهِ) bermaksud 'ini' bagi kata nama muannas (biasanya berakhir dengan ة), contohnya 'هٰذِهِ حَقِيبَةٌ'."
+    },
+    {
+      "id": "ART-018",
+      "tahap": 2,
+      "soalan": "Apakah maksud kata tunjuk jauh 'ذٰلِكَ'?",
+      "pilihan": [
+        "Ini (muzakkar)",
+        "Itu (untuk kata nama muzakkar / lelaki)",
+        "Itu (untuk kata nama muannas / perempuan)",
+        "Di sini"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'Zalika' (ذٰلِكَ) bermaksud 'itu' untuk menunjuk objek jauh jenis muzakkar, contohnya 'ذٰلِكَ كِتَابٌ'."
+    },
+    {
+      "id": "ART-019",
+      "tahap": 2,
+      "soalan": "Apakah maksud kata tunjuk jauh 'تِلْكَ'?",
+      "pilihan": [
+        "Ini (muannas)",
+        "Itu (untuk kata nama muzakkar / lelaki)",
+        "Itu (untuk kata nama muannas / perempuan)",
+        "Dia"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "'Tilka' (تِلْكَ) bermaksud 'itu' untuk menunjuk objek jauh jenis muannas, contohnya 'تِلْكَ مَدْرَسَةٌ'."
+    },
+    {
+      "id": "ART-020",
+      "tahap": 2,
+      "soalan": "Apakah maksud kata ganti nama 'نَحْنُ'?",
+      "pilihan": [
+        "Saya",
+        "Kami atau kita",
+        "Kamu semua",
+        "Mereka"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'Nahnu' (نَحْنُ) bermaksud kami atau kita, digunakan untuk dua orang atau lebih."
+    },
+    {
+      "id": "ART-021",
+      "tahap": 2,
+      "soalan": "Pilih ayat Bahasa Arab yang menggunakan kata tunjuk 'هٰذَا' dengan BETUL.",
+      "pilihan": [
+        "هٰذَا كِتَابٌ",
+        "هٰذَا مَدْرَسَةٌ",
+        "هٰذَا سَبُّورَةٌ",
+        "هٰذَا حَقِيبَةٌ"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "'Haza kitabun' (هٰذَا كِتَابٌ) bermaksud 'Ini buku'. Kata 'كِتَابٌ' ialah muzakkar, maka padanannya ialah 'هٰذَا'."
+    },
+    {
+      "id": "ART-022",
+      "tahap": 2,
+      "soalan": "Pilih ayat Bahasa Arab yang menggunakan kata tunjuk 'هٰذِهِ' dengan BETUL.",
+      "pilihan": [
+        "هٰذِهِ قَلَمٌ",
+        "هٰذِهِ مَدْرَسَةٌ",
+        "هٰذِهِ كُرْسِيٌّ",
+        "هٰذِهِ مَكْتَبٌ"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'Hazihi madrasatun' (هٰذِهِ مَدْرَسَةٌ) bermaksud 'Ini sekolah'. Kata 'مَدْرَسَةٌ' ialah muannas kerana berakhir dengan ة."
+    },
+    {
+      "id": "ART-023",
+      "tahap": 2,
+      "soalan": "Apakah maksud anggota badan 'لِسَانٌ'?",
+      "pilihan": [
+        "Lidah",
+        "Bibir",
+        "Gigi",
+        "Hidung"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "'Lisanun' (لِسَانٌ) bermaksud lidah."
+    },
+    {
+      "id": "ART-024",
+      "tahap": 2,
+      "soalan": "Apakah maksud perkataan 'أَسْنَانٌ'?",
+      "pilihan": [
+        "Rambut",
+        "Gigi-gigi",
+        "Jari-jari",
+        "Kening"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'Asnanun' (أَسْنَانٌ) ialah kata jamak bagi 'sinnun' (سِنٌّ) yang bermaksud gigi."
+    },
+    {
+      "id": "ART-025",
+      "tahap": 2,
+      "soalan": "Apakah jawapan yang tepat apabila seseorang bertanya 'كَيْفَ حَالُكَ؟' (Apa khabar kamu?)?",
+      "pilihan": [
+        "أَنَا بِخَيْرٍ، وَالْحَمْدُ لِلّٰهِ",
+        "صَبَاحَ النُّورِ",
+        "إِلَى اللِّقَاءِ",
+        "مَا اسْمُكَ؟"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "'Ana bikhairin, wal-hamdulillahi' (أَنَا بِخَيْرٍ، وَالْحَمْدُ لِلّٰهِ) bermaksud 'Saya khabar baik, segala puji bagi Allah'."
+    },
+    {
+      "id": "ART-026",
+      "tahap": 2,
+      "soalan": "Apabila rakan mengucapkan 'إِلَى اللِّقَاءِ' (Jumpa lagi), apakah ucapan balasan yang sesuai?",
+      "pilihan": [
+        "مَعَ السَّلَامَةِ",
+        "أَهْلًا وَسَهْلًا",
+        "شُكْرًا",
+        "مَسَاءَ النُّورِ"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "'Ilal-liqa'' (إِلَى اللِّقَاءِ) bermaksud jumpa lagi, dan dijawab dengan 'Ma'as-salamah' (مَعَ السَّلَامَةِ) yang bermaksud selamat jalan."
+    },
+    {
+      "id": "ART-027",
+      "tahap": 2,
+      "soalan": "Apakah maksud kata tanya 'مَنْ'?",
+      "pilihan": [
+        "Siapakah",
+        "Apakah",
+        "Bilakah",
+        "Berapakah"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "'Man' (مَنْ) bermaksud 'siapakah' dan digunakan untuk menanyakan manusia, contohnya 'مَنْ أَنْتَ؟'."
+    },
+    {
+      "id": "ART-028",
+      "tahap": 2,
+      "soalan": "Apakah maksud kata tanya 'أَيْنَ'?",
+      "pilihan": [
+        "Siapakah",
+        "Di manakah",
+        "Mengapakah",
+        "Bagaimanakah"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'Aina' (أَيْنَ) bermaksud 'di manakah' dan digunakan untuk menanyakan tempat, contohnya 'أَيْنَ الْكِتَابُ؟'."
+    },
+    {
+      "id": "ART-029",
+      "tahap": 2,
+      "soalan": "Apakah maksud kata arah 'فَوْقَ' dalam ayat 'الْكِتَابُ فَوْقَ الْمَكْتَبِ'?",
+      "pilihan": [
+        "Di atas",
+        "Di bawah",
+        "Di hadapan",
+        "Di belakang"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "'Fauqa' (فَوْقَ) bermaksud di atas. Ayat 'Al-kitabu fauqal-maktabi' bermaksud buku itu di atas meja."
+    },
+    {
+      "id": "ART-030",
+      "tahap": 2,
+      "soalan": "Apakah maksud kata arah 'تَحْتَ' dalam ayat 'الْقِطُّ تَحْتَ الْكُرْسِيِّ'?",
+      "pilihan": [
+        "Di atas",
+        "Di dalam",
+        "Di bawah",
+        "Di tepi"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "'Tahta' (تَحْتَ) bermaksud di bawah. Ayat 'Al-qittu tahtal-kursiyyi' bermaksud kucing itu di bawah kerusi."
+    }
+  ]
+}
