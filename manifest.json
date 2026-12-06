@@ -151,6 +151,30 @@
       "lastId": "PJS-030",
       "sha256": "d6e47b284a823276f685fd6553db32515c54e4c49c7c119c98716a6e45921cbb"
     },
+    "psv/kraf.json": {
+      "version": 1,
+      "count": 30,
+      "lastId": "PSK-030",
+      "sha256": "5c14d0d842a0179304d97a6254638fc530a272c748826218144ad77776ecd569"
+    },
+    "psv/media.json": {
+      "version": 1,
+      "count": 30,
+      "lastId": "PSM-030",
+      "sha256": "31c6a6738516529daaeab58841b954efd57e89b2be2e305a123e1a12c9eec650"
+    },
+    "psv/muzik.json": {
+      "version": 1,
+      "count": 30,
+      "lastId": "PSZ-030",
+      "sha256": "819132ebb09ace3af7aba227914e49818c467a15e259b988accb80028c9cfef5"
+    },
+    "psv/warna.json": {
+      "version": 1,
+      "count": 30,
+      "lastId": "PSW-030",
+      "sha256": "d4eefc3f8608fd3b5564d2375471e87553c44dcbb1c3f669ba7024ec43b41d71"
+    },
     "rbt/bengkel.json": {
       "version": 2,
       "count": 30,
