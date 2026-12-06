@@ -7,7 +7,7 @@
     <path android:fillColor="#0F172A" android:pathData="M12,0 L228,0 Q240,0 240,12 L240,148 Q240,160 228,160 L12,160 Q0,160 0,148 L0,12 Q0,0 12,0 Z"/>
     <!-- Kon bayang Bumi -->
     <path android:fillColor="#1E293B" android:pathData="M134,58 L224,70 L224,90 L134,102 Z"/>
-    <path android:strokeColor="#64748B" android:strokeWidth="1.2" android:strokeDasharray="4,3" android:pathData="M48,46 L134,58 L224,70 M48,114 L134,102 L224,90"/>
+    <path android:strokeColor="#64748B" android:strokeWidth="1.2" android:pathData="M48,46 L80,50 M100,53 L134,58 L160,61 M180,64 L224,70 M48,114 L80,110 M100,107 L134,102 L160,99 M180,96 L224,90"/>
     <!-- 1: Matahari (Kiri) -->
     <path android:fillColor="#F59E0B" android:pathData="M44,44 A36,36 0 1,1 44,116 A36,36 0 1,1 44,44 Z"/>
     <path android:fillColor="#FBBF24" android:pathData="M44,50 A30,30 0 1,1 44,110 A30,30 0 1,1 44,50 Z"/>

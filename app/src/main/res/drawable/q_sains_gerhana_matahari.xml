@@ -7,7 +7,7 @@
     <path android:fillColor="#0F172A" android:pathData="M12,0 L228,0 Q240,0 240,12 L240,148 Q240,160 228,160 L12,160 Q0,160 0,148 L0,12 Q0,0 12,0 Z"/>
     <!-- Kon bayang Bulan jatuh ke Bumi -->
     <path android:fillColor="#1E293B" android:pathData="M126,71 L178,78 L178,82 L126,89 Z"/>
-    <path android:strokeColor="#64748B" android:strokeWidth="1.2" android:strokeDasharray="4,3" android:pathData="M48,46 L126,71 L178,78 M48,114 L126,89 L178,82"/>
+    <path android:strokeColor="#64748B" android:strokeWidth="1.2" android:pathData="M48,46 L80,56 M100,62 L126,71 L150,74 M165,76 L178,78 M48,114 L80,104 M100,98 L126,89 L150,86 M165,84 L178,82"/>
     <!-- 1: Matahari (Kiri) -->
     <path android:fillColor="#F59E0B" android:pathData="M44,44 A36,36 0 1,1 44,116 A36,36 0 1,1 44,44 Z"/>
     <path android:fillColor="#FBBF24" android:pathData="M44,50 A30,30 0 1,1 44,110 A30,30 0 1,1 44,50 Z"/>

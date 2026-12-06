@@ -16,7 +16,7 @@
     <!-- Matahari 1 (Timur - Kanan), 2 (Tengah Hari - Atas), 3 (Barat - Kiri) -->
     <path android:fillColor="#FBBF24" android:pathData="M206,46 A13,13 0 1,1 206,46.1 Z M120,20 A11,11 0 1,1 120,20.1 Z M34,46 A13,13 0 1,1 34,46.1 Z"/>
     <!-- Pancaran cahaya dari Matahari 1 -->
-    <path android:strokeColor="#F59E0B" android:strokeWidth="1.8" android:strokeDasharray="4,4" android:pathData="M192,54 L138,76"/>
+    <path android:strokeColor="#F59E0B" android:strokeWidth="1.8" android:pathData="M192,54 L180,58.8 M172,62.1 L160,67 M152,70.3 L138,76"/>
     <!-- Nombor 1, 2, 3 pada Matahari -->
     <path android:strokeColor="#0F172A" android:strokeWidth="1.8" android:strokeLineCap="round" android:strokeLineJoin="round" android:fillColor="#00000000"
         android:pathData="M206,42 L206,50 M204,44 L206,42

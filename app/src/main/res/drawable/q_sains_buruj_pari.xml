@@ -10,7 +10,7 @@
     <path android:strokeColor="#38BDF8" android:strokeWidth="2.2" android:fillColor="#00000000"
         android:pathData="M120,24 L152,58 L120,104 L88,58 Z M120,24 L120,104 M88,58 L152,58"/>
     <!-- Garis panduan arah Selatan (S) -->
-    <path android:strokeColor="#FBBF24" android:strokeWidth="2" android:strokeDasharray="4,4" android:pathData="M120,110 L120,144"/>
+    <path android:strokeColor="#FBBF24" android:strokeWidth="2" android:pathData="M120,110 L120,118 M120,126 L120,134 L120,144"/>
     <path android:strokeColor="#FBBF24" android:strokeWidth="2.4" android:strokeLineCap="round" android:strokeLineJoin="round" android:fillColor="#00000000"
         android:pathData="M114,136 L120,146 L126,136"/>
     <!-- Huruf S (Selatan) -->
