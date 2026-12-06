@@ -441,6 +441,51 @@ object CategoryCatalog {
                     accentColor = Color(0xFFD32F2F)
                 )
             )
+        ),
+        MainCategory(
+            id = "psv",
+            title = "PSV & Muzik",
+            subtitle = "Pendidikan Seni Visual & Muzik KSSR (Tahun 1 - 6)",
+            emoji = "🎨",
+            accentColor = Color(0xFFD81B60),
+            subCategories = listOf(
+                SubCategory(
+                    id = "warna",
+                    parentId = "psv",
+                    title = "Warna & Unsur Seni",
+                    subtitle = "Roda Warna, Garisan, Rupa, Bentuk, Jalinan & Prinsip Rekaan",
+                    emoji = "🌈",
+                    jsonRelativePath = "psv/warna.json",
+                    accentColor = Color(0xFFD81B60)
+                ),
+                SubCategory(
+                    id = "kraf",
+                    parentId = "psv",
+                    title = "Teknik & Kraf Tradisional",
+                    subtitle = "Kolaj, Montaj, Resis Batik, Anyaman Kelarai, Tembikar & Wau",
+                    emoji = "🧺",
+                    jsonRelativePath = "psv/kraf.json",
+                    accentColor = WarmOrange
+                ),
+                SubCategory(
+                    id = "media",
+                    parentId = "psv",
+                    title = "Alatan & Media Seni",
+                    subtitle = "Media Kering & Basah, Palet, Berus & Keselamatan Bahan Seni",
+                    emoji = "🖌️",
+                    jsonRelativePath = "psv/media.json",
+                    accentColor = SkyBlue
+                ),
+                SubCategory(
+                    id = "muzik",
+                    parentId = "psv",
+                    title = "Asas Muzik & Alat Tradisional",
+                    subtitle = "Not Muzik, Tempo, Dinamik, Rekoder, Sompoton & Sape",
+                    emoji = "🎵",
+                    jsonRelativePath = "psv/muzik.json",
+                    accentColor = SoftPurple
+                )
+            )
         )
     )
 }

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="150dp"
+    android:height="120dp"
+    android:viewportWidth="150"
+    android:viewportHeight="120">
+    <!-- 5 Garisan Baluk Muzik -->
+    <path
+        android:strokeColor="#B0BEC5"
+        android:strokeWidth="2"
+        android:pathData="M18,34 L132,34 M18,48 L132,48 M18,62 L132,62 M18,76 L132,76 M18,90 L132,90" />
+    <!-- Batang Not Minim -->
+    <path
+        android:strokeColor="#212121"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:pathData="M88,80 L88,20" />
+    <!-- Kepala Bujur Kosong Not Minim (2 detik) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:strokeColor="#212121"
+        android:strokeWidth="5.5"
+        android:pathData="M72,82m-15,0a15,10 0,1 1,30 0a15,10 0,1 1,-30 0" />
+</vector>

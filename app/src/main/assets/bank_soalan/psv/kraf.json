@@ -1,0 +1,399 @@
+{
+  "kategori": "psv",
+  "sub_kategori": "kraf",
+  "tajuk": "Teknik & Kraf Tradisional",
+  "soalan": [
+    {
+      "id": "PSK-001",
+      "tahap": 1,
+      "gambar": "psv_anyaman_kelarai",
+      "soalan": "Apakah nama seni kraf tradisional Malaysia yang ditunjukkan dalam rajah di atas, iaitu proses menjalin helaian daun secara berselang-seli?",
+      "pilihan": [
+        "Anyaman",
+        "Tembikar",
+        "Ukiran kayu",
+        "Tenunan songket"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Anyaman menggunakan daun mengkuang, pandan, buluh, atau rotan untuk menghasilkan tikar, bakul, tudung saji, dan ketupat."
+    },
+    {
+      "id": "PSK-002",
+      "tahap": 2,
+      "gambar": "psv_anyaman_kelarai",
+      "soalan": "Dalam seni anyaman tradisional seperti rajah di atas, apakah nama corak atau motif berpetak yang terhasil daripada susunan bilah mengkuang?",
+      "pilihan": [
+        "Kelarai",
+        "Canting",
+        "Pahat",
+        "Tampalan"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Kelarai ialah corak anyaman bermotifkan alam semula jadi seperti kelarai mata bilis, kelarai bunga cengkih, dan kelarai siku keluang."
+    },
+    {
+      "id": "PSK-003",
+      "tahap": 1,
+      "soalan": "Apakah teknik menghasilkan gambar dengan cara mengoyak atau menggunting kertas warna lalu menampalnya secara bertindih di atas permukaan?",
+      "pilihan": [
+        "Kolaj",
+        "Capan",
+        "Resis",
+        "Gosokan"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Teknik kolaj menggunakan tampalan kertas warna, perca kain, atau bijirin untuk membentuk gambar berjalinan menarik."
+    },
+    {
+      "id": "PSK-004",
+      "tahap": 1,
+      "soalan": "Apakah teknik mencorak menggunakan bahan semula jadi seperti potongan bendi, bawang, atau kentang yang disapu warna lalu ditekap ke atas kertas?",
+      "pilihan": [
+        "Capan",
+        "Anyaman",
+        "Origami",
+        "Mobail"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Capan ialah teknik mencetak paling mudah menggunakan blok semula jadi atau bahan terbuang seperti pelepah pisang dan penutup botol."
+    },
+    {
+      "id": "PSK-005",
+      "tahap": 1,
+      "soalan": "Apakah teknik memindahkan kesan jalinan wang syiling atau permukaan daun ke atas kertas menggunakan pensel warna yang digosok di atasnya?",
+      "pilihan": [
+        "Teknik gosokan",
+        "Teknik tiupan",
+        "Teknik renjisan",
+        "Teknik ukiran"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Teknik gosokan menghasilkan kesan jalinan tampak daripada permukaan bertekstur seperti wang syiling, daun, dan kulit kayu."
+    },
+    {
+      "id": "PSK-006",
+      "tahap": 1,
+      "soalan": "Apakah nama seni melipat kertas daripada budaya Jepun yang sering diajar untuk membentuk burung, sampan, atau bunga tanpa menggunakan gam?",
+      "pilihan": [
+        "Origami",
+        "Batik",
+        "Tembikar",
+        "Catan"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Origami melatih ketelitian, kemahiran motor halus, dan kreativiti murid dalam menghasilkan binaan 3D daripada sehelai kertas."
+    },
+    {
+      "id": "PSK-007",
+      "tahap": 1,
+      "soalan": "Apakah nama teknik mencorak dengan meniup titisan cat air di atas kertas menggunakan penyedut minuman (straw)?",
+      "pilihan": [
+        "Teknik tiupan",
+        "Teknik kolaj",
+        "Teknik anyaman",
+        "Teknik gurisan"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Teknik tiupan menghasilkan corak tidak terancang yang menarik seperti ranting pokok atau percikan bunga api."
+    },
+    {
+      "id": "PSK-008",
+      "tahap": 1,
+      "soalan": "Apakah nama hasil seni yang dibentuk menggunakan tanah liat untuk membuat pasu, bekas air, dan mangkuk tradisional?",
+      "pilihan": [
+        "Tembikar",
+        "Anyaman",
+        "Songket",
+        "Wau"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Labu Sayong dari Kuala Kangsar, Perak ialah contoh kraf tembikar tradisional Malaysia yang amat masyhur."
+    },
+    {
+      "id": "PSK-009",
+      "tahap": 1,
+      "soalan": "Apakah maksud teknik 'Catan' dalam Pendidikan Seni Visual?",
+      "pilihan": [
+        "Proses menyapu warna basah (seperti cat air atau cat poster) menggunakan berus di atas permukaan kertas atau kanvas",
+        "Melipat kertas menjadi kapal",
+        "Menggunting gambar dari majalah",
+        "Menganyam daun pandan"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Catan menggunakan media basah manakala lukisan menggunakan media kering seperti pensel, pen, dan arang."
+    },
+    {
+      "id": "PSK-010",
+      "tahap": 1,
+      "soalan": "Apakah bahan utama yang biasa digunakan untuk membuat kraf layang-layang tradisional Wau Bulan?",
+      "pilihan": [
+        "Buluh yang diraut halus, benang, gam, dan kertas warna",
+        "Kepingan besi berat",
+        "Batu bata dan simen",
+        "Kaca tebal"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Rangka buluh yang ringan dan lentur membolehkan wau terbang tinggi ditiup angin."
+    },
+    {
+      "id": "PSK-011",
+      "tahap": 1,
+      "soalan": "Apakah maksud teknik 'Renjisan dan Percikan'?",
+      "pilihan": [
+        "Merenjis warna cair menggunakan berus gigi terpakai atau berus lukisan untuk menghasilkan bintik-bintik warna di atas kertas",
+        "Menjahit manik di atas kain",
+        "Menekap wang syiling",
+        "Membentuk tanah liat"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Teknik renjisan dan percikan sesuai dijadikan corak latar kad ucapan atau penanda buku."
+    },
+    {
+      "id": "PSK-012",
+      "tahap": 1,
+      "soalan": "Apakah nama patung kecil yang digerakkan dengan jari atau batang kayu semasa aktiviti bercerita di dalam kelas?",
+      "pilihan": [
+        "Boneka",
+        "Tembikar",
+        "Arca batu",
+        "Kelarai"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Contoh jenis boneka yang mudah dibuat murid ialah boneka jari, boneka sarung tangan (stoking), dan boneka lidi."
+    },
+    {
+      "id": "PSK-013",
+      "tahap": 1,
+      "soalan": "Apakah nama kraf hiasan gantung yang boleh bergerak perlahan apabila ditiup angin?",
+      "pilihan": [
+        "Mobail",
+        "Tembikar",
+        "Diorama",
+        "Poster"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Mobail dibina dengan menggantung beberapa objek ringan secara seimbang menggunakan benang pada penyangkut atau ranting."
+    },
+    {
+      "id": "PSK-014",
+      "tahap": 1,
+      "soalan": "Apakah bahan semula jadi yang paling terkenal digunakan untuk membuat kraf tikar anyaman tradisional?",
+      "pilihan": [
+        "Daun mengkuang dan daun pandan",
+        "Daun pisang kering",
+        "Plastik hitam",
+        "Kertas tisu"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Daun mengkuang dilayur, dijangka menjadi bilah halus, direndam, dan diwarnakan sebelum dianyam menjadi tikar yang tahan lama."
+    },
+    {
+      "id": "PSK-015",
+      "tahap": 1,
+      "soalan": "Apakah maksud corak 'Tidak Terancang' dalam bidang Membuat Corak dan Rekaan?",
+      "pilihan": [
+        "Corak bebas yang terhasil secara spontan seperti teknik tiupan, titisan, dan ikatan celupan",
+        "Corak yang diukur tepat menggunakan pembaris",
+        "Corak petak catur yang seragam",
+        "Corak bergrid nombor"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Bidang Membuat Corak dan Rekaan KSSR terbahagi kepada dua iaitu Corak Terancang (mengikut grid) dan Corak Tidak Terancang (bebas)."
+    },
+    {
+      "id": "PSK-016",
+      "tahap": 2,
+      "soalan": "Apakah prinsip utama di sebalik teknik 'Resis' (seperti batik canting atau lukisan krayon dengan cat air)?",
+      "pilihan": [
+        "Bahan berlilin (lilin atau krayon) menolak warna berasaskan air supaya warna air tidak melekat pada garisan berlilin",
+        "Air melarutkan lilin sejuk",
+        "Kertas dipotong dan ditampal",
+        "Cat disembur dengan angin"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Perkataan 'resis' bermaksud sifat menolak atau menghalang. Dalam seni batik, lilin panas yang dilukis dengan canting menghalang pewarna kain meresap ke bahagian lain."
+    },
+    {
+      "id": "PSK-017",
+      "tahap": 2,
+      "soalan": "Apakah perbezaan antara teknik 'Kolaj' dengan teknik 'Montaj'?",
+      "pilihan": [
+        "Kolaj menampal potongan kertas warna atau bahan berjalinan, manakala montaj menampal guntingan gambar fotografi daripada majalah atau surat khabar untuk membentuk satu tema baharu",
+        "Montaj menggunakan tanah liat sahaja",
+        "Kolaj hanya menggunakan cat air",
+        "Kedua-duanya ialah jenis anyaman"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Montaj menggabungkan beberapa imej foto daripada pelbagai sumber menjadi satu komposisi visual bertema, contohnya poster menjaga alam sekitar."
+    },
+    {
+      "id": "PSK-018",
+      "tahap": 2,
+      "soalan": "Apakah nama teknik menghasilkan corak berwarna-warni di atas kain kapas putih dengan cara mengikat, melipat, dan mencelupnya ke dalam pewarna?",
+      "pilihan": [
+        "Ikatan dan celupan (tie-dye)",
+        "Ukiran kayu",
+        "Cetakan blok kayu",
+        "Mozek"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Bahagian kain yang diikat ketat dengan gelang getah tidak dimasuki pewarna, lalu membentuk corak pusaran atau jalur yang unik apabila dibuka."
+    },
+    {
+      "id": "PSK-019",
+      "tahap": 2,
+      "soalan": "Apakah maksud teknik 'Mozek' dalam penghasilan karya seni visual?",
+      "pilihan": [
+        "Menyusun kepingan kecil bahan (kertas, jubin, atau kulit telur) secara bersebelahan rapat tanpa bertindih dengan meninggalkan sedikit ruang celah",
+        "Menampal kertas bertindih-tindih sesuka hati",
+        "Melukis menggunakan arang",
+        "Meniup cat air di atas kertas"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Ciri utama mozek ialah kepingan tidak bertindih antara satu sama lain, berbeza dengan teknik kolaj yang membenarkan tindihan."
+    },
+    {
+      "id": "PSK-020",
+      "tahap": 2,
+      "soalan": "Apakah nama alat tradisional daripada tembaga bermuncung halus yang digunakan untuk melukis motif lilin cair pada kain batik?",
+      "pilihan": [
+        "Canting",
+        "Pahat",
+        "Gergaji",
+        "Sesiku L"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Canting mempunyai corong kecil untuk menakung lilin panas dan muncung halus bagi melakar garisan halus pada kain putih."
+    },
+    {
+      "id": "PSK-021",
+      "tahap": 2,
+      "soalan": "Apakah maksud karya 'Diorama' dalam bidang Membentuk dan Membuat Binaan?",
+      "pilihan": [
+        "Model pemandangan tiga dimensi (3D) yang disusun di dalam sebuah kotak terbuka untuk menggambarkan suasana sebenar seperti dasar laut atau hutan",
+        "Lukisan dua dimensi pada kertas tipis",
+        "Corak anyaman tikar",
+        "Seni melipat sampul surat"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Diorama menggabungkan latar belakang lukisan dan model objek 3D bagi mewujudkan kesan ruang yang realistik."
+    },
+    {
+      "id": "PSK-022",
+      "tahap": 2,
+      "soalan": "Apakah nama teknik 'Pualaman' (marbling) dalam mencorak kertas?",
+      "pilihan": [
+        "Menitiskan cat minyak di atas permukaan air lalu meletakkan kertas di atasnya untuk memerangkap corak urat batu marmar",
+        "Menggosok pensel pada wang syiling",
+        "Mengukir sabun mandi",
+        "Menjahit kain felt"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Cat berasaskan minyak terapung di atas air kerana tidak larut dalam air, lalu menghasilkan corak pualaman yang indah pada kertas."
+    },
+    {
+      "id": "PSK-023",
+      "tahap": 2,
+      "soalan": "Apakah nama kraf tekat tradisional yang menggunakan benang emas di atas kain baldu berwarna gelap dan amat terkenal di negeri Perak?",
+      "pilihan": [
+        "Seni Tekat (Tekat Timbul Benang Emas)",
+        "Batik Blok",
+        "Labu Sayong",
+        "Anyaman Rotan"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Seni tekat menggunakan mempulur (acuan motif) yang dilitupi sulaman benang emas pada kain baldu untuk hiasan pelamin dan tepak sirih."
+    },
+    {
+      "id": "PSK-024",
+      "tahap": 2,
+      "soalan": "Apakah nama kraf tembikar tradisional berwarna hitam berbentuk seperti buah labu yang digunakan untuk menyimpan air minuman supaya kekal sejuk?",
+      "pilihan": [
+        "Labu Sayong",
+        "Tepak Sirih",
+        "Gasing Pangkah",
+        "Wau Kucing"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Labu Sayong berasal dari Kampung Sayong, Kuala Kangsar, Perak. Liang seni pada tanah liatnya menyejukkan air secara semula jadi."
+    },
+    {
+      "id": "PSK-025",
+      "tahap": 2,
+      "soalan": "Apakah nama teknik menghasilkan corak dengan melapisi kertas dengan krayon warna cerah, menutupnya dengan krayon hitam, lalu mengguris corak menggunakan lidi?",
+      "pilihan": [
+        "Teknik gurisan",
+        "Teknik capan",
+        "Teknik tiupan",
+        "Teknik kolaj"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Apabila lapisan atas (hitam) diguris dengan lidi atau pencungkil, lapisan warna cerah di bawah akan terserlah membentuk corak menarik."
+    },
+    {
+      "id": "PSK-026",
+      "tahap": 2,
+      "soalan": "Apakah nama kain tenunan tradisional mewah Malaysia yang menggunakan benang emas atau perak dan banyak dihasilkan di Terengganu, Kelantan, dan Pahang?",
+      "pilihan": [
+        "Kain Songket",
+        "Kain Guni",
+        "Kain Kanvas",
+        "Kain Kasa"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Songket ditenun menggunakan kek tenun tradisional dengan teknik menyongket benang emas bagi membentuk motif flora seperti bunga tampuk manggis."
+    },
+    {
+      "id": "PSK-027",
+      "tahap": 2,
+      "soalan": "Apakah nama teknik membentuk tembikar tradisional tanpa menggunakan roda pemutar, sebaliknya menggunakan gegelung tanah liat yang disusun bertingkat?",
+      "pilihan": [
+        "Teknik lingkaran (coiling)",
+        "Teknik resis",
+        "Teknik pualaman",
+        "Teknik montaj"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Antara teknik asas membentuk tembikar tanah liat ialah teknik picitan, teknik lingkaran, dan teknik kepingan."
+    },
+    {
+      "id": "PSK-028",
+      "tahap": 2,
+      "soalan": "Apakah nama kraf tangan tradisi suku kaum di Sabah (seperti Kadazandusun dan Rungus) yang menggunakan manik warna-warni atau anyaman buluh/rotan untuk bakul galas?",
+      "pilihan": [
+        "Wakid (bakul galas) dan sulaman manik tradisional Sabah",
+        "Labu Sayong",
+        "Wau Bulan Kelantan",
+        "Tembikar Sarawak sahaja"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Wakid ialah bakul galas tradisional yang dianyam daripada buluh dan rotan di Sabah, manakala kaum Rungus terkenal dengan seni manik pinakol."
+    },
+    {
+      "id": "PSK-029",
+      "tahap": 2,
+      "soalan": "Apakah maksud teknik 'Stensilan' dalam bidang mencorak dan membuat poster?",
+      "pilihan": [
+        "Menyapu atau menepuk warna melalui ruang acuan potongan (stensil) di atas kertas",
+        "Menjahit kain dengan mesin",
+        "Mengukir bongkah kayu keras",
+        "Melipat kertas menjadi burung"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Stensilan memudahkan kita menghasilkan imej atau huruf yang seragam berulang kali dengan kemas."
+    },
+    {
+      "id": "PSK-030",
+      "tahap": 2,
+      "soalan": "Apakah 4 bidang utama yang dipelajari dalam mata pelajaran Pendidikan Seni Visual KSSR sekolah rendah?",
+      "pilihan": [
+        "Menggambar, Membuat Corak dan Rekaan, Membentuk dan Membuat Binaan, serta Mengenal Kraf Tradisional",
+        "Bola sepak, renang, olahraga, dan gimnastik",
+        "Tambah, tolak, darab, dan bahagi",
+        "Wuduk, solat, puasa, dan zakat"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Keempat-empat bidang PSV ini membina daya kreativiti, kemahiran tangan, serta penghargaan murid terhadap seni warisan negara."
+    }
+  ]
+}

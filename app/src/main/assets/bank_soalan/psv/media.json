@@ -1,0 +1,397 @@
+{
+  "kategori": "psv",
+  "sub_kategori": "media",
+  "tajuk": "Alatan & Media Seni",
+  "soalan": [
+    {
+      "id": "PSM-001",
+      "tahap": 1,
+      "soalan": "Manakah antara berikut tergolong dalam MEDIA KERING untuk aktiviti melukis?",
+      "pilihan": [
+        "Pensel warna, krayon, dan pensel 2B",
+        "Cat air dan cat poster",
+        "Cat minyak dan dakwat cair",
+        "Air warna makanan"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Media kering digunakan terus di atas kertas tanpa memerlukan air atau bahan pelarut cecair."
+    },
+    {
+      "id": "PSM-002",
+      "tahap": 1,
+      "soalan": "Manakah antara berikut tergolong dalam MEDIA BASAH untuk aktiviti catan?",
+      "pilihan": [
+        "Pensel warna dan kapur",
+        "Cat air dan cat poster",
+        "Krayon lilin dan arang",
+        "Pen penanda kering sahaja"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Media basah memerlukan air atau bahan pelarut serta disapu menggunakan berus lukisan atau span."
+    },
+    {
+      "id": "PSM-003",
+      "tahap": 1,
+      "soalan": "Apakah nama bekas plastik atau piring berlekuk yang digunakan untuk membancuh dan mencampurkan warna cat air?",
+      "pilihan": [
+        "Palet",
+        "Pembaris",
+        "Kertas pasir",
+        "Jangka lukis"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Palet memudahkan kita mencampurkan dua warna asas (contohnya biru + kuning) untuk menghasilkan warna sekunder sebelum disapu ke kertas."
+    },
+    {
+      "id": "PSM-004",
+      "tahap": 1,
+      "soalan": "Apakah alatan yang digunakan untuk menyapu cat air atau cat poster di atas kertas lukisan?",
+      "pilihan": [
+        "Berus lukisan",
+        "Pemadam getah",
+        "Pengasah pensel",
+        "Gunting kertas"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Berus lukisan mempunyai pelbagai saiz — berus kecil untuk garisan halus dan berus besar untuk mewarna ruang latar yang luas."
+    },
+    {
+      "id": "PSM-005",
+      "tahap": 1,
+      "soalan": "Apakah yang wajib dilakukan terhadap berus lukisan selepas selesai menggunakan cat air atau cat poster?",
+      "pilihan": [
+        "Basuh dengan air bersih, lap lembut, dan simpan dengan bulu berus menghala ke atas",
+        "Biarkan cat mengeras pada bulu berus",
+        "Rendam semalaman dengan bulu berus tertekan ke bawah",
+        "Buang terus ke dalam tong sampah"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Mencuci berus segera selepas digunakan memastikan bulunya kekal lembut, tajam, dan tahan lama."
+    },
+    {
+      "id": "PSM-006",
+      "tahap": 1,
+      "soalan": "Apakah alatan yang digunakan untuk memotong kertas warna bagi membuat kolaj dengan selamat?",
+      "pilihan": [
+        "Gunting kertas hujung tumpul",
+        "Pisau pemotong daging",
+        "Parang",
+        "Gergaji besi"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Gunting hujung tumpul direka khas untuk keselamatan murid sekolah rendah agar jari tidak mudah tercucuk."
+    },
+    {
+      "id": "PSM-007",
+      "tahap": 1,
+      "soalan": "Apakah bahan yang digunakan untuk melekatkan kertas warna atau gambar semasa membuat kolaj?",
+      "pilihan": [
+        "Gam kertas atau gam PVA",
+        "Air kosong sahaja",
+        "Minyak masak",
+        "Bedak talkum"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Gunakan gam secukupnya sahaja supaya kertas lukisan tidak berkedut atau comot."
+    },
+    {
+      "id": "PSM-008",
+      "tahap": 1,
+      "soalan": "Apakah bahan lembut berwarna-warni yang mudah diuli dan dibentuk oleh murid Tahap 1 menjadi model buah-buahan atau haiwan?",
+      "pilihan": [
+        "Plastisin (doh pemodelan)",
+        "Batu kerikil",
+        "Kepingan kaca",
+        "Kayu keras"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Plastisin tidak mengeras serta-merta, membolehkan kanak-kanak melatih kreativiti membentuk arca dan model 3D berulang kali."
+    },
+    {
+      "id": "PSM-009",
+      "tahap": 1,
+      "soalan": "Apakah bahan yang elok dialas di atas meja kelas sebelum memulakan aktiviti mewarna dengan cat poster?",
+      "pilihan": [
+        "Kertas surat khabar lama atau alas plastik",
+        "Buku teks sekolah",
+        "Tuala muka",
+        "Baju seragam"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Mengalas meja dengan surat khabar lama atau plastik menjaga kebersihan bilik darjah dan memudahkan kerja mengemas."
+    },
+    {
+      "id": "PSM-010",
+      "tahap": 1,
+      "soalan": "Bagaimanakah cara menyerahkan gunting kepada rakan dengan SELAMAT?",
+      "pilihan": [
+        "Pegang bahagian mata gunting yang tertutup dan hulurkan bahagian pemegangnya kepada rakan",
+        "Baling gunting merentasi meja",
+        "Hulurkan bahagian mata tajam ke arah tangan rakan",
+        "Berlari sambil membuka mata gunting"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Amalan menghulurkan pemegang gunting dengan mata tertutup mengelakkan kecederaan tangan."
+    },
+    {
+      "id": "PSM-011",
+      "tahap": 1,
+      "soalan": "Apakah jenis kertas yang paling sesuai untuk aktiviti catan cat air kerana lebih tebal dan tidak mudah koyak apabila basah?",
+      "pilihan": [
+        "Kertas lukisan (drawing block)",
+        "Kertas tisu lembut",
+        "Kertas surih nipis",
+        "Kertas pembalut nasi"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Kertas lukisan lebih tebal dan menyerap air dengan sekata berbanding kertas fotostat biasa."
+    },
+    {
+      "id": "PSM-012",
+      "tahap": 1,
+      "soalan": "Apakah bahan yang kita perlukan di sebelah palet semasa mewarna menggunakan cat air?",
+      "pilihan": [
+        "Bekas air bersih dan kain pengelap (atau tisu)",
+        "Sebotol minyak petrol",
+        "Garam dan gula",
+        "Pemutar skru"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Bekas air digunakan untuk mencairkan warna dan membilas berus sebelum bertukar kepada warna lain supaya warna tidak bercampur kotor."
+    },
+    {
+      "id": "PSM-013",
+      "tahap": 1,
+      "soalan": "Apakah sifat utama media 'Krayon' atau 'Oil Pastel' apabila disapu di atas kertas lukisan?",
+      "pilihan": [
+        "Berlilin, berwarna terang, dan kalis air (sesuai untuk teknik resis)",
+        "Sangat cair seperti air",
+        "Mudah hilang jika ditiup angin",
+        "Tidak mempunyai warna"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Sifat berlilin pada krayon dan oil pastel membolehkannya digunakan bersama cat air untuk menghasilkan teknik resis."
+    },
+    {
+      "id": "PSM-014",
+      "tahap": 1,
+      "soalan": "Apakah yang patut dilakukan selepas selesai aktiviti seni menggunakan cat, gam, atau tanah liat?",
+      "pilihan": [
+        "Mengemas semua alatan, membuang sisa kertas ke dalam tong sampah, dan membasuh tangan dengan sabun",
+        "Terus makan roti tanpa mencuci tangan",
+        "Mengelap tangan pada baju rakan",
+        "Meninggalkan meja dalam keadaan bersepah"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Membasuh tangan dengan sabun memastikan tiada sisa cat atau bahan kimia tertelan ketika makan."
+    },
+    {
+      "id": "PSM-015",
+      "tahap": 1,
+      "soalan": "Apakah fungsi penutup pada pen penanda (marker pen) dan botol gam?",
+      "pilihan": [
+        "Mencegah dakwat atau gam daripada cepat kering apabila tidak digunakan",
+        "Sekadar hiasan semata-mata",
+        "Untuk melukis bulatan",
+        "Supaya menjadi lebih berat"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Sentiasa tutup semula pen penanda, botol cat poster, dan gam dengan rapat sebaik sahaja selesai digunakan."
+    },
+    {
+      "id": "PSM-016",
+      "tahap": 2,
+      "soalan": "Apakah perbezaan utama antara sifat 'Cat Air' (watercolour) dengan 'Cat Poster' (poster colour)?",
+      "pilihan": [
+        "Cat air bersifat lut sinar (nipis dan lembut), manakala cat poster bersifat legap (pekat dan menutup lapisan di bawahnya)",
+        "Cat air tidak boleh menggunakan air",
+        "Cat poster hanya mempunyai warna putih",
+        "Tiada sebarang perbezaan"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Oleh sebab cat poster bersifat legap dan terang, ia sangat sesuai untuk melukis poster, corak batik kertas, dan mural."
+    },
+    {
+      "id": "PSM-017",
+      "tahap": 2,
+      "soalan": "Dalam penggredan pensel lukisan (seperti 2H, HB, 2B, 4B, 6B), apakah maksud huruf 'B' pada pensel 4B atau 6B?",
+      "pilihan": [
+        "Mata pensel lebih lembut dan menghasilkan garisan lebih hitam serta gelap (sesuai untuk lorekan ton)",
+        "Mata pensel sangat keras dan pucat",
+        "Pensel berwarna biru sahaja",
+        "Pensel untuk menulis di papan putih"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Huruf 'B' merujuk kepada 'Blackness' (kepekatan/kelembutan), manakala 'H' merujuk kepada 'Hardness' (kekerasan). Pensel 2B hingga 6B ideal untuk lakaran dan lorekan bayang."
+    },
+    {
+      "id": "PSM-018",
+      "tahap": 2,
+      "soalan": "Apakah fungsi berus lukisan berbentuk 'rata' (flat brush) berbanding berus 'bulat runcing' (round brush)?",
+      "pilihan": [
+        "Berus rata sesuai untuk menyapu warna pada kawasan lebar dan tepi lurus, manakala berus bulat runcing sesuai untuk perincian halus",
+        "Berus rata tidak boleh menyapu cat",
+        "Berus bulat hanya untuk memotong kertas",
+        "Kedua-duanya tidak boleh dibasuh"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Memilih bentuk dan saiz berus yang tepat menjadikan sapuan warna catan lebih kemas dan terkawal."
+    },
+    {
+      "id": "PSM-019",
+      "tahap": 2,
+      "soalan": "Apakah bahan pelarut yang digunakan untuk mencairkan dan mencuci berus bagi 'Cat Air' dan 'Cat Poster'?",
+      "pilihan": [
+        "Air bersih",
+        "Minyak tanah",
+        "Turpentin",
+        "Petrol"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Cat air, cat poster, dan cat akrilik menggunakan air sebagai pelarut — lebih selamat, tidak berbau kuat, dan sesuai untuk kanak-kanak."
+    },
+    {
+      "id": "PSM-020",
+      "tahap": 2,
+      "soalan": "Apakah fungsi 'kertas surih' (tracing paper) dalam penghasilan corak terancang?",
+      "pilihan": [
+        "Menekap dan memindahkan motif yang sama secara tepat dan berulang ke atas kertas lukisan",
+        "Sebagai kain pengelap cat",
+        "Untuk membina rumah kotak",
+        "Untuk melicinkan kayu"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Sifat separa lut sinar kertas surih memudahkan murid menyalin motif dengan ukuran yang seragam."
+    },
+    {
+      "id": "PSM-021",
+      "tahap": 2,
+      "soalan": "Apakah fungsi 'papan pemotong' (cutting mat) apabila guru atau murid Tahap 2 memotong kadbod menggunakan pisau kraf?",
+      "pilihan": [
+        "Melindungi permukaan meja daripada calar dan memastikan potongan kadbod lebih kemas serta tidak tergelincir",
+        "Sebagai palet membancuh cat",
+        "Sebagai pembaris lengkung",
+        "Untuk mengeringkan lukisan"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Gunakan pembaris keluli bersama papan pemotong di bawah pengawasan guru apabila memotong kadbod tebal."
+    },
+    {
+      "id": "PSM-022",
+      "tahap": 2,
+      "soalan": "Apakah kelebihan menggunakan 'Pensel Warna Aquarelle' (watercolour pencils)?",
+      "pilihan": [
+        "Boleh digunakan kering seperti pensel warna biasa dan boleh disapu berus basah untuk menghasilkan kesan seperti cat air",
+        "Tidak memerlukan kertas",
+        "Hanya wujud dalam warna hitam",
+        "Kalis air sepenuhnya"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Pensel warna larut air menggabungkan ketepatan media kering dengan kelembutan sapuan media basah."
+    },
+    {
+      "id": "PSM-023",
+      "tahap": 2,
+      "soalan": "Apakah kegunaan 'span' dalam aktiviti catan atau stensilan?",
+      "pilihan": [
+        "Menghasilkan kesan jalinan lembut seperti awan, dedaun pokok, atau latar belakang bercorak stensil",
+        "Melukis garisan halus sepanjang 1 mm",
+        "Menggunting kain",
+        "Menjahit butang"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Menepuk span yang dicelup sedikit cat poster menghasilkan tekstur semula jadi yang cantik dengan cepat."
+    },
+    {
+      "id": "PSM-024",
+      "tahap": 2,
+      "soalan": "Apakah nama media kering daripada kayu terbakar yang menghasilkan ton hitam pekat dan mudah digosok untuk kesan bayang dramatik?",
+      "pilihan": [
+        "Arang (charcoal)",
+        "Cat poster",
+        "Krayon putih",
+        "Gam PVA"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Lukisan arang menghasilkan ton hitam yang sangat kaya dan biasanya disembur pemati (fixative) selepas siap supaya habuknya tidak comot."
+    },
+    {
+      "id": "PSM-025",
+      "tahap": 2,
+      "soalan": "Apakah fungsi 'gam PVA' (gam putih cair) apabila digunakan dalam projek kraf kertas seperti papier-mâché (bubur kertas)?",
+      "pilihan": [
+        "Melekatkan lapisan kertas dengan kuat dan menjadi lut sinar serta keras apabila kering",
+        "Mewarnakan kertas menjadi merah",
+        "Melembutkan kayu keras",
+        "Memadam pensel"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Gam PVA selamat digunakan murid sekolah rendah dan sering dicampur sedikit air untuk membentuk topeng atau model papier-mâché."
+    },
+    {
+      "id": "PSM-026",
+      "tahap": 2,
+      "soalan": "Apakah jenis cat yang cepat kering, kalis air apabila sudah kering, dan sesuai digunakan pada permukaan kanvas, batu sungai, atau kayu?",
+      "pilihan": [
+        "Cat akrilik",
+        "Cat air biasa",
+        "Kapur papan tulis",
+        "Pensel warna biasa"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Cat akrilik dicairkan dengan air ketika masih basah, tetapi menjadi kalis air setelah kering. Basuh berus segera sebelum cat mengeras."
+    },
+    {
+      "id": "PSM-027",
+      "tahap": 2,
+      "soalan": "Apakah fungsi 'pita pelekat kertas' (masking tape) apabila dilekatkan di sekeliling tepi kertas lukisan sebelum mewarna cat air?",
+      "pilihan": [
+        "Menahan kertas daripada melengkung dan menghasilkan bingkai putih yang kemas apabila pita ditanggalkan selepas kering",
+        "Mewarnakan tepi kertas menjadi kuning",
+        "Mengoyakkan kertas lukisan",
+        "Menggantikan berus"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Tanggalkan pita pelekat kertas secara perlahan dan menyerong selepas cat kering sepenuhnya supaya permukaan kertas tidak terkoyak."
+    },
+    {
+      "id": "PSM-028",
+      "tahap": 2,
+      "soalan": "Apakah tujuan memilih bahan seni yang mempunyai label 'Tidak Bertoksik' (Non-Toxic) untuk kegunaan kanak-kanak?",
+      "pilihan": [
+        "Memastikan bahan seperti krayon, plastisin, dan cat selamat jika tersentuh kulit serta tidak membahayakan kesihatan",
+        "Kerana harganya paling mahal",
+        "Supaya warnanya cepat pudar",
+        "Supaya boleh dimakan sebagai makanan"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Keselamatan bahan amat utama; walaupun berlabel tidak bertoksik, bahan seni tetap tidak boleh dimasukkan ke dalam mulut."
+    },
+    {
+      "id": "PSM-029",
+      "tahap": 2,
+      "soalan": "Apakah fungsi 'kuda-kuda lukisan' (easel) yang biasa digunakan oleh pelukis?",
+      "pilihan": [
+        "Menyokong papan lukisan atau kanvas pada sudut yang selesa semasa melukis dan mencatan",
+        "Sebagai kerusi duduk",
+        "Sebagai bekas air basuhan",
+        "Untuk memotong kadbod"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Easel membolehkan pelukis berdiri atau duduk dengan postur selesa sambil melihat keseluruhan komposisi karya."
+    },
+    {
+      "id": "PSM-030",
+      "tahap": 2,
+      "soalan": "Apakah maksud 'portfolio seni' bagi seorang murid Pendidikan Seni Visual?",
+      "pilihan": [
+        "Fail atau folder khas yang menyimpan semua hasil karya lukisan, lakaran, dan rekod perkembangan seni murid dengan kemas",
+        "Kotak menyimpan kasut sukan",
+        "Bekas menyimpan makanan rehat",
+        "Senarai kehadiran murid"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Menyimpan karya di dalam portfolio melindungi hasil seni daripada renyuk serta membolehkan murid melihat kemajuan kemahiran diri."
+    }
+  ]
+}

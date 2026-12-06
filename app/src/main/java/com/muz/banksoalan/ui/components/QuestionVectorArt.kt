@@ -51,6 +51,16 @@ object QuestionVectorArt {
             "pjpk_peti_cemas" -> R.drawable.q_pjpk_peti_cemas
             "pjpk_larangan_merokok" -> R.drawable.q_pjpk_larangan_merokok
 
+            // PSV & Muzik: Warna, Garisan, Kraf & Not Muzik
+            "psv_roda_warna" -> R.drawable.q_psv_roda_warna
+            "psv_garisan_beralun" -> R.drawable.q_psv_garisan_beralun
+            "psv_garisan_zig_zag" -> R.drawable.q_psv_garisan_zig_zag
+            "psv_anyaman_kelarai" -> R.drawable.q_psv_anyaman_kelarai
+            "psv_not_semibrif" -> R.drawable.q_psv_not_semibrif
+            "psv_not_minim" -> R.drawable.q_psv_not_minim
+            "psv_not_krocet" -> R.drawable.q_psv_not_krocet
+            "psv_not_kuaver" -> R.drawable.q_psv_not_kuaver
+
             else -> null
         }
     }

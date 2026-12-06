@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="180dp"
+    android:height="110dp"
+    android:viewportWidth="180"
+    android:viewportHeight="110">
+    <!-- Latar lembut -->
+    <path
+        android:fillColor="#FFF3E0"
+        android:pathData="M12,12 L168,12 Q174,12 174,18 L174,92 Q174,98 168,98 L12,98 Q6,98 6,92 L6,18 Q6,12 12,12 Z" />
+    <!-- Dua garisan zig-zag bersudut tajam -->
+    <path
+        android:strokeColor="#E65100"
+        android:strokeWidth="5.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M20,44 L38,24 L56,44 L74,24 L92,44 L110,24 L128,44 L146,24 L160,40" />
+    <path
+        android:strokeColor="#FB8C00"
+        android:strokeWidth="5.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M20,82 L38,62 L56,82 L74,62 L92,82 L110,62 L128,82 L146,62 L160,78" />
+</vector>

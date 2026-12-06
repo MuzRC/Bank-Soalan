@@ -309,7 +309,35 @@ object AchievementCatalog {
         AchievementDef("keselamatan_correct_10", "keselamatan", "Peka Selamat", "Jawab 10 soalan Keselamatan & Pertolongan Cemas dengan betul.", "🩹", "Lencana Cemas", AchievementMetric.TOTAL_CORRECT, 10),
         AchievementDef("keselamatan_streak_5", "keselamatan", "Tindakan Pantas", "Capai 5 jawapan betul berturut-turut dalam Keselamatan.", "✨", "Kilau Selamat", AchievementMetric.BEST_STREAK, 5),
         AchievementDef("keselamatan_sessions_3", "keselamatan", "Wira Pertolongan Cemas", "Tamatkan 3 sesi kuiz Keselamatan & Pertolongan Cemas.", "🏆", "Piala Selamat", AchievementMetric.SESSIONS_COMPLETED, 3),
-        AchievementDef("keselamatan_correct_30", "keselamatan", "Juara Keselamatan", "Kumpul 30 jawapan betul dalam Keselamatan & Pertolongan Cemas.", "👑", "Mahkota Selamat", AchievementMetric.TOTAL_CORRECT, 30)
+        AchievementDef("keselamatan_correct_30", "keselamatan", "Juara Keselamatan", "Kumpul 30 jawapan betul dalam Keselamatan & Pertolongan Cemas.", "👑", "Mahkota Selamat", AchievementMetric.TOTAL_CORRECT, 30),
+
+        // --- PSV & MUZIK: WARNA & UNSUR SENI ---
+        AchievementDef("warna_welcome", "warna", "Pelukis Cilik", "Sedia meneroka roda warna dan unsur seni visual!", "🌈", "Pelangi Cilik", AchievementMetric.PROFILE_READY, 1),
+        AchievementDef("warna_correct_10", "warna", "Bijak Warna", "Jawab 10 soalan Warna & Unsur Seni dengan betul.", "🎨", "Palet Warna", AchievementMetric.TOTAL_CORRECT, 10),
+        AchievementDef("warna_streak_5", "warna", "Mata Seni", "Capai 5 jawapan betul berturut-turut dalam Warna & Unsur Seni.", "✨", "Kilau Warna", AchievementMetric.BEST_STREAK, 5),
+        AchievementDef("warna_sessions_3", "warna", "Pengkarya Muda", "Tamatkan 3 sesi kuiz Warna & Unsur Seni.", "🏆", "Piala Warna", AchievementMetric.SESSIONS_COMPLETED, 3),
+        AchievementDef("warna_correct_30", "warna", "Juara Warna & Seni", "Kumpul 30 jawapan betul dalam Warna & Unsur Seni.", "👑", "Mahkota Pelangi", AchievementMetric.TOTAL_CORRECT, 30),
+
+        // --- PSV & MUZIK: TEKNIK & KRAF TRADISIONAL ---
+        AchievementDef("kraf_welcome", "kraf", "Pewaris Kraf", "Sedia mengenali anyaman, batik, tembikar dan kraf warisan!", "🧺", "Anyaman Emas", AchievementMetric.PROFILE_READY, 1),
+        AchievementDef("kraf_correct_10", "kraf", "Tangan Kreatif", "Jawab 10 soalan Teknik & Kraf Tradisional dengan betul.", "🏺", "Lencana Kraf", AchievementMetric.TOTAL_CORRECT, 10),
+        AchievementDef("kraf_streak_5", "kraf", "Halus Seni", "Capai 5 jawapan betul berturut-turut dalam Teknik & Kraf.", "🔥", "Semangat Kraf", AchievementMetric.BEST_STREAK, 5),
+        AchievementDef("kraf_sessions_3", "kraf", "Adiguru Cilik", "Tamatkan 3 sesi kuiz Teknik & Kraf Tradisional.", "🏅", "Pingat Kraf", AchievementMetric.SESSIONS_COMPLETED, 3),
+        AchievementDef("kraf_correct_30", "kraf", "Juara Kraf Warisan", "Kumpul 30 jawapan betul dalam Teknik & Kraf Tradisional.", "👑", "Mahkota Kraf", AchievementMetric.TOTAL_CORRECT, 30),
+
+        // --- PSV & MUZIK: ALATAN & MEDIA SENI ---
+        AchievementDef("media_welcome", "media", "Sahabat Studio", "Sedia mengenali media kering, media basah dan alatan seni!", "🖌️", "Berus Cilik", AchievementMetric.PROFILE_READY, 1),
+        AchievementDef("media_correct_10", "media", "Bijak Media Seni", "Jawab 10 soalan Alatan & Media Seni dengan betul.", "🖍️", "Krayon Emas", AchievementMetric.TOTAL_CORRECT, 10),
+        AchievementDef("media_streak_5", "media", "Kemas Berkarya", "Capai 5 jawapan betul berturut-turut dalam Alatan & Media.", "🌟", "Bintang Studio", AchievementMetric.BEST_STREAK, 5),
+        AchievementDef("media_sessions_3", "media", "Artis Muda", "Tamatkan 3 sesi kuiz Alatan & Media Seni.", "🏆", "Piala Studio", AchievementMetric.SESSIONS_COMPLETED, 3),
+        AchievementDef("media_correct_30", "media", "Juara Media Seni", "Kumpul 30 jawapan betul dalam Alatan & Media Seni.", "👑", "Mahkota Studio", AchievementMetric.TOTAL_CORRECT, 30),
+
+        // --- PSV & MUZIK: ASAS MUZIK & ALAT TRADISIONAL ---
+        AchievementDef("muzik_welcome", "muzik", "Pemuzik Cilik", "Sedia mengenali not muzik, tempo dan alat muzik Malaysia!", "🎵", "Not Pertama", AchievementMetric.PROFILE_READY, 1),
+        AchievementDef("muzik_correct_10", "muzik", "Tepat Irama", "Jawab 10 soalan Asas Muzik & Alat Tradisional dengan betul.", "🎼", "Klef Emas", AchievementMetric.TOTAL_CORRECT, 10),
+        AchievementDef("muzik_streak_5", "muzik", "Melodi Harmoni", "Capai 5 jawapan betul berturut-turut dalam Asas Muzik.", "⚡", "Kilat Irama", AchievementMetric.BEST_STREAK, 5),
+        AchievementDef("muzik_sessions_3", "muzik", "Komposer Muda", "Tamatkan 3 sesi kuiz Asas Muzik & Alat Tradisional.", "🏆", "Piala Muzik", AchievementMetric.SESSIONS_COMPLETED, 3),
+        AchievementDef("muzik_correct_30", "muzik", "Juara Muzik", "Kumpul 30 jawapan betul dalam Asas Muzik & Alat Tradisional.", "👑", "Mahkota Muzik", AchievementMetric.TOTAL_CORRECT, 30)
     )
 
     // =========================================================================
@@ -387,7 +415,15 @@ object AchievementCatalog {
         AchievementDef("lt_pjpk_streak_15", "", "Streak Emas PJPK", "Capai 15 jawapan betul berturut-turut dalam mana-mana topik PJPK.", "🔥", "Obor Emas", AchievementMetric.CATEGORY_BEST_STREAK, 15, "pjpk", true),
         AchievementDef("lt_pjpk_perfect_5", "", "Sempurna PJPK", "Capai skor penuh 100% sebanyak 5 kali dalam kuiz PJPK.", "💯", "Cergas Sempurna", AchievementMetric.CATEGORY_PERFECT_SESSIONS, 5, "pjpk", true),
         AchievementDef("lt_pjpk_all_topics", "", "Pakar Semua Topik PJPK", "Kumpul sekurang-kurangnya 30 betul bagi setiap 4 sub-topik PJPK.", "🏆", "Ikon Sihat & Cergas", AchievementMetric.CATEGORY_ALL_SUBTOPICS_30, 4, "pjpk", true),
-        AchievementDef("lt_pjpk_correct_500", "", "Legenda PJPK", "Kumpul 500 jawapan betul merentas semua topik PJPK.", "💎", "Legenda PJPK", AchievementMetric.CATEGORY_TOTAL_CORRECT, 500, "pjpk", true)
+        AchievementDef("lt_pjpk_correct_500", "", "Legenda PJPK", "Kumpul 500 jawapan betul merentas semua topik PJPK.", "💎", "Legenda PJPK", AchievementMetric.CATEGORY_TOTAL_CORRECT, 500, "pjpk", true),
+
+        // 10. PSV & MUZIK (4 Sub-Topik)
+        AchievementDef("lt_psv_correct_100", "", "Cendekiawan Seni & Muzik", "Kumpul 100 jawapan betul merentas semua topik PSV & Muzik.", "🎨", "Cendekiawan Seni", AchievementMetric.CATEGORY_TOTAL_CORRECT, 100, "psv", true),
+        AchievementDef("lt_psv_sessions_15", "", "Tekun Berkarya", "Tamatkan 15 sesi kuiz merentas semua topik PSV & Muzik.", "🖌️", "Seniman Tekun", AchievementMetric.CATEGORY_SESSIONS_COMPLETED, 15, "psv", true),
+        AchievementDef("lt_psv_streak_15", "", "Streak Emas Seni", "Capai 15 jawapan betul berturut-turut dalam mana-mana topik PSV & Muzik.", "🌟", "Inspirasi Emas", AchievementMetric.CATEGORY_BEST_STREAK, 15, "psv", true),
+        AchievementDef("lt_psv_perfect_5", "", "Sempurna Seni & Muzik", "Capai skor penuh 100% sebanyak 5 kali dalam kuiz PSV & Muzik.", "💯", "Karya Sempurna", AchievementMetric.CATEGORY_PERFECT_SESSIONS, 5, "psv", true),
+        AchievementDef("lt_psv_all_topics", "", "Pakar Semua Topik Seni", "Kumpul sekurang-kurangnya 30 betul bagi setiap 4 sub-topik PSV & Muzik.", "🎼", "Seniman Serba Boleh", AchievementMetric.CATEGORY_ALL_SUBTOPICS_30, 4, "psv", true),
+        AchievementDef("lt_psv_correct_500", "", "Legenda PSV & Muzik", "Kumpul 500 jawapan betul merentas semua topik PSV & Muzik.", "💎", "Legenda Seni", AchievementMetric.CATEGORY_TOTAL_CORRECT, 500, "psv", true)
     )
 
     val allAchievements: List<AchievementDef> = subTopicAchievements + longTermCategoryAchievements

@@ -1,0 +1,401 @@
+{
+  "kategori": "psv",
+  "sub_kategori": "muzik",
+  "tajuk": "Asas Muzik & Alat Tradisional",
+  "soalan": [
+    {
+      "id": "PSZ-001",
+      "tahap": 2,
+      "gambar": "psv_not_semibrif",
+      "soalan": "Apakah nama not muzik berbentuk bujur kosong tanpa batang dalam rajah di atas, dan berapakah nilai detiknya dalam meter 4/4?",
+      "pilihan": [
+        "Not Semibrif (4 detik)",
+        "Not Minim (2 detik)",
+        "Not Krocet (1 detik)",
+        "Not Kuaver (1/2 detik)"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Not Semibrif mempunyai kepala bujur kosong tanpa batang dan bernilai paling panjang iaitu 4 detik."
+    },
+    {
+      "id": "PSZ-002",
+      "tahap": 2,
+      "gambar": "psv_not_minim",
+      "soalan": "Apakah nama not muzik berkepala bujur kosong dengan satu batang seperti dalam rajah di atas?",
+      "pilihan": [
+        "Not Semibrif (4 detik)",
+        "Not Minim (2 detik)",
+        "Not Krocet (1 detik)",
+        "Not Kuaver (1/2 detik)"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Not Minim mempunyai kepala kosong dan satu batang, serta bernilai 2 detik dalam meter 4/4."
+    },
+    {
+      "id": "PSZ-003",
+      "tahap": 2,
+      "gambar": "psv_not_krocet",
+      "soalan": "Apakah nama not muzik berkepala hitam penuh dengan satu batang seperti dalam rajah di atas?",
+      "pilihan": [
+        "Not Semibrif (4 detik)",
+        "Not Minim (2 detik)",
+        "Not Krocet (1 detik)",
+        "Not Kuaver (1/2 detik)"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Not Krocet berkepala hitam penuh dengan satu batang dan bernilai 1 detik dalam meter 4/4."
+    },
+    {
+      "id": "PSZ-004",
+      "tahap": 2,
+      "gambar": "psv_not_kuaver",
+      "soalan": "Apakah nama not muzik berkepala hitam, berbatang, dan mempunyai satu bendera seperti dalam rajah di atas?",
+      "pilihan": [
+        "Not Semibrif (4 detik)",
+        "Not Minim (2 detik)",
+        "Not Krocet (1 detik)",
+        "Not Kuaver (1/2 detik)"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Not Kuaver mempunyai satu bendera dan bernilai 1/2 detik. Dua not kuaver bersamaan dengan satu not krocet."
+    },
+    {
+      "id": "PSZ-005",
+      "tahap": 1,
+      "soalan": "Apakah maksud 'Tempo' dalam sesebuah lagu atau muzik?",
+      "pilihan": [
+        "Kelajuan sesuatu lagu sama ada cepat atau lambat",
+        "Kuat atau lembutnya suara",
+        "Warna alat muzik",
+        "Bilangan penyanyi"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Tempo menentukan kelajuan muzik — contohnya lagu kawad mempunyai tempo rancak, manakala lagu dodoi mempunyai tempo lambat."
+    },
+    {
+      "id": "PSZ-006",
+      "tahap": 1,
+      "soalan": "Apakah maksud 'Dinamik' dalam nyanyian dan permainan muzik?",
+      "pilihan": [
+        "Kekuatan bunyi sama ada lembut atau kuat",
+        "Kelajuan rentak lagu",
+        "Panjang pendek nota",
+        "Nama pencipta lagu"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Dinamik menjadikan persembahan muzik lebih beremosi melalui perubahan bunyi lembut (piano) dan bunyi kuat (forte)."
+    },
+    {
+      "id": "PSZ-007",
+      "tahap": 1,
+      "soalan": "Apakah nama alat muzik perkusi tradisional Melayu yang paling popular dimainkan secara berkumpulan dalam majlis perkahwinan dan sambutan rasmi?",
+      "pilihan": [
+        "Kompang",
+        "Biola",
+        "Piano",
+        "Saksafon"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Kompang ialah gendang satu muka berbentuk bulat yang dipalu dengan tapak tangan untuk menghasilkan rentak meriah."
+    },
+    {
+      "id": "PSZ-008",
+      "tahap": 1,
+      "soalan": "Alat muzik manakah yang dimainkan dengan cara MENIUP?",
+      "pilihan": [
+        "Rekoder dan seruling",
+        "Kompang dan tamborin",
+        "Gitar dan sape",
+        "Kerincing dan kastanet"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Rekoder ialah alat muzik tiupan yang wajib dipelajari oleh murid sekolah rendah di Malaysia dalam Pendidikan Muzik."
+    },
+    {
+      "id": "PSZ-009",
+      "tahap": 1,
+      "soalan": "Alat muzik perkusi sekolah manakah yang berbentuk segi tiga logam dan menghasilkan bunyi nyaring apabila diketuk dengan pemukul besi?",
+      "pilihan": [
+        "Kerincing",
+        "Kastanet",
+        "Marakas",
+        "Dram bes"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Kerincing (triangle) dipegang pada talinya dan diketuk perlahan untuk menghasilkan bunyi 'ting' yang nyaring."
+    },
+    {
+      "id": "PSZ-010",
+      "tahap": 1,
+      "soalan": "Bagaimanakah alat muzik perkusi 'Marakas' menghasilkan bunyi?",
+      "pilihan": [
+        "Digoncang",
+        "Ditiup",
+        "Dipetik talinya",
+        "Digesek dengan penggesek"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Marakas berisi biji-biji kecil di dalamnya yang berbunyi gemersik apabila digoncang mengikut detik lagu."
+    },
+    {
+      "id": "PSZ-011",
+      "tahap": 1,
+      "soalan": "Bagaimanakah postur badan yang betul ketika menyanyi secara berdiri?",
+      "pilihan": [
+        "Berdiri tegak, bahu relaks, dada terbuka, dan pandangan lurus ke hadapan",
+        "Membongkok ke hadapan sambil menunduk",
+        "Menyandar di dinding sambil menyilangkan kaki",
+        "Berpeluk tubuh dengan ketat"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Postur berdiri yang tegak melancarkan pernafasan dan menghasilkan suara nyanyian yang jelas serta bertenaga."
+    },
+    {
+      "id": "PSZ-012",
+      "tahap": 1,
+      "soalan": "Apakah maksud 'Pic' (pitch) dalam nyanyian?",
+      "pilihan": [
+        "Tinggi atau rendahnya sesuatu bunyi atau nada",
+        "Laju atau perlahan sesuatu lagu",
+        "Kuat atau perlahan bunyi",
+        "Jenis alat muzik"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Contoh bunyi pic tinggi ialah kicauan burung atau wisel, manakala contoh bunyi pic rendah ialah bunyi guruh atau suara harimau."
+    },
+    {
+      "id": "PSZ-013",
+      "tahap": 1,
+      "soalan": "Apakah susunan solfa (nyanyian pic asas) yang betul dari rendah ke tinggi?",
+      "pilihan": [
+        "Do, Re, Mi, Fa, So, La, Ti, Do",
+        "Do, Mi, Re, So, Fa, Ti, La",
+        "La, Ti, Do, Re, Mi, Fa, So",
+        "So, Fa, Mi, Re, Do, La, Ti"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Skala solfa 'Do Re Mi Fa So La Ti Do' membantu murid berlatih ketepatan pic semasa menyanyi."
+    },
+    {
+      "id": "PSZ-014",
+      "tahap": 1,
+      "soalan": "Apakah nama alat muzik tradisional masyarakat Kadazandusun di Sabah yang diperbuat daripada buah labu kering dan lapan batang buluh sumbiling, lalu dimainkan dengan cara ditiup?",
+      "pilihan": [
+        "Sompoton",
+        "Kompang",
+        "Sape",
+        "Tabla"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Sompoton ialah alat muzik tiupan tradisional ikonik negeri Sabah yang menghasilkan alunan melodi harmonis."
+    },
+    {
+      "id": "PSZ-015",
+      "tahap": 1,
+      "soalan": "Apakah nama alat muzik bertali tradisional masyarakat Orang Ulu di Sarawak yang berbentuk seperti perahu kecil dan dimainkan dengan cara dipetik?",
+      "pilihan": [
+        "Sape",
+        "Sompoton",
+        "Angklung",
+        "Serunai"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Sape diukir daripada kayu tempatan Sarawak dan dimainkan untuk mengiringi tarian tradisional serta persembahan budaya."
+    },
+    {
+      "id": "PSZ-016",
+      "tahap": 2,
+      "soalan": "Berapakah bilangan garisan selari dan ruang pada satu 'Baluk' (stave) dalam penulisan notasi muzik?",
+      "pilihan": [
+        "5 garisan dan 4 ruang",
+        "4 garisan dan 5 ruang",
+        "3 garisan dan 2 ruang",
+        "6 garisan dan 6 ruang"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Baluk muzik terdiri daripada 5 garisan mendatar dan 4 ruang yang dikira dari bawah ke atas."
+    },
+    {
+      "id": "PSZ-017",
+      "tahap": 2,
+      "soalan": "Dalam meter 4/4, berapakah jumlah nilai detik bagi gabungan 1 Not Minim + 2 Not Krocet?",
+      "pilihan": [
+        "2 detik",
+        "3 detik",
+        "4 detik",
+        "6 detik"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "1 Not Minim (2 detik) + 2 Not Krocet (1 + 1 detik) = 4 detik, tepat memenuhi satu bar meter 4/4."
+    },
+    {
+      "id": "PSZ-018",
+      "tahap": 2,
+      "soalan": "Apakah tiga not asas pertama yang biasanya dipelajari oleh murid ketika mula meniup alat muzik 'Rekoder'?",
+      "pilihan": [
+        "Not B, A, dan G",
+        "Not X, Y, dan Z",
+        "Not F#, C#, dan D#",
+        "Not C rendah sahaja"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Not B (1 lubang atas + lubang ibu jari), Not A (2 lubang + ibu jari), dan Not G (3 lubang + ibu jari) menggunakan tangan kiri di bahagian atas rekoder."
+    },
+    {
+      "id": "PSZ-019",
+      "tahap": 2,
+      "soalan": "Ketika memegang rekoder, tangan manakah yang WAJIB diletakkan di bahagian ATAS (menutup lubang 0, 1, 2, dan 3)?",
+      "pilihan": [
+        "Tangan kiri",
+        "Tangan kanan",
+        "Mana-mana tangan sesuka hati",
+        "Tidak perlu memegang rekoder"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Posisi piawai meniup rekoder ialah tangan kiri di bahagian atas dan tangan kanan di bahagian bawah supaya penjarian tepat dan selesa."
+    },
+    {
+      "id": "PSZ-020",
+      "tahap": 2,
+      "soalan": "Apakah maksud istilah dinamik muzik 'p' (piano) dan 'f' (forte)?",
+      "pilihan": [
+        "'p' bermaksud lembut, manakala 'f' bermaksud kuat",
+        "'p' bermaksud laju, manakala 'f' bermaksud perlahan",
+        "'p' bermaksud berhenti, manakala 'f' bermaksud mula",
+        "'p' bermaksud tinggi, manakala 'f' bermaksud rendah"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Dalam notasi muzik Itali, 'piano (p)' bererti lembut dan 'forte (f)' bererti kuat."
+    },
+    {
+      "id": "PSZ-021",
+      "tahap": 2,
+      "soalan": "Apakah fungsi 'Tanda Rehat' (rest) di dalam skor lagu?",
+      "pilihan": [
+        "Menunjukkan tempoh senyap (berhenti seketika tanpa bunyi) mengikut nilai detiknya",
+        "Menunjukkan lagu sudah tamat sepenuhnya",
+        "Menunjukkan pemain perlu meniup lebih kuat",
+        "Menunjukkan perubahan alat muzik"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Setiap jenis not muzik (semibrif, minim, krocet, kuaver) mempunyai pasangan tanda rehatnya sendiri untuk mencipta ritma yang teratur."
+    },
+    {
+      "id": "PSZ-022",
+      "tahap": 2,
+      "soalan": "Apakah nama alat muzik perkusi berbilah logam atau tembaga yang disusun di atas kotak kayu dan popular dalam ensembel 'Gamelan Melayu'?",
+      "pilihan": [
+        "Saron dan bonang (serta gong dan kenong)",
+        "Gitar elektrik",
+        "Akordion",
+        "Klarinet"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Gamelan Melayu (terkenal di Terengganu dan Pahang) ialah warisan muzik istana yang mengiringi tarian klasik Melayu."
+    },
+    {
+      "id": "PSZ-023",
+      "tahap": 2,
+      "soalan": "Apakah nama alat muzik tradisional masyarakat Sabah daripada kumpulan gong yang digantung berbaris dan dimainkan secara berkumpulan semasa Pesta Kaamatan?",
+      "pilihan": [
+        "Kulintangan dan gong (Tagunggak / Sompoton)",
+        "Tabla",
+        "Erhu",
+        "Pipa"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Kulintangan (8 hingga 9 buah gong kecil berpic) dan gong besar ialah nadi utama muzik tradisional masyarakat Sabah seperti Bajau dan Kadazandusun."
+    },
+    {
+      "id": "PSZ-024",
+      "tahap": 2,
+      "soalan": "Apakah nama sepasang gendang tradisional terkenal masyarakat India di Malaysia yang dimainkan dengan jari dan tapak tangan?",
+      "pilihan": [
+        "Tabla",
+        "Kompang",
+        "Angklung",
+        "Gambus"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Tabla terdiri daripada dua buah gendang berbeza saiz (dayan dan bayan) yang menghasilkan bunyi irama yang sangat kaya."
+    },
+    {
+      "id": "PSZ-025",
+      "tahap": 2,
+      "soalan": "Apakah nama alat muzik tradisional masyarakat Cina yang mempunyai dua tali dan dimainkan dengan cara digesek?",
+      "pilihan": [
+        "Erhu",
+        "Kompang",
+        "Rebana",
+        "Sape"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Erhu dikenali sebagai 'biola dua tali Cina' dan menghasilkan alunan bunyi yang merdu serta menyentuh perasaan."
+    },
+    {
+      "id": "PSZ-026",
+      "tahap": 2,
+      "soalan": "Apakah nama alat muzik tradisional Melayu daripada buluh yang digoncang untuk menghasilkan satu pic bunyi tertentu, biasanya dimainkan secara berkumpulan?",
+      "pilihan": [
+        "Angklung",
+        "Gambus",
+        "Serunai",
+        "Nafiri"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Setiap unit angklung menghasilkan satu not tertentu; oleh itu pemain perlu bekerjasama menggoncang angklung mengikut giliran untuk memainkan melodi lengkap."
+    },
+    {
+      "id": "PSZ-027",
+      "tahap": 2,
+      "soalan": "Apakah nama alat muzik bertali tradisional yang sering mengiringi tarian 'Zapin' di negeri Johor?",
+      "pilihan": [
+        "Gambus",
+        "Kerincing",
+        "Kastanet",
+        "Saksafon"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Gambus berbentuk seperti buah pir separuh dan dipetik bersama paluan marwas untuk mengiringi tarian Zapin."
+    },
+    {
+      "id": "PSZ-028",
+      "tahap": 2,
+      "soalan": "Apakah nama simbol muzik yang diletakkan di awal baluk (garisan kedua dari bawah ialah not G) untuk nyanyian dan permainan rekoder?",
+      "pilihan": [
+        "Klef Trebel (Klef G)",
+        "Tanda rehat",
+        "Garis bar",
+        "Tanda ulang"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Klef Trebel (Klef G) menentukan kedudukan nama not (E-G-B-D-F pada garisan dan F-A-C-E pada ruang) bagi muzik berpic tinggi dan sederhana."
+    },
+    {
+      "id": "PSZ-029",
+      "tahap": 2,
+      "soalan": "Apakah nama lagu rakyat tradisional Malaysia yang terkenal dari negeri Sabah?",
+      "pilihan": [
+        "Jambatan Tamparuli dan Sayang Kinabalu",
+        "Wau Bulan",
+        "Ulek Mayang",
+        "Dondang Sayang"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Setiap negeri di Malaysia kaya dengan lagu rakyat tersendiri seperti Jambatan Tamparuli (Sabah), Puteri Santubong (Sarawak), dan Rasa Sayang."
+    },
+    {
+      "id": "PSZ-030",
+      "tahap": 2,
+      "soalan": "Bagaimanakah cara meniup rekoder yang betul supaya bunyi yang dihasilkan lembut, merdu, dan tidak bingit?",
+      "pilihan": [
+        "Tiup dengan lembut menggunakan teknik penglidahan (sebutan 'tu') dan tutup lubang jari dengan rapat",
+        "Tiup sekuat hati seperti meniup wisel",
+        "Biarkan semua lubang separa terbuka",
+        "Goncangkan rekoder semasa meniup"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Tiupan terlalu kuat menghasilkan bunyi nyaring sumbang. Teknik sebutan 'tu' yang lembut dan penutupan lubang yang kemas menghasilkan nada yang tepat."
+    }
+  ]
+}

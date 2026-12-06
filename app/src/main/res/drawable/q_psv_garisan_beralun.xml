@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="180dp"
+    android:height="110dp"
+    android:viewportWidth="180"
+    android:viewportHeight="110">
+    <!-- Latar lembut -->
+    <path
+        android:fillColor="#E1F5FE"
+        android:pathData="M12,12 L168,12 Q174,12 174,18 L174,92 Q174,98 168,98 L12,98 Q6,98 6,92 L6,18 Q6,12 12,12 Z" />
+    <!-- Tiga garisan beralun lembut seperti ombak -->
+    <path
+        android:strokeColor="#0288D1"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:pathData="M20,34 Q38,18 56,34 T92,34 T128,34 T160,34" />
+    <path
+        android:strokeColor="#039BE5"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:pathData="M20,56 Q38,40 56,56 T92,56 T128,56 T160,56" />
+    <path
+        android:strokeColor="#0277BD"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:pathData="M20,78 Q38,62 56,78 T92,78 T128,78 T160,78" />
+</vector>

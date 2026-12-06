@@ -1,0 +1,401 @@
+{
+  "kategori": "psv",
+  "sub_kategori": "warna",
+  "tajuk": "Warna & Unsur Seni",
+  "soalan": [
+    {
+      "id": "PSW-001",
+      "tahap": 1,
+      "gambar": "psv_roda_warna",
+      "soalan": "Berdasarkan Roda Warna dalam rajah di atas, apakah tiga WARNA ASAS (primer) yang tidak boleh dihasilkan dengan mencampurkan warna lain?",
+      "pilihan": [
+        "Merah, biru, dan kuning",
+        "Hijau, ungu, dan jingga",
+        "Hitam, putih, dan kelabu",
+        "Merah jambu, perang, dan emas"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Tiga warna asas (primer) ialah merah, biru, dan kuning. Semua warna lain dalam roda warna terhasil daripada campuran warna asas."
+    },
+    {
+      "id": "PSW-002",
+      "tahap": 1,
+      "gambar": "psv_roda_warna",
+      "soalan": "Berdasarkan Roda Warna dalam rajah di atas, apakah tiga WARNA SEKUNDER yang terhasil daripada campuran dua warna asas?",
+      "pilihan": [
+        "Merah, biru, dan kuning",
+        "Hijau, jingga, dan ungu",
+        "Putih, hitam, dan kelabu",
+        "Perak, emas, dan perang"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Tiga warna sekunder ialah hijau (biru + kuning), jingga (merah + kuning), dan ungu (merah + biru)."
+    },
+    {
+      "id": "PSW-003",
+      "tahap": 1,
+      "gambar": "psv_garisan_beralun",
+      "soalan": "Apakah jenis garisan lembut seperti ombak laut yang ditunjukkan dalam rajah di atas?",
+      "pilihan": [
+        "Garisan beralun",
+        "Garisan zig-zag",
+        "Garisan lurus menegak",
+        "Garisan putus-putus"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Garisan beralun memberi kesan pergerakan yang lembut dan tenang seperti ombak air atau tiupan angin."
+    },
+    {
+      "id": "PSW-004",
+      "tahap": 1,
+      "gambar": "psv_garisan_zig_zag",
+      "soalan": "Apakah jenis garisan bersudut tajam seperti kilat atau gigi gergaji yang ditunjukkan dalam rajah di atas?",
+      "pilihan": [
+        "Garisan beralun",
+        "Garisan zig-zag",
+        "Garisan berlingkar",
+        "Garisan melintang"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Garisan zig-zag menimbulkan kesan pergerakan yang aktif, bertenaga, dan tajam."
+    },
+    {
+      "id": "PSW-005",
+      "tahap": 1,
+      "soalan": "Apakah warna yang terhasil apabila warna BIRU dicampurkan dengan warna KUNING?",
+      "pilihan": [
+        "Hijau",
+        "Ungu",
+        "Jingga",
+        "Merah jambu"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Campuran warna asas biru dan kuning menghasilkan warna sekunder hijau."
+    },
+    {
+      "id": "PSW-006",
+      "tahap": 1,
+      "soalan": "Apakah warna yang terhasil apabila warna MERAH dicampurkan dengan warna KUNING?",
+      "pilihan": [
+        "Hijau",
+        "Ungu",
+        "Jingga (oren)",
+        "Biru tua"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Campuran warna asas merah dan kuning menghasilkan warna sekunder jingga (oren)."
+    },
+    {
+      "id": "PSW-007",
+      "tahap": 1,
+      "soalan": "Apakah warna yang terhasil apabila warna MERAH dicampurkan dengan warna BIRU?",
+      "pilihan": [
+        "Hijau",
+        "Jingga",
+        "Ungu",
+        "Kuning"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Campuran warna asas merah dan biru menghasilkan warna sekunder ungu."
+    },
+    {
+      "id": "PSW-008",
+      "tahap": 1,
+      "soalan": "Apakah warna yang terhasil apabila warna MERAH dicampurkan dengan warna PUTIH?",
+      "pilihan": [
+        "Merah jambu",
+        "Hitam",
+        "Hijau muda",
+        "Ungu tua"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Menambah warna putih pada sesuatu warna menghasilkan ton warna yang lebih cerah; merah + putih menjadi merah jambu."
+    },
+    {
+      "id": "PSW-009",
+      "tahap": 1,
+      "soalan": "Manakah antara berikut tergolong dalam kumpulan WARNA PANAS (melambangkan api dan cahaya matahari)?",
+      "pilihan": [
+        "Merah, jingga, dan kuning",
+        "Biru, hijau, dan ungu",
+        "Putih dan biru muda",
+        "Kelabu dan perak"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Warna panas seperti merah, jingga, dan kuning memberikan kesan ceria, bertenaga, dan terang."
+    },
+    {
+      "id": "PSW-010",
+      "tahap": 1,
+      "soalan": "Manakah antara berikut tergolong dalam kumpulan WARNA SEJUK (melambangkan air, langit, dan pokok)?",
+      "pilihan": [
+        "Merah dan kuning",
+        "Biru, hijau, dan ungu",
+        "Jingga dan merah menyala",
+        "Kuning keemasan"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Warna sejuk seperti biru, hijau, dan ungu memberi rasa tenang, damai, dan nyaman."
+    },
+    {
+      "id": "PSW-011",
+      "tahap": 1,
+      "soalan": "Apakah nama unsur seni yang terhasil daripada cantuman beberapa titik yang bersambung?",
+      "pilihan": [
+        "Garisan",
+        "Warna",
+        "Ruang",
+        "Jalinan"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Garisan ialah unsur seni paling asas yang digunakan untuk melakar rupa, bentuk, dan corak."
+    },
+    {
+      "id": "PSW-012",
+      "tahap": 1,
+      "soalan": "Apakah contoh RUPA GEOMETRI yang mempunyai sempadan sudut dan ukuran tepat?",
+      "pilihan": [
+        "Segi tiga, segi empat, dan bulatan",
+        "Bentuk awan yang tidak sekata",
+        "Bentuk daun pokok",
+        "Percikan air"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Rupa geometri dilukis menggunakan alat geometri seperti pembaris dan jangka lukis, manakala rupa organik berbentuk bebas semula jadi."
+    },
+    {
+      "id": "PSW-013",
+      "tahap": 1,
+      "soalan": "Apakah contoh RUPA ORGANIK yang bebas dan biasa dilihat pada alam semula jadi?",
+      "pilihan": [
+        "Rupa daun, bunga, dan awan",
+        "Segi empat sama",
+        "Segi tiga sama sisi",
+        "Oktagon sekata"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Rupa organik bersifat bebas, melengkung semula jadi, dan tidak mempunyai sudut geometri yang tetap."
+    },
+    {
+      "id": "PSW-014",
+      "tahap": 1,
+      "soalan": "Apakah yang dimaksudkan dengan unsur seni 'Jalinan' pada sesuatu permukaan objek?",
+      "pilihan": [
+        "Kesan yang terdapat pada permukaan sesuatu benda seperti kasar, licin, berduri, atau lembut",
+        "Warna latar belakang kertas",
+        "Saiz bingkai gambar",
+        "Harga cat air"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Contoh jalinan kasar ialah kulit buah durian dan kulit kayu, manakala contoh jalinan licin ialah cermin kaca."
+    },
+    {
+      "id": "PSW-015",
+      "tahap": 1,
+      "soalan": "Warna HITAM, PUTIH, dan KELABU dikenali sebagai kumpulan warna apa?",
+      "pilihan": [
+        "Warna neutral",
+        "Warna asas",
+        "Warna sekunder",
+        "Warna tertier"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Warna neutral (hitam, putih, dan kelabu) sering digunakan untuk menghasilkan kesan ton cerah dan gelap (nilai warna)."
+    },
+    {
+      "id": "PSW-016",
+      "tahap": 2,
+      "soalan": "Bagaimanakah WARNA TERTIER dihasilkan dalam teori warna Pendidikan Seni Visual?",
+      "pilihan": [
+        "Mencampurkan satu warna asas dengan satu warna sekunder yang bersebelahan dalam roda warna",
+        "Mencampurkan warna hitam dengan putih",
+        "Menggunakan satu warna asas sahaja",
+        "Mencampurkan air dengan pasir"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Contoh warna tertier ialah biru kehijauan, kuning kehijauan, merah kejinggaan, dan biru keunguan."
+    },
+    {
+      "id": "PSW-017",
+      "tahap": 2,
+      "soalan": "Berapakah bilangan unsur seni visual yang utama dalam Bahasa Seni Visual KSSR?",
+      "pilihan": [
+        "3 unsur",
+        "4 unsur",
+        "6 unsur",
+        "10 unsur"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Enam unsur seni visual ialah garisan, rupa, bentuk, jalinan, ruang, dan warna."
+    },
+    {
+      "id": "PSW-018",
+      "tahap": 2,
+      "soalan": "Apakah perbezaan antara JALINAN SENTUH dengan JALINAN TAMPAK?",
+      "pilihan": [
+        "Jalinan sentuh dapat dirasa dengan jari (seperti kulit nanas dan anyaman), manakala jalinan tampak hanya dapat dilihat pada gambar atau corak licin (seperti gambar batu pada kertas)",
+        "Jalinan tampak boleh dipegang timbul",
+        "Jalinan sentuh hanya wujud di skrin telefon",
+        "Tiada sebarang perbezaan"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Sayap rama-rama, kulit tembikai, dan corak pada kertas pembalut hadiah ialah contoh jalinan tampak."
+    },
+    {
+      "id": "PSW-019",
+      "tahap": 2,
+      "soalan": "Apakah perbezaan antara 'Rupa' dengan 'Bentuk' dalam Pendidikan Seni Visual?",
+      "pilihan": [
+        "Rupa bersifat rata (2D), manakala bentuk mempunyai isi padu dan ruang (3D)",
+        "Bentuk bersifat rata tanpa ketebalan",
+        "Rupa boleh dipegang dari semua sisi",
+        "Kedua-duanya membawa maksud yang sama"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Bentuk terbahagi kepada bentuk konkrit (objek 3D sebenar seperti pasu) dan bentuk ilusi (lukisan 2D yang kelihatan 3D melalui ton dan bayang)."
+    },
+    {
+      "id": "PSW-020",
+      "tahap": 2,
+      "soalan": "Apakah yang dimaksudkan dengan 'Warna Penggenap' dalam roda warna?",
+      "pilihan": [
+        "Dua warna yang terletak bertentangan secara terus dalam roda warna (contohnya merah dan hijau)",
+        "Warna yang duduk bersebelahan sahaja",
+        "Warna hitam dan putih",
+        "Satu warna sahaja"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Pasangan warna penggenap (merah-hijau, biru-jingga, kuning-ungu) menghasilkan kesan kontra yang kuat dan menarik perhatian dalam poster."
+    },
+    {
+      "id": "PSW-021",
+      "tahap": 2,
+      "soalan": "Apakah yang dimaksudkan dengan 'Warna Harmoni'?",
+      "pilihan": [
+        "Sekumpulan warna yang terletak bersebelahan dalam roda warna dan selesa dipandang",
+        "Warna yang bertentangan jauh",
+        "Warna yang dicampur sehingga menjadi gelap",
+        "Warna hitam semata-mata"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Contoh warna harmoni ialah hijau, biru kehijauan, dan biru — sesuai untuk mencipta suasana tenang dalam karya pemandangan."
+    },
+    {
+      "id": "PSW-022",
+      "tahap": 2,
+      "soalan": "Apakah maksud prinsip rekaan 'Kontra' dalam sesebuah karya seni atau poster?",
+      "pilihan": [
+        "Perbezaan ketara dari segi warna, saiz, atau bentuk bagi mewujudkan daya tarikan dan mengelakkan kebosanan",
+        "Semua objek dibuat sama saiz dan sama warna",
+        "Mengosongkan seluruh kertas lukisan",
+        "Melukis tanpa menggunakan warna"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Contohnya, meletakkan sekuntum bunga merah terang di tengah hamparan daun hijau mewujudkan kontra yang menyerlahkan fokus karya."
+    },
+    {
+      "id": "PSW-023",
+      "tahap": 2,
+      "soalan": "Apakah maksud prinsip rekaan 'Imbangan Simetri' pada sesuatu corak atau objek?",
+      "pilihan": [
+        "Bahagian kiri dan kanan adalah sama bentuk, saiz, dan susunan apabila dibahagi dua di tengah (seperti wau bulan dan rama-rama)",
+        "Bahagian kiri dan kanan langsung tidak sama",
+        "Semua objek diletakkan di penjuru atas",
+        "Garisan dilukis secara rawak"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Imbangan simetri memberi kesan stabil dan kukuh, manakala imbangan tidak simetri memberi kesan lebih dinamik dan bebas."
+    },
+    {
+      "id": "PSW-024",
+      "tahap": 2,
+      "soalan": "Apakah kesan 'Ton Warna' (nilai gelap ke cerah) apabila diterapkan dalam lukisan sebiji buah epal?",
+      "pilihan": [
+        "Menimbulkan ilusi bentuk tiga dimensi (3D) serta menunjukkan arah cahaya dan bayang",
+        "Menjadikan lukisan kelihatan rata",
+        "Menghilangkan warna buah",
+        "Membuatkan kertas menjadi nipis"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Pengolahan ton gelap di bahagian terlindung cahaya dan ton cerah di bahagian terkena cahaya menghidupkan lukisan realistik."
+    },
+    {
+      "id": "PSW-025",
+      "tahap": 2,
+      "soalan": "Bagaimanakah pelukis menunjukkan unsur 'Ruang Dalam' (perspektif) dalam lukisan pemandangan jalan raya?",
+      "pilihan": [
+        "Objek yang dekat dilukis lebih besar dan jelas, manakala objek yang jauh dilukis semakin kecil dan kabur",
+        "Semua objek dilukis sama besar dari depan ke belakang",
+        "Objek jauh dilukis lebih besar daripada objek dekat",
+        "Tidak melukis garis ufuk"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Ilusi ruang dan perspektif menjadikan lukisan pemandangan kelihatan luas dan mendalam."
+    },
+    {
+      "id": "PSW-026",
+      "tahap": 2,
+      "soalan": "Apakah maksud prinsip rekaan 'Penegasan' dalam reka bentuk poster kempen kesihatan?",
+      "pilihan": [
+        "Menjadikan satu bahagian penting (seperti tajuk utama atau imej utama) sebagai titik tumpuan mata penonton",
+        "Menulis semua perkataan dengan tulisan yang sangat kecil",
+        "Menyembunyikan tajuk poster",
+        "Menggunakan warna yang sama antara teks dan latar"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Penegasan membantu mesej utama poster mudah dibaca dan cepat difahami dari jarak jauh."
+    },
+    {
+      "id": "PSW-027",
+      "tahap": 2,
+      "soalan": "Apakah maksud 'Warna Monokrom' dalam penghasilan karya seni?",
+      "pilihan": [
+        "Penggunaan satu warna sahaja dalam pelbagai ton cerah hingga gelap (dengan campuran putih atau hitam)",
+        "Penggunaan semua warna pelangi serentak",
+        "Penggunaan tiga warna asas sahaja",
+        "Lukisan tanpa sebarang garisan"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Karya monokrom (contohnya pelbagai ton warna biru daripada biru cair hingga biru gelap) kelihatan sangat kemas dan bersatu."
+    },
+    {
+      "id": "PSW-028",
+      "tahap": 2,
+      "soalan": "Apakah prinsip rekaan yang terhasil apabila motif bunga disusun berulang-ulang dengan teratur pada kain batik?",
+      "pilihan": [
+        "Irama dan pergerakan serta kesatuan",
+        "Kekeliruan rupa",
+        "Bentuk konkrit",
+        "Ruang kosong semata-mata"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Pengulangan motif secara tersusun mewujudkan irama dan kesatuan yang indah pada corak tekstil dan kertas hiasan."
+    },
+    {
+      "id": "PSW-029",
+      "tahap": 2,
+      "soalan": "Apakah fungsi garisan 'Silang Pangkah' (cross-hatching) dalam lakaran menggunakan pensel atau pen?",
+      "pilihan": [
+        "Mewujudkan kesan ton gelap dan bayang-bayang pada objek lukisan",
+        "Memadam kesilapan lakaran",
+        "Mengukur panjang kertas",
+        "Melekatkan dua helai kertas"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Semakin rapat susunan garisan silang pangkah, semakin gelap ton bayang yang terhasil."
+    },
+    {
+      "id": "PSW-030",
+      "tahap": 2,
+      "soalan": "Apakah maksud prinsip rekaan 'Kepelbagaian' dalam sesebuah karya kolaj?",
+      "pilihan": [
+        "Gabungan pelbagai saiz, warna, bentuk, dan jalinan bahan supaya karya lebih menarik dan tidak hambar",
+        "Menggunakan sekeping kertas warna yang sama sahaja",
+        "Membiarkan kertas putih kosong",
+        "Melukis satu garis lurus sahaja"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Kepelbagaian yang seimbang dengan kesatuan menjadikan hasil seni kelihatan hidup dan kreatif."
+    }
+  ]
+}
