@@ -60,5 +60,5 @@ Nota Workflow:
 <!-- AUTO_FOLDER_MAP_START -->
 | Laluan Fail | Kategori | Sub-Kategori | Versi | Jumlah Soalan | ID Terakhir |
 | :--- | :--- | :--- | :---: | :---: | :---: |
-| `bank_soalan/agama/akidah.json` | agama | akidah | v1 | 3 | `AKD-003` |
+| `bank_soalan/agama/akidah.json` | agama | akidah | v2 | 30 | `AKD-030` |
 <!-- AUTO_FOLDER_MAP_END -->

@@ -2,10 +2,10 @@
   "updatedAt": "2026-12-06",
   "files": {
     "agama/akidah.json": {
-      "version": 1,
-      "count": 3,
-      "lastId": "AKD-003",
-      "sha256": "1f0d6b1750adbb494aee1e74cfc5f18811c43fa007c06eabfaf728599797b0e9"
+      "version": 2,
+      "count": 30,
+      "lastId": "AKD-030",
+      "sha256": "39a9f1b37320da4aa5aadfd5cb2e02edb551905e1a6a32dc37ad072579529f2b"
     }
   }
 }
