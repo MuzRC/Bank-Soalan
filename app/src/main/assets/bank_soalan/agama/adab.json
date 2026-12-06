@@ -1,0 +1,397 @@
+{
+  "kategori": "agama",
+  "sub_kategori": "adab",
+  "tajuk": "Adab & Akhlak Islamiah",
+  "soalan": [
+    {
+      "id": "ADB-001",
+      "tahap": 1,
+      "soalan": "Apakah ucapan sunnah yang perlu kita baca sebelum mula makan?",
+      "pilihan": [
+        "Alhamdulillah",
+        "Bismillah dan doa makan",
+        "Astaghfirullah",
+        "Innalillah"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Membaca 'Bismillah' dan doa sebelum makan mendatangkan keberkatan pada rezeki yang kita nikmati."
+    },
+    {
+      "id": "ADB-002",
+      "tahap": 1,
+      "soalan": "Tangan manakah yang sunnah digunakan ketika makan dan minum?",
+      "pilihan": [
+        "Tangan kiri",
+        "Tangan kanan",
+        "Mana-mana tangan",
+        "Kedua-dua tangan serentak"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Nabi Muhammad SAW mengajar kita supaya makan dan minum menggunakan tangan kanan serta mengambil makanan yang paling dekat dengan kita."
+    },
+    {
+      "id": "ADB-003",
+      "tahap": 1,
+      "soalan": "Apakah ucapan syukur yang dibaca selepas selesai makan?",
+      "pilihan": [
+        "Subhanallah",
+        "Alhamdulillah dan doa selepas makan",
+        "Allahu Akbar",
+        "Masya-Allah"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Mengucapkan 'Alhamdulillah' selepas makan adalah tanda kita bersyukur kepada Allah SWT atas nikmat makanan dan minuman."
+    },
+    {
+      "id": "ADB-004",
+      "tahap": 1,
+      "soalan": "Kaki manakah yang sunnah didahulukan ketika melangkah masuk ke dalam tandas?",
+      "pilihan": [
+        "Kaki kanan",
+        "Kaki kiri",
+        "Melompat masuk",
+        "Mana-mana kaki"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Kita disunatkan membaca doa dan melangkah masuk ke tandas dengan kaki kiri, manakala keluar dengan kaki kanan."
+    },
+    {
+      "id": "ADB-005",
+      "tahap": 1,
+      "soalan": "Kaki manakah yang sunnah didahulukan ketika melangkah masuk ke dalam masjid?",
+      "pilihan": [
+        "Kaki kiri",
+        "Kaki kanan",
+        "Kedua-dua kaki",
+        "Berjalan mengundur"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Masjid ialah tempat yang mulia. Sunat melangkah masuk dengan kaki kanan sambil membaca doa masuk masjid."
+    },
+    {
+      "id": "ADB-006",
+      "tahap": 1,
+      "soalan": "Apakah yang patut kita lakukan apabila ibu bapa memanggil nama kita?",
+      "pilihan": [
+        "Pura-pura tidak dengar",
+        "Segera menyahut dengan sopan dan datang",
+        "Menjerit marah",
+        "Terus bermain"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Menyahut panggilan ibu bapa dengan lembut dan segera ialah tanda anak yang soleh serta menghormati orang tua."
+    },
+    {
+      "id": "ADB-007",
+      "tahap": 1,
+      "soalan": "Apakah ucapan salam yang lengkap apabila bertemu dengan kawan atau guru?",
+      "pilihan": [
+        "Hai!",
+        "Assalamualaikum warahmatullahi wabarakatuh",
+        "Oi!",
+        "Selamat jalan"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Memberi salam adalah doa kesejahteraan dan dapat mengeratkan kasih sayang sesama umat Islam."
+    },
+    {
+      "id": "ADB-008",
+      "tahap": 1,
+      "soalan": "Apakah yang perlu kita ucapkan apabila bersin?",
+      "pilihan": [
+        "Astaghfirullah",
+        "Alhamdulillah",
+        "Subhanallah",
+        "Bismillah"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Orang yang bersin sunat menutup mulut dan mengucapkan 'Alhamdulillah', manakala yang mendengarnya menjawab 'Yarhamukallah'."
+    },
+    {
+      "id": "ADB-009",
+      "tahap": 1,
+      "soalan": "Apakah adab yang betul ketika guru sedang mengajar di dalam kelas?",
+      "pilihan": [
+        "Bercakap dengan rakan",
+        "Memberi tumpuan dan mendengar dengan tekun",
+        "Tidur di atas meja",
+        "Bermain pensel"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Menghormati guru dan menumpukan perhatian di dalam kelas membantu kita mendapat ilmu yang berkat dan mudah difahami."
+    },
+    {
+      "id": "ADB-010",
+      "tahap": 1,
+      "soalan": "Apakah yang patut kita lakukan sebelum tidur pada waktu malam?",
+      "pilihan": [
+        "Menjerit kuat",
+        "Mengambil wuduk, membersihkan tempat tidur, dan membaca doa tidur",
+        "Makan terlalu banyak",
+        "Berlari di dalam rumah"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Membaca doa tidur, Surah Al-Ikhlas, Al-Falaq, dan An-Nas sebelum tidur memohon perlindungan Allah sepanjang malam."
+    },
+    {
+      "id": "ADB-011",
+      "tahap": 1,
+      "soalan": "Bagaimanakah adab kita apabila hendak masuk ke dalam bilik ibu bapa?",
+      "pilihan": [
+        "Terus tolak pintu kuat-kuat",
+        "Mengetuk pintu, memberi salam, dan meminta izin",
+        "Mengintai di tingkap",
+        "Masuk senyap-senyap"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Islam mengajar kita meminta izin dan mengetuk pintu sebelum masuk ke bilik orang lain bagi menjaga aurat dan privasi."
+    },
+    {
+      "id": "ADB-012",
+      "tahap": 1,
+      "soalan": "Apakah ucapan yang sesuai apabila kita berjanji untuk melakukan sesuatu pada masa akan datang?",
+      "pilihan": [
+        "Insya-Allah",
+        "Alhamdulillah",
+        "Astaghfirullah",
+        "Subhanallah"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "'Insya-Allah' bermaksud 'dengan izin Allah'. Kita mengucapkannya apabila merancang sesuatu perkara pada masa depan."
+    },
+    {
+      "id": "ADB-013",
+      "tahap": 1,
+      "soalan": "Apakah yang patut kita lakukan jika terlihat sampah di halaman sekolah?",
+      "pilihan": [
+        "Menyepak sampah itu",
+        "Mengutip dan membuangnya ke dalam tong sampah",
+        "Membiarkannya sahaja",
+        "Menambah sampah lagi"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Kebersihan adalah sebahagian daripada iman. Menjaga kebersihan persekitaran adalah amalan yang disukai Allah SWT."
+    },
+    {
+      "id": "ADB-014",
+      "tahap": 1,
+      "soalan": "Apakah adab yang betul apabila kita melintas di hadapan orang yang lebih tua?",
+      "pilihan": [
+        "Berlari laju sambil melanggar mereka",
+        "Berjalan dengan sopan sambil menundukkan sedikit badan dan meminta laluan",
+        "Menyuruh mereka ke tepi",
+        "Menjerit dari belakang"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Menghormati orang yang lebih tua dan menyayangi orang yang lebih muda adalah akhlak mulia yang diajar oleh Rasulullah SAW."
+    },
+    {
+      "id": "ADB-015",
+      "tahap": 1,
+      "soalan": "Apakah yang patut kita ucapkan apabila terbuat salah kepada kawan?",
+      "pilihan": [
+        "Menyalahkan kawan itu",
+        "Meminta maaf dengan ikhlas",
+        "Melarikan diri",
+        "Ketawa kuat"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Meminta maaf apabila bersalah dan memaafkan kesalahan orang lain adalah sifat orang yang berjiwa besar dan mulia."
+    },
+    {
+      "id": "ADB-016",
+      "tahap": 2,
+      "soalan": "Apakah maksud 'Sifat Mahmudah'?",
+      "pilihan": [
+        "Sifat tercela yang dilarang",
+        "Sifat terpuji yang disukai Allah dan Rasul",
+        "Sifat malas belajar",
+        "Sifat suka marah"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Sifat Mahmudah ialah sifat terpuji seperti jujur, amanah, sabar, ikhlas, dan pemurah yang wajib kita amalkan."
+    },
+    {
+      "id": "ADB-017",
+      "tahap": 2,
+      "soalan": "Apakah maksud 'Sifat Mazmumah'?",
+      "pilihan": [
+        "Sifat terpuji",
+        "Sifat tercela yang wajib dijauhi",
+        "Sifat rajin",
+        "Sifat berani"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Sifat Mazmumah ialah sifat keji seperti sombong, hasad dengki, kedekut, dan mengumpat yang boleh merosakkan hati."
+    },
+    {
+      "id": "ADB-018",
+      "tahap": 2,
+      "soalan": "Manakah antara berikut contoh sifat Mahmudah (terpuji)?",
+      "pilihan": [
+        "Berdusta",
+        "Amanah dan bercakap benar",
+        "Sombong",
+        "Hasad dengki"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Amanah dan bercakap benar menjadikan kita dipercayai oleh ibu bapa, guru, dan rakan-rakan."
+    },
+    {
+      "id": "ADB-019",
+      "tahap": 2,
+      "soalan": "Apakah adab yang dilarang ketika berada di dalam masjid?",
+      "pilihan": [
+        "Membaca Al-Quran",
+        "Berlari-lari, membuat bising, dan mengganggu orang yang sedang solat",
+        "Solat sunat Tahiyatul Masjid",
+        "Berdiam diri mendengar tazkirah"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Kita wajib menjaga ketenangan di dalam masjid supaya jemaah lain dapat beribadah dengan khusyuk."
+    },
+    {
+      "id": "ADB-020",
+      "tahap": 2,
+      "soalan": "Bagaimanakah adab menziarahi kawan atau saudara yang sedang sakit?",
+      "pilihan": [
+        "Duduk terlalu lama sehingga menyusahkan pesakit",
+        "Mendoakan kesembuhannya, bercakap lembut, dan tidak membuat bising",
+        "Bercerita tentang perkara menakutkan",
+        "Makan makanan pesakit"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Menziarahi orang sakit dan mendoakan kesembuhan mereka adalah sunnah yang menggembirakan hati pesakit."
+    },
+    {
+      "id": "ADB-021",
+      "tahap": 2,
+      "soalan": "Apakah yang dimaksudkan dengan 'mengumpat' (ghibah)?",
+      "pilihan": [
+        "Memuji kebaikan kawan",
+        "Menceritakan keburukan seseorang di belakangnya walaupun perkara itu benar",
+        "Memberi nasihat secara berhemah",
+        "Menolong kawan yang susah"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Mengumpat sangat dilarang dalam Islam kerana ia menyakiti hati orang lain dan memecahbelahkan persaudaraan."
+    },
+    {
+      "id": "ADB-022",
+      "tahap": 2,
+      "soalan": "Apakah yang patut kita ucapkan apabila mendengar berita kematian atau musibah?",
+      "pilihan": [
+        "Innalillahi wa inna ilaihi raji'un",
+        "Masya-Allah",
+        "Allahu Akbar",
+        "Bismillah"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Lafaz istirja' ('Innalillahi wa inna ilaihi raji'un') bermaksud sesungguhnya kita milik Allah dan kepada-Nya kita kembali."
+    },
+    {
+      "id": "ADB-023",
+      "tahap": 2,
+      "soalan": "Apakah adab yang baik terhadap jiran tetangga?",
+      "pilihan": [
+        "Memasang muzik terlalu kuat pada waktu malam",
+        "Menghormati, bertegur sapa, dan berkongsi rezeki dengan jiran",
+        "Membuang sampah ke halaman jiran",
+        "Bergaduh dengan anak jiran"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Nabi Muhammad SAW sangat menekankan kewajipan berbuat baik kepada jiran dan tidak menyakiti mereka."
+    },
+    {
+      "id": "ADB-024",
+      "tahap": 2,
+      "soalan": "Bagaimanakah adab kita terhadap haiwan peliharaan seperti kucing?",
+      "pilihan": [
+        "Mengurungnya tanpa makanan",
+        "Memberi makan, minum, dan tidak menyakitinya",
+        "Membaling batu kepadanya",
+        "Membiarkannya kelaparan"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Islam mengajar kita berbuat ihsan (baik) kepada semua makhluk termasuk haiwan dan melarang sebarang kezaliman."
+    },
+    {
+      "id": "ADB-025",
+      "tahap": 2,
+      "soalan": "Apakah adab yang betul ketika memegang dan membaca kitab suci Al-Quran?",
+      "pilihan": [
+        "Meletakkannya di atas lantai",
+        "Berwuduk, menutup aurat, menghadap kiblat, dan meletakkannya di tempat tinggi",
+        "Membacanya sambil bergurau",
+        "Melangkah Al-Quran"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Al-Quran ialah kalam Allah SWT yang mulia. Kita wajib memuliakannya dengan menjaga kebersihan dan adab ketika membacanya."
+    },
+    {
+      "id": "ADB-026",
+      "tahap": 2,
+      "soalan": "Apakah ciri sahabat yang baik untuk kita pilih sebagai kawan rapat?",
+      "pilihan": [
+        "Suka mengajak ponteng kelas",
+        "Rajin solat, berakhlak mulia, dan saling menasihati ke arah kebaikan",
+        "Suka mengejek orang lain",
+        "Suka mengambil barang tanpa izin"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Kawan yang baik diibaratkan seperti penjual minyak wangi; kita akan turut mendapat kebaikan dan akhlak mulia daripadanya."
+    },
+    {
+      "id": "ADB-027",
+      "tahap": 2,
+      "soalan": "Apakah maksud sikap 'Qanaah'?",
+      "pilihan": [
+        "Sentiasa tidak puas hati",
+        "Berasa cukup dan redha dengan rezeki kurniaan Allah",
+        "Suka membazir makanan",
+        "Suka meminta-minta"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Sifat Qanaah menjadikan hati kita tenang, sentiasa bersyukur, dan jauh daripada sifat tamak atau hasad dengki."
+    },
+    {
+      "id": "ADB-028",
+      "tahap": 2,
+      "soalan": "Apakah perkara yang perlu dielakkan ketika menggunakan telefon atau internet?",
+      "pilihan": [
+        "Mencari bahan pembelajaran",
+        "Menyebarkan berita palsu dan berkata kasar di ruangan komen",
+        "Membaca kuiz ilmu",
+        "Berhubung dengan ahli keluarga"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Adab Islam juga terpakai di dunia digital. Kita wajib menyemak kesahihan berita sebelum berkongsi dan menjaga tutur kata."
+    },
+    {
+      "id": "ADB-029",
+      "tahap": 2,
+      "soalan": "Apakah hukum menderhaka atau meninggikan suara kepada ibu bapa?",
+      "pilihan": [
+        "Harus",
+        "Makruh",
+        "Haram dan berdosa besar",
+        "Sunat"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Allah SWT melarang kita walaupun sekadar berkata 'ah' kepada ibu bapa. Redha Allah terletak pada redha kedua-dua ibu bapa."
+    },
+    {
+      "id": "ADB-030",
+      "tahap": 2,
+      "soalan": "Apakah amalan yang sangat digalakkan apabila kita mendapat rezeki atau kejayaan dalam peperiksaan?",
+      "pilihan": [
+        "Bercakap besar kepada kawan",
+        "Bersyukur kepada Allah dan berkongsi kegembiraan secara merendah diri",
+        "Mengejek kawan yang kurang berjaya",
+        "Berhenti belajar"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Orang yang bersyukur akan ditambah nikmatnya oleh Allah SWT, manakala sifat rendah diri (tawaduk) disukai oleh semua orang."
+    }
+  ]
+}

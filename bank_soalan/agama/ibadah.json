@@ -1,0 +1,397 @@
+{
+  "kategori": "agama",
+  "sub_kategori": "ibadah",
+  "tajuk": "Ibadah Sekolah Rendah",
+  "soalan": [
+    {
+      "id": "IBD-001",
+      "tahap": 1,
+      "soalan": "Berapakah bilangan waktu solat fardu yang wajib ditunaikan sehari semalam?",
+      "pilihan": [
+        "3 waktu",
+        "4 waktu",
+        "5 waktu",
+        "6 waktu"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Solat fardu ada 5 waktu sehari semalam iaitu Subuh, Zohor, Asar, Maghrib, dan Isyak."
+    },
+    {
+      "id": "IBD-002",
+      "tahap": 1,
+      "soalan": "Berapakah jumlah rakaat bagi solat fardu Subuh?",
+      "pilihan": [
+        "2 rakaat",
+        "3 rakaat",
+        "4 rakaat",
+        "5 rakaat"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Solat fardu Subuh mempunyai 2 rakaat dan ditunaikan bermula dari terbit fajar sadiq hingga sebelum terbit matahari."
+    },
+    {
+      "id": "IBD-003",
+      "tahap": 1,
+      "soalan": "Berapakah jumlah rakaat bagi solat fardu Maghrib?",
+      "pilihan": [
+        "2 rakaat",
+        "3 rakaat",
+        "4 rakaat",
+        "5 rakaat"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Solat fardu Maghrib mempunyai 3 rakaat dan ditunaikan selepas matahari terbenam."
+    },
+    {
+      "id": "IBD-004",
+      "tahap": 1,
+      "soalan": "Solat fardu manakah yang mempunyai 4 rakaat?",
+      "pilihan": [
+        "Subuh, Zohor, dan Asar",
+        "Zohor, Asar, dan Isyak",
+        "Maghrib, Isyak, dan Subuh",
+        "Subuh, Maghrib, dan Zohor"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Solat Zohor, Asar, dan Isyak masing-masing mempunyai 4 rakaat. Jumlah keseluruhan rakaat solat fardu sehari semalam ialah 17 rakaat."
+    },
+    {
+      "id": "IBD-005",
+      "tahap": 1,
+      "soalan": "Apakah perkara yang wajib dilakukan sebelum menunaikan solat untuk mengangkat hadas kecil?",
+      "pilihan": [
+        "Makan dahulu",
+        "Berwuduk",
+        "Tidur sebentar",
+        "Berlari"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Berwuduk adalah syarat sah solat bagi orang yang berhadas kecil supaya badan berada dalam keadaan suci."
+    },
+    {
+      "id": "IBD-006",
+      "tahap": 1,
+      "soalan": "Berapakah bilangan rukun wuduk?",
+      "pilihan": [
+        "4 perkara",
+        "5 perkara",
+        "6 perkara",
+        "7 perkara"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Rukun wuduk ada 6 perkara: niat, membasuh muka, membasuh kedua-dua tangan hingga siku, menyapu sebahagian kepala, membasuh kedua-dua kaki hingga buku lali, dan tertib."
+    },
+    {
+      "id": "IBD-007",
+      "tahap": 1,
+      "soalan": "Anggota badan manakah yang wajib dibasuh pertama kali selepas berniat wuduk?",
+      "pilihan": [
+        "Kedua-dua kaki",
+        "Muka",
+        "Telinga",
+        "Leher"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Niat wuduk dilakukan di dalam hati serentak ketika membasuh muka."
+    },
+    {
+      "id": "IBD-008",
+      "tahap": 1,
+      "soalan": "Ke arah manakah umat Islam wajib menghadap ketika menunaikan solat?",
+      "pilihan": [
+        "Matahari terbit",
+        "Kiblat (Kaabah di Mekah)",
+        "Utara",
+        "Selatan"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Menghadap kiblat iaitu ke arah Kaabah di Masjidil Haram, Mekah merupakan salah satu syarat sah solat."
+    },
+    {
+      "id": "IBD-009",
+      "tahap": 1,
+      "soalan": "Apakah bacaan yang diucapkan untuk memulakan solat sambil mengangkat kedua-dua tangan?",
+      "pilihan": [
+        "Alhamdulillah",
+        "Allahu Akbar (Takbiratul Ihram)",
+        "Subhanallah",
+        "Assalamualaikum"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Takbiratul Ihram dengan lafaz 'Allahu Akbar' ialah rukun qauli (ucapan) yang menandakan bermulanya solat."
+    },
+    {
+      "id": "IBD-010",
+      "tahap": 1,
+      "soalan": "Surah apakah yang wajib dibaca pada setiap rakaat solat?",
+      "pilihan": [
+        "Surah Al-Ikhlas",
+        "Surah Al-Fatihah",
+        "Surah An-Nas",
+        "Surah Al-Falaq"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Membaca Surah Al-Fatihah pada setiap rakaat adalah rukun solat; solat tidak sah jika sengaja ditinggalkan."
+    },
+    {
+      "id": "IBD-011",
+      "tahap": 1,
+      "soalan": "Apakah perbuatan yang menandakan berakhirnya solat?",
+      "pilihan": [
+        "Rukuk",
+        "Sujud",
+        "Memberi salam pertama",
+        "Berdiri tegak"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Memberi salam pertama sambil menoleh ke kanan ialah rukun terakhir yang menamatkan solat."
+    },
+    {
+      "id": "IBD-012",
+      "tahap": 1,
+      "soalan": "Pada bulan apakah umat Islam diwajibkan berpuasa fardu?",
+      "pilihan": [
+        "Bulan Syawal",
+        "Bulan Ramadan",
+        "Bulan Rejab",
+        "Bulan Muharram"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Berpuasa di bulan Ramadan ialah Rukun Islam yang ketiga dan wajib bagi setiap muslim yang mukallaf serta mampu."
+    },
+    {
+      "id": "IBD-013",
+      "tahap": 1,
+      "soalan": "Bilakah waktu umat Islam berbuka puasa?",
+      "pilihan": [
+        "Waktu tengah hari",
+        "Apabila masuk waktu Maghrib",
+        "Waktu Asar",
+        "Waktu Isyak"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Puasa bermula dari terbit fajar sadiq (Subuh) dan berakhir apabila matahari terbenam iaitu masuk waktu Maghrib."
+    },
+    {
+      "id": "IBD-014",
+      "tahap": 1,
+      "soalan": "Manakah antara berikut yang membatalkan wuduk?",
+      "pilihan": [
+        "Tersenyum",
+        "Keluar angin (kentut)",
+        "Berjalan kaki",
+        "Membaca buku"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Keluar sesuatu daripada qubul atau dubur seperti kentut membatalkan wuduk, maka perlu berwuduk semula sebelum solat."
+    },
+    {
+      "id": "IBD-015",
+      "tahap": 1,
+      "soalan": "Apakah seruan yang dilaungkan sebagai tanda masuknya waktu solat fardu?",
+      "pilihan": [
+        "Takbir raya",
+        "Azan",
+        "Talbiah",
+        "Doa makan"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Azan dilaungkan untuk memberitahu umat Islam bahawa waktu solat fardu telah masuk dan mengajak mereka mendirikan solat."
+    },
+    {
+      "id": "IBD-016",
+      "tahap": 2,
+      "soalan": "Air yang suci lagi menyucikan seperti air hujan, air sungai, dan air paip dipanggil air apa?",
+      "pilihan": [
+        "Air Mustakmal",
+        "Air Mutlak",
+        "Air Mutanajjis",
+        "Air Musyammas"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Air Mutlak ialah air yang suci pada dirinya dan boleh digunakan untuk menyucikan hadas serta najis."
+    },
+    {
+      "id": "IBD-017",
+      "tahap": 2,
+      "soalan": "Berapakah bilangan rukun solat?",
+      "pilihan": [
+        "10 perkara",
+        "11 perkara",
+        "13 perkara",
+        "15 perkara"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Rukun solat ada 13 perkara yang terbahagi kepada rukun qalbi (hati), rukun qauli (ucapan), dan rukun fi'li (perbuatan)."
+    },
+    {
+      "id": "IBD-018",
+      "tahap": 2,
+      "soalan": "Air kencing bayi lelaki yang berumur di bawah 2 tahun dan hanya minum susu ibu sahaja termasuk dalam jenis najis apa?",
+      "pilihan": [
+        "Najis Mukhaffafah (ringan)",
+        "Najis Mutawassitah (pertengahan)",
+        "Najis Mughallazah (berat)",
+        "Bukan najis"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Najis Mukhaffafah ialah najis ringan. Cara menyucikannya cukup dengan memercikkan air mutlak ke tempat yang terkena najis selepas dilap."
+    },
+    {
+      "id": "IBD-019",
+      "tahap": 2,
+      "soalan": "Bagaimanakah cara menyucikan Najis Mughallazah (najis berat daripada anjing atau babi)?",
+      "pilihan": [
+        "Basuh dengan sabun sahaja",
+        "Basuh 7 kali, sekali daripadanya dengan air bercampur tanah",
+        "Lap dengan kain kering",
+        "Renjis dengan air paip"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Najis Mughallazah wajib disertu dengan membuang ain najis dahulu, kemudian dibasuh 7 kali dengan air mutlak dan salah satunya bercampur tanah yang suci."
+    },
+    {
+      "id": "IBD-020",
+      "tahap": 2,
+      "soalan": "Apakah maksud 'Tayamum'?",
+      "pilihan": [
+        "Mandi wajib",
+        "Menyapu debu tanah yang suci ke muka dan kedua-dua tangan sebagai ganti wuduk atau mandi wajib",
+        "Membasuh pakaian dengan air mutlak",
+        "Solat secara duduk"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Tayamum ialah keringanan (rukhsah) daripada Allah apabila ketiadaan air atau tidak boleh menggunakan air kerana sakit."
+    },
+    {
+      "id": "IBD-021",
+      "tahap": 2,
+      "soalan": "Apakah maksud 'Tumakninah' dalam solat?",
+      "pilihan": [
+        "Membaca dengan suara kuat",
+        "Berhenti sebentar sekadar menyebut Subhanallah agar anggota tenang",
+        "Solat dengan sangat cepat",
+        "Mengangkat tangan tinggi"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Tumakninah wajib dilakukan ketika rukuk, iktidal, sujud, dan duduk antara dua sujud supaya solat dilakukan dengan tenang dan sah."
+    },
+    {
+      "id": "IBD-022",
+      "tahap": 2,
+      "soalan": "Manakah antara berikut perkara yang membatalkan puasa?",
+      "pilihan": [
+        "Mandi pada waktu petang",
+        "Makan atau minum dengan sengaja pada siang hari",
+        "Tidur di siang hari",
+        "Terlupa lalu termakan sedikit"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Makan atau minum dengan sengaja membatalkan puasa. Jika benar-benar terlupa, puasanya masih sah dan hendaklah terus berhenti sebaik teringat."
+    },
+    {
+      "id": "IBD-023",
+      "tahap": 2,
+      "soalan": "Apakah nama solat sunat yang khusus dikerjakan pada malam-malam bulan Ramadan?",
+      "pilihan": [
+        "Solat Sunat Dhuha",
+        "Solat Sunat Tarawih",
+        "Solat Sunat Gerhana",
+        "Solat Sunat Istisqa"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Solat Sunat Tarawih dikerjakan selepas solat Isyak pada bulan Ramadan dan sangat digalakkan dilakukan secara berjemaah."
+    },
+    {
+      "id": "IBD-024",
+      "tahap": 2,
+      "soalan": "Bilakah waktu paling afdal untuk menunaikan Zakat Fitrah?",
+      "pilihan": [
+        "Bulan Muharram",
+        "Selepas solat Subuh Hari Raya Aidilfitri sebelum solat sunat hari raya",
+        "Selepas Hari Raya Aidiladha",
+        "Pada hari Jumaat sahaja"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Zakat Fitrah boleh dibayar sepanjang bulan Ramadan, dan waktu afdalnya ialah selepas solat Subuh 1 Syawal sebelum solat sunat Aidilfitri."
+    },
+    {
+      "id": "IBD-025",
+      "tahap": 2,
+      "soalan": "Siapakah yang wajib menunaikan Solat Jumaat?",
+      "pilihan": [
+        "Semua kanak-kanak kecil",
+        "Lelaki Islam yang baligh, berakal, sihat, dan bermukim",
+        "Orang yang sedang musafir jauh",
+        "Kaum wanita sahaja"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Solat Jumaat 2 rakaat menggantikan solat Zohor dan wajib bagi lelaki muslim yang cukup syarat-syaratnya."
+    },
+    {
+      "id": "IBD-026",
+      "tahap": 2,
+      "soalan": "Apakah maksud 'Solat Jamak' bagi orang yang bermusafir?",
+      "pilihan": [
+        "Memendekkan rakaat solat",
+        "Menghimpunkan dua solat fardu dalam satu waktu",
+        "Solat sambil berjalan",
+        "Meninggalkan solat"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Solat Jamak bermaksud menghimpunkan Zohor dengan Asar, atau Maghrib dengan Isyak dalam satu waktu ketika bermusafir mengikut syarat yang ditetapkan."
+    },
+    {
+      "id": "IBD-027",
+      "tahap": 2,
+      "soalan": "Apakah maksud 'Solat Qasar' bagi orang yang bermusafir?",
+      "pilihan": [
+        "Memendekkan solat 4 rakaat menjadi 2 rakaat",
+        "Menambah rakaat solat",
+        "Solat tanpa wuduk",
+        "Solat di atas kapal sahaja"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Solat Qasar ialah memendekkan solat fardu yang 4 rakaat (Zohor, Asar, Isyak) menjadi 2 rakaat sahaja sebagai keringanan untuk musafir."
+    },
+    {
+      "id": "IBD-028",
+      "tahap": 2,
+      "soalan": "Apakah hukum makan sahur sebelum terbit fajar bagi orang yang hendak berpuasa?",
+      "pilihan": [
+        "Wajib",
+        "Sunat",
+        "Makruh",
+        "Haram"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Bersahur hukumnya sunat dan sangat digalakkan kerana Nabi Muhammad SAW bersabda bahawa pada sahur itu terdapat keberkatan."
+    },
+    {
+      "id": "IBD-029",
+      "tahap": 2,
+      "soalan": "Apakah perbezaan antara Imam dan Makmum dalam solat berjemaah?",
+      "pilihan": [
+        "Imam berdiri di belakang",
+        "Imam mengetuai solat di hadapan manakala Makmum mengikut di belakang",
+        "Makmum membaca azan sahaja",
+        "Tiada perbezaan"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Dalam solat berjemaah, Imam mengetuai solat dan Makmum wajib mengikut pergerakan Imam serta tidak boleh mendahuluinya."
+    },
+    {
+      "id": "IBD-030",
+      "tahap": 2,
+      "soalan": "Berapakah gandaan pahala solat berjemaah berbanding solat bersendirian menurut hadis sahih?",
+      "pilihan": [
+        "2 kali ganda",
+        "10 kali ganda",
+        "27 darjat",
+        "100 kali ganda"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Nabi Muhammad SAW bersabda bahawa solat berjemaah lebih utama sebanyak 27 darjat berbanding solat bersendirian."
+    }
+  ]
+}

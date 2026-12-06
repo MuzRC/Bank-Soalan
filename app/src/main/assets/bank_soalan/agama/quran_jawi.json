@@ -1,0 +1,397 @@
+{
+  "kategori": "agama",
+  "sub_kategori": "quran_jawi",
+  "tajuk": "Al-Quran & Jawi",
+  "soalan": [
+    {
+      "id": "QRJ-001",
+      "tahap": 1,
+      "soalan": "Apakah nama surah pertama di dalam Al-Quran?",
+      "pilihan": [
+        "Surah Al-Baqarah",
+        "Surah Al-Fatihah",
+        "Surah An-Nas",
+        "Surah Al-Ikhlas"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Surah Al-Fatihah ialah surah pembukaan Al-Quran yang mempunyai 7 ayat dan digelar Ummul Kitab (Induk Al-Quran)."
+    },
+    {
+      "id": "QRJ-002",
+      "tahap": 1,
+      "soalan": "Berapakah bilangan ayat dalam Surah Al-Fatihah?",
+      "pilihan": [
+        "5 ayat",
+        "6 ayat",
+        "7 ayat",
+        "8 ayat"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Surah Al-Fatihah mengandungi 7 ayat bermula dengan 'Bismillahirrahmanirrahim'."
+    },
+    {
+      "id": "QRJ-003",
+      "tahap": 1,
+      "soalan": "Apakah nama surah terakhir (surah ke-114) di dalam Al-Quran?",
+      "pilihan": [
+        "Surah Al-Falaq",
+        "Surah An-Nas",
+        "Surah Al-Ikhlas",
+        "Surah Al-Kauthar"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Surah An-Nas ialah surah ke-114 dan yang terakhir di dalam Al-Quran, mengandungi 6 ayat tentang memohon perlindungan kepada Allah."
+    },
+    {
+      "id": "QRJ-004",
+      "tahap": 1,
+      "soalan": "Berapakah jumlah keseluruhan surah di dalam kitab suci Al-Quran?",
+      "pilihan": [
+        "30 surah",
+        "99 surah",
+        "114 surah",
+        "120 surah"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Al-Quran mempunyai 30 juzuk dan 114 surah kesemuanya, bermula dari Surah Al-Fatihah hingga Surah An-Nas."
+    },
+    {
+      "id": "QRJ-005",
+      "tahap": 1,
+      "soalan": "Berapakah jumlah juzuk di dalam Al-Quran?",
+      "pilihan": [
+        "10 juzuk",
+        "20 juzuk",
+        "30 juzuk",
+        "40 juzuk"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Al-Quran dibahagikan kepada 30 juzuk supaya memudahkan umat Islam membaca dan mengkhatamkannya."
+    },
+    {
+      "id": "QRJ-006",
+      "tahap": 1,
+      "soalan": "Apakah huruf hijaiyah pertama dan terakhir?",
+      "pilihan": [
+        "Ba dan Mim",
+        "Alif (ا) dan Ya (ي)",
+        "Ta dan Wau",
+        "Sin dan Nun"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Huruf hijaiyah bermula dengan huruf Alif (ا) dan berakhir dengan huruf Ya (ي)."
+    },
+    {
+      "id": "QRJ-007",
+      "tahap": 1,
+      "soalan": "Apakah nama baris di atas dalam bacaan Al-Quran yang berbunyi 'a'?",
+      "pilihan": [
+        "Kasrah",
+        "Fathah",
+        "Dammah",
+        "Sukun"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Fathah ialah baris di atas (bunyi 'a'), Kasrah ialah baris di bawah (bunyi 'i'), dan Dammah ialah baris di hadapan (bunyi 'u')."
+    },
+    {
+      "id": "QRJ-008",
+      "tahap": 1,
+      "soalan": "Apakah nama baris di bawah yang berbunyi 'i'?",
+      "pilihan": [
+        "Fathah",
+        "Kasrah",
+        "Dammah",
+        "Tanwin"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Kasrah terletak di bawah huruf hijaiyah dan menghasilkan bunyi vokal 'i'."
+    },
+    {
+      "id": "QRJ-009",
+      "tahap": 1,
+      "soalan": "Apakah nama surah paling pendek di dalam Al-Quran yang mempunyai 3 ayat?",
+      "pilihan": [
+        "Surah Al-Ikhlas",
+        "Surah Al-Kauthar",
+        "Surah Al-Falaq",
+        "Surah Al-Maun"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Surah Al-Kauthar ialah surah paling pendek di dalam Al-Quran dengan hanya 3 ayat."
+    },
+    {
+      "id": "QRJ-010",
+      "tahap": 1,
+      "soalan": "Dari arah manakah tulisan Jawi dan Al-Quran dibaca serta ditulis?",
+      "pilihan": [
+        "Dari kiri ke kanan",
+        "Dari kanan ke kiri",
+        "Dari bawah ke atas",
+        "Dari tengah ke tepi"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Tulisan Jawi dan bahasa Arab sentiasa ditulis serta dibaca dari sebelah kanan ke sebelah kiri."
+    },
+    {
+      "id": "QRJ-011",
+      "tahap": 1,
+      "soalan": "Apakah bunyi perkataan Jawi 'بوكو'?",
+      "pilihan": [
+        "Baju",
+        "Buku",
+        "Batu",
+        "Bulu"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Ejaan Jawi 'بوكو' terdiri daripada suku kata 'بو' (bu) + 'كو' (ku) = Buku."
+    },
+    {
+      "id": "QRJ-012",
+      "tahap": 1,
+      "soalan": "Apakah bunyi perkataan Jawi 'ماتا'?",
+      "pilihan": [
+        "Meja",
+        "Mata",
+        "Muka",
+        "Masa"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Ejaan Jawi 'ماتا' terdiri daripada suku kata 'ما' (ma) + 'تا' (ta) = Mata."
+    },
+    {
+      "id": "QRJ-013",
+      "tahap": 1,
+      "soalan": "Bagaimanakah ejaan Jawi bagi perkataan 'ibu'?",
+      "pilihan": [
+        "ابو",
+        "ايبو",
+        "اوبو",
+        "بيبو"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Perkataan 'ibu' dieja dalam Jawi sebagai 'ايبو' (Alif-Ya = i, Ba-Wau = bu)."
+    },
+    {
+      "id": "QRJ-014",
+      "tahap": 1,
+      "soalan": "Bagaimanakah ejaan Jawi bagi perkataan 'bola'?",
+      "pilihan": [
+        "بالا",
+        "بولا",
+        "بيلا",
+        "بولو"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Perkataan 'bola' dieja dalam Jawi sebagai 'بولا' (Ba-Wau = bo, Lam-Alif = la)."
+    },
+    {
+      "id": "QRJ-015",
+      "tahap": 1,
+      "soalan": "Apakah bunyi perkataan Jawi 'ساي'?",
+      "pilihan": [
+        "Sapu",
+        "Saya",
+        "Susu",
+        "Satu"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Ejaan Jawi 'ساي' berbunyi 'saya'. Mengikut hukum Ka-Ga-Nga dan ejaan Jawi terkini, huruf 'ا' di akhir 'يا' digugurkan."
+    },
+    {
+      "id": "QRJ-016",
+      "tahap": 2,
+      "soalan": "Berapakah kadar panjang bacaan bagi hukum tajwid 'Mad Asli' (Mad Tabi'i)?",
+      "pilihan": [
+        "1 harakat",
+        "2 harakat",
+        "4 harakat",
+        "6 harakat"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Mad Asli dibaca panjang tepat 2 harakat apabila terdapat huruf Mad (ا, و, ي) yang memenuhi syaratnya."
+    },
+    {
+      "id": "QRJ-017",
+      "tahap": 2,
+      "soalan": "Apakah tiga huruf Mad dalam ilmu Tajwid?",
+      "pilihan": [
+        "ب, ت, ث",
+        "ا, و, ي",
+        "م, ن, ل",
+        "ق, ط, ب"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Huruf Mad ada tiga iaitu Alif (ا) selepas Fathah, Wau mati (و) selepas Dammah, dan Ya mati (ي) selepas Kasrah."
+    },
+    {
+      "id": "QRJ-018",
+      "tahap": 2,
+      "soalan": "Apakah lima huruf Qalqalah (bunyi lantunan) dalam ilmu Tajwid?",
+      "pilihan": [
+        "ا, و, ي, م, ن",
+        "ق, ط, ب, ج, د",
+        "س, ش, ص, ض, ط",
+        "ل, ر, م, ن, و"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Lima huruf Qalqalah mudah diingat dengan gabungan bunyi 'Qutbu Jadin' (ق ط ب ج د) yang melantun apabila bertanda mati."
+    },
+    {
+      "id": "QRJ-019",
+      "tahap": 2,
+      "soalan": "Apakah maksud hukum 'Izhar Halqi' bagi Nun Mati (نْ) atau Tanwin?",
+      "pilihan": [
+        "Bacaan didengungkan",
+        "Bacaan dijelaskan bunyi 'n' tanpa dengung",
+        "Bacaan disembunyikan",
+        "Bacaan ditukar kepada bunyi 'm'"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Izhar Halqi bermaksud membaca Nun Mati atau Tanwin dengan jelas tanpa dengung apabila bertemu salah satu daripada 6 huruf halkum (ء ه ع ح غ خ)."
+    },
+    {
+      "id": "QRJ-020",
+      "tahap": 2,
+      "soalan": "Apakah hukum tajwid apabila Nun Mati (نْ) atau Tanwin bertemu dengan huruf Ba (ب)?",
+      "pilihan": [
+        "Izhar Halqi",
+        "Iqlab",
+        "Idgham Bila Ghunnah",
+        "Mad Wajib"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Iqlab berlaku apabila Nun Mati atau Tanwin bertemu huruf Ba (ب); bunyi 'n' ditukar menjadi bunyi Mim (م) dengan dengung 2 harakat."
+    },
+    {
+      "id": "QRJ-021",
+      "tahap": 2,
+      "soalan": "Apakah huruf bagi hukum 'Idgham Bila Ghunnah' (memasukkan tanpa dengung)?",
+      "pilihan": [
+        "ي, ن, م, و",
+        "ل dan ر",
+        "ب dan م",
+        "ع dan ح"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Apabila Nun Mati atau Tanwin bertemu huruf Lam (ل) atau Ra (ر), bacaan dimasukkan terus ke huruf tersebut tanpa dengung."
+    },
+    {
+      "id": "QRJ-022",
+      "tahap": 2,
+      "soalan": "Apakah maksud 'Surah Makkiyyah'?",
+      "pilihan": [
+        "Surah yang diturunkan selepas Hijrah",
+        "Surah yang diturunkan sebelum peristiwa Hijrah Nabi SAW ke Madinah",
+        "Surah yang paling panjang",
+        "Surah tentang hukum peperangan sahaja"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Surah Makkiyyah diturunkan sebelum Hijrah dan banyak menyentuh tentang keimanan, tauhid, dan hari akhirat."
+    },
+    {
+      "id": "QRJ-023",
+      "tahap": 2,
+      "soalan": "Berapakah bilangan ayat dalam Surah Al-Ikhlas?",
+      "pilihan": [
+        "3 ayat",
+        "4 ayat",
+        "5 ayat",
+        "6 ayat"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Surah Al-Ikhlas mempunyai 4 ayat yang menegaskan keesaan Allah SWT (Qul Huwallahu Ahad)."
+    },
+    {
+      "id": "QRJ-024",
+      "tahap": 2,
+      "soalan": "Apakah maksud bacaan 'Waqaf' ketika membaca Al-Quran?",
+      "pilihan": [
+        "Menyambung bacaan terus",
+        "Berhenti sejenak pada akhir kalimah untuk mengambil nafas sebelum menyambung bacaan",
+        "Membaca dengan laju",
+        "Mengulang dari awal surah"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Mengetahui tanda-tanda Waqaf membantu kita berhenti di tempat yang betul supaya makna ayat Al-Quran tidak berubah."
+    },
+    {
+      "id": "QRJ-025",
+      "tahap": 2,
+      "soalan": "Manakah antara berikut huruf Jawi tambahan yang tiada dalam huruf hijaiyah Arab asal?",
+      "pilihan": [
+        "Alif, Ba, Ta",
+        "Ca (چ), Nga (ڠ), Pa (ڤ), Ga (ݢ), Nya (ڽ)",
+        "Sin, Syin, Sad",
+        "Kaf, Lam, Mim"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Tulisan Jawi menambah huruf khas seperti چ (c), ڠ (ng), ڤ (p), ݢ (g), ۏ (v), dan ڽ (ny) untuk menyesuaikan bunyi Bahasa Melayu."
+    },
+    {
+      "id": "QRJ-026",
+      "tahap": 2,
+      "soalan": "Apakah bunyi perkataan Jawi 'سكوله'?",
+      "pilihan": [
+        "Seluar",
+        "Sekolah",
+        "Semula",
+        "Selesa"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Perkataan Jawi 'سكوله' dibaca sebagai 'Sekolah'."
+    },
+    {
+      "id": "QRJ-027",
+      "tahap": 2,
+      "soalan": "Bagaimanakah ejaan Jawi yang betul bagi perkataan 'Malaysia'?",
+      "pilihan": [
+        "مليسيا",
+        "ملايسيا",
+        "ماليسيا",
+        "مليسي"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Ejaan Jawi rasmi Dewan Bahasa dan Pustaka bagi nama negara kita ialah 'مليسيا'."
+    },
+    {
+      "id": "QRJ-028",
+      "tahap": 2,
+      "soalan": "Apakah bunyi perkataan Jawi 'مسجد'?",
+      "pilihan": [
+        "Majlis",
+        "Masjid",
+        "Maksud",
+        "Masing"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Perkataan 'مسجد' (Masjid) ialah kata pinjaman daripada bahasa Arab yang mengekalkan ejaan asalnya dalam tulisan Jawi."
+    },
+    {
+      "id": "QRJ-029",
+      "tahap": 2,
+      "soalan": "Apakah bunyi perkataan Jawi 'ڤنديديقن'?",
+      "pilihan": [
+        "Pemandangan",
+        "Pendidikan",
+        "Perjalanan",
+        "Permainan"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Perkataan 'ڤنديديقن' bermula dengan huruf Pa (ڤ) dan dibaca sebagai 'Pendidikan'."
+    },
+    {
+      "id": "QRJ-030",
+      "tahap": 2,
+      "soalan": "Apakah hukum membaca Al-Quran dengan bertajwid?",
+      "pilihan": [
+        "Sunat sahaja",
+        "Fardu Ain (Wajib)",
+        "Harus",
+        "Makruh"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Mempelajari teori tajwid hukumnya Fardu Kifayah, tetapi membaca Al-Quran dengan bertajwid hukumnya Fardu Ain (wajib) supaya sebutan dan makna ayat terpelihara."
+    }
+  ]
+}

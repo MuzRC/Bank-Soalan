@@ -3,6 +3,9 @@ package com.muz.banksoalan.model
 import androidx.compose.ui.graphics.Color
 import com.muz.banksoalan.ui.theme.MintGreen
 import com.muz.banksoalan.ui.theme.SkyBlue
+import com.muz.banksoalan.ui.theme.SoftPurple
+import com.muz.banksoalan.ui.theme.SunnyYellow
+import com.muz.banksoalan.ui.theme.WarmOrange
 
 data class SubCategory(
     val id: String,
@@ -40,6 +43,42 @@ object CategoryCatalog {
                     emoji = "✨",
                     jsonRelativePath = "agama/akidah.json",
                     accentColor = SkyBlue
+                ),
+                SubCategory(
+                    id = "ibadah",
+                    parentId = "agama",
+                    title = "Ibadah",
+                    subtitle = "Wuduk, Solat, Puasa Ramadan, Zakat & Bersuci",
+                    emoji = "🤲",
+                    jsonRelativePath = "agama/ibadah.json",
+                    accentColor = MintGreen
+                ),
+                SubCategory(
+                    id = "sirah",
+                    parentId = "agama",
+                    title = "Sirah",
+                    subtitle = "Kisah Nabi Muhammad SAW, Hijrah & Para Rasul",
+                    emoji = "📜",
+                    jsonRelativePath = "agama/sirah.json",
+                    accentColor = WarmOrange
+                ),
+                SubCategory(
+                    id = "adab",
+                    parentId = "agama",
+                    title = "Adab & Akhlak",
+                    subtitle = "Doa Harian, Adab Ibu Bapa, Guru & Sifat Terpuji",
+                    emoji = "💖",
+                    jsonRelativePath = "agama/adab.json",
+                    accentColor = Color(0xFFEC407A)
+                ),
+                SubCategory(
+                    id = "quran_jawi",
+                    parentId = "agama",
+                    title = "Al-Quran & Jawi",
+                    subtitle = "Surah Lazim, Huruf Hijaiyah, Tajwid Asas & Jawi",
+                    emoji = "📖",
+                    jsonRelativePath = "agama/quran_jawi.json",
+                    accentColor = SoftPurple
                 )
             )
         )

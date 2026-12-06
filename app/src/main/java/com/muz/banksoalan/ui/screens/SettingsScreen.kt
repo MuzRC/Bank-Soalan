@@ -6,6 +6,7 @@ import android.widget.Toast
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.foundation.background
+import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -18,6 +19,8 @@ import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.lazy.LazyRow
+import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
@@ -226,7 +229,6 @@ fun SettingsScreen(
                         }
                     }
 
-                    // Jika ada APK baharu tersedia
                     pendingApkInfo?.let { apk ->
                         Column(
                             modifier = Modifier
@@ -402,7 +404,6 @@ fun SettingsScreen(
         }
     }
 
-    // Dialog PIN Berenkripsi (Default 0404)
     if (showPinDialog) {
         DevPinDialog(
             devSecurityManager = devSecurityManager,
@@ -414,7 +415,6 @@ fun SettingsScreen(
         )
     }
 
-    // Dialog Dev Menu (Download, Upload & Reset JSON + Tukar PIN)
     if (showDevMenuDialog) {
         DevMenuDialog(
             questionRepository = questionRepository,
@@ -509,7 +509,6 @@ private fun DevMenuDialog(
     var selectedSub by remember { mutableStateOf(allSubs.first()) }
     var refreshTick by remember { mutableIntStateOf(0) }
     var statusMessage by remember { mutableStateOf<String?>(null) }
-
     var newPinInput by remember { mutableStateOf("") }
 
     val currentBank = remember(selectedSub.jsonRelativePath, refreshTick) {
@@ -519,7 +518,6 @@ private fun DevMenuDialog(
         questionRepository.hasOverride(selectedSub.jsonRelativePath)
     }
 
-    // Launcher Download (Eksport JSON ke storan pilihan / Download)
     val exportLauncher = rememberLauncherForActivityResult(
         contract = ActivityResultContracts.CreateDocument("application/json")
     ) { uri ->
@@ -536,7 +534,6 @@ private fun DevMenuDialog(
         }
     }
 
-    // Launcher Upload (Import & Validasi JSON baharu)
     val importLauncher = rememberLauncherForActivityResult(
         contract = ActivityResultContracts.OpenDocument()
     ) { uri ->
@@ -574,7 +571,41 @@ private fun DevMenuDialog(
                 modifier = Modifier.verticalScroll(rememberScrollState()),
                 verticalArrangement = Arrangement.spacedBy(12.dp)
             ) {
-                // Info sub-kategori semasa
+                // Pemilih Sub-Kategori JSON
+                Text(
+                    text = "Pilih Sub-Kategori:",
+                    fontWeight = FontWeight.Bold,
+                    fontSize = 13.sp
+                )
+                LazyRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                    items(allSubs, key = { it.id }) { sub ->
+                        val isChosen = sub.id == selectedSub.id
+                        Box(
+                            modifier = Modifier
+                                .clip(RoundedCornerShape(12.dp))
+                                .background(if (isChosen) sub.accentColor else Color(0xFFF3EFE6))
+                                .border(
+                                    width = if (isChosen) 2.dp else 1.dp,
+                                    color = if (isChosen) sub.accentColor else Color(0xFFE0D8C8),
+                                    shape = RoundedCornerShape(12.dp)
+                                )
+                                .clickable {
+                                    selectedSub = sub
+                                    statusMessage = null
+                                }
+                                .padding(horizontal = 10.dp, vertical = 6.dp)
+                        ) {
+                            Text(
+                                text = "${sub.emoji} ${sub.title}",
+                                fontSize = 12.sp,
+                                fontWeight = FontWeight.Bold,
+                                color = if (isChosen) Color.White else MaterialTheme.colorScheme.onSurface
+                            )
+                        }
+                    }
+                }
+
+                // Info fail semasa
                 Box(
                     modifier = Modifier
                         .fillMaxWidth()
@@ -602,7 +633,6 @@ private fun DevMenuDialog(
                     }
                 }
 
-                // Butang Download JSON
                 Button(
                     onClick = { exportLauncher.launch("${selectedSub.id}.json") },
                     modifier = Modifier.fillMaxWidth(),
@@ -614,7 +644,6 @@ private fun DevMenuDialog(
                     Text("Download JSON Semasa", fontWeight = FontWeight.Bold)
                 }
 
-                // Butang Upload JSON
                 Button(
                     onClick = { importLauncher.launch(arrayOf("application/json", "text/plain", "*/*")) },
                     modifier = Modifier.fillMaxWidth(),
@@ -626,7 +655,6 @@ private fun DevMenuDialog(
                     Text("Upload JSON Baharu", fontWeight = FontWeight.Bold)
                 }
 
-                // Butang Reset ke Bank Asal
                 OutlinedButton(
                     onClick = {
                         val deleted = questionRepository.resetOverride(selectedSub.jsonRelativePath)
@@ -658,7 +686,6 @@ private fun DevMenuDialog(
 
                 HorizontalDivider()
 
-                // Tukar PIN Dev Menu
                 Text(
                     text = "Keselamatan PIN Dev",
                     fontWeight = FontWeight.Bold,

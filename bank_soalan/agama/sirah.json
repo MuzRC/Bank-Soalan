@@ -1,0 +1,397 @@
+{
+  "kategori": "agama",
+  "sub_kategori": "sirah",
+  "tajuk": "Sirah Nabi & Rasul",
+  "soalan": [
+    {
+      "id": "SRH-001",
+      "tahap": 1,
+      "soalan": "Di kota manakah Nabi Muhammad SAW dilahirkan?",
+      "pilihan": [
+        "Madinah",
+        "Mekah",
+        "Taif",
+        "Baitulmaqdis"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Nabi Muhammad SAW dilahirkan di kota Mekah pada hari Isnin, 12 Rabiulawal, Tahun Gajah."
+    },
+    {
+      "id": "SRH-002",
+      "tahap": 1,
+      "soalan": "Siapakah nama bapa Nabi Muhammad SAW?",
+      "pilihan": [
+        "Abu Talib",
+        "Abdullah bin Abdul Muttalib",
+        "Hamzah",
+        "Abu Bakar"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Bapa Nabi Muhammad SAW ialah Abdullah bin Abdul Muttalib. Beliau wafat ketika Nabi Muhammad SAW masih dalam kandungan ibunya."
+    },
+    {
+      "id": "SRH-003",
+      "tahap": 1,
+      "soalan": "Siapakah nama ibu Nabi Muhammad SAW?",
+      "pilihan": [
+        "Khadijah",
+        "Aminah binti Wahab",
+        "Aisyah",
+        "Halimah"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Ibu baginda ialah Aminah binti Wahab. Beliau wafat di Abwa ketika Nabi Muhammad SAW berumur 6 tahun."
+    },
+    {
+      "id": "SRH-004",
+      "tahap": 1,
+      "soalan": "Siapakah nama datuk Nabi Muhammad SAW yang memelihara baginda selepas ibu baginda wafat?",
+      "pilihan": [
+        "Abdul Muttalib",
+        "Abu Lahab",
+        "Umar al-Khattab",
+        "Zaid bin Harithah"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Datuk baginda, Abdul Muttalib, sangat menyayangi Nabi Muhammad SAW dan menjaga baginda sehingga baginda berumur 8 tahun."
+    },
+    {
+      "id": "SRH-005",
+      "tahap": 1,
+      "soalan": "Siapakah bapa saudara yang memelihara Nabi Muhammad SAW selepas datuk baginda wafat?",
+      "pilihan": [
+        "Abu Jahal",
+        "Abu Talib",
+        "Abu Sufyan",
+        "Uthman bin Affan"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Abu Talib memelihara dan melindungi Nabi Muhammad SAW dengan penuh kasih sayang sejak baginda berumur 8 tahun."
+    },
+    {
+      "id": "SRH-006",
+      "tahap": 1,
+      "soalan": "Mengapakah tahun kelahiran Nabi Muhammad SAW dinamakan 'Tahun Gajah'?",
+      "pilihan": [
+        "Kerana ramai orang membela gajah",
+        "Kerana peristiwa tentera bergajah pimpinan Abrahah cuba menyerang Kaabah",
+        "Kerana gajah ditemui di Mekah",
+        "Kerana nama bulan pada masa itu"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Allah SWT memelihara Kaabah dengan menghantar burung Ababil untuk menghancurkan tentera bergajah Abrahah seperti diceritakan dalam Surah Al-Fil."
+    },
+    {
+      "id": "SRH-007",
+      "tahap": 1,
+      "soalan": "Siapakah nama ibu susuan Nabi Muhammad SAW dari Bani Saad?",
+      "pilihan": [
+        "Halimatus Saadiah",
+        "Fatimah az-Zahra",
+        "Sumayyah",
+        "Asma binti Abu Bakar"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Halimatus Saadiah menyusukan dan membesarkan Nabi Muhammad SAW di perkampungan Bani Saad yang bersih udaranya dan fasih bahasanya."
+    },
+    {
+      "id": "SRH-008",
+      "tahap": 1,
+      "soalan": "Apakah gelaran yang diberikan oleh penduduk Mekah kepada Nabi Muhammad SAW kerana kejujuran baginda?",
+      "pilihan": [
+        "Al-Faruq",
+        "Al-Amin",
+        "As-Siddiq",
+        "Saifullah"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Al-Amin bermaksud 'yang dipercayai'. Penduduk Mekah sangat mempercayai kejujuran Nabi Muhammad SAW sejak baginda remaja lagi."
+    },
+    {
+      "id": "SRH-009",
+      "tahap": 1,
+      "soalan": "Siapakah isteri pertama Nabi Muhammad SAW?",
+      "pilihan": [
+        "Aisyah binti Abu Bakar",
+        "Khadijah binti Khuwailid",
+        "Hafsah binti Umar",
+        "Ummu Salamah"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Saidatina Khadijah binti Khuwailid ialah isteri pertama baginda dan orang pertama yang memeluk Islam serta menyokong dakwah baginda."
+    },
+    {
+      "id": "SRH-010",
+      "tahap": 1,
+      "soalan": "Apakah pekerjaan Nabi Muhammad SAW ketika baginda masih kecil untuk membantu bapa saudaranya?",
+      "pilihan": [
+        "Menangkap ikan",
+        "Menggembala kambing",
+        "Membina kapal",
+        "Menjadi tukang besi"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Menggembala kambing melatih sifat sabar, prihatin, dan bertanggungjawab dalam diri para nabi termasuk Nabi Muhammad SAW."
+    },
+    {
+      "id": "SRH-011",
+      "tahap": 1,
+      "soalan": "Di gua manakah Nabi Muhammad SAW menerima wahyu pertama daripada Malaikat Jibril?",
+      "pilihan": [
+        "Gua Thur",
+        "Gua Hira",
+        "Gua Ashabul Kahfi",
+        "Gua Batu"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Wahyu pertama iaitu Surah Al-Alaq ayat 1 hingga 5 diturunkan di Gua Hira yang terletak di Jabal Nur, Mekah."
+    },
+    {
+      "id": "SRH-012",
+      "tahap": 1,
+      "soalan": "Berapakah umur Nabi Muhammad SAW ketika menerima wahyu pertama dan dilantik menjadi Rasul?",
+      "pilihan": [
+        "25 tahun",
+        "30 tahun",
+        "40 tahun",
+        "50 tahun"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Nabi Muhammad SAW dilantik menjadi Rasul pada usia 40 tahun dan berdakwah selama 23 tahun (13 tahun di Mekah dan 10 tahun di Madinah)."
+    },
+    {
+      "id": "SRH-013",
+      "tahap": 1,
+      "soalan": "Siapakah nabi pertama yang diciptakan oleh Allah SWT?",
+      "pilihan": [
+        "Nabi Nuh AS",
+        "Nabi Ibrahim AS",
+        "Nabi Adam AS",
+        "Nabi Musa AS"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Nabi Adam AS ialah manusia pertama dan nabi pertama yang diciptakan oleh Allah SWT daripada tanah."
+    },
+    {
+      "id": "SRH-014",
+      "tahap": 1,
+      "soalan": "Nabi manakah yang diperintahkan oleh Allah SWT untuk membina sebuah bahtera (kapal besar)?",
+      "pilihan": [
+        "Nabi Nuh AS",
+        "Nabi Yunus AS",
+        "Nabi Yusuf AS",
+        "Nabi Sulaiman AS"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Nabi Nuh AS membina bahtera besar atas perintah Allah untuk menyelamatkan orang-orang beriman dan haiwan daripada banjir besar."
+    },
+    {
+      "id": "SRH-015",
+      "tahap": 1,
+      "soalan": "Nabi manakah yang pernah ditelan oleh ikan besar (ikan paus) lalu berdoa memohon ampun kepada Allah?",
+      "pilihan": [
+        "Nabi Ayub AS",
+        "Nabi Yunus AS",
+        "Nabi Zakaria AS",
+        "Nabi Ismail AS"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Nabi Yunus AS sentiasa bertasbih memohon ampun di dalam perut ikan sehingga Allah SWT menyelamatkan baginda."
+    },
+    {
+      "id": "SRH-016",
+      "tahap": 2,
+      "soalan": "Siapakah kanak-kanak pertama yang memeluk Islam?",
+      "pilihan": [
+        "Ali bin Abi Talib",
+        "Bilal bin Rabah",
+        "Khalid al-Walid",
+        "Umar al-Khattab"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Saidina Ali bin Abi Talib ialah sepupu Nabi Muhammad SAW dan merupakan golongan kanak-kanak pertama yang memeluk Islam."
+    },
+    {
+      "id": "SRH-017",
+      "tahap": 2,
+      "soalan": "Siapakah sahabat karib yang menemani Nabi Muhammad SAW berhijrah ke Madinah?",
+      "pilihan": [
+        "Uthman bin Affan",
+        "Abu Bakar as-Siddiq",
+        "Umar al-Khattab",
+        "Bilal bin Rabah"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Saidina Abu Bakar as-Siddiq menemani Nabi Muhammad SAW sepanjang perjalanan Hijrah dan bersembunyi bersama di Gua Thur."
+    },
+    {
+      "id": "SRH-018",
+      "tahap": 2,
+      "soalan": "Apakah nama gua tempat Nabi Muhammad SAW dan Abu Bakar bersembunyi semasa peristiwa Hijrah?",
+      "pilihan": [
+        "Gua Hira",
+        "Gua Thur",
+        "Gua Uhud",
+        "Gua Quba"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Baginda dan Abu Bakar bersembunyi di Gua Thur selama 3 malam daripada buruan kaum Musyrikin Quraisy."
+    },
+    {
+      "id": "SRH-019",
+      "tahap": 2,
+      "soalan": "Apakah nama asal bagi kota Madinah sebelum kedatangan Nabi Muhammad SAW?",
+      "pilihan": [
+        "Taif",
+        "Yathrib",
+        "Syam",
+        "Habsyah"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Selepas peristiwa Hijrah, nama Yathrib ditukar kepada Madinah al-Munawwarah yang bermaksud kota yang bercahaya."
+    },
+    {
+      "id": "SRH-020",
+      "tahap": 2,
+      "soalan": "Apakah masjid pertama yang dibina oleh Nabi Muhammad SAW ketika peristiwa Hijrah?",
+      "pilihan": [
+        "Masjidil Haram",
+        "Masjid Quba",
+        "Masjidil Aqsa",
+        "Masjid Qiblatain"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Masjid Quba ialah masjid pertama yang diasaskan atas dasar takwa oleh Nabi Muhammad SAW sebaik tiba di pinggir Madinah."
+    },
+    {
+      "id": "SRH-021",
+      "tahap": 2,
+      "soalan": "Apakah nama golongan penduduk asal Madinah yang membantu umat Islam yang berhijrah dari Mekah?",
+      "pilihan": [
+        "Muhajirin",
+        "Ansar",
+        "Quraisy",
+        "Badwi"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Penduduk Madinah yang menolong digelar Ansar (penolong), manakala umat Islam yang berhijrah dari Mekah digelar Muhajirin."
+    },
+    {
+      "id": "SRH-022",
+      "tahap": 2,
+      "soalan": "Apakah nama peperangan pertama yang berlaku antara umat Islam dengan tentera Musyrikin Quraisy?",
+      "pilihan": [
+        "Perang Uhud",
+        "Perang Badar",
+        "Perang Khandak",
+        "Perang Hunain"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Perang Badar berlaku pada 17 Ramadan tahun ke-2 Hijrah. Walaupun tentera Islam hanya sekitar 313 orang, Allah mengurniakan kemenangan besar."
+    },
+    {
+      "id": "SRH-023",
+      "tahap": 2,
+      "soalan": "Dalam peristiwa Israk dan Mikraj, apakah ibadah fardu yang diterima secara langsung oleh Nabi Muhammad SAW daripada Allah SWT?",
+      "pilihan": [
+        "Zakat Fitrah",
+        "Solat lima waktu",
+        "Ibadah Haji",
+        "Puasa Ramadan"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Perintah solat fardu lima waktu sehari semalam diterima terus oleh Nabi Muhammad SAW ketika peristiwa Mikraj ke Sidratul Muntaha."
+    },
+    {
+      "id": "SRH-024",
+      "tahap": 2,
+      "soalan": "Siapakah muazin (tukang azan) pertama dalam sejarah Islam?",
+      "pilihan": [
+        "Salman al-Farisi",
+        "Bilal bin Rabah",
+        "Ammar bin Yasir",
+        "Abu Hurairah"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Bilal bin Rabah terkenal dengan keteguhan imannya ketika diseksa di Mekah dan mempunyai suara yang sangat merdu ketika melaungkan azan."
+    },
+    {
+      "id": "SRH-025",
+      "tahap": 2,
+      "soalan": "Apakah nama peristiwa pembukaan semula kota Mekah secara aman pada tahun ke-8 Hijrah?",
+      "pilihan": [
+        "Perjanjian Hudaibiyah",
+        "Fathu Makkah",
+        "Hijrah ke Habsyah",
+        "Haji Wada"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Fathu Makkah berlaku pada bulan Ramadan tahun ke-8 Hijrah apabila Nabi Muhammad SAW memasuki Mekah tanpa pertumpahan darah dan memaafkan penduduknya."
+    },
+    {
+      "id": "SRH-026",
+      "tahap": 2,
+      "soalan": "Siapakah Khalifah pertama dalam kalangan Khulafa ar-Rasyidin selepas kewafatan Nabi Muhammad SAW?",
+      "pilihan": [
+        "Umar al-Khattab",
+        "Abu Bakar as-Siddiq",
+        "Uthman bin Affan",
+        "Ali bin Abi Talib"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Khulafa ar-Rasyidin mengikut turutan ialah: 1. Abu Bakar as-Siddiq, 2. Umar al-Khattab, 3. Uthman bin Affan, dan 4. Ali bin Abi Talib."
+    },
+    {
+      "id": "SRH-027",
+      "tahap": 2,
+      "soalan": "Nabi manakah yang bersama anaknya Nabi Ismail AS membina semula Kaabah di Mekah?",
+      "pilihan": [
+        "Nabi Ibrahim AS",
+        "Nabi Musa AS",
+        "Nabi Daud AS",
+        "Nabi Isa AS"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Nabi Ibrahim AS dan anaknya Nabi Ismail AS meninggikan binaan Kaabah di Mekah atas perintah Allah SWT."
+    },
+    {
+      "id": "SRH-028",
+      "tahap": 2,
+      "soalan": "Apakah mukjizat Nabi Musa AS ketika berhadapan dengan Laut Merah dan tentera Firaun?",
+      "pilihan": [
+        "Menyembuhkan orang buta",
+        "Membelah Laut Merah dengan tongkatnya atas izin Allah",
+        "Bercakap dengan haiwan",
+        "Menurunkan makanan dari langit"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Dengan izin Allah SWT, tongkat Nabi Musa AS membelah Laut Merah menjadi laluan selamat untuk kaum Bani Israil."
+    },
+    {
+      "id": "SRH-029",
+      "tahap": 2,
+      "soalan": "Berapakah usia Nabi Muhammad SAW ketika baginda wafat di Madinah?",
+      "pilihan": [
+        "55 tahun",
+        "60 tahun",
+        "63 tahun",
+        "70 tahun"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Nabi Muhammad SAW wafat pada hari Isnin, 12 Rabiulawal tahun ke-11 Hijrah di Madinah pada usia 63 tahun."
+    },
+    {
+      "id": "SRH-030",
+      "tahap": 2,
+      "soalan": "Apakah nama tahun ketika Nabi Muhammad SAW berdukacita kerana kewafatan isteri baginda Khadijah dan bapa saudara baginda Abu Talib?",
+      "pilihan": [
+        "Tahun Gajah",
+        "Amul Huzni (Tahun Dukacita)",
+        "Tahun Hijrah",
+        "Tahun Kemenangan"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Amul Huzni bermaksud Tahun Dukacita kerana baginda kehilangan dua insan yang paling kuat menyokong dan melindungi dakwah baginda di Mekah."
+    }
+  ]
+}

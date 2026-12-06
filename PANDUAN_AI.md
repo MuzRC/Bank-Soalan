@@ -8,9 +8,9 @@ Fail ini ialah panduan rasmi untuk mana-mana AI yang membantu membangunkan aplik
 1. **JANGAN jana sebarang fail kod atau skrip tanpa arahan eksplisit daripada pengguna.** Bincang dahulu jika diminta atau jika ada perkara yang perlu disahkan.
 2. **Jangan ubah fail `manifest.json` secara manual.** GitHub Actions (`update-manifest.yml`) akan mengira versi, jumlah soalan, hash SHA-256, dan mengemas kini jadual folder dalam fail ini secara automatik setiap kali fail JSON di dalam `bank_soalan/` dikemas kini.
 3. **Semak zon Peta Folder Automatik di bawah** sebelum menjana soalan baharu supaya ID soalan tidak bertindih dan sambung terus dari ID terakhir.
-4. **Gaya Bahasa Soalan:** Bahasa Melayu yang ringkas, tepat fakta, dan mesra kanak-kanak sekolah rendah (Tahun 1 hingga Tahun 6). Wajib sertakan `nota_ilmu` yang pendek dan mendidik.
+4. **Gaya Bahasa Soalan:** Bahasa Melayu yang ringkas, tepat fakta (mengikut sukatan KSSR / KAFA Malaysia), dan mesra kanak-kanak sekolah rendah (Tahun 1 hingga Tahun 6). Wajib sertakan `nota_ilmu` yang pendek dan mendidik.
 5. **R8 Minify & Shrink Resources Wajib Aktif:** Pastikan `isMinifyEnabled = true` dan `isShrinkResources = true` kekal aktif dalam `app/build.gradle.kts` serta tambah peraturan selamat dalam `app/proguard-rules.pro` jika menambah kelas model baharu.
-6. **Format Penghantaran (Wajib `.sh` dalam `.zip`):** Sediakan fail skrip `.sh` (berformat `base64` agar selamat di Termux) dan **bungkus ke dalam fail `.zip`** (cth: `banksoalan_fasa2.zip`) supaya paparan chat kekal bersih tanpa kod panjang terpapar. Sertakan arahan Termux ringkas (masuk folder, `git pull`, `unzip -o`, jalankan skrip, `git push`).
+6. **Format Penghantaran (Wajib `.sh` dalam `.zip`):** Sediakan fail skrip `.sh` (berformat `base64` agar selamat di Termux) dan **bungkus ke dalam fail `.zip`** (cth: `update_soalan.zip`) supaya paparan chat kekal bersih tanpa kod panjang terpapar. Sertakan arahan Termux ringkas (masuk folder, `git pull`, `unzip -o`, jalankan skrip, `git push`).
 
 ---
 
@@ -22,13 +22,22 @@ cd ~/Bank-Soalan && git pull --rebase && unzip -o ~/storage/downloads/NAMA_FAIL.
 ```
 
 Nota Workflow:
-- Push pada kod aplikasi (`app/`, `build.gradle.kts`, dll.) akan mencetuskan **Build Bank Soalan Release APK** secara automatik (`build-apk.yml`).
-- Push pada fail soalan (`bank_soalan/**/*.json`) hanya akan mencetuskan **Auto Kemaskini Manifest & Panduan AI** (`update-manifest.yml`) tanpa membina semula APK.
+- **Tambah soalan sahaja** (ubah fail di `bank_soalan/**/*.json`): Hanya mencetuskan **Auto Kemaskini Manifest & Panduan AI** (`update-manifest.yml`) tanpa membina semula APK. Pengguna sedia ada boleh tarik soalan baharu melalui butang **Semak Kemaskini Manual** di Tab 2 (OTA Sync).
+- **Tambah kategori/sub-kategori baharu atau ubah kod aplikasi** (`app/`, `build.gradle.kts`, dll.): Mencetuskan **Build Bank Soalan Release APK** (`build-apk.yml`) secara automatik.
 - Untuk trigger manual dari GitHub CLI (jika perlu): `gh workflow run build-apk.yml`
 
 ---
 
-## 3. Skema JSON Wajib (`bank_soalan/<kategori>/<sub_kategori>.json`)
+## 3. Cara Menambah Sub-Kategori / Kategori Baharu
+Jika pengguna meminta menambah sub-kategori baharu (bukan sekadar menambah soalan dalam fail sedia ada):
+1. Cipta fail JSON baharu di **kedua-dua lokasi**: `bank_soalan/<kategori>/<sub_kategori>.json` **dan** `app/src/main/assets/bank_soalan/<kategori>/<sub_kategori>.json`.
+2. Daftarkan `SubCategory` (atau `MainCategory`) baharu dalam `app/src/main/java/com/muz/banksoalan/model/CategoryModels.kt`.
+3. Tambah senarai `AchievementDef` khas bagi sub-kategori tersebut dalam `app/src/main/java/com/muz/banksoalan/model/ProfileModels.kt`.
+4. Dev Menu (`SettingsScreen.kt`) akan memaparkan sub-kategori baharu secara automatik daripada `CategoryCatalog`.
+
+---
+
+## 4. Skema JSON Wajib & Kod Awalan ID (`bank_soalan/<kategori>/<sub_kategori>.json`)
 
 ```json
 {
@@ -48,17 +57,28 @@ Nota Workflow:
 }
 ```
 
-- `id`: Kod unik huruf besar + nombor 3 digit (cth: `AKD-001`, `IBD-001`, `SRH-001`).
+Kod awalan ID standard (Kategori Agama):
+- `akidah.json` → `AKD-001`, `AKD-002`, ...
+- `ibadah.json` → `IBD-001`, `IBD-002`, ...
+- `sirah.json` → `SRH-001`, `SRH-002`, ...
+- `adab.json` → `ADB-001`, `ADB-002`, ...
+- `quran_jawi.json` → `QRJ-001`, `QRJ-002`, ...
+
+Syarat medan:
 - `tahap`: `1` (Tahun 1–3) atau `2` (Tahun 4–6).
 - `pilihan`: Tepat 3 atau 4 pilihan jawapan.
 - `jawapan_index`: Indeks berasaskan 0 (`0` = A, `1` = B, `2` = C, `3` = D).
 
 ---
 
-## 4. Peta Folder & Status Bank Soalan (Dikemas Kini Automatik oleh GitHub Actions)
+## 5. Peta Folder & Status Bank Soalan (Dikemas Kini Automatik oleh GitHub Actions)
 
 <!-- AUTO_FOLDER_MAP_START -->
 | Laluan Fail | Kategori | Sub-Kategori | Versi | Jumlah Soalan | ID Terakhir |
 | :--- | :--- | :--- | :---: | :---: | :---: |
-| `bank_soalan/agama/akidah.json` | agama | akidah | v2 | 30 | `AKD-030` |
+| `bank_soalan/agama/adab.json` | agama | adab | v1 | 30 | `ADB-030` |
+| `bank_soalan/agama/akidah.json` | agama | akidah | v1 | 30 | `AKD-030` |
+| `bank_soalan/agama/ibadah.json` | agama | ibadah | v1 | 30 | `IBD-030` |
+| `bank_soalan/agama/quran_jawi.json` | agama | quran_jawi | v1 | 30 | `QRJ-030` |
+| `bank_soalan/agama/sirah.json` | agama | sirah | v1 | 30 | `SRH-030` |
 <!-- AUTO_FOLDER_MAP_END -->
