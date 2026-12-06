@@ -1,0 +1,397 @@
+{
+  "kategori": "english",
+  "sub_kategori": "social",
+  "tajuk": "Social Expressions & Spelling",
+  "soalan": [
+    {
+      "id": "ENS-001",
+      "tahap": 1,
+      "soalan": "What should you say when someone gives you a gift?",
+      "pilihan": [
+        "Excuse me.",
+        "Thank you very much!",
+        "Never mind.",
+        "Go away."
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Always say 'Thank you' to show gratitude when receiving a gift or help. (Ucapkan terima kasih sebagai tanda menghargai.)"
+    },
+    {
+      "id": "ENS-002",
+      "tahap": 1,
+      "soalan": "Your friend says 'Thank you for helping me.' What is the best polite reply?",
+      "pilihan": [
+        "You are welcome.",
+        "I am sorry.",
+        "Good night.",
+        "See you yesterday."
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "'You are welcome' is the polite response to 'Thank you'. ('You are welcome' bermaksud 'Sama-sama'.)"
+    },
+    {
+      "id": "ENS-003",
+      "tahap": 1,
+      "soalan": "You accidentally stepped on your friend's shoe. What should you say?",
+      "pilihan": [
+        "Congratulations!",
+        "I am very sorry.",
+        "Good morning.",
+        "Well done!"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Say 'I am sorry' immediately whenever you make a mistake. (Segera memohon maaf apabila melakukan kesilapan.)"
+    },
+    {
+      "id": "ENS-004",
+      "tahap": 1,
+      "soalan": "What do you say to your teacher when you meet her at 7:30 a.m.?",
+      "pilihan": [
+        "Good night, teacher.",
+        "Good morning, teacher.",
+        "Good evening, teacher.",
+        "Goodbye, teacher."
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Use 'Good morning' from early morning until 12:00 noon. ('Good morning' bermaksud 'Selamat pagi'.)"
+    },
+    {
+      "id": "ENS-005",
+      "tahap": 1,
+      "soalan": "What should you say to your parents before going to sleep at night?",
+      "pilihan": [
+        "Good afternoon.",
+        "Good night.",
+        "Happy birthday.",
+        "Excuse me."
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "We say 'Good night' before going to bed. ('Good night' bermaksud 'Selamat malam'.)"
+    },
+    {
+      "id": "ENS-006",
+      "tahap": 1,
+      "soalan": "Choose the CORRECT spelling for the yellow fruit.",
+      "pilihan": [
+        "bananna",
+        "banana",
+        "bannana",
+        "banena"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "The correct spelling is 'banana' (b-a-n-a-n-a). ('Banana' bermaksud pisang.)"
+    },
+    {
+      "id": "ENS-007",
+      "tahap": 1,
+      "soalan": "Choose the CORRECT spelling for a place where we study.",
+      "pilihan": [
+        "skool",
+        "scool",
+        "school",
+        "shcool"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "The correct spelling is 'school' (s-c-h-o-o-l). ('School' bermaksud sekolah.)"
+    },
+    {
+      "id": "ENS-008",
+      "tahap": 1,
+      "soalan": "Your classmate asks, 'How are you today?' What is the best reply?",
+      "pilihan": [
+        "I am ten years old.",
+        "I am fine, thank you.",
+        "I live in Sabah.",
+        "Yes, please."
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'I am fine, thank you' is the standard polite reply to 'How are you?'. (Saya khabar baik, terima kasih.)"
+    },
+    {
+      "id": "ENS-009",
+      "tahap": 1,
+      "soalan": "What should you say when you want to pass in front of people politely?",
+      "pilihan": [
+        "Move now!",
+        "Excuse me, may I pass?",
+        "Good luck!",
+        "How much is this?"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'Excuse me' is a polite way to get attention or ask to pass by. ('Excuse me' bermaksud 'Maafkan saya / tumpang lalu'.)"
+    },
+    {
+      "id": "ENS-010",
+      "tahap": 1,
+      "soalan": "Choose the CORRECT spelling for the animal with a long trunk.",
+      "pilihan": [
+        "elefant",
+        "elephant",
+        "eliphant",
+        "elephent"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "The 'f' sound in 'elephant' is spelled with 'ph' (e-l-e-p-h-a-n-t). ('Elephant' bermaksud gajah.)"
+    },
+    {
+      "id": "ENS-011",
+      "tahap": 1,
+      "soalan": "What is the plural form of 'child'?",
+      "pilihan": [
+        "childs",
+        "children",
+        "childes",
+        "childrens"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'Children' is an irregular plural noun (do not add '-s'). ('Child' = seorang kanak-kanak, 'Children' = kanak-kanak ramai.)"
+    },
+    {
+      "id": "ENS-012",
+      "tahap": 1,
+      "soalan": "Your friend wins first prize in a drawing contest. What do you say?",
+      "pilihan": [
+        "I am sorry.",
+        "Congratulations!",
+        "Excuse me.",
+        "Good night."
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Say 'Congratulations!' to celebrate someone's success. ('Congratulations' bermaksud 'Tahniah!'.)"
+    },
+    {
+      "id": "ENS-013",
+      "tahap": 1,
+      "soalan": "Choose the sentence with the CORRECT punctuation.",
+      "pilihan": [
+        "where do you live.",
+        "Where do you live?",
+        "where do you live?",
+        "Where do you live!"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "A question starts with a capital letter and ends with a question mark (?). (Ayat tanya mesti ada huruf besar di awal dan tanda soal di akhir.)"
+    },
+    {
+      "id": "ENS-014",
+      "tahap": 1,
+      "soalan": "Choose the CORRECT spelling for the person who is close to you.",
+      "pilihan": [
+        "freind",
+        "friend",
+        "frend",
+        "friand"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Remember 'i before e' in 'friend' (f-r-i-e-n-d). ('Friend' bermaksud kawan.)"
+    },
+    {
+      "id": "ENS-015",
+      "tahap": 1,
+      "soalan": "What is the plural form of 'tooth'?",
+      "pilihan": [
+        "tooths",
+        "teeth",
+        "toothes",
+        "teeths"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "One tooth, many teeth (irregular plural). ('Tooth' = sebatang gigi, 'Teeth' = gigi-gigi.)"
+    },
+    {
+      "id": "ENS-016",
+      "tahap": 2,
+      "soalan": "You want to borrow a sharpener from your classmate. What is the most polite way to ask?",
+      "pilihan": [
+        "Give me your sharpener!",
+        "May I borrow your sharpener, please?",
+        "I want that now.",
+        "Sharpener, please!"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Using 'May I...' and 'please' makes your request courteous and polite. (Guna 'May I... please?' untuk meminta dengan sopan.)"
+    },
+    {
+      "id": "ENS-017",
+      "tahap": 2,
+      "soalan": "Your friend is sick in the hospital. What should you say when visiting him?",
+      "pilihan": [
+        "Happy holidays!",
+        "Get well soon!",
+        "Good luck in the race!",
+        "See you never!"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'Get well soon!' expresses your wish for someone to recover quickly. (Semoga cepat sembuh!)"
+    },
+    {
+      "id": "ENS-018",
+      "tahap": 2,
+      "soalan": "Choose the CORRECT spelling.",
+      "pilihan": [
+        "beautifull",
+        "beautiful",
+        "beutiful",
+        "beautifel"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'Beautiful' ends with a single 'l' (b-e-a-u-t-i-f-u-l). ('Beautiful' bermaksud cantik.)"
+    },
+    {
+      "id": "ENS-019",
+      "tahap": 2,
+      "soalan": "Choose the CORRECT spelling for the day after Tuesday.",
+      "pilihan": [
+        "Wensday",
+        "Wednesday",
+        "Wednesdey",
+        "Wendsday"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Notice the silent 'd' in 'Wednesday' (Wed-nes-day). ('Wednesday' bermaksud hari Rabu.)"
+    },
+    {
+      "id": "ENS-020",
+      "tahap": 2,
+      "soalan": "What is the plural form of 'mouse'?",
+      "pilihan": [
+        "mouses",
+        "mice",
+        "mices",
+        "mousees"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'Mice' is the irregular plural form of 'mouse'. (Seekor tikus = mouse, banyak tikus = mice.)"
+    },
+    {
+      "id": "ENS-021",
+      "tahap": 2,
+      "soalan": "What is the plural form of 'leaf'?",
+      "pilihan": [
+        "leafs",
+        "leaves",
+        "leafes",
+        "leavs"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "For many nouns ending in '-f' or '-fe', change 'f' to 'v' and add '-es' (leaf -> leaves, knife -> knives). (Tukar 'f' kepada 'ves'.)"
+    },
+    {
+      "id": "ENS-022",
+      "tahap": 2,
+      "soalan": "Choose the CORRECT spelling.",
+      "pilihan": [
+        "becouse",
+        "because",
+        "becuse",
+        "beacause"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "A fun tip to spell 'because': Big Elephants Can Always Understand Small Elephants. ('Because' bermaksud kerana.)"
+    },
+    {
+      "id": "ENS-023",
+      "tahap": 2,
+      "soalan": "A tourist asks you for directions to the museum, and you show the way. When they thank you, what can you say?",
+      "pilihan": [
+        "My pleasure!",
+        "Never mind.",
+        "I don't care.",
+        "Don't ask me."
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "'My pleasure!' is a warm and polite way to reply to 'Thank you'. (Dengan senang hati / Sama-sama.)"
+    },
+    {
+      "id": "ENS-024",
+      "tahap": 2,
+      "soalan": "Choose the sentence with the CORRECT punctuation.",
+      "pilihan": [
+        "Aiman bought apples oranges and pears.",
+        "Aiman bought apples, oranges and pears.",
+        "aiman bought apples, oranges, and pears?",
+        "Aiman bought, apples, oranges and pears!"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Use commas (,) to separate items in a list and end a statement with a full stop (.). (Guna koma untuk senarai dan noktah di akhir ayat penyata.)"
+    },
+    {
+      "id": "ENS-025",
+      "tahap": 2,
+      "soalan": "Choose the CORRECT spelling for the second month of the year.",
+      "pilihan": [
+        "Febuary",
+        "February",
+        "Febrary",
+        "Februery"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Remember the first 'r' in 'February' (Feb-ru-a-ry). ('February' bermaksud bulan Februari.)"
+    },
+    {
+      "id": "ENS-026",
+      "tahap": 2,
+      "soalan": "What is the plural form of 'sheep'?",
+      "pilihan": [
+        "sheeps",
+        "sheep",
+        "sheepes",
+        "shoop"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'Sheep' has the same form for both singular and plural (one sheep, ten sheep). (Bentuk tunggal dan jamak adalah sama.)"
+    },
+    {
+      "id": "ENS-027",
+      "tahap": 2,
+      "soalan": "Your friend apologises for breaking your ruler. What is a kind reply?",
+      "pilihan": [
+        "It's all right, don't worry about it.",
+        "I am angry forever.",
+        "You are welcome.",
+        "Congratulations!"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Accepting an apology kindly shows good manners and friendship. (Tidak mengapa, jangan risau.)"
+    },
+    {
+      "id": "ENS-028",
+      "tahap": 2,
+      "soalan": "Choose the CORRECT spelling.",
+      "pilihan": [
+        "tommorow",
+        "tomorrow",
+        "tomorow",
+        "tommorrow"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'Tomorrow' has one 'm' and two 'r's (to-mor-row). ('Tomorrow' bermaksud esok.)"
+    },
+    {
+      "id": "ENS-029",
+      "tahap": 2,
+      "soalan": "Choose the CORRECT contraction for 'do not'.",
+      "pilihan": [
+        "dont'",
+        "don't",
+        "do'nt",
+        "dont"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "The apostrophe (') replaces the missing letter 'o' in 'do not' -> 'don't'. (Tanda koma atas menggantikan huruf 'o' yang digugurkan.)"
+    },
+    {
+      "id": "ENS-030",
+      "tahap": 2,
+      "soalan": "Choose the CORRECT spelling for a room in school where we do science experiments.",
+      "pilihan": [
+        "labratory",
+        "laboratory",
+        "labortory",
+        "laboratary"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "The correct spelling is 'laboratory' (la-bo-ra-to-ry). ('Laboratory' bermaksud makmal.)"
+    }
+  ]
+}

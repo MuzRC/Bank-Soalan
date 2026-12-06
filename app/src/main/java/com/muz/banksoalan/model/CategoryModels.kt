@@ -216,6 +216,51 @@ object CategoryCatalog {
                     accentColor = WarmOrange
                 )
             )
+        ),
+        MainCategory(
+            id = "english",
+            title = "English",
+            subtitle = "Primary School English CEFR (Year 1 - Year 6)",
+            emoji = "🇬🇧",
+            accentColor = Color(0xFF3949AB),
+            subCategories = listOf(
+                SubCategory(
+                    id = "grammar",
+                    parentId = "english",
+                    title = "Grammar & Tenses",
+                    subtitle = "Articles, Pronouns, Prepositions, Tenses & Conjunctions",
+                    emoji = "📘",
+                    jsonRelativePath = "english/grammar.json",
+                    accentColor = Color(0xFF3949AB)
+                ),
+                SubCategory(
+                    id = "vocabulary",
+                    parentId = "english",
+                    title = "Vocabulary",
+                    subtitle = "Everyday Words, Occupations, Synonyms & Antonyms",
+                    emoji = "🔤",
+                    jsonRelativePath = "english/vocabulary.json",
+                    accentColor = MintGreen
+                ),
+                SubCategory(
+                    id = "idioms",
+                    parentId = "english",
+                    title = "Idioms & Similes",
+                    subtitle = "Fun Similes, Common Idioms & Everyday Proverbs",
+                    emoji = "🐝",
+                    jsonRelativePath = "english/idioms.json",
+                    accentColor = WarmOrange
+                ),
+                SubCategory(
+                    id = "social",
+                    parentId = "english",
+                    title = "Social Expressions & Spelling",
+                    subtitle = "Polite Greetings, Punctuation, Plurals & Correct Spelling",
+                    emoji = "🗣️",
+                    jsonRelativePath = "english/social.json",
+                    accentColor = Color(0xFFEC407A)
+                )
+            )
         )
     )
 }

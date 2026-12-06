@@ -1,0 +1,397 @@
+{
+  "kategori": "english",
+  "sub_kategori": "vocabulary",
+  "tajuk": "Vocabulary",
+  "soalan": [
+    {
+      "id": "ENV-001",
+      "tahap": 1,
+      "soalan": "A person who teaches pupils in a school is a _______.",
+      "pilihan": [
+        "doctor",
+        "teacher",
+        "baker",
+        "pilot"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "A teacher educates students at school. ('Teacher' bermaksud guru.)"
+    },
+    {
+      "id": "ENV-002",
+      "tahap": 1,
+      "soalan": "Which animal is known as the 'King of the Jungle'?",
+      "pilihan": [
+        "Rabbit",
+        "Lion",
+        "Duck",
+        "Goat"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "A lion is a strong wild cat often called the King of the Jungle. ('Lion' bermaksud singa.)"
+    },
+    {
+      "id": "ENV-003",
+      "tahap": 1,
+      "soalan": "What is the opposite (antonym) of 'hot'?",
+      "pilihan": [
+        "Warm",
+        "Cold",
+        "Bright",
+        "Dry"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'Cold' is the opposite of 'hot'. ('Hot' = panas, 'Cold' = sejuk.)"
+    },
+    {
+      "id": "ENV-004",
+      "tahap": 1,
+      "soalan": "We go to the _______ to borrow storybooks.",
+      "pilihan": [
+        "kitchen",
+        "library",
+        "garage",
+        "stadium"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "A library is a quiet place where you can read and borrow books. ('Library' bermaksud perpustakaan.)"
+    },
+    {
+      "id": "ENV-005",
+      "tahap": 1,
+      "soalan": "My mother's sister is my _______.",
+      "pilihan": [
+        "uncle",
+        "aunt",
+        "cousin",
+        "grandmother"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Your mother's or father's sister is your aunt. ('Aunt' bermaksud ibu saudara / mak cik.)"
+    },
+    {
+      "id": "ENV-006",
+      "tahap": 1,
+      "soalan": "A person who flies an aeroplane is a _______.",
+      "pilihan": [
+        "driver",
+        "sailor",
+        "pilot",
+        "chef"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "A pilot operates aircraft like aeroplanes and helicopters. ('Pilot' bermaksud juruterbang.)"
+    },
+    {
+      "id": "ENV-007",
+      "tahap": 1,
+      "soalan": "Which of the following is a vegetable?",
+      "pilihan": [
+        "Mango",
+        "Carrot",
+        "Banana",
+        "Watermelon"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Carrot is a crunchy orange root vegetable. ('Carrot' bermaksud lobak merah.)"
+    },
+    {
+      "id": "ENV-008",
+      "tahap": 1,
+      "soalan": "What is the baby of a cat called?",
+      "pilihan": [
+        "Puppy",
+        "Kitten",
+        "Calf",
+        "Cub"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "A baby cat is a kitten, while a baby dog is a puppy. ('Kitten' bermaksud anak kucing.)"
+    },
+    {
+      "id": "ENV-009",
+      "tahap": 1,
+      "soalan": "We use an _______ to keep ourselves dry in the rain.",
+      "pilihan": [
+        "umbrella",
+        "eraser",
+        "envelope",
+        "oven"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "An umbrella protects us from rain and strong sunlight. ('Umbrella' bermaksud payung.)"
+    },
+    {
+      "id": "ENV-010",
+      "tahap": 1,
+      "soalan": "What is a synonym (same meaning) for 'happy'?",
+      "pilihan": [
+        "Sad",
+        "Glad",
+        "Angry",
+        "Tired"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'Glad' and 'joyful' have the same meaning as 'happy'. ('Glad' / 'Happy' bermaksud gembira.)"
+    },
+    {
+      "id": "ENV-011",
+      "tahap": 1,
+      "soalan": "A _______ makes bread and cakes in a bakery.",
+      "pilihan": [
+        "tailor",
+        "baker",
+        "barber",
+        "plumber"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "A baker bakes bread, buns, and cakes. ('Baker' bermaksud pembuat roti dan kek.)"
+    },
+    {
+      "id": "ENV-012",
+      "tahap": 1,
+      "soalan": "Which day comes right after Wednesday?",
+      "pilihan": [
+        "Tuesday",
+        "Thursday",
+        "Friday",
+        "Monday"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "The days in order are Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday. ('Thursday' = Khamis.)"
+    },
+    {
+      "id": "ENV-013",
+      "tahap": 1,
+      "soalan": "We eat _______ in the morning before going to school.",
+      "pilihan": [
+        "breakfast",
+        "lunch",
+        "dinner",
+        "supper"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Breakfast is the first meal of the day in the morning. ('Breakfast' bermaksud sarapan pagi.)"
+    },
+    {
+      "id": "ENV-014",
+      "tahap": 1,
+      "soalan": "What is the opposite (antonym) of 'empty'?",
+      "pilihan": [
+        "Full",
+        "Small",
+        "Clean",
+        "Short"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "'Full' is the opposite of 'empty'. ('Empty' = kosong, 'Full' = penuh.)"
+    },
+    {
+      "id": "ENV-015",
+      "tahap": 1,
+      "soalan": "A _______ treats sick people at a hospital or clinic.",
+      "pilihan": [
+        "firefighter",
+        "doctor",
+        "carpenter",
+        "farmer"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "A doctor examines patients and gives medicine to help them recover. ('Doctor' bermaksud doktor.)"
+    },
+    {
+      "id": "ENV-016",
+      "tahap": 2,
+      "soalan": "What is a synonym (same meaning) for 'enormous'?",
+      "pilihan": [
+        "Tiny",
+        "Huge",
+        "Weak",
+        "Narrow"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'Enormous' means extremely big or huge. ('Enormous' / 'Huge' bermaksud sangat besar.)"
+    },
+    {
+      "id": "ENV-017",
+      "tahap": 2,
+      "soalan": "A person who designs buildings and houses is an _______.",
+      "pilihan": [
+        "astronaut",
+        "architect",
+        "author",
+        "accountant"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "An architect plans and designs buildings. ('Architect' bermaksud arkitek.)"
+    },
+    {
+      "id": "ENV-018",
+      "tahap": 2,
+      "soalan": "What is the opposite (antonym) of 'brave'?",
+      "pilihan": [
+        "Bold",
+        "Cowardly",
+        "Polite",
+        "Honest"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'Cowardly' (easily scared) is the opposite of 'brave'. ('Brave' = berani, 'Cowardly' = penakut.)"
+    },
+    {
+      "id": "ENV-019",
+      "tahap": 2,
+      "soalan": "Which word means 'a person who writes books or stories'?",
+      "pilihan": [
+        "Author",
+        "Actor",
+        "Artist",
+        "Athlete"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "An author is a writer of books, articles, or stories. ('Author' bermaksud pengarang / penulis.)"
+    },
+    {
+      "id": "ENV-020",
+      "tahap": 2,
+      "soalan": "We should _______ paper, glass, and plastic to protect the Earth.",
+      "pilihan": [
+        "waste",
+        "recycle",
+        "burn",
+        "throw"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'Recycle' means turning used materials into new products. ('Recycle' bermaksud kitar semula.)"
+    },
+    {
+      "id": "ENV-021",
+      "tahap": 2,
+      "soalan": "What is a synonym (same meaning) for 'ancient'?",
+      "pilihan": [
+        "Modern",
+        "Very old",
+        "Fresh",
+        "Expensive"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'Ancient' refers to something from a very long time ago. ('Ancient' bermaksud purba / sangat lama.)"
+    },
+    {
+      "id": "ENV-022",
+      "tahap": 2,
+      "soalan": "A _______ is a doctor who takes care of sick animals.",
+      "pilihan": [
+        "dentist",
+        "veterinarian",
+        "pharmacist",
+        "optician"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "A veterinarian (vet) treats pets and farm animals. ('Veterinarian' bermaksud doktor haiwan.)"
+    },
+    {
+      "id": "ENV-023",
+      "tahap": 2,
+      "soalan": "What is the opposite (antonym) of 'generous'?",
+      "pilihan": [
+        "Kind",
+        "Stingy",
+        "Helpful",
+        "Friendly"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'Stingy' means unwilling to share or give money, the opposite of 'generous'. ('Generous' = pemurah, 'Stingy' = kedekut.)"
+    },
+    {
+      "id": "ENV-024",
+      "tahap": 2,
+      "soalan": "The passengers waited for their flight at the _______.",
+      "pilihan": [
+        "harbour",
+        "airport",
+        "orchard",
+        "reservoir"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "An airport is where aeroplanes take off and land. ('Airport' bermaksud lapangan terbang.)"
+    },
+    {
+      "id": "ENV-025",
+      "tahap": 2,
+      "soalan": "What is a synonym (same meaning) for 'diligent'?",
+      "pilihan": [
+        "Lazy",
+        "Hardworking",
+        "Noisy",
+        "Careless"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "A diligent pupil works carefully and steadily. ('Diligent' bermaksud rajin dan tekun.)"
+    },
+    {
+      "id": "ENV-026",
+      "tahap": 2,
+      "soalan": "A person who travels into outer space in a spacecraft is an _______.",
+      "pilihan": [
+        "engineer",
+        "astronaut",
+        "explorer",
+        "scientist"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "An astronaut is trained to travel and work in space. ('Astronaut' bermaksud angkasawan.)"
+    },
+    {
+      "id": "ENV-027",
+      "tahap": 2,
+      "soalan": "What is the opposite (antonym) of 'shallow'?",
+      "pilihan": [
+        "Wide",
+        "Deep",
+        "Clear",
+        "Calm"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'Deep' is the opposite of 'shallow' when describing water. ('Shallow' = cetek, 'Deep' = dalam.)"
+    },
+    {
+      "id": "ENV-028",
+      "tahap": 2,
+      "soalan": "A _______ of bees flew out of the hive.",
+      "pilihan": [
+        "herd",
+        "swarm",
+        "flock",
+        "school"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "The collective noun for bees or insects flying together is a 'swarm'. ('Swarm' bermaksud sekawan lebah.)"
+    },
+    {
+      "id": "ENV-029",
+      "tahap": 2,
+      "soalan": "What does the word 'fragile' on a parcel box mean?",
+      "pilihan": [
+        "Very heavy",
+        "Easily broken",
+        "Waterproof",
+        "Very cheap"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'Fragile' warns people to handle glass or delicate items with care. ('Fragile' bermaksud mudah pecah.)"
+    },
+    {
+      "id": "ENV-030",
+      "tahap": 2,
+      "soalan": "Which word means 'feeling grateful for someone's help'?",
+      "pilihan": [
+        "Thankful",
+        "Jealous",
+        "Careless",
+        "Furious"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "'Thankful' means feeling pleased and grateful. ('Thankful' bermaksud bersyukur / berterima kasih.)"
+    }
+  ]
+}

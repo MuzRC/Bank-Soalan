@@ -1,0 +1,397 @@
+{
+  "kategori": "english",
+  "sub_kategori": "idioms",
+  "tajuk": "Idioms & Similes",
+  "soalan": [
+    {
+      "id": "ENI-001",
+      "tahap": 1,
+      "soalan": "Complete the simile: As busy as a _______.",
+      "pilihan": [
+        "cat",
+        "bee",
+        "fish",
+        "turtle"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'As busy as a bee' describes someone who is very hardworking and active. (Sangat sibuk dan rajin bekerja seperti lebah.)"
+    },
+    {
+      "id": "ENI-002",
+      "tahap": 1,
+      "soalan": "Complete the simile: As brave as a _______.",
+      "pilihan": [
+        "mouse",
+        "lion",
+        "rabbit",
+        "duck"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'As brave as a lion' means very courageous and fearless. (Sangat berani seperti singa.)"
+    },
+    {
+      "id": "ENI-003",
+      "tahap": 1,
+      "soalan": "Complete the simile: As slow as a _______.",
+      "pilihan": [
+        "cheetah",
+        "snail",
+        "eagle",
+        "horse"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'As slow as a snail' (or tortoise) means moving very slowly. (Sangat perlahan seperti siput.)"
+    },
+    {
+      "id": "ENI-004",
+      "tahap": 1,
+      "soalan": "Complete the simile: As white as _______.",
+      "pilihan": [
+        "coal",
+        "snow",
+        "grass",
+        "mud"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'As white as snow' means pure white and very clean. (Seputih salji.)"
+    },
+    {
+      "id": "ENI-005",
+      "tahap": 1,
+      "soalan": "Complete the simile: As sweet as _______.",
+      "pilihan": [
+        "salt",
+        "honey",
+        "vinegar",
+        "pepper"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'As sweet as honey' can describe tasty food or a very kind person. (Semanis madu.)"
+    },
+    {
+      "id": "ENI-006",
+      "tahap": 1,
+      "soalan": "Complete the simile: As light as a _______.",
+      "pilihan": [
+        "rock",
+        "feather",
+        "brick",
+        "hammer"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'As light as a feather' means weighing almost nothing. (Sangat ringan seperti bulu pelepah.)"
+    },
+    {
+      "id": "ENI-007",
+      "tahap": 1,
+      "soalan": "Complete the simile: As cold as _______.",
+      "pilihan": [
+        "fire",
+        "ice",
+        "sand",
+        "tea"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'As cold as ice' means freezing cold. (Sesejuk ais.)"
+    },
+    {
+      "id": "ENI-008",
+      "tahap": 1,
+      "soalan": "Complete the simile: As tall as a _______.",
+      "pilihan": [
+        "ant",
+        "giraffe",
+        "frog",
+        "kitten"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'As tall as a giraffe' describes someone or something very tall. (Setinggi zirafah.)"
+    },
+    {
+      "id": "ENI-009",
+      "tahap": 1,
+      "soalan": "Complete the simile: As quiet as a _______.",
+      "pilihan": [
+        "drum",
+        "mouse",
+        "rooster",
+        "parrot"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'As quiet as a mouse' means making no noise at all. (Sangat senyap seperti tikus.)"
+    },
+    {
+      "id": "ENI-010",
+      "tahap": 1,
+      "soalan": "Complete the simile: As strong as an _______.",
+      "pilihan": [
+        "ox",
+        "ant",
+        "owl",
+        "eel"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "'As strong as an ox' describes someone with great physical strength. (Sekuat lembu jantan.)"
+    },
+    {
+      "id": "ENI-011",
+      "tahap": 1,
+      "soalan": "Complete the simile: As black as _______.",
+      "pilihan": [
+        "milk",
+        "coal",
+        "cloud",
+        "chalk"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'As black as coal' means completely dark or black. (Sehitam arang.)"
+    },
+    {
+      "id": "ENI-012",
+      "tahap": 1,
+      "soalan": "Complete the simile: As proud as a _______.",
+      "pilihan": [
+        "peacock",
+        "sheep",
+        "snail",
+        "cow"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "'As proud as a peacock' describes someone who feels very proud or shows off. (Sangat bangga seperti burung merak.)"
+    },
+    {
+      "id": "ENI-013",
+      "tahap": 1,
+      "soalan": "Complete the simile: As wise as an _______.",
+      "pilihan": [
+        "owl",
+        "ostrich",
+        "ant",
+        "ape"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "'As wise as an owl' means very clever and sensible. (Sebijak burung hantu.)"
+    },
+    {
+      "id": "ENI-014",
+      "tahap": 1,
+      "soalan": "What does the idiom 'bookworm' mean?",
+      "pilihan": [
+        "A worm inside a book",
+        "A person who loves reading books",
+        "A person who dislikes reading",
+        "A broken book"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "A 'bookworm' is someone who enjoys reading a lot. (Sama maksud dengan simpulan bahasa 'ulat buku'.)"
+    },
+    {
+      "id": "ENI-015",
+      "tahap": 1,
+      "soalan": "Complete the simile: As fast as _______.",
+      "pilihan": [
+        "mud",
+        "lightning",
+        "stone",
+        "wood"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'As fast as lightning' means moving extremely quickly. (Sepantas kilat.)"
+    },
+    {
+      "id": "ENI-016",
+      "tahap": 2,
+      "soalan": "What does the idiom 'a piece of cake' mean?",
+      "pilihan": [
+        "A delicious dessert",
+        "Something very easy to do",
+        "Something very expensive",
+        "A birthday party"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'A piece of cake' means a task that is very easy to complete. (Sesuatu yang amat mudah dilakukan.)"
+    },
+    {
+      "id": "ENI-017",
+      "tahap": 2,
+      "soalan": "What does 'raining cats and dogs' mean?",
+      "pilihan": [
+        "Pets are playing outside",
+        "Raining very heavily",
+        "A sunny afternoon",
+        "Strong winds only"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'Raining cats and dogs' means it is pouring with very heavy rain. (Hujan yang sangat lebat.)"
+    },
+    {
+      "id": "ENI-018",
+      "tahap": 2,
+      "soalan": "What does the idiom 'once in a blue moon' mean?",
+      "pilihan": [
+        "Every single night",
+        "Very rarely",
+        "Every weekend",
+        "At midnight"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'Once in a blue moon' means something that happens very rarely. (Sangat jarang berlaku.)"
+    },
+    {
+      "id": "ENI-019",
+      "tahap": 2,
+      "soalan": "What does 'give someone a hand' mean?",
+      "pilihan": [
+        "Shake hands",
+        "Help someone",
+        "Wave goodbye",
+        "Clap loudly"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "To 'give someone a hand' means to help them with a task. (Menghulurkan bantuan kepada seseorang.)"
+    },
+    {
+      "id": "ENI-020",
+      "tahap": 2,
+      "soalan": "What does 'under the weather' mean?",
+      "pilihan": [
+        "Standing in the rain",
+        "Feeling slightly unwell or sick",
+        "Watching the clouds",
+        "Feeling very excited"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "If you feel 'under the weather', you are not feeling well or are slightly ill. (Berasa kurang sihat.)"
+    },
+    {
+      "id": "ENI-021",
+      "tahap": 2,
+      "soalan": "What does the idiom 'break a leg' mean when said to a performer?",
+      "pilihan": [
+        "Be careful not to fall",
+        "Good luck!",
+        "Run faster",
+        "Stop the show"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'Break a leg' is a friendly way to wish someone good luck before a performance. (Ucapan semoga berjaya.)"
+    },
+    {
+      "id": "ENI-022",
+      "tahap": 2,
+      "soalan": "What does the proverb 'Practice makes perfect' mean?",
+      "pilihan": [
+        "You never need to study",
+        "Doing something regularly helps you become very good at it",
+        "Only lucky people win",
+        "Playing games all day"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Regular practice improves your skills until you master them. (Latihan yang berterusan membawa kecemerlangan.)"
+    },
+    {
+      "id": "ENI-023",
+      "tahap": 2,
+      "soalan": "What does the idiom 'early bird' refer to?",
+      "pilihan": [
+        "A bird that sings at night",
+        "Someone who wakes up or arrives early",
+        "Someone who is always late",
+        "A pet parrot"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "An 'early bird' is someone who gets up early or arrives before others. (Orang yang bangun atau tiba awal.)"
+    },
+    {
+      "id": "ENI-024",
+      "tahap": 2,
+      "soalan": "What does 'all ears' mean in: 'Tell me your story, I am all ears'?",
+      "pilihan": [
+        "Having big ears",
+        "Listening very attentively",
+        "Not interested at all",
+        "Wearing headphones"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'All ears' means giving full attention and ready to listen. (Mendengar dengan penuh tumpuan.)"
+    },
+    {
+      "id": "ENI-025",
+      "tahap": 2,
+      "soalan": "What does the proverb 'Honesty is the best policy' teach us?",
+      "pilihan": [
+        "Always tell the truth",
+        "Keep secrets from parents",
+        "Never talk to friends",
+        "Win at all costs"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "It means being truthful and honest is always the right thing to do. (Kejujuran adalah amalan yang terbaik.)"
+    },
+    {
+      "id": "ENI-026",
+      "tahap": 2,
+      "soalan": "What does the idiom 'hit the books' mean?",
+      "pilihan": [
+        "Throw books on the floor",
+        "Study very hard",
+        "Buy new books",
+        "Draw on books"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "To 'hit the books' means to begin studying seriously, especially before exams. (Mula mengulang kaji pelajaran dengan bersungguh-sungguh.)"
+    },
+    {
+      "id": "ENI-027",
+      "tahap": 2,
+      "soalan": "What does 'over the moon' mean?",
+      "pilihan": [
+        "Travelling in a rocket",
+        "Extremely happy and delighted",
+        "Feeling very sleepy",
+        "Looking at the sky"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Being 'over the moon' means feeling thrilled and extremely happy. (Berasa amat gembira sekali.)"
+    },
+    {
+      "id": "ENI-028",
+      "tahap": 2,
+      "soalan": "What does the proverb 'Where there is a will, there is a way' mean?",
+      "pilihan": [
+        "If you are determined, you will find a way to succeed",
+        "Every road leads home",
+        "Give up when things get hard",
+        "Wait for others to help"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Strong determination helps you overcome obstacles. (Sama dengan peribahasa 'Di mana ada kemahuan, di situ ada jalan'.)"
+    },
+    {
+      "id": "ENI-029",
+      "tahap": 2,
+      "soalan": "Complete the simile: As sly as a _______.",
+      "pilihan": [
+        "sheep",
+        "fox",
+        "deer",
+        "panda"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'As sly as a fox' describes someone who is clever in a tricky or cunning way. (Licik seperti musang.)"
+    },
+    {
+      "id": "ENI-030",
+      "tahap": 2,
+      "soalan": "What does 'better late than never' mean?",
+      "pilihan": [
+        "It is good to always be late",
+        "It is better to do something late than not do it at all",
+        "Never finish your homework",
+        "Always rush your work"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Completing a good deed or task late is still better than never doing it. (Lebih baik lewat daripada tidak melakukan langsung.)"
+    }
+  ]
+}

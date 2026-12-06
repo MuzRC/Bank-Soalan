@@ -158,7 +158,35 @@ object AchievementCatalog {
         AchievementDef("ejaan_correct_10", "ejaan", "Tepat Ejaan", "Jawab 10 soalan Ejaan & Imbuhan dengan betul.", "✅", "Lencana Ejaan", AchievementMetric.TOTAL_CORRECT, 10),
         AchievementDef("ejaan_streak_5", "ejaan", "Pakar Imbuhan", "Capai 5 jawapan betul berturut-turut dalam Ejaan & Imbuhan.", "✨", "Kilau Ejaan", AchievementMetric.BEST_STREAK, 5),
         AchievementDef("ejaan_sessions_3", "ejaan", "Penyunting Muda", "Tamatkan 3 sesi kuiz Ejaan & Imbuhan.", "🏆", "Piala Ejaan", AchievementMetric.SESSIONS_COMPLETED, 3),
-        AchievementDef("ejaan_correct_30", "ejaan", "Juara Ejaan & Imbuhan", "Kumpul 30 jawapan betul dalam Ejaan & Imbuhan.", "👑", "Mahkota Ejaan", AchievementMetric.TOTAL_CORRECT, 30)
+        AchievementDef("ejaan_correct_30", "ejaan", "Juara Ejaan & Imbuhan", "Kumpul 30 jawapan betul dalam Ejaan & Imbuhan.", "👑", "Mahkota Ejaan", AchievementMetric.TOTAL_CORRECT, 30),
+
+        // --- ENGLISH: GRAMMAR & TENSES ---
+        AchievementDef("grammar_welcome", "grammar", "Grammar Starter", "Ready to master English Grammar & Tenses!", "📘", "Blue Book", AchievementMetric.PROFILE_READY, 1),
+        AchievementDef("grammar_correct_10", "grammar", "Grammar Star", "Answer 10 Grammar & Tenses questions correctly.", "⭐", "Grammar Star", AchievementMetric.TOTAL_CORRECT, 10),
+        AchievementDef("grammar_streak_5", "grammar", "Tense Ace", "Get 5 correct answers in a row in Grammar.", "⚡", "Tense Bolt", AchievementMetric.BEST_STREAK, 5),
+        AchievementDef("grammar_sessions_3", "grammar", "Grammar Pro", "Complete 3 Grammar & Tenses quiz sessions.", "🏆", "Grammar Cup", AchievementMetric.SESSIONS_COMPLETED, 3),
+        AchievementDef("grammar_correct_30", "grammar", "Grammar Champion", "Collect 30 correct answers in Grammar & Tenses.", "👑", "Grammar Crown", AchievementMetric.TOTAL_CORRECT, 30),
+
+        // --- ENGLISH: VOCABULARY ---
+        AchievementDef("vocabulary_welcome", "vocabulary", "Word Explorer", "Ready to build a rich English vocabulary!", "🔤", "ABC Badge", AchievementMetric.PROFILE_READY, 1),
+        AchievementDef("vocabulary_correct_10", "vocabulary", "Word Wizard", "Answer 10 Vocabulary questions correctly.", "🪄", "Word Wand", AchievementMetric.TOTAL_CORRECT, 10),
+        AchievementDef("vocabulary_streak_5", "vocabulary", "Super Speller", "Get 5 correct answers in a row in Vocabulary.", "🔥", "Word Flame", AchievementMetric.BEST_STREAK, 5),
+        AchievementDef("vocabulary_sessions_3", "vocabulary", "Dictionary Kid", "Complete 3 Vocabulary quiz sessions.", "🏅", "Vocab Medal", AchievementMetric.SESSIONS_COMPLETED, 3),
+        AchievementDef("vocabulary_correct_30", "vocabulary", "Vocabulary Champion", "Collect 30 correct answers in Vocabulary.", "👑", "Vocab Crown", AchievementMetric.TOTAL_CORRECT, 30),
+
+        // --- ENGLISH: IDIOMS & SIMILES ---
+        AchievementDef("idioms_welcome", "idioms", "Busy Bee", "Ready to learn fun English idioms and similes!", "🐝", "Golden Bee", AchievementMetric.PROFILE_READY, 1),
+        AchievementDef("idioms_correct_10", "idioms", "Wise Owl", "Answer 10 Idioms & Similes questions correctly.", "🦉", "Wise Owl", AchievementMetric.TOTAL_CORRECT, 10),
+        AchievementDef("idioms_streak_5", "idioms", "Piece of Cake", "Get 5 correct answers in a row in Idioms & Similes.", "🍰", "Sweet Streak", AchievementMetric.BEST_STREAK, 5),
+        AchievementDef("idioms_sessions_3", "idioms", "Proverb Master", "Complete 3 Idioms & Similes quiz sessions.", "🏆", "Idiom Trophy", AchievementMetric.SESSIONS_COMPLETED, 3),
+        AchievementDef("idioms_correct_30", "idioms", "Idioms Champion", "Collect 30 correct answers in Idioms & Similes.", "👑", "Idiom Crown", AchievementMetric.TOTAL_CORRECT, 30),
+
+        // --- ENGLISH: SOCIAL EXPRESSIONS & SPELLING ---
+        AchievementDef("social_welcome", "social", "Polite Speaker", "Ready to practise polite English and spelling!", "🗣️", "Kind Voice", AchievementMetric.PROFILE_READY, 1),
+        AchievementDef("social_correct_10", "social", "Spelling Bee", "Answer 10 Social Expressions & Spelling questions correctly.", "✨", "Sparkle Spell", AchievementMetric.TOTAL_CORRECT, 10),
+        AchievementDef("social_streak_5", "social", "Sharp Scribe", "Get 5 correct answers in a row in Social & Spelling.", "🌟", "Bright Star", AchievementMetric.BEST_STREAK, 5),
+        AchievementDef("social_sessions_3", "social", "Polite Star", "Complete 3 Social Expressions & Spelling sessions.", "🏆", "Polite Cup", AchievementMetric.SESSIONS_COMPLETED, 3),
+        AchievementDef("social_correct_30", "social", "English Champion", "Collect 30 correct answers in Social & Spelling.", "👑", "English Crown", AchievementMetric.TOTAL_CORRECT, 30)
     )
 
     fun forSubCategory(subCategoryId: String): List<AchievementDef> {

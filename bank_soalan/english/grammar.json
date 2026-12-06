@@ -1,0 +1,397 @@
+{
+  "kategori": "english",
+  "sub_kategori": "grammar",
+  "tajuk": "Grammar & Tenses",
+  "soalan": [
+    {
+      "id": "ENG-001",
+      "tahap": 1,
+      "soalan": "Ali eats _______ apple every morning.",
+      "pilihan": [
+        "a",
+        "an",
+        "the",
+        "are"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Use 'an' before words starting with a vowel sound like a, e, i, o, u. (Guna 'an' sebelum bunyi vokal seperti 'apple'.)"
+    },
+    {
+      "id": "ENG-002",
+      "tahap": 1,
+      "soalan": "She _______ my best friend.",
+      "pilihan": [
+        "am",
+        "is",
+        "are",
+        "were"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Use 'is' with singular pronouns like 'He', 'She', and 'It'. (Guna 'is' untuk subjek tunggal.)"
+    },
+    {
+      "id": "ENG-003",
+      "tahap": 1,
+      "soalan": "They _______ playing football at the field.",
+      "pilihan": [
+        "is",
+        "am",
+        "are",
+        "was"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Use 'are' with plural pronouns like 'They', 'We', and 'You'. (Guna 'are' untuk subjek jamak.)"
+    },
+    {
+      "id": "ENG-004",
+      "tahap": 1,
+      "soalan": "The cat is sleeping _______ the sofa.",
+      "pilihan": [
+        "on",
+        "in",
+        "between",
+        "into"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Use 'on' when something is resting on a surface. (Guna 'on' untuk kedudukan di atas permukaan.)"
+    },
+    {
+      "id": "ENG-005",
+      "tahap": 1,
+      "soalan": "I _______ a new blue bicycle.",
+      "pilihan": [
+        "has",
+        "have",
+        "is",
+        "am"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Use 'have' with 'I', 'You', 'We', and 'They'. (Guna 'have' untuk 'I' yang bermaksud mempunyai.)"
+    },
+    {
+      "id": "ENG-006",
+      "tahap": 1,
+      "soalan": "My brother _______ to school by bus every day.",
+      "pilihan": [
+        "go",
+        "goes",
+        "going",
+        "gone"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "In Simple Present Tense, add '-es' or '-s' for singular subjects like 'My brother'. (Tambah '-es' untuk perbuatan rutin subjek tunggal.)"
+    },
+    {
+      "id": "ENG-007",
+      "tahap": 1,
+      "soalan": "_______ is your favourite colour?",
+      "pilihan": [
+        "Who",
+        "What",
+        "Where",
+        "When"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Use 'What' to ask about things or information. ('What' bermaksud 'Apa'.)"
+    },
+    {
+      "id": "ENG-008",
+      "tahap": 1,
+      "soalan": "The books are _______ the school bag.",
+      "pilihan": [
+        "in",
+        "at",
+        "above",
+        "beside"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Use 'in' when something is inside an enclosed space. (Guna 'in' untuk kedudukan di dalam.)"
+    },
+    {
+      "id": "ENG-009",
+      "tahap": 1,
+      "soalan": "Look at that bird! _______ is flying very high.",
+      "pilihan": [
+        "He",
+        "She",
+        "It",
+        "They"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Use 'It' for a single animal or object. (Guna 'It' untuk seekor haiwan atau satu benda.)"
+    },
+    {
+      "id": "ENG-010",
+      "tahap": 1,
+      "soalan": "Sara likes milk, _______ she does not like coffee.",
+      "pilihan": [
+        "and",
+        "but",
+        "or",
+        "so"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Use 'but' to join two opposite or contrasting ideas. ('But' bermaksud 'tetapi'.)"
+    },
+    {
+      "id": "ENG-011",
+      "tahap": 1,
+      "soalan": "This is my pencil. That ruler is _______.",
+      "pilihan": [
+        "you",
+        "your",
+        "yours",
+        "yourself"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Use 'yours' at the end of a sentence to show possession without repeating the noun. ('Yours' bermaksud 'kepunyaan kamu'.)"
+    },
+    {
+      "id": "ENG-012",
+      "tahap": 1,
+      "soalan": "We brush _______ teeth every morning.",
+      "pilihan": [
+        "my",
+        "his",
+        "our",
+        "her"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "'Our' is the possessive adjective for 'We'. ('Our' bermaksud 'kami punya'.)"
+    },
+    {
+      "id": "ENG-013",
+      "tahap": 1,
+      "soalan": "There are three _______ on the table.",
+      "pilihan": [
+        "cup",
+        "cups",
+        "a cup",
+        "cupping"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Add '-s' to make most regular nouns plural when there is more than one. (Tambah '-s' untuk bilangan lebih daripada satu.)"
+    },
+    {
+      "id": "ENG-014",
+      "tahap": 1,
+      "soalan": "Amir _______ his homework right now.",
+      "pilihan": [
+        "do",
+        "does",
+        "is doing",
+        "did"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Use Present Continuous ('is + verb-ing') for actions happening right now. (Guna 'is doing' untuk perbuatan yang sedang berlaku.)"
+    },
+    {
+      "id": "ENG-015",
+      "tahap": 1,
+      "soalan": "Please give me _______ glass of water.",
+      "pilihan": [
+        "a",
+        "an",
+        "many",
+        "those"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Use 'a' before singular countable nouns starting with a consonant sound. (Guna 'a' sebelum bunyi konsonan seperti 'glass'.)"
+    },
+    {
+      "id": "ENG-016",
+      "tahap": 2,
+      "soalan": "Yesterday, my family _______ to the zoo.",
+      "pilihan": [
+        "go",
+        "goes",
+        "went",
+        "going"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "'Went' is the Simple Past Tense of 'go', used with past time words like 'yesterday'. ('Went' ialah kata kerja masa lampau bagi 'go'.)"
+    },
+    {
+      "id": "ENG-017",
+      "tahap": 2,
+      "soalan": "The elephant is _______ than the horse.",
+      "pilihan": [
+        "big",
+        "bigger",
+        "biggest",
+        "more big"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Use comparative adjectives ('bigger') followed by 'than' when comparing two things. (Guna 'bigger than' untuk banding dua benda.)"
+    },
+    {
+      "id": "ENG-018",
+      "tahap": 2,
+      "soalan": "Mount Kinabalu is the _______ mountain in Malaysia.",
+      "pilihan": [
+        "high",
+        "higher",
+        "highest",
+        "most high"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Use superlative adjectives ('the highest') when comparing three or more things. ('The highest' bermaksud 'paling tinggi'.)"
+    },
+    {
+      "id": "ENG-019",
+      "tahap": 2,
+      "soalan": "We will visit our grandparents _______ Sunday.",
+      "pilihan": [
+        "in",
+        "on",
+        "at",
+        "by"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Use 'on' for specific days and dates (e.g. on Sunday, on 5th May). (Guna 'on' sebelum nama hari.)"
+    },
+    {
+      "id": "ENG-020",
+      "tahap": 2,
+      "soalan": "The school assembly starts _______ 7:30 a.m.",
+      "pilihan": [
+        "in",
+        "on",
+        "at",
+        "from"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Use 'at' for exact clock times. (Guna 'at' untuk menyatakan waktu jam yang tepat.)"
+    },
+    {
+      "id": "ENG-021",
+      "tahap": 2,
+      "soalan": "Farah did not go to school _______ she had a fever.",
+      "pilihan": [
+        "because",
+        "although",
+        "or",
+        "but"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Use 'because' to give a reason. ('Because' bermaksud 'kerana'.)"
+    },
+    {
+      "id": "ENG-022",
+      "tahap": 2,
+      "soalan": "While I _______ dinner, the phone rang.",
+      "pilihan": [
+        "eat",
+        "was eating",
+        "ate",
+        "am eating"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Use Past Continuous ('was eating') for a longer past action interrupted by a shorter one. (Perbuatan yang sedang berlaku pada masa lampau.)"
+    },
+    {
+      "id": "ENG-023",
+      "tahap": 2,
+      "soalan": "How _______ sugar do you want in your tea?",
+      "pilihan": [
+        "many",
+        "much",
+        "few",
+        "several"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Use 'much' with uncountable nouns like sugar, water, and rice. (Guna 'much' untuk benda yang tidak boleh dibilang.)"
+    },
+    {
+      "id": "ENG-024",
+      "tahap": 2,
+      "soalan": "My father _______ a new laptop tomorrow.",
+      "pilihan": [
+        "bought",
+        "buys",
+        "will buy",
+        "buying"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Use 'will + base verb' for future actions with time words like 'tomorrow'. ('Will buy' bermaksud 'akan membeli'.)"
+    },
+    {
+      "id": "ENG-025",
+      "tahap": 2,
+      "soalan": "The children painted the wall all by _______.",
+      "pilihan": [
+        "himself",
+        "herself",
+        "ourselves",
+        "themselves"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "'Themselves' is the reflexive pronoun for 'The children' (they). ('Themselves' bermaksud 'diri mereka sendiri'.)"
+    },
+    {
+      "id": "ENG-026",
+      "tahap": 2,
+      "soalan": "She has _______ finished her science project.",
+      "pilihan": [
+        "already",
+        "yesterday",
+        "tomorrow",
+        "ago"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Present Perfect ('has finished') works well with 'already' to show a completed action. ('Already' bermaksud 'sudah'.)"
+    },
+    {
+      "id": "ENG-027",
+      "tahap": 2,
+      "soalan": "The tortoise walked _______ along the path.",
+      "pilihan": [
+        "slow",
+        "slowly",
+        "slower",
+        "slowest"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "An adverb of manner ('slowly') describes how a verb ('walked') is done. ('Slowly' bermaksud 'dengan perlahan'.)"
+    },
+    {
+      "id": "ENG-028",
+      "tahap": 2,
+      "soalan": "_______ it was raining heavily, they continued the match.",
+      "pilihan": [
+        "Because",
+        "Although",
+        "Since",
+        "So"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'Although' introduces a contrast. ('Although' bermaksud 'walaupun'.)"
+    },
+    {
+      "id": "ENG-029",
+      "tahap": 2,
+      "soalan": "Neither Danial nor his friends _______ late for class.",
+      "pilihan": [
+        "is",
+        "was",
+        "were",
+        "has"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "With 'neither...nor', the verb agrees with the nearer subject ('his friends' is plural -> 'were'). (Kata kerja ikut subjek yang paling hampir.)"
+    },
+    {
+      "id": "ENG-030",
+      "tahap": 2,
+      "soalan": "The cake _______ by my mother this morning.",
+      "pilihan": [
+        "baked",
+        "was baked",
+        "is baking",
+        "bakes"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Use Past Passive ('was baked') when the subject receives the action in the past. ('Was baked' bermaksud 'telah dibakar'.)"
+    }
+  ]
+}
