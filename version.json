@@ -1,10 +1,10 @@
 {
-  "versionCode": 35,
-  "versionName": "1.0.35",
-  "latestVersion": "1.0.35",
-  "apkUrl": "https://github.com/MuzRC/Bank-Soalan/releases/download/v1.0.35/BankSoalan-v1.0.35-signed.apk",
-  "downloadUrl": "https://github.com/MuzRC/Bank-Soalan/releases/download/v1.0.35/BankSoalan-v1.0.35-signed.apk",
-  "size": 1374237,
-  "releaseNotes": "- Penambahbaikan dan pemurnian ejaan serta tatabahasa pada semua soalan mengikut piawaian rasmi Dewan Bahasa dan Pustaka (DBP).\n- Pengalaman menjawab kuiz kini lebih lancar dengan soalan yang lebih tepat, kemas, dan mudah difahami oleh anak-anak.",
+  "versionCode": 38,
+  "versionName": "1.0.38",
+  "latestVersion": "1.0.38",
+  "apkUrl": "https://github.com/MuzRC/Bank-Soalan/releases/download/v1.0.38/BankSoalan-v1.0.38-signed.apk",
+  "downloadUrl": "https://github.com/MuzRC/Bank-Soalan/releases/download/v1.0.38/BankSoalan-v1.0.38-signed.apk",
+  "size": 1382756,
+  "releaseNotes": "- Penambahan kategori Bahasa Arab baharu lengkap dengan 120 soalan berbaris penuh mengenai alam, nombor, sekolah, dan tatabahasa.\n- Koleksi pingat ganjaran kini diperluaskan kepada 26 jenis untuk lebih keseronokan.\n- Penambahbaikan kualiti soalan mengikut piawaian Bahasa Melayu DBP untuk pengalaman pembelajaran yang lebih tepat.",
   "updatedAt": "2026-12-06"
 }
