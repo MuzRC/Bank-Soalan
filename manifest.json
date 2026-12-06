@@ -1,11 +1,35 @@
 {
   "updatedAt": "2026-12-06",
   "files": {
+    "agama/adab.json": {
+      "version": 1,
+      "count": 30,
+      "lastId": "ADB-030",
+      "sha256": "20bda6370b200c2b6f3feac4179370ab33ecbb24bc44cb80657b24c11412a48b"
+    },
     "agama/akidah.json": {
       "version": 2,
       "count": 30,
       "lastId": "AKD-030",
       "sha256": "39a9f1b37320da4aa5aadfd5cb2e02edb551905e1a6a32dc37ad072579529f2b"
+    },
+    "agama/ibadah.json": {
+      "version": 1,
+      "count": 30,
+      "lastId": "IBD-030",
+      "sha256": "c34031e1804cf9ef0c092a601fdc56fbcb9d71957400c09adb1a97904b46bbf4"
+    },
+    "agama/quran_jawi.json": {
+      "version": 1,
+      "count": 30,
+      "lastId": "QRJ-030",
+      "sha256": "5959a7755e24a7c0a88927ba1e1a6e411dc247fd759731b0e6a28f1c0dc919a5"
+    },
+    "agama/sirah.json": {
+      "version": 1,
+      "count": 30,
+      "lastId": "SRH-030",
+      "sha256": "52528cdcbdb3fac2d69dade231312a7f4699a15411d267ef3552bee3166fdb76"
     }
   }
 }
