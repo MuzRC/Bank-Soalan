@@ -1,10 +1,10 @@
 {
-  "versionCode": 18,
-  "versionName": "1.0.18",
-  "latestVersion": "1.0.18",
-  "apkUrl": "https://github.com/MuzRC/Bank-Soalan/releases/download/v1.0.18/BankSoalan-v1.0.18-signed.apk",
-  "downloadUrl": "https://github.com/MuzRC/Bank-Soalan/releases/download/v1.0.18/BankSoalan-v1.0.18-signed.apk",
-  "size": 1265178,
-  "releaseNotes": "- Tambahan kategori Matematik baharu yang merangkumi tajuk bentuk, operasi, pecahan, dan ukuran dengan 120 soalan menarik untuk diterokai.\n- Sistem pencapaian (*achievement*) kini ditambah untuk memberi lebih keseronokan dan cabaran semasa anak-anak menjawab kuiz.\n- Penambahbaikan pada panduan pembantu pintar untuk pengalaman pembelajaran yang lebih lancar dan mesra pengguna.",
+  "versionCode": 22,
+  "versionName": "1.0.22",
+  "latestVersion": "1.0.22",
+  "apkUrl": "https://github.com/MuzRC/Bank-Soalan/releases/download/v1.0.22/BankSoalan-v1.0.22-signed.apk",
+  "downloadUrl": "https://github.com/MuzRC/Bank-Soalan/releases/download/v1.0.22/BankSoalan-v1.0.22-signed.apk",
+  "size": 1277792,
+  "releaseNotes": "- Penambahan kategori Bahasa Melayu baharu yang merangkumi latihan ejaan, kosa kata, peribahasa, dan tatabahasa.\n- Lebih 120 soalan kuiz menarik dan mencabar disediakan untuk anak-anak.\n- Sistem pencapaian (*achievement*) baharu untuk memberi lebih semangat kepada anak-anak semasa belajar.\n- Penambahbaikan pada panduan pembantu maya untuk pengalaman pembelajaran yang lebih lancar.",
   "updatedAt": "2026-12-06"
 }
