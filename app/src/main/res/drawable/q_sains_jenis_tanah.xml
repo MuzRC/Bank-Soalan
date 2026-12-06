@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="240dp"
+    android:height="160dp"
+    android:viewportWidth="240"
+    android:viewportHeight="160">
+    <path android:fillColor="#F8FAFC" android:pathData="M12,0 L228,0 Q240,0 240,12 L240,148 Q240,160 228,160 L12,160 Q0,160 0,148 L0,12 Q0,0 12,0 Z"/>
+    <!-- 3 Bikar Kaca: A (x=24..72), B (x=96..144), C (x=168..216) -->
+    <!-- Bikar A: Tanah Kebun (air sederhana) -->
+    <path android:fillColor="#78350F" android:pathData="M26,42 L70,42 L66,76 L30,76 Z"/>
+    <path android:fillColor="#38BDF8" android:pathData="M26,116 L70,116 L70,136 L26,136 Z"/>
+    <path android:fillColor="#0284C7" android:pathData="M48,84 Q51,90 48,92 Q45,90 48,84 Z M48,98 Q51,104 48,106 Q45,104 48,98 Z"/>
+    <path android:strokeColor="#475569" android:strokeWidth="2.5" android:fillColor="#00000000" android:pathData="M24,36 L24,136 Q24,138 26,138 L70,138 Q72,138 72,136 L72,36 M24,76 L72,76"/>
+    <!-- Bikar B: Tanah Liat (air bertakung di atas, sangat sedikit di bawah) -->
+    <path android:fillColor="#38BDF8" android:pathData="M98,40 L142,40 L142,50 L98,50 Z"/>
+    <path android:fillColor="#B45309" android:pathData="M98,50 L142,50 L138,76 L102,76 Z"/>
+    <path android:fillColor="#38BDF8" android:pathData="M98,131 L142,131 L142,136 L98,136 Z"/>
+    <path android:fillColor="#0284C7" android:pathData="M120,92 Q123,98 120,100 Q117,98 120,92 Z"/>
+    <path android:strokeColor="#475569" android:strokeWidth="2.5" android:fillColor="#00000000" android:pathData="M96,36 L96,136 Q96,138 98,138 L142,138 Q144,138 144,136 L144,36 M96,76 L144,76"/>
+    <!-- Bikar C: Tanah Pasir (air mengalir laju & banyak di bawah) -->
+    <path android:fillColor="#FBBF24" android:pathData="M170,42 L214,42 L210,76 L174,76 Z"/>
+    <path android:fillColor="#92400E" android:pathData="M178,52 A1.5,1.5 0 1,1 178,55 A1.5,1.5 0 1,1 178,52 Z M192,48 A1.5,1.5 0 1,1 192,51 A1.5,1.5 0 1,1 192,48 Z M204,58 A1.5,1.5 0 1,1 204,61 A1.5,1.5 0 1,1 204,58 Z M184,66 A1.5,1.5 0 1,1 184,69 A1.5,1.5 0 1,1 184,66 Z M198,68 A1.5,1.5 0 1,1 198,71 A1.5,1.5 0 1,1 198,68 Z"/>
+    <path android:fillColor="#38BDF8" android:pathData="M170,102 L214,102 L214,136 L170,136 Z"/>
+    <path android:fillColor="#0284C7" android:pathData="M185,82 Q188,88 185,90 Q182,88 185,82 Z M199,82 Q202,88 199,90 Q196,88 199,82 Z M192,90 Q195,96 192,98 Q189,96 192,90 Z"/>
+    <path android:strokeColor="#475569" android:strokeWidth="2.5" android:fillColor="#00000000" android:pathData="M168,36 L168,136 Q168,138 170,138 L214,138 Q216,138 216,136 L216,36 M168,76 L216,76"/>
+    <!-- Huruf A, B, C -->
+    <path android:strokeColor="#0F172A" android:strokeWidth="2.2" android:strokeLineCap="round" android:strokeLineJoin="round" android:fillColor="#00000000"
+        android:pathData="M43,26 L48,14 L53,26 M44.5,22 L51.5,22
+                          M116,14 L116,26 L122,26 Q125,24 122,20 L116,20 L121,20 Q124,17 121,14 Z
+                          M196,16 Q190,13 188,20 Q190,27 196,24"/>
+</vector>

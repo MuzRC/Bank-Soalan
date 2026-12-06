@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="240dp"
+    android:height="160dp"
+    android:viewportWidth="240"
+    android:viewportHeight="160">
+    <path android:fillColor="#0F172A" android:pathData="M12,0 L228,0 Q240,0 240,12 L240,148 Q240,160 228,160 L12,160 Q0,160 0,148 L0,12 Q0,0 12,0 Z"/>
+    <!-- Matahari di kanan -->
+    <path android:fillColor="#FBBF24" android:pathData="M240,40 A40,40 0 0,0 240,120 Z"/>
+    <path android:strokeColor="#FDE047" android:strokeWidth="2" android:strokeLineCap="round" android:pathData="M196,52 L186,52 M192,80 L182,80 M196,108 L186,108"/>
+    <!-- Orbit Bulan -->
+    <path android:strokeColor="#334155" android:strokeWidth="1.5" android:fillColor="#00000000" android:pathData="M105,80 A54,54 0 1,1 105,80.1 Z"/>
+    <!-- Bumi di tengah -->
+    <path android:fillColor="#3B82F6" android:pathData="M105,65 A15,15 0 1,1 105,95 A15,15 0 1,1 105,65 Z"/>
+    <path android:fillColor="#22C55E" android:pathData="M98,72 Q105,74 103,82 Q97,82 96,76 Z M109,78 Q115,80 113,88 Q107,88 107,82 Z"/>
+    <!-- 1: Anak bulan (kanan, x=159, y=80) -->
+    <path android:fillColor="#334155" android:strokeColor="#64748B" android:strokeWidth="1.5" android:pathData="M159,71 A9,9 0 1,1 159,89 A9,9 0 1,1 159,71 Z"/>
+    <!-- 2: Bulan sabit awal (kanan atas, x=143, y=42) -->
+    <path android:fillColor="#334155" android:pathData="M143,33 A9,9 0 1,1 143,51 A9,9 0 1,1 143,33 Z"/>
+    <path android:fillColor="#FDE047" android:pathData="M143,33 A9,9 0 0,1 143,51 A5,9 0 0,0 143,33 Z"/>
+    <!-- 3: Bulan separa awal (atas, x=105, y=26) -->
+    <path android:fillColor="#334155" android:pathData="M105,17 A9,9 0 1,1 105,35 A9,9 0 1,1 105,17 Z"/>
+    <path android:fillColor="#FDE047" android:pathData="M105,17 A9,9 0 0,1 105,35 Z"/>
+    <!-- 4: Hampir purnama (kiri atas, x=67, y=42) -->
+    <path android:fillColor="#334155" android:pathData="M67,33 A9,9 0 1,1 67,51 A9,9 0 1,1 67,33 Z"/>
+    <path android:fillColor="#FDE047" android:pathData="M67,33 A9,9 0 0,1 67,51 A5,9 0 0,1 67,33 Z"/>
+    <!-- 5: Bulan purnama (kiri, x=51, y=80) -->
+    <path android:fillColor="#FDE047" android:pathData="M51,71 A9,9 0 1,1 51,89 A9,9 0 1,1 51,71 Z"/>
+    <!-- 6: Hampir purnama akhir (kiri bawah, x=67, y=118) -->
+    <path android:fillColor="#334155" android:pathData="M67,109 A9,9 0 1,1 67,127 A9,9 0 1,1 67,109 Z"/>
+    <path android:fillColor="#FDE047" android:pathData="M67,109 A9,9 0 0,0 67,127 A5,9 0 0,0 67,109 Z"/>
+    <!-- 7: Bulan separa akhir (bawah, x=105, y=134) -->
+    <path android:fillColor="#334155" android:pathData="M105,125 A9,9 0 1,1 105,143 A9,9 0 1,1 105,125 Z"/>
+    <path android:fillColor="#FDE047" android:pathData="M105,125 A9,9 0 0,0 105,143 Z"/>
+    <!-- 8: Bulan sabit akhir (kanan bawah, x=143, y=118) -->
+    <path android:fillColor="#334155" android:pathData="M143,109 A9,9 0 1,1 143,127 A9,9 0 1,1 143,109 Z"/>
+    <path android:fillColor="#FDE047" android:pathData="M143,109 A9,9 0 0,0 143,127 A5,9 0 0,1 143,109 Z"/>
+    <!-- Label nombor 1 (Anak bulan) & 5 (Bulan purnama) -->
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="1.8" android:strokeLineCap="round" android:strokeLineJoin="round" android:fillColor="#00000000"
+        android:pathData="M175,76 L175,84 M173,78 L175,76
+                          M36,76 L31,76 L31,79 Q36,79 36,83 Q33,85 30,83"/>
+</vector>

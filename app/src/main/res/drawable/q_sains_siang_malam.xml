@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="240dp"
+    android:height="160dp"
+    android:viewportWidth="240"
+    android:viewportHeight="160">
+    <path android:fillColor="#0F172A" android:pathData="M12,0 L228,0 Q240,0 240,12 L240,148 Q240,160 228,160 L12,160 Q0,160 0,148 L0,12 Q0,0 12,0 Z"/>
+    <!-- Matahari di kiri -->
+    <path android:fillColor="#F59E0B" android:pathData="M0,25 A55,55 0 0,1 0,135 Z"/>
+    <path android:fillColor="#FBBF24" android:pathData="M0,34 A46,46 0 0,1 0,126 Z"/>
+    <!-- Sinaran Matahari -->
+    <path android:strokeColor="#FDE047" android:strokeWidth="2.5" android:strokeLineCap="round" android:strokeLineJoin="round" android:fillColor="#00000000"
+        android:pathData="M56,48 L96,48 M90,44 L96,48 L90,52
+                          M64,80 L102,80 M96,76 L102,80 L96,84
+                          M56,112 L96,112 M90,108 L96,112 L90,116"/>
+    <!-- Bumi: Separuh Siang (kiri) & Separuh Malam (kanan) -->
+    <path android:fillColor="#38BDF8" android:pathData="M152,38 A42,42 0 0,0 152,122 Z"/>
+    <path android:fillColor="#22C55E" android:pathData="M152,48 Q134,54 136,70 Q144,74 152,68 Z M152,88 Q138,94 142,108 L152,110 Z"/>
+    <path android:fillColor="#1E293B" android:pathData="M152,38 A42,42 0 0,1 152,122 Z"/>
+    <path android:fillColor="#14532D" android:pathData="M152,55 Q168,62 164,82 L152,85 Z"/>
+    <!-- Paksi putaran condong -->
+    <path android:strokeColor="#F8FAFC" android:strokeWidth="2" android:strokeLineCap="round" android:pathData="M164,22 L140,138"/>
+    <!-- Bintang & bulan sabit kecil di kawasan malam -->
+    <path android:fillColor="#FEF08A" android:pathData="M214,38 A7,7 0 1,0 222,48 A5.5,5.5 0 1,1 214,38 Z M208,116 A2,2 0 1,1 208,120 A2,2 0 1,1 208,116 Z M222,92 A1.5,1.5 0 1,1 222,95 A1.5,1.5 0 1,1 222,92 Z"/>
+</vector>

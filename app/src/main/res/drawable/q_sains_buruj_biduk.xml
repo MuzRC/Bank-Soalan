@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="240dp"
+    android:height="160dp"
+    android:viewportWidth="240"
+    android:viewportHeight="160">
+    <path android:fillColor="#0B1120" android:pathData="M12,0 L228,0 Q240,0 240,12 L240,148 Q240,160 228,160 L12,160 Q0,160 0,148 L0,12 Q0,0 12,0 Z"/>
+    <!-- Bintang latar -->
+    <path android:fillColor="#475569" android:pathData="M30,30 A1.5,1.5 0 1,1 30,33 A1.5,1.5 0 1,1 30,30 Z M210,125 A1.5,1.5 0 1,1 210,128 A1.5,1.5 0 1,1 210,125 Z M42,135 A1.5,1.5 0 1,1 42,138 A1.5,1.5 0 1,1 42,135 Z"/>
+    <!-- Garisan sambungan Buruj Biduk (gayung/senduk) -->
+    <path android:strokeColor="#38BDF8" android:strokeWidth="2.2" android:fillColor="#00000000"
+        android:pathData="M45,86 L76,78 L104,84 L126,92 L132,124 L176,122 L174,88 L126,92"/>
+    <!-- Garis panduan arah Utara (U) -->
+    <path android:strokeColor="#FBBF24" android:strokeWidth="2" android:strokeDasharray="4,4" android:pathData="M174,80 L174,24"/>
+    <path android:strokeColor="#FBBF24" android:strokeWidth="2.4" android:strokeLineCap="round" android:strokeLineJoin="round" android:fillColor="#00000000"
+        android:pathData="M168,32 L174,22 L180,32"/>
+    <!-- Huruf U (Utara) -->
+    <path android:strokeColor="#FDE047" android:strokeWidth="2.2" android:strokeLineCap="round" android:fillColor="#00000000"
+        android:pathData="M188,20 L188,28 Q192,32 196,28 L196,20"/>
+    <!-- 7 Bintang terang -->
+    <path android:fillColor="#FDE047" android:pathData="M45,81 A5,5 0 1,1 45,91 A5,5 0 1,1 45,81 Z M76,73 A5,5 0 1,1 76,83 A5,5 0 1,1 76,73 Z M104,79 A5,5 0 1,1 104,89 A5,5 0 1,1 104,79 Z M126,87 A5,5 0 1,1 126,97 A5,5 0 1,1 126,87 Z M132,119 A5,5 0 1,1 132,129 A5,5 0 1,1 132,119 Z M176,117 A5,5 0 1,1 176,127 A5,5 0 1,1 176,117 Z M174,83 A5,5 0 1,1 174,93 A5,5 0 1,1 174,83 Z"/>
+</vector>

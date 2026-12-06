@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="240dp"
+    android:height="160dp"
+    android:viewportWidth="240"
+    android:viewportHeight="160">
+    <!-- Latar angkasa -->
+    <path android:fillColor="#0F172A" android:pathData="M12,0 L228,0 Q240,0 240,12 L240,148 Q240,160 228,160 L12,160 Q0,160 0,148 L0,12 Q0,0 12,0 Z"/>
+    <!-- Bintang kecil -->
+    <path android:fillColor="#E2E8F0" android:pathData="M55,22 A1.5,1.5 0 1,1 55,25 A1.5,1.5 0 1,1 55,22 Z M95,18 A1.5,1.5 0 1,1 95,21 A1.5,1.5 0 1,1 95,18 Z M145,25 A1.5,1.5 0 1,1 145,28 A1.5,1.5 0 1,1 145,25 Z M200,20 A1.5,1.5 0 1,1 200,23 A1.5,1.5 0 1,1 200,20 Z M72,135 A1.5,1.5 0 1,1 72,138 A1.5,1.5 0 1,1 72,135 Z M175,138 A1.5,1.5 0 1,1 175,141 A1.5,1.5 0 1,1 175,138 Z M222,128 A1.5,1.5 0 1,1 222,131 A1.5,1.5 0 1,1 222,128 Z"/>
+    <!-- Matahari di kiri -->
+    <path android:fillColor="#F59E0B" android:pathData="M0,30 A50,50 0 0,1 0,130 Z"/>
+    <path android:fillColor="#FBBF24" android:pathData="M0,38 A42,42 0 0,1 0,122 Z"/>
+    <path android:strokeColor="#FDE047" android:strokeWidth="2.5" android:strokeLineCap="round" android:pathData="M34,42 L41,37 M46,60 L54,57 M49,80 L58,80 M46,100 L54,103 M34,118 L41,123"/>
+    <!-- Garis orbit -->
+    <path android:strokeColor="#334155" android:strokeWidth="1" android:fillColor="#00000000" android:pathData="M62,45 Q70,80 62,115 M78,38 Q88,80 78,122 M98,32 Q110,80 98,128 M118,35 Q128,80 118,125 M144,24 Q158,80 144,136 M176,26 Q190,80 176,134 M202,34 Q212,80 202,126 M222,38 Q232,80 222,122"/>
+    <!-- 1: Utarid -->
+    <path android:fillColor="#9CA3AF" android:pathData="M66,76 A4,4 0 1,1 66,84 A4,4 0 1,1 66,76 Z"/>
+    <!-- 2: Zuhrah -->
+    <path android:fillColor="#FDE68A" android:pathData="M83,74 A6,6 0 1,1 83,86 A6,6 0 1,1 83,74 Z"/>
+    <!-- 3: Bumi -->
+    <path android:fillColor="#3B82F6" android:pathData="M104,73 A7,7 0 1,1 104,87 A7,7 0 1,1 104,73 Z"/>
+    <path android:fillColor="#22C55E" android:pathData="M101,75 Q104,77 103,80 Q100,81 100,78 Z M106,79 Q109,80 108,84 Q105,84 105,81 Z"/>
+    <!-- 4: Marikh -->
+    <path android:fillColor="#EF4444" android:pathData="M123,75 A5,5 0 1,1 123,85 A5,5 0 1,1 123,75 Z"/>
+    <!-- 5: Musytari -->
+    <path android:fillColor="#D97706" android:pathData="M151,66 A14,14 0 1,1 151,94 A14,14 0 1,1 151,66 Z"/>
+    <path android:fillColor="#FCD34D" android:pathData="M138,75 L164,75 L164,78 L138,78 Z M139,83 L163,83 L163,86 L139,86 Z"/>
+    <!-- 6: Zuhal + gelang -->
+    <path android:fillColor="#FBBF24" android:pathData="M183,70 A10,10 0 1,1 183,90 A10,10 0 1,1 183,70 Z"/>
+    <path android:strokeColor="#FEF08A" android:strokeWidth="2.5" android:fillColor="#00000000" android:pathData="M167,83 Q183,73 199,77 Q183,87 167,83 Z"/>
+    <!-- 7: Uranus -->
+    <path android:fillColor="#38BDF8" android:pathData="M207,73 A7,7 0 1,1 207,87 A7,7 0 1,1 207,73 Z"/>
+    <!-- 8: Neptun -->
+    <path android:fillColor="#2563EB" android:pathData="M227,73.5 A6.5,6.5 0 1,1 227,86.5 A6.5,6.5 0 1,1 227,73.5 Z"/>
+    <!-- Label nombor 1 hingga 8 -->
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="1.6" android:strokeLineCap="round" android:strokeLineJoin="round" android:fillColor="#00000000"
+        android:pathData="M66,97 L66,105 M64,99 L66,97
+                          M80,98 Q83,96 85,99 Q85,101 80,105 L86,105
+                          M101,97 L106,97 L103,101 Q106,101 106,104 Q103,106 101,104
+                          M124,97 L120,102 L126,102 M124,97 L124,105
+                          M153,102 L149,102 L149,105 Q153,105 153,108 Q151,110 148,109
+                          M185,98 Q181,98 181,103 Q181,106 184,106 Q186,104 184,102 Q181,102 181,103
+                          M204,97 L210,97 L206,105
+                          M227,101 Q224,99 227,97 Q230,99 227,101 Q224,103 227,105 Q230,103 227,101"/>
+</vector>

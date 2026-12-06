@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="240dp"
+    android:height="160dp"
+    android:viewportWidth="240"
+    android:viewportHeight="160">
+    <path android:fillColor="#0B1120" android:pathData="M12,0 L228,0 Q240,0 240,12 L240,148 Q240,160 228,160 L12,160 Q0,160 0,148 L0,12 Q0,0 12,0 Z"/>
+    <path android:fillColor="#475569" android:pathData="M35,34 A1.5,1.5 0 1,1 35,37 A1.5,1.5 0 1,1 35,34 Z M202,42 A1.5,1.5 0 1,1 202,45 A1.5,1.5 0 1,1 202,42 Z M48,128 A1.5,1.5 0 1,1 48,131 A1.5,1.5 0 1,1 48,128 Z"/>
+    <!-- Garisan layang-layang / palang Buruj Pari -->
+    <path android:strokeColor="#38BDF8" android:strokeWidth="2.2" android:fillColor="#00000000"
+        android:pathData="M120,24 L152,58 L120,104 L88,58 Z M120,24 L120,104 M88,58 L152,58"/>
+    <!-- Garis panduan arah Selatan (S) -->
+    <path android:strokeColor="#FBBF24" android:strokeWidth="2" android:strokeDasharray="4,4" android:pathData="M120,110 L120,144"/>
+    <path android:strokeColor="#FBBF24" android:strokeWidth="2.4" android:strokeLineCap="round" android:strokeLineJoin="round" android:fillColor="#00000000"
+        android:pathData="M114,136 L120,146 L126,136"/>
+    <!-- Huruf S (Selatan) -->
+    <path android:strokeColor="#FDE047" android:strokeWidth="2.2" android:strokeLineCap="round" android:fillColor="#00000000"
+        android:pathData="M140,134 Q134,132 134,136 Q134,139 138,140 Q142,141 141,145 Q137,147 133,145"/>
+    <!-- 4 Bintang utama -->
+    <path android:fillColor="#FDE047" android:pathData="M120,19 A5,5 0 1,1 120,29 A5,5 0 1,1 120,19 Z M152,53 A5,5 0 1,1 152,63 A5,5 0 1,1 152,53 Z M120,99 A5.5,5.5 0 1,1 120,110 A5.5,5.5 0 1,1 120,99 Z M88,53 A5,5 0 1,1 88,63 A5,5 0 1,1 88,53 Z"/>
+</vector>

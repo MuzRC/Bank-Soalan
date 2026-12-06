@@ -19,7 +19,8 @@
     {
       "id": "SAK-002",
       "tahap": 1,
-      "soalan": "Apakah pusat bagi Sistem Suria kita?",
+      "gambar": "sains_sistem_suria",
+      "soalan": "Berdasarkan rajah Sistem Suria di atas, apakah pusat bagi Sistem Suria kita?",
       "pilihan": [
         "Bulan",
         "Bumi",
@@ -32,7 +33,8 @@
     {
       "id": "SAK-003",
       "tahap": 1,
-      "soalan": "Berapakah bilangan planet utama di dalam Sistem Suria kita?",
+      "gambar": "sains_sistem_suria",
+      "soalan": "Berdasarkan rajah di atas, berapakah bilangan planet utama di dalam Sistem Suria kita?",
       "pilihan": [
         "6 planet",
         "7 planet",
@@ -58,7 +60,8 @@
     {
       "id": "SAK-005",
       "tahap": 1,
-      "soalan": "Dari arah manakah Matahari kelihatan terbit pada setiap pagi?",
+      "gambar": "sains_arah_bayang",
+      "soalan": "Berdasarkan rajah kedudukan Matahari pada waktu pagi (bernombor 1) di atas, dari arah manakah Matahari kelihatan terbit pada setiap pagi?",
       "pilihan": [
         "Barat",
         "Timur",
@@ -71,7 +74,8 @@
     {
       "id": "SAK-006",
       "tahap": 1,
-      "soalan": "Apakah bentuk muka bumi yang tinggi dan mempunyai puncak?",
+      "gambar": "sains_bentuk_muka_bumi",
+      "soalan": "Berdasarkan rajah bentuk muka bumi di atas, apakah bentuk muka bumi berlabel 1 yang tinggi dan mempunyai puncak?",
       "pilihan": [
         "Lembah",
         "Gunung",
@@ -84,7 +88,8 @@
     {
       "id": "SAK-007",
       "tahap": 1,
-      "soalan": "Apakah sumber air semula jadi yang mengalir dari kawasan tinggi ke laut?",
+      "gambar": "sains_bentuk_muka_bumi",
+      "soalan": "Berdasarkan rajah di atas, apakah sumber air semula jadi yang mengalir dari kawasan tinggi ke laut?",
       "pilihan": [
         "Sungai",
         "Perigi",
@@ -97,7 +102,8 @@
     {
       "id": "SAK-008",
       "tahap": 1,
-      "soalan": "Jenis tanah manakah yang paling sesuai untuk menanam pokok kaktus kerana air mudah mengalir melaluinya?",
+      "gambar": "sains_jenis_tanah",
+      "soalan": "Berdasarkan rajah penyiasatan pengaliran air bagi tiga jenis tanah di atas, jenis tanah manakah (bikar C) yang paling sesuai untuk menanam pokok kaktus kerana air mudah mengalir melaluinya?",
       "pilihan": [
         "Tanah liat",
         "Tanah pasir",
@@ -123,7 +129,8 @@
     {
       "id": "SAK-010",
       "tahap": 1,
-      "soalan": "Apakah planet yang paling dekat dengan Matahari?",
+      "gambar": "sains_sistem_suria",
+      "soalan": "Berdasarkan rajah Sistem Suria di atas, apakah planet bernombor 1 yang paling dekat dengan Matahari?",
       "pilihan": [
         "Utarid",
         "Bumi",
@@ -136,7 +143,8 @@
     {
       "id": "SAK-011",
       "tahap": 1,
-      "soalan": "Apakah planet yang paling besar di dalam Sistem Suria?",
+      "gambar": "sains_sistem_suria",
+      "soalan": "Berdasarkan rajah Sistem Suria di atas, apakah planet bernombor 5 yang paling besar di dalam Sistem Suria?",
       "pilihan": [
         "Bumi",
         "Marikh",
@@ -149,7 +157,8 @@
     {
       "id": "SAK-012",
       "tahap": 1,
-      "soalan": "Planet manakah yang sangat terkenal dengan sistem gelang (cincin) yang cantik di sekelilingnya?",
+      "gambar": "sains_sistem_suria",
+      "soalan": "Berdasarkan rajah Sistem Suria di atas, planet bernombor 6 manakah yang sangat terkenal dengan sistem gelang (cincin) yang cantik di sekelilingnya?",
       "pilihan": [
         "Zuhal",
         "Marikh",
@@ -162,7 +171,8 @@
     {
       "id": "SAK-013",
       "tahap": 1,
-      "soalan": "Planet manakah yang digelar 'Planet Merah' kerana permukaan tanahnya berwarna kemerahan?",
+      "gambar": "sains_sistem_suria",
+      "soalan": "Berdasarkan rajah Sistem Suria di atas, planet bernombor 4 manakah yang digelar 'Planet Merah' kerana permukaan tanahnya berwarna kemerahan?",
       "pilihan": [
         "Zuhrah",
         "Marikh",
@@ -175,7 +185,8 @@
     {
       "id": "SAK-014",
       "tahap": 1,
-      "soalan": "Bagaimanakah hujan terbentuk di langit?",
+      "gambar": "sains_kitaran_air",
+      "soalan": "Berdasarkan rajah kitaran air semula jadi di atas, bagaimanakah hujan terbentuk di langit?",
       "pilihan": [
         "Awan menjadi berat dengan titisan air lalu jatuh ke Bumi",
         "Air melompat terus dari laut",
@@ -201,7 +212,8 @@
     {
       "id": "SAK-016",
       "tahap": 2,
-      "soalan": "Berapa lamakah masa yang diambil oleh Bumi untuk membuat satu putaran lengkap pada paksinya?",
+      "gambar": "sains_siang_malam",
+      "soalan": "Berdasarkan rajah putaran Bumi di atas, berapa lamakah masa yang diambil oleh Bumi untuk membuat satu putaran lengkap pada paksinya?",
       "pilihan": [
         "12 jam",
         "24 jam (1 hari)",
@@ -227,7 +239,8 @@
     {
       "id": "SAK-018",
       "tahap": 2,
-      "soalan": "Apakah yang menyebabkan kejadian siang dan malam di Bumi?",
+      "gambar": "sains_siang_malam",
+      "soalan": "Berdasarkan rajah di atas, apakah yang menyebabkan kejadian siang dan malam di Bumi?",
       "pilihan": [
         "Bulan mengelilingi Bumi",
         "Putaran Bumi pada paksinya",
@@ -266,7 +279,8 @@
     {
       "id": "SAK-021",
       "tahap": 2,
-      "soalan": "Planet manakah yang paling jauh dari Matahari dan sangat sejuk?",
+      "gambar": "sains_sistem_suria",
+      "soalan": "Berdasarkan rajah Sistem Suria di atas, planet bernombor 8 manakah yang paling jauh dari Matahari dan sangat sejuk?",
       "pilihan": [
         "Uranus",
         "Neptun",
@@ -279,7 +293,8 @@
     {
       "id": "SAK-022",
       "tahap": 2,
-      "soalan": "Apakah nama fasa Bulan apabila keseluruhan permukaan Bulan yang menghadap Bumi kelihatan bulat terang benderang?",
+      "gambar": "sains_fasa_bulan",
+      "soalan": "Berdasarkan rajah fasa-fasa Bulan di atas, apakah nama fasa Bulan bernombor 5 apabila keseluruhan permukaan Bulan yang menghadap Bumi kelihatan bulat terang benderang?",
       "pilihan": [
         "Anak bulan",
         "Bulan sabit",
@@ -292,7 +307,8 @@
     {
       "id": "SAK-023",
       "tahap": 2,
-      "soalan": "Mengapakah kita melihat bentuk Bulan berubah-ubah (fasa-fasa Bulan) sepanjang bulan?",
+      "gambar": "sains_fasa_bulan",
+      "soalan": "Berdasarkan rajah di atas, mengapakah kita melihat bentuk Bulan berubah-ubah (fasa-fasa Bulan) sepanjang bulan?",
       "pilihan": [
         "Kerana Bulan bertukar saiz setiap malam",
         "Kerana Bulan beredar mengelilingi Bumi sehingga bahagian yang disinari Matahari kelihatan berbeza",
@@ -305,7 +321,8 @@
     {
       "id": "SAK-024",
       "tahap": 2,
-      "soalan": "Bagaimanakah fenomena Gerhana Bulan berlaku?",
+      "gambar": "sains_gerhana_bulan",
+      "soalan": "Berdasarkan rajah di atas, bagaimanakah fenomena Gerhana Bulan berlaku?",
       "pilihan": [
         "Bulan berada di antara Matahari dan Bumi",
         "Bumi berada di antara Matahari dan Bulan dalam satu garis lurus",
@@ -318,7 +335,8 @@
     {
       "id": "SAK-025",
       "tahap": 2,
-      "soalan": "Bagaimanakah fenomena Gerhana Matahari berlaku?",
+      "gambar": "sains_gerhana_matahari",
+      "soalan": "Berdasarkan rajah di atas, bagaimanakah fenomena Gerhana Matahari berlaku?",
       "pilihan": [
         "Bumi berada di antara Matahari dan Bulan",
         "Bulan berada di antara Matahari dan Bumi dalam satu garis lurus",
@@ -331,7 +349,8 @@
     {
       "id": "SAK-026",
       "tahap": 2,
-      "soalan": "Apakah nama gugusan bintang yang membentuk corak tertentu di langit malam dan sering digunakan untuk menentukan arah?",
+      "gambar": "sains_buruj_biduk",
+      "soalan": "Berdasarkan rajah gugusan bintang di atas, apakah nama gugusan bintang yang membentuk corak tertentu di langit malam dan sering digunakan untuk menentukan arah?",
       "pilihan": [
         "Asteroid",
         "Buruj",
@@ -344,7 +363,8 @@
     {
       "id": "SAK-027",
       "tahap": 2,
-      "soalan": "Buruj manakah yang mempunyai bentuk seperti layang-layang atau palang dan sentiasa menunjukkan arah Selatan?",
+      "gambar": "sains_buruj_pari",
+      "soalan": "Berdasarkan rajah di atas, buruj manakah yang mempunyai bentuk seperti layang-layang atau palang dan sentiasa menunjukkan arah Selatan?",
       "pilihan": [
         "Buruj Biduk",
         "Buruj Pari",
@@ -392,6 +412,1597 @@
       ],
       "jawapan_index": 1,
       "nota_ilmu": "Meteoroid yang memasuki atmosfera Bumi akan bergeser dengan udara dan terbakar menghasilkan jalur cahaya terang yang dipanggil meteor."
+    },
+    {
+      "id": "SAK-031",
+      "tahap": 1,
+      "gambar": "sains_bentuk_muka_bumi",
+      "soalan": "Berdasarkan rajah bentuk muka bumi di atas, apakah nama bentuk muka bumi berlabel 2 yang lebih rendah daripada gunung?",
+      "pilihan": [
+        "Kolam",
+        "Pantai",
+        "Bukit",
+        "Laut"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Bukit ialah kawasan tanah tinggi yang lebih rendah daripada gunung dan mempunyai puncak yang lebih landai."
+    },
+    {
+      "id": "SAK-032",
+      "tahap": 1,
+      "gambar": "sains_bentuk_muka_bumi",
+      "soalan": "Berdasarkan rajah bentuk muka bumi di atas, apakah nama kawasan rendah berlabel 3 yang terletak di antara dua bukit atau gunung?",
+      "pilihan": [
+        "Puncak",
+        "Lautan",
+        "Pulau",
+        "Lembah"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Lembah ialah kawasan tanah rendah yang rata atau landai di antara bukit-bukau atau gunung-ganang."
+    },
+    {
+      "id": "SAK-033",
+      "tahap": 1,
+      "gambar": "sains_bentuk_muka_bumi",
+      "soalan": "Berdasarkan rajah bentuk muka bumi di atas, apakah sumber air berlabel 4 yang dikelilingi oleh daratan?",
+      "pilihan": [
+        "Mata air",
+        "Laut",
+        "Sungai",
+        "Tasik"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Tasik ialah kawasan takungan air yang luas dan dikelilingi oleh daratan, seperti Tasik Kenyir di Terengganu."
+    },
+    {
+      "id": "SAK-034",
+      "tahap": 1,
+      "gambar": "sains_bentuk_muka_bumi",
+      "soalan": "Berdasarkan rajah bentuk muka bumi di atas, apakah kawasan air masin yang sangat luas berlabel 5?",
+      "pilihan": [
+        "Laut",
+        "Tasik",
+        "Perigi",
+        "Kolam"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Laut ialah bahagian air masin yang sangat luas dan menutupi sebahagian besar permukaan Bumi."
+    },
+    {
+      "id": "SAK-035",
+      "tahap": 1,
+      "soalan": "Apakah nama kawasan daratan berpasir yang terletak di tepi laut?",
+      "pilihan": [
+        "Hutan",
+        "Pantai",
+        "Lembah",
+        "Gunung"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Pantai ialah jalur daratan yang bersempadan dengan laut dan sering diliputi pasir atau batu kerikil."
+    },
+    {
+      "id": "SAK-036",
+      "tahap": 1,
+      "soalan": "Apakah nama daratan yang dikelilingi sepenuhnya oleh air laut?",
+      "pilihan": [
+        "Pulau",
+        "Lembah",
+        "Sungai",
+        "Bukit"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Pulau ialah kawasan daratan yang dikelilingi oleh air, seperti Pulau Langkawi dan Pulau Tioman."
+    },
+    {
+      "id": "SAK-037",
+      "tahap": 1,
+      "soalan": "Manakah antara berikut merupakan sumber air semula jadi?",
+      "pilihan": [
+        "Air kolam renang",
+        "Air paip",
+        "Air hujan",
+        "Air tangki"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Sumber air semula jadi terdiri daripada hujan, sungai, tasik, laut, dan mata air."
+    },
+    {
+      "id": "SAK-038",
+      "tahap": 1,
+      "soalan": "Apakah nama tempat air bawah tanah keluar secara semula jadi ke permukaan Bumi?",
+      "pilihan": [
+        "Terusan",
+        "Empangan",
+        "Mata air",
+        "Longkang"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Mata air ialah tempat air bawah tanah terpancar keluar ke permukaan Bumi dan sering menjadi punca aliran sungai."
+    },
+    {
+      "id": "SAK-039",
+      "tahap": 1,
+      "soalan": "Bagaimanakah arah aliran air semula jadi di permukaan Bumi?",
+      "pilihan": [
+        "Dari tempat rendah ke tempat tinggi",
+        "Dari tempat tinggi ke tempat rendah",
+        "Berhenti di satu tempat sahaja",
+        "Mengalir naik ke atas bukit"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Air semula jadi sentiasa mengalir dari kawasan tanah tinggi seperti gunung dan bukit menuju ke kawasan rendah seperti laut."
+    },
+    {
+      "id": "SAK-040",
+      "tahap": 1,
+      "soalan": "Apakah yang akan berlaku jika aliran air sungai disekat oleh sampah sarap?",
+      "pilihan": [
+        "Air sungai menjadi semakin jernih",
+        "Ikan bertambah banyak dengan cepat",
+        "Aliran air terganggu dan boleh menyebabkan banjir",
+        "Air sungai bertukar menjadi manis"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Pembuangan sampah ke dalam sungai menyekat aliran air semula jadi dan menyebabkan pencemaran serta banjir kilat."
+    },
+    {
+      "id": "SAK-041",
+      "tahap": 1,
+      "soalan": "Apakah gunung yang paling tinggi di Malaysia?",
+      "pilihan": [
+        "Gunung Tahan",
+        "Gunung Jerai",
+        "Gunung Ledang",
+        "Gunung Kinabalu"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Gunung Kinabalu yang terletak di negeri Sabah ialah gunung tertinggi di Malaysia dengan ketinggian 4,095 meter."
+    },
+    {
+      "id": "SAK-042",
+      "tahap": 1,
+      "soalan": "Apakah perbezaan utama antara air laut dengan air sungai?",
+      "pilihan": [
+        "Air laut berasa masin manakala air sungai tawar",
+        "Air laut berwarna hijau manakala air sungai merah",
+        "Air laut panas manakala air sungai beku",
+        "Air laut tidak basah manakala air sungai basah"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Air laut mengandungi garam terlarut yang menjadikannya masin, manakala air sungai ialah air tawar."
+    },
+    {
+      "id": "SAK-043",
+      "tahap": 1,
+      "soalan": "Manakah antara berikut bukan bentuk muka bumi semula jadi?",
+      "pilihan": [
+        "Sungai",
+        "Tasik",
+        "Bangunan pencakar langit",
+        "Gunung"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Bangunan ialah struktur binaan manusia, manakala gunung, sungai, dan tasik ialah bentuk muka bumi semula jadi."
+    },
+    {
+      "id": "SAK-044",
+      "tahap": 1,
+      "soalan": "Apakah yang terbentuk apabila air sungai terjun dari tebing batu yang sangat tinggi?",
+      "pilihan": [
+        "Pantai",
+        "Kolam ikan",
+        "Pulau",
+        "Air terjun"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Air terjun terbentuk apabila aliran sungai jatuh menjunam dari kawasan batu yang tinggi ke bahagian bawah."
+    },
+    {
+      "id": "SAK-045",
+      "tahap": 1,
+      "soalan": "Mengapakah kita perlu menjaga kebersihan sungai dan tasik?",
+      "pilihan": [
+        "Supaya air sungai menjadi masin",
+        "Supaya hujan tidak lagi turun",
+        "Supaya ikan boleh terbang",
+        "Supaya hidupan air terus hidup dan sumber air bersih terpelihara"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Sungai dan tasik membekalkan air minuman kepada manusia serta menjadi habitat kepada pelbagai hidupan air."
+    },
+    {
+      "id": "SAK-046",
+      "tahap": 1,
+      "soalan": "Apakah sumber air utama yang membasahi bumi dan mengisi sungai serta tasik?",
+      "pilihan": [
+        "Kabus pagi",
+        "Salji",
+        "Hujan",
+        "Embun"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Air hujan merupakan sumber air utama yang mengalir masuk ke dalam sungai, tasik, dan tanah."
+    },
+    {
+      "id": "SAK-047",
+      "tahap": 1,
+      "soalan": "Apakah bahagian paling atas bagi sesebuah gunung atau bukit?",
+      "pilihan": [
+        "Kaki bukit",
+        "Puncak",
+        "Lembah",
+        "Muara"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Puncak ialah bahagian yang paling tinggi pada sesuatu gunung atau bukit."
+    },
+    {
+      "id": "SAK-048",
+      "tahap": 1,
+      "soalan": "Apakah nama tempat pertemuan antara aliran sungai dengan laut?",
+      "pilihan": [
+        "Muara sungai",
+        "Mata air",
+        "Tasik",
+        "Puncak gunung"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Muara sungai ialah bahagian hujung aliran sungai tempat air sungai mengalir masuk ke dalam laut."
+    },
+    {
+      "id": "SAK-049",
+      "tahap": 1,
+      "soalan": "Bentuk muka bumi manakah yang mempunyai permukaan rata dan luas serta sesuai untuk kawasan pertanian dan penempatan?",
+      "pilihan": [
+        "Puncak gunung",
+        "Tanah pamah",
+        "Tebing curam",
+        "Laut dalam"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Tanah pamah ialah kawasan daratan yang rendah dan rata, sangat sesuai untuk pembinaan rumah, jalan raya, dan pertanian."
+    },
+    {
+      "id": "SAK-050",
+      "tahap": 1,
+      "soalan": "Antara berikut, aktiviti manakah yang membantu memelihara sumber air semula jadi?",
+      "pilihan": [
+        "Menebang semua pokok di tepi sungai",
+        "Membuang plastik ke dalam sungai",
+        "Menutup pili air dengan rapat selepas digunakan",
+        "Membuang sisa minyak ke dalam longkang"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Menjimatkan penggunaan air dan tidak membuang sampah ke dalam sungai dapat memastikan bekalan air bersih berterusan."
+    },
+    {
+      "id": "SAK-051",
+      "tahap": 1,
+      "soalan": "Apakah tiga jenis tanah utama yang terdapat di permukaan Bumi?",
+      "pilihan": [
+        "Tanah awan, tanah air, dan tanah api",
+        "Tanah kebun, tanah liat, dan tanah pasir",
+        "Tanah besi, tanah kaca, dan tanah plastik",
+        "Tanah emas, tanah perak, dan tanah batu"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Tiga jenis tanah utama di Bumi ialah tanah kebun, tanah liat, dan tanah pasir."
+    },
+    {
+      "id": "SAK-052",
+      "tahap": 1,
+      "gambar": "sains_jenis_tanah",
+      "soalan": "Berdasarkan rajah di atas, bikar manakah yang mengandungi tanah liat kerana air sangat sukar mengalir melaluinya?",
+      "pilihan": [
+        "Bikar C",
+        "Bikar B",
+        "Semua bikar sama",
+        "Bikar A"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Tanah liat mempunyai butiran yang sangat halus dan padat sehingga air sangat lambat menembusinya."
+    },
+    {
+      "id": "SAK-053",
+      "tahap": 1,
+      "gambar": "sains_jenis_tanah",
+      "soalan": "Berdasarkan rajah di atas, bikar manakah yang mengandungi tanah kebun kerana membenarkan air mengalir pada kadar sederhana?",
+      "pilihan": [
+        "Bikar A",
+        "Tiada bikar",
+        "Bikar C",
+        "Bikar B"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Tanah kebun menyimpan jumlah air yang sederhana dan kaya dengan nutrien untuk pertumbuhan pokok."
+    },
+    {
+      "id": "SAK-054",
+      "tahap": 1,
+      "soalan": "Jenis tanah manakah yang paling sesuai untuk menanam pokok padi kerana mampu menakung air?",
+      "pilihan": [
+        "Batu kerikil",
+        "Tanah liat",
+        "Tanah kering",
+        "Tanah pasir"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Pokok padi memerlukan kawasan yang bertakung air, menjadikan tanah liat sangat sesuai untuk sawah padi."
+    },
+    {
+      "id": "SAK-055",
+      "tahap": 1,
+      "soalan": "Apakah kandungan yang terdapat di dalam tanah kebun?",
+      "pilihan": [
+        "Besi dan aluminium tulen",
+        "Kepingan plastik dan kaca sahaja",
+        "Air masin dan garam sahaja",
+        "Butiran pasir, tanah liat, batu kecil, serta reputan tumbuhan dan haiwan"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Tanah kebun mengandungi humus (reputan tumbuhan dan haiwan mati) yang menjadikannya subur."
+    },
+    {
+      "id": "SAK-056",
+      "tahap": 1,
+      "soalan": "Di manakah tanah pasir biasanya mudah ditemukan?",
+      "pilihan": [
+        "Di dalam sawah padi",
+        "Di dasar kolam berlumpur",
+        "Di tepi pantai dan gurun",
+        "Di puncak gunung bersalji"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Tanah pasir banyak terdapat di kawasan pantai dan gurun serta terdiri daripada butiran batu yang kasar."
+    },
+    {
+      "id": "SAK-057",
+      "tahap": 1,
+      "soalan": "Jenis tanah manakah yang mempunyai butiran paling halus dan berasa melekit apabila basah?",
+      "pilihan": [
+        "Batu kerikil",
+        "Tanah liat",
+        "Tanah pasir",
+        "Pasir sungai"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Tanah liat terasa licin dan melekit apabila basah, serta sesuai digunakan untuk membuat tembikar dan pasu."
+    },
+    {
+      "id": "SAK-058",
+      "tahap": 1,
+      "soalan": "Mengapakah tanah kebun sangat sesuai untuk menanam sayur-sayuran dan pokok bunga?",
+      "pilihan": [
+        "Kerana tanah kebun keras seperti batu",
+        "Kerana tanah kebun berwarna biru terang",
+        "Kerana tanah kebun tidak mempunyai sebarang air",
+        "Kerana mengandungi banyak nutrien daripada reputan hidupan dan menakung air secara sederhana"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Tanah kebun membekalkan air, udara, dan nutrien yang mencukupi kepada akar tumbuhan."
+    },
+    {
+      "id": "SAK-059",
+      "tahap": 1,
+      "soalan": "Apakah yang dapat dilihat terapung di permukaan air apabila tanah kebun digoncang bersama-sama air di dalam balang?",
+      "pilihan": [
+        "Batu-batu besar",
+        "Reputan tumbuhan dan haiwan (humus)",
+        "Biji logam berat",
+        "Butiran pasir kasar"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Apabila tanah kebun digoncang dengan air, reputan tumbuhan dan haiwan yang ringan akan terapung di permukaan air."
+    },
+    {
+      "id": "SAK-060",
+      "tahap": 1,
+      "soalan": "Lapisan bahan manakah yang akan mendap paling bawah di dalam balang apabila tanah kebun dicampurkan dengan air?",
+      "pilihan": [
+        "Reputan daun kering",
+        "Ranting kayu ringan",
+        "Buih udara",
+        "Batu kecil dan pasir kasar"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Batu kecil dan pasir lebih berat berbanding tanah liat dan humus, maka bahan tersebut mendap di lapisan paling bawah."
+    },
+    {
+      "id": "SAK-061",
+      "tahap": 1,
+      "soalan": "Mengapakah air mengalir sangat laju melalui tanah pasir?",
+      "pilihan": [
+        "Kerana tanah pasir menyerap semua air",
+        "Kerana ruang di antara butiran pasir adalah besar",
+        "Kerana tanah pasir tidak mempunyai ruang udara",
+        "Kerana tanah pasir sangat melekit"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Butiran tanah pasir bersaiz besar dan longgar, menyebabkan air mudah mengalir menerusinya."
+    },
+    {
+      "id": "SAK-062",
+      "tahap": 1,
+      "soalan": "Apakah warna biasa bagi tanah kebun yang subur?",
+      "pilihan": [
+        "Putih bersih",
+        "Merah jambu",
+        "Kehitaman atau perang gelap",
+        "Biru muda"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Tanah kebun berwarna kehitaman atau perang gelap kerana kaya dengan bahan organik yang telah mereput."
+    },
+    {
+      "id": "SAK-063",
+      "tahap": 1,
+      "soalan": "Jenis tanah manakah yang digunakan oleh tukang kraf untuk membuat labu sayong dan pasu bunga?",
+      "pilihan": [
+        "Tanah pasir",
+        "Tanah berbatu",
+        "Batu kapur",
+        "Tanah liat"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Tanah liat mudah dibentuk apabila lembap dan menjadi keras apabila dibakar, sesuai untuk pembuatan tembikar seperti labu sayong."
+    },
+    {
+      "id": "SAK-064",
+      "tahap": 1,
+      "soalan": "Apakah yang keluar dalam bentuk gelembung apabila air dituangkan ke atas tanah kering?",
+      "pilihan": [
+        "Udara yang terperangkap di dalam tanah",
+        "Asap api",
+        "Garam halus",
+        "Minyak tanah"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Gelembung udara yang keluar membuktikan bahawa terdapat udara di dalam ruang-ruang di antara butiran tanah."
+    },
+    {
+      "id": "SAK-065",
+      "tahap": 1,
+      "soalan": "Pokok manakah yang tumbuh subur di kawasan tanah pasir?",
+      "pilihan": [
+        "Pokok bakau berlumpur",
+        "Pokok padi dan teratai",
+        "Pokok kiambang",
+        "Pokok kaktus dan pokok kelapa"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Pokok kelapa di tepi pantai dan pokok kaktus di kawasan kering sesuai hidup di tanah pasir yang tidak bertakung air."
+    },
+    {
+      "id": "SAK-066",
+      "tahap": 1,
+      "soalan": "Di manakah udara boleh ditemukan?",
+      "pilihan": [
+        "Di dalam peti sejuk sahaja",
+        "Di sekeliling kita, di dalam air, dan di dalam tanah",
+        "Di dalam bilik tidur sahaja",
+        "Di atas pokok sahaja"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Udara terdapat di mana-mana sahaja di sekeliling kita, termasuk terlarut di dalam air dan di ruang antara butiran tanah."
+    },
+    {
+      "id": "SAK-067",
+      "tahap": 1,
+      "soalan": "Apakah gas di dalam udara yang diperlukan oleh manusia dan haiwan untuk bernafas?",
+      "pilihan": [
+        "Wap minyak",
+        "Oksigen",
+        "Asap kenderaan",
+        "Debu halus"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Udara mengandungi pelbagai gas termasuk oksigen yang sangat penting untuk pernafasan semua hidupan."
+    },
+    {
+      "id": "SAK-068",
+      "tahap": 1,
+      "soalan": "Mengapakah kita tidak dapat melihat udara tetapi tahu udara itu wujud?",
+      "pilihan": [
+        "Kerana udara berbunyi seperti loceng setiap masa",
+        "Kerana udara keras seperti kayu",
+        "Kerana udara berwarna merah terang",
+        "Kerana kita dapat merasai tiupan angin dan melihat kesannya"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Udara tidak berwarna dan tidak dapat dilihat, tetapi kewujudannya dapat dirasai apabila angin bertiup."
+    },
+    {
+      "id": "SAK-069",
+      "tahap": 1,
+      "soalan": "Manakah antara berikut menunjukkan kesan baik tiupan angin kepada manusia?",
+      "pilihan": [
+        "Menerbangkan bumbung rumah",
+        "Merosakkan tanaman di kebun",
+        "Menumbangkan pokok-pokok besar",
+        "Mengeringkan pakaian yang basah di ampaian"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Angin yang bertiup lembut membantu mengeringkan pakaian, menggerakkan kapal layar, dan memutarkan kincir angin."
+    },
+    {
+      "id": "SAK-070",
+      "tahap": 1,
+      "soalan": "Apakah bahaya angin ribut yang bertiup terlalu kencang?",
+      "pilihan": [
+        "Boleh menumbangkan pokok dan merosakkan bumbung rumah",
+        "Menjadikan cuaca sangat cerah",
+        "Membantu nelayan mendayung dengan tenang",
+        "Menyejukkan minuman panas dengan selamat"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Angin kencang seperti ribut dan taufan sangat berbahaya kerana boleh merosakkan harta benda serta mengancam nyawa."
+    },
+    {
+      "id": "SAK-071",
+      "tahap": 1,
+      "soalan": "Alat manakah yang menggunakan tenaga angin untuk mengisar bijirin atau menjana elektrik?",
+      "pilihan": [
+        "Kincir angin",
+        "Seterika",
+        "Dapur gas",
+        "Cerek elektrik"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Kincir angin mempunyai bilah besar yang berputar apabila ditiup angin untuk menghasilkan tenaga."
+    },
+    {
+      "id": "SAK-072",
+      "tahap": 1,
+      "gambar": "sains_kitaran_air",
+      "soalan": "Berdasarkan rajah kitaran air di atas, apakah yang berlaku apabila cahaya Matahari memanaskan air laut?",
+      "pilihan": [
+        "Air laut menyejat naik ke udara sebagai wap air",
+        "Air laut bertukar menjadi batu",
+        "Air laut hilang buat selama-lamanya",
+        "Air laut menjadi semakin sejuk dan membeku"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Haba daripada Matahari memanaskan air di permukaan laut dan sungai lalu menyejat menjadi wap air yang naik ke langit."
+    },
+    {
+      "id": "SAK-073",
+      "tahap": 1,
+      "gambar": "sains_kitaran_air",
+      "soalan": "Berdasarkan rajah kitaran air di atas, apakah yang terbentuk apabila wap air yang naik tinggi ke langit menjadi sejuk?",
+      "pilihan": [
+        "Awan",
+        "Pasir pantai",
+        "Batu kerikil",
+        "Tanah liat"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Wap air yang naik tinggi akan menyejuk dan berkumpul membentuk titisan-titisan air halus yang kelihatan sebagai awan."
+    },
+    {
+      "id": "SAK-074",
+      "tahap": 1,
+      "gambar": "sains_kitaran_air",
+      "soalan": "Berdasarkan rajah kitaran air di atas, ke manakah air hujan mengalir selepas jatuh ke bukit dan daratan?",
+      "pilihan": [
+        "Masuk ke dalam Matahari",
+        "Berhenti di puncak gunung",
+        "Terbang terus ke Bulan",
+        "Mengalir melalui sungai kembali ke laut"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Kitaran air berlaku secara berterusan apabila air hujan mengalir semula ke sungai dan laut untuk disejat sekali lagi."
+    },
+    {
+      "id": "SAK-075",
+      "tahap": 1,
+      "soalan": "Apakah fenomena lengkungan tujuh warna yang kadangkala kelihatan di langit selepas hujan renyai ketika Matahari bersinar?",
+      "pilihan": [
+        "Gerhana",
+        "Tahi bintang",
+        "Komet",
+        "Pelangi"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Pelangi terbentuk apabila cahaya Matahari dibiaskan dan dipantulkan oleh titisan air hujan di udara."
+    },
+    {
+      "id": "SAK-076",
+      "tahap": 1,
+      "soalan": "Apakah yang diperlukan oleh hidupan di dalam air seperti ikan untuk bernafas?",
+      "pilihan": [
+        "Pasir halus",
+        "Udara yang terlarut di dalam air",
+        "Batu di dasar sungai",
+        "Cahaya lampu suluh"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Ikan menggunakan insang untuk menyerap oksigen yang terlarut di dalam air."
+    },
+    {
+      "id": "SAK-077",
+      "tahap": 1,
+      "soalan": "Bagaimanakah layang-layang dapat kekal terbang tinggi di udara?",
+      "pilihan": [
+        "Ditiup oleh asap kereta",
+        "Diikat dengan tali besi berat",
+        "Ditarik oleh cahaya Bulan",
+        "Ditolak oleh angin yang bergerak"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Angin yang bergerak menghasilkan daya tolakan ke atas permukaan layang-layang sehingga membolehkannya terbang."
+    },
+    {
+      "id": "SAK-078",
+      "tahap": 1,
+      "soalan": "Apakah yang berlaku kepada lopak air di jalan raya selepas cuaca panas terik?",
+      "pilihan": [
+        "Air lopak menyejat menjadi wap air lalu kering",
+        "Air lopak bertambah dalam",
+        "Air lopak bertukar menjadi batu",
+        "Air lopak bertukar menjadi tanah liat"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Haba Matahari menyebabkan air di dalam lopak tersejat ke udara sehingga lopak menjadi kering."
+    },
+    {
+      "id": "SAK-079",
+      "tahap": 1,
+      "soalan": "Apakah nama bayu lembut yang bertiup pada waktu siang dari arah laut ke darat?",
+      "pilihan": [
+        "Angin puting beliung",
+        "Jerebu",
+        "Bayu laut",
+        "Ribut taufan"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Bayu laut ialah angin sepoi-sepoi yang bertiup dari laut menuju ke pantai pada waktu siang."
+    },
+    {
+      "id": "SAK-080",
+      "tahap": 1,
+      "soalan": "Mengapakah kitaran air semula jadi sangat penting kepada hidupan di Bumi?",
+      "pilihan": [
+        "Menjadikan waktu malam lebih panjang",
+        "Menjadikan semua sungai kering kontang",
+        "Menghalang tumbuhan daripada membesar",
+        "Membekalkan sumber air bersih secara berterusan kepada semua hidupan"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Tanpa kitaran air, sungai dan tasik akan kekeringan dan semua hidupan akan kekurangan bekalan air."
+    },
+    {
+      "id": "SAK-081",
+      "tahap": 1,
+      "soalan": "Apakah yang membekalkan cahaya dan haba semula jadi kepada Bumi pada waktu siang?",
+      "pilihan": [
+        "Matahari",
+        "Bintang kecil",
+        "Bulan",
+        "Lampu jalan"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Matahari ialah sumber utama cahaya dan haba yang memanaskan Bumi serta membolehkan tumbuhan membuat makanan."
+    },
+    {
+      "id": "SAK-082",
+      "tahap": 1,
+      "soalan": "Mengapakah kita tidak dapat melihat bintang-bintang di langit pada waktu siang?",
+      "pilihan": [
+        "Kerana cahaya Matahari yang sangat terang mengatasi cahaya bintang",
+        "Kerana bintang-bintang jatuh ke laut pada waktu siang",
+        "Kerana Bulan memakan semua bintang",
+        "Kerana bintang-bintang tidur pada waktu siang"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Bintang sentiasa berada di langit, tetapi cahaya Matahari pada waktu siang terlalu terang sehingga bintang tidak kelihatan."
+    },
+    {
+      "id": "SAK-083",
+      "tahap": 1,
+      "gambar": "sains_sistem_suria",
+      "soalan": "Berdasarkan rajah Sistem Suria di atas, planet ke berapakah Bumi dari Matahari?",
+      "pilihan": [
+        "Planet kelima",
+        "Planet kedua",
+        "Planet pertama",
+        "Planet ketiga"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Bumi ialah planet ketiga dari Matahari selepas Utarid (pertama) dan Zuhrah (kedua)."
+    },
+    {
+      "id": "SAK-084",
+      "tahap": 1,
+      "gambar": "sains_sistem_suria",
+      "soalan": "Berdasarkan rajah Sistem Suria di atas, apakah nama planet kedua dari Matahari yang terletak di antara Utarid dengan Bumi?",
+      "pilihan": [
+        "Marikh",
+        "Zuhal",
+        "Zuhrah",
+        "Neptun"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Zuhrah ialah planet kedua dari Matahari dan kelihatan sangat cerah di langit sebelum subuh atau selepas senja."
+    },
+    {
+      "id": "SAK-085",
+      "tahap": 1,
+      "gambar": "sains_sistem_suria",
+      "soalan": "Berdasarkan rajah Sistem Suria di atas, apakah nama planet ketujuh yang terletak di antara Zuhal dengan Neptun?",
+      "pilihan": [
+        "Utarid",
+        "Marikh",
+        "Zuhrah",
+        "Uranus"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Uranus ialah planet ketujuh dari Matahari yang berwarna biru kehijauan dan sangat sejuk."
+    },
+    {
+      "id": "SAK-086",
+      "tahap": 1,
+      "soalan": "Bagaimanakah Bulan kelihatan bercahaya terang pada waktu malam?",
+      "pilihan": [
+        "Bulan dipasang lampu elektrik",
+        "Bulan mempunyai api di dalamnya",
+        "Bulan memancarkan cahaya sendiri seperti bintang",
+        "Bulan memantulkan cahaya daripada Matahari"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Bulan tidak menghasilkan cahaya sendiri; permukaan Bulan memantulkan cahaya Matahari ke arah Bumi."
+    },
+    {
+      "id": "SAK-087",
+      "tahap": 1,
+      "gambar": "sains_arah_bayang",
+      "soalan": "Berdasarkan rajah kedudukan Matahari bernombor 3 di atas, ke arah manakah Matahari terbenam pada waktu senja?",
+      "pilihan": [
+        "Utara",
+        "Selatan",
+        "Barat",
+        "Timur"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Matahari terbit di sebelah Timur pada waktu pagi dan terbenam di sebelah Barat pada waktu petang."
+    },
+    {
+      "id": "SAK-088",
+      "tahap": 1,
+      "soalan": "Apakah bentuk planet Bumi kita?",
+      "pilihan": [
+        "Sfera (bulat seperti bola)",
+        "Segi empat sama",
+        "Segi tiga rata",
+        "Leper seperti pinggan"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Bumi berbentuk sfera seperti sebiji bola yang sedikit leper di bahagian kutub."
+    },
+    {
+      "id": "SAK-089",
+      "tahap": 1,
+      "soalan": "Mengapakah kita dilarang memandang terus ke arah Matahari dengan mata kasar?",
+      "pilihan": [
+        "Cahaya Matahari yang sangat terang boleh merosakkan mata",
+        "Matahari akan segera terbenam",
+        "Cahaya Matahari tidak kelihatan",
+        "Matahari akan bertukar warna menjadi biru"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Sinaran cahaya Matahari yang amat kuat boleh mencederakan mata dan menyebabkan kerosakan penglihatan kekal."
+    },
+    {
+      "id": "SAK-090",
+      "tahap": 1,
+      "soalan": "Apakah objek di langit pada waktu malam yang kelihatan seperti sabit nipis pada awal bulan Qamari?",
+      "pilihan": [
+        "Bulan sabit",
+        "Matahari",
+        "Awan kumulus",
+        "Pelangi"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Bulan sabit kelihatan melengkung nipis di langit barat sejurus selepas Matahari terbenam."
+    },
+    {
+      "id": "SAK-091",
+      "tahap": 2,
+      "gambar": "sains_siang_malam",
+      "soalan": "Berdasarkan rajah putaran Bumi di atas, dari arah manakah ke arah manakah Bumi berputar pada paksinya?",
+      "pilihan": [
+        "Dari Barat ke Timur",
+        "Dari Utara ke Selatan",
+        "Dari Selatan ke Utara",
+        "Dari Timur ke Barat"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Bumi berputar pada paksinya dari Barat ke Timur (lawan arah jam jika dilihat dari Kutub Utara), menyebabkan Matahari kelihatan terbit di Timur."
+    },
+    {
+      "id": "SAK-092",
+      "tahap": 2,
+      "gambar": "sains_arah_bayang",
+      "soalan": "Berdasarkan rajah bayang-bayang pokok di atas, ke arah manakah bayang-bayang pokok menghala pada waktu pagi ketika Matahari berada di sebelah Timur (bernombor 1)?",
+      "pilihan": [
+        "Ke arah Timur",
+        "Ke arah Barat",
+        "Ke arah atas langit",
+        "Ke arah Utara"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Bayang-bayang sentiasa terbentuk di arah yang bertentangan dengan sumber cahaya; apabila Matahari di Timur, bayang-bayang menghala ke Barat."
+    },
+    {
+      "id": "SAK-093",
+      "tahap": 2,
+      "gambar": "sains_arah_bayang",
+      "soalan": "Berdasarkan rajah di atas, bilakah panjang bayang-bayang sebatang pokok adalah paling pendek?",
+      "pilihan": [
+        "Pada waktu subuh",
+        "Pada lewat petang (6.00 petang)",
+        "Pada waktu tengah hari (12.30 tengah hari)",
+        "Pada awal pagi (7.30 pagi)"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Pada waktu tengah hari, Matahari berada tegak di atas kepala sehingga menghasilkan bayang-bayang yang paling pendek."
+    },
+    {
+      "id": "SAK-094",
+      "tahap": 2,
+      "soalan": "Manakah antara berikut bukan kesan daripada putaran Bumi pada paksinya?",
+      "pilihan": [
+        "Kejadian empat musim di kawasan beriklim sederhana",
+        "Kejadian siang dan malam",
+        "Perubahan panjang dan arah bayang-bayang",
+        "Kedudukan Matahari kelihatan berubah-ubah sepanjang hari"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Kejadian empat musim disebabkan oleh peredaran Bumi mengelilingi Matahari pada paksi yang condong, bukan putaran harian Bumi."
+    },
+    {
+      "id": "SAK-095",
+      "tahap": 2,
+      "soalan": "Apakah nama laluan khayalan berbentuk elips yang dilalui oleh Bumi ketika beredar mengelilingi Matahari?",
+      "pilihan": [
+        "Meridian",
+        "Orbit",
+        "Paksi",
+        "Khatulistiwa"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Setiap planet beredar mengelilingi Matahari mengikut laluan masing-masing yang dikenali sebagai orbit."
+    },
+    {
+      "id": "SAK-096",
+      "tahap": 2,
+      "soalan": "Apakah yang akan berlaku sekiranya Bumi tidak mempunyai daya tarikan graviti?",
+      "pilihan": [
+        "Siang dan malam berhenti berlaku",
+        "Semua objek dan udara di Bumi akan terapung ke angkasa lepas",
+        "Semua objek menjadi semakin berat",
+        "Air sungai mengalir lebih laju ke laut"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Daya tarikan graviti Bumi memastikan semua objek, air lautan, dan lapisan atmosfera kekal berada di permukaan Bumi."
+    },
+    {
+      "id": "SAK-097",
+      "tahap": 2,
+      "soalan": "Mengapakah sebiji bola yang dilambung tinggi ke udara akan jatuh semula ke tanah?",
+      "pilihan": [
+        "Kerana angin meniup bola ke bawah",
+        "Kerana bola itu mempunyai enjin di dalamnya",
+        "Kerana ditarik oleh daya tarikan graviti Bumi",
+        "Kerana cahaya Matahari menekan bola"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Daya tarikan graviti Bumi sentiasa menarik semua objek ke arah pusat Bumi."
+    },
+    {
+      "id": "SAK-098",
+      "tahap": 2,
+      "soalan": "Mengapakah penduduk di Malaysia mengalami waktu siang manakala penduduk di negara yang bertentangan kedudukannya di Bumi mengalami waktu malam?",
+      "pilihan": [
+        "Kerana Bulan menyinari negara lain pada waktu siang",
+        "Kerana Matahari bergerak mengelilingi Malaysia",
+        "Kerana awan menutup seluruh negara lain",
+        "Kerana Bumi berbentuk sfera dan berputar pada paksinya"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Bumi yang berbentuk sfera hanya menerima cahaya Matahari pada separuh bahagian yang menghadap Matahari pada satu-satu masa."
+    },
+    {
+      "id": "SAK-099",
+      "tahap": 2,
+      "soalan": "Apakah arah peredaran Bumi mengelilingi Matahari jika dilihat dari atas Kutub Utara?",
+      "pilihan": [
+        "Lawan arah jam",
+        "Bergerak ke atas dan ke bawah",
+        "Tidak bergerak",
+        "Mengikut arah jam"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Bumi berputar pada paksinya dan beredar mengelilingi Matahari dalam arah lawan jam."
+    },
+    {
+      "id": "SAK-100",
+      "tahap": 2,
+      "soalan": "Berapakah sudut kecondongan paksi Bumi?",
+      "pilihan": [
+        "90 darjah",
+        "45 darjah",
+        "0 darjah",
+        "23.5 darjah"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Paksi Bumi condong sebanyak 23.5 darjah daripada garis tegak satah orbitnya mengelilingi Matahari."
+    },
+    {
+      "id": "SAK-101",
+      "tahap": 2,
+      "soalan": "Mengapakah kita tidak berasa pening walaupun Bumi sedang berputar dengan sangat laju?",
+      "pilihan": [
+        "Kerana Bumi berputar sekali dalam setahun",
+        "Kerana Bumi berhenti berputar pada waktu malam",
+        "Kerana kita, udara, dan semua objek di Bumi turut berputar bersama-sama pada kelajuan yang malar",
+        "Kerana graviti menghentikan putaran kita"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Semua benda di permukaan Bumi termasuk atmosfera bergerak bersama-sama Bumi pada kelajuan tetap."
+    },
+    {
+      "id": "SAK-102",
+      "tahap": 2,
+      "soalan": "Apakah yang berlaku setiap 4 tahun sekali dalam kalendar Masihi bagi menggenapkan baki ¼ hari peredaran Bumi?",
+      "pilihan": [
+        "Satu hari menjadi 48 jam",
+        "Bulan Disember mempunyai 35 hari",
+        "Tahun lompat dengan 366 hari (bulan Februari mempunyai 29 hari)",
+        "Bumi berhenti beredar selama sehari"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Baki ¼ hari setiap tahun terkumpul menjadi 1 hari penuh selepas 4 tahun, menghasilkan tahun lompat yang mempunyai 366 hari."
+    },
+    {
+      "id": "SAK-103",
+      "tahap": 2,
+      "soalan": "Jika bayang-bayang tiang bendera di sekolah menghala ke arah Timur, pukul berapakah anggaran waktu ketika itu?",
+      "pilihan": [
+        "8.00 pagi",
+        "4.30 petang",
+        "12.00 tengah hari",
+        "10.00 malam"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Pada waktu petang, Matahari berada di sebelah Barat, maka bayang-bayang tiang bendera menghala ke arah Timur."
+    },
+    {
+      "id": "SAK-104",
+      "tahap": 2,
+      "soalan": "Mengapakah angkasawan di dalam stesen angkasa lepas kelihatan terapung-apung?",
+      "pilihan": [
+        "Kerana mereka berada di atas permukaan Matahari",
+        "Kerana angkasawan memakai kasut magnet khas",
+        "Kerana keadaan mikrograviti di orbit angkasa lepas",
+        "Kerana tiada udara di dalam stesen angkasa"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Di orbit angkasa lepas, kesan tarikan graviti adalah sangat lemah (mikrograviti) menyebabkan angkasawan terapung."
+    },
+    {
+      "id": "SAK-105",
+      "tahap": 2,
+      "soalan": "Apakah kejadian yang berlaku apabila bahagian Bumi yang gelap mula berputar menghadap ke arah Matahari?",
+      "pilihan": [
+        "Gerhana Bulan berlaku",
+        "Waktu malam bertukar menjadi siang",
+        "Bulan purnama terbit",
+        "Waktu siang bertukar menjadi malam"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Putaran Bumi secara berterusan menyebabkan kawasan yang gelap perlahan-lahan memasuki kawasan cerah yang disinari Matahari."
+    },
+    {
+      "id": "SAK-106",
+      "tahap": 2,
+      "gambar": "sains_sistem_suria",
+      "soalan": "Berdasarkan rajah Sistem Suria di atas, manakah antara berikut merupakan empat planet berbatu (planet dalam) yang paling hampir dengan Matahari?",
+      "pilihan": [
+        "Utarid, Zuhrah, Bumi, dan Marikh",
+        "Bumi, Marikh, Musytari, dan Zuhal",
+        "Musytari, Zuhal, Uranus, dan Neptun",
+        "Utarid, Bumi, Uranus, dan Neptun"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Empat planet pertama (Utarid, Zuhrah, Bumi, Marikh) mempunyai permukaan berbatu pepejal, manakala empat planet luar ialah planet gergasi."
+    },
+    {
+      "id": "SAK-107",
+      "tahap": 2,
+      "gambar": "sains_sistem_suria",
+      "soalan": "Berdasarkan rajah Sistem Suria di atas, planet manakah yang mengambil masa paling singkat untuk membuat satu peredaran lengkap mengelilingi Matahari?",
+      "pilihan": [
+        "Musytari",
+        "Utarid",
+        "Bumi",
+        "Neptun"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Utarid mempunyai orbit paling kecil dan paling dekat dengan Matahari, mengambil masa 88 hari Bumi sahaja untuk melengkapkan satu orbit."
+    },
+    {
+      "id": "SAK-108",
+      "tahap": 2,
+      "soalan": "Bagaimanakah suhu permukaan planet berubah apabila jaraknya semakin jauh dari Matahari?",
+      "pilihan": [
+        "Suhu semua planet adalah sama",
+        "Suhu planet menjadi semakin panas terik",
+        "Suhu planet secara umumnya semakin rendah (sejuk)",
+        "Planet paling jauh menjadi bintang"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Semakin jauh sesuatu planet dari Matahari, semakin kurang haba yang diterima menjadikan suhunya sangat sejuk (kecuali Zuhrah yang memerangkap haba)."
+    },
+    {
+      "id": "SAK-109",
+      "tahap": 2,
+      "soalan": "Apakah perbezaan antara meteoroid, meteor, dengan meteorit?",
+      "pilihan": [
+        "Meteoroid ialah bintang, meteor ialah planet, dan meteorit ialah bulan",
+        "Ketiga-tiganya ialah nama bagi galaksi yang berbeza",
+        "Meteoroid berada di dalam laut, manakala meteorit berada di Matahari",
+        "Meteoroid di angkasa, meteor terbakar di atmosfera, dan meteorit jatuh ke permukaan Bumi"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Batuan angkasa dipanggil meteoroid di angkasa lepas, menjadi meteor apabila terbakar di atmosfera, dan disebut meteorit jika sempat menghentam Bumi."
+    },
+    {
+      "id": "SAK-110",
+      "tahap": 2,
+      "soalan": "Apakah nama jasad kecil berais dan berdebu yang beredar mengelilingi Matahari dalam orbit lonjong serta mempunyai ekor bercahaya apabila menghampiri Matahari?",
+      "pilihan": [
+        "Asteroid",
+        "Satelit",
+        "Buruj",
+        "Komet"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Komet terdiri daripada ais, gas beku, dan debu; apabila menghampiri Matahari, aisnya memanas lalu membentuk ekor panjang yang sentiasa menjauhi Matahari."
+    },
+    {
+      "id": "SAK-111",
+      "tahap": 2,
+      "soalan": "Apakah nama komet terkenal yang boleh dilihat dari Bumi setiap 75 hingga 76 tahun sekali?",
+      "pilihan": [
+        "Komet Halley",
+        "Komet Zuhal",
+        "Komet Bima Sakti",
+        "Komet Orion"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Komet Halley ialah komet berkala yang paling terkenal dan dijangka muncul semula menghampiri Bumi pada tahun 2061."
+    },
+    {
+      "id": "SAK-112",
+      "tahap": 2,
+      "soalan": "Planet manakah yang berputar pada sisinya (kecondongan paksi hampir 98 darjah) sehingga kelihatan seperti bergolek di dalam orbitnya?",
+      "pilihan": [
+        "Marikh",
+        "Utarid",
+        "Zuhrah",
+        "Uranus"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Uranus mempunyai kecondongan paksi yang sangat ekstrem menyebabkan kutubnya menghadap ke arah Matahari secara bergilir."
+    },
+    {
+      "id": "SAK-113",
+      "tahap": 2,
+      "soalan": "Planet manakah di dalam Sistem Suria yang berputar mengikut arah jam (dari Timur ke Barat), berlawanan dengan kebanyakan planet lain?",
+      "pilihan": [
+        "Bumi",
+        "Zuhrah",
+        "Marikh",
+        "Musytari"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Zuhrah berputar sangat perlahan dari Timur ke Barat, menyebabkan Matahari di Zuhrah kelihatan terbit di sebelah Barat."
+    },
+    {
+      "id": "SAK-114",
+      "tahap": 2,
+      "soalan": "Apakah yang berlaku pada permukaan Bumi jika sebuah meteorit bersaiz besar menghentamnya?",
+      "pilihan": [
+        "Air laut bertukar menjadi air tawar",
+        "Orbit Bumi berpindah ke luar Sistem Suria",
+        "Terbentuknya kawah hentaman yang besar",
+        "Terbentuknya pelangi kekal"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Hentaman meteorit besar membentuk lekukan bulat yang dalam di permukaan Bumi yang dipanggil kawah."
+    },
+    {
+      "id": "SAK-115",
+      "tahap": 2,
+      "soalan": "Susun planet berikut mengikut urutan saiz daripada yang paling kecil kepada yang paling besar:",
+      "pilihan": [
+        "Musytari, Bumi, Marikh, Utarid",
+        "Bumi, Utarid, Musytari, Marikh",
+        "Marikh, Musytari, Utarid, Bumi",
+        "Utarid, Marikh, Bumi, Musytari"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Utarid ialah planet paling kecil, diikuti Marikh, kemudian Bumi, manakala Musytari ialah planet terbesar dalam Sistem Suria."
+    },
+    {
+      "id": "SAK-116",
+      "tahap": 2,
+      "soalan": "Mengapakah Zuhal dapat terapung jika diletakkan di dalam lautan air yang cukup besar secara teori?",
+      "pilihan": [
+        "Kerana gelangnya diperbuat daripada plastik",
+        "Kerana Zuhal tidak mempunyai graviti",
+        "Kerana ketumpatan purata planet Zuhal lebih rendah daripada ketumpatan air",
+        "Kerana Zuhal diperbuat daripada kayu ringan"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Zuhal ialah gergasi gas yang sebahagian besarnya terdiri daripada hidrogen dan helium sehingga ketumpatannya kurang daripada air."
+    },
+    {
+      "id": "SAK-117",
+      "tahap": 2,
+      "soalan": "Apakah fungsi lapisan atmosfera Bumi terhadap meteoroid yang memasuki ruang udara kita?",
+      "pilihan": [
+        "Menarik semua meteoroid supaya jatuh ke bandar",
+        "Menjadikan meteoroid semakin besar",
+        "Membakar kebanyakan meteoroid melalui geseran udara sebelum sampai ke permukaan Bumi",
+        "Menghentikan peredaran Bulan"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Atmosfera Bumi bertindak sebagai perisai semula jadi yang melindungi hidupan daripada hentaman batuan angkasa kecil."
+    },
+    {
+      "id": "SAK-118",
+      "tahap": 2,
+      "soalan": "Apakah nama bintik ribut gergasi berwarna kemerahan yang telah bertiup beratus-ratus tahun di permukaan planet Musytari?",
+      "pilihan": [
+        "Bintik Merah Besar",
+        "Tasik Marikh",
+        "Gelang Ais",
+        "Kawah Bulan"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Bintik Merah Besar di Musytari ialah ribut antiklon gergasi yang saiznya lebih besar daripada planet Bumi."
+    },
+    {
+      "id": "SAK-119",
+      "tahap": 2,
+      "soalan": "Mengapakah Pluto tidak lagi dikelaskan sebagai planet utama sejak tahun 2006?",
+      "pilihan": [
+        "Pluto telah meletup dan hilang",
+        "Pluto bergerak masuk ke dalam Bumi",
+        "Pluto bertukar menjadi bintang",
+        "Pluto dikelaskan semula sebagai planet kerdil oleh Kesatuan Astronomi Antarabangsa"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Pluto kini dikelaskan sebagai planet kerdil kerana saiznya yang kecil dan tidak membersihkan kawasan orbitnya daripada objek lain."
+    },
+    {
+      "id": "SAK-120",
+      "tahap": 2,
+      "soalan": "Apakah yang membekalkan tenaga haba dan cahaya di dalam teras Matahari?",
+      "pilihan": [
+        "Pembakaran kayu api yang banyak",
+        "Tindak balas pelakuran nuklear gas hidrogen menjadi helium",
+        "Pancaran cahaya daripada Bumi",
+        "Geseran antara planet-planet"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Matahari menghasilkan tenaga yang amat besar melalui tindak balas pelakuran nuklear di bahagian terasnya."
+    },
+    {
+      "id": "SAK-121",
+      "tahap": 2,
+      "gambar": "sains_fasa_bulan",
+      "soalan": "Berdasarkan rajah fasa-fasa Bulan di atas, apakah nama fasa Bulan bernombor 1 apabila permukaan Bulan yang menghadap Bumi tidak disinari cahaya Matahari?",
+      "pilihan": [
+        "Anak bulan",
+        "Bulan purnama",
+        "Bulan sabit",
+        "Bulan separa"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Semasa fasa anak bulan (1 hari bulan Qamari), bahagian gelap Bulan menghadap Bumi sehingga Bulan tidak kelihatan di langit malam."
+    },
+    {
+      "id": "SAK-122",
+      "tahap": 2,
+      "gambar": "sains_fasa_bulan",
+      "soalan": "Berdasarkan rajah fasa-fasa Bulan di atas, apakah nama fasa Bulan bernombor 3 yang kelihatan seperti separuh bulatan terang?",
+      "pilihan": [
+        "Bulan purnama",
+        "Anak bulan",
+        "Bulan separa",
+        "Bulan sabit"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Bulan separa berlaku pada sekitar 7 atau 8 hari bulan Qamari apabila separuh bahagian Bulan yang menghadap Bumi disinari Matahari."
+    },
+    {
+      "id": "SAK-123",
+      "tahap": 2,
+      "gambar": "sains_fasa_bulan",
+      "soalan": "Berdasarkan rajah fasa-fasa Bulan di atas, susun urutan fasa Bulan yang betul bermula daripada anak bulan hingga bulan purnama:",
+      "pilihan": [
+        "Bulan separa, anak bulan, bulan purnama, bulan sabit, bulan hampir purnama",
+        "Anak bulan, bulan sabit, bulan separa, bulan hampir purnama, bulan purnama",
+        "Bulan purnama, bulan sabit, anak bulan, bulan separa, bulan hampir purnama",
+        "Anak bulan, bulan purnama, bulan separa, bulan sabit, bulan hampir purnama"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Bahagian bercahaya Bulan kelihatan semakin membesar daripada anak bulan (1 hari bulan) sehingga mencapai bulan purnama (15 hari bulan)."
+    },
+    {
+      "id": "SAK-124",
+      "tahap": 2,
+      "soalan": "Berapa lamakah masa yang diambil oleh Bulan untuk melengkapkan satu kitaran penuh fasa-fasa Bulan (satu bulan Qamari)?",
+      "pilihan": [
+        "7 hari",
+        "24 jam",
+        "365 hari",
+        "Sekitar 29½ hari"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Satu kitaran lengkap fasa Bulan mengambil masa kira-kira 29.5 hari, yang menjadi asas kepada kalendar Qamari (Takwim Hijrah)."
+    },
+    {
+      "id": "SAK-125",
+      "tahap": 2,
+      "soalan": "Pada hari bulan ke berapakah dalam kalendar Qamari (Hijrah) fasa Bulan purnama lazimnya berlaku?",
+      "pilihan": [
+        "1 hari bulan",
+        "28 hari bulan",
+        "14 atau 15 hari bulan",
+        "7 hari bulan"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Pada 14 dan 15 hari bulan Hijrah, Bulan berada di pertengahan kitarannya dan kelihatan bulat penuh di langit malam."
+    },
+    {
+      "id": "SAK-126",
+      "tahap": 2,
+      "soalan": "Apakah fenomena alam di lautan Bumi yang sangat dipengaruhi oleh daya tarikan graviti Bulan dan Matahari?",
+      "pilihan": [
+        "Ribut pasir",
+        "Letusan gunung berapi",
+        "Air pasang dan air surut",
+        "Hujan batu"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Tarikan graviti Bulan menarik air lautan di Bumi, menyebabkan berlakunya fenomena air pasang dan air surut setiap hari."
+    },
+    {
+      "id": "SAK-127",
+      "tahap": 2,
+      "soalan": "Mengapakah permukaan Bulan yang menghadap ke arah Bumi sentiasa merupakan bahagian yang sama?",
+      "pilihan": [
+        "Kerana Bulan melekat pada langit malam",
+        "Kerana Bumi tidak berputar",
+        "Kerana Bulan tidak berputar langsung pada paksinya",
+        "Kerana tempoh putaran Bulan pada paksinya sama dengan tempoh peredarannya mengelilingi Bumi"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Tempoh putaran Bulan pada paksinya dan tempoh peredarannya mengelilingi Bumi kedua-duanya mengambil masa sekitar 27.3 hari (putaran segerak)."
+    },
+    {
+      "id": "SAK-128",
+      "tahap": 2,
+      "soalan": "Bagaimanakah tarikh 1 Syawal (Hari Raya Aidilfitri) atau 1 Ramadan ditentukan menggunakan fasa Bulan?",
+      "pilihan": [
+        "Dengan melihat gerhana Matahari",
+        "Dengan menunggu fasa bulan purnama penuh",
+        "Melalui cerapan anak bulan (hilal) selepas Matahari terbenam pada akhir bulan",
+        "Dengan mengira bilangan bintang di langit"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Kalendar Hijrah berasaskan peredaran Bulan mengelilingi Bumi; permulaan bulan baharu bermula selepas kemunculan anak bulan."
+    },
+    {
+      "id": "SAK-129",
+      "tahap": 2,
+      "soalan": "Apakah yang kelihatan banyak di permukaan Bulan apabila dilihat melalui teleskop?",
+      "pilihan": [
+        "Awan hujan tebal",
+        "Lautan biru dan hutan hujan",
+        "Sungai yang mengalir deras",
+        "Kawah-kawah besar dan kawasan berbatu"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Permukaan Bulan dipenuhi kawah akibat hentaman meteoroid kerana Bulan tidak mempunyai lapisan atmosfera untuk membakar batuan angkasa."
+    },
+    {
+      "id": "SAK-130",
+      "tahap": 2,
+      "soalan": "Mengapakah tidak ada bunyi dapat didengari di permukaan Bulan?",
+      "pilihan": [
+        "Kerana suhu Bulan sangat panas",
+        "Kerana graviti Bulan terlalu kuat",
+        "Kerana Bulan tiada udara (hampagas) untuk memindahkan gelombang bunyi",
+        "Kerana Bulan sentiasa gelap"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Gelombang bunyi memerlukan medium seperti udara untuk merambat; oleh sebab Bulan tiada atmosfera, bunyi tidak dapat bergerak."
+    },
+    {
+      "id": "SAK-131",
+      "tahap": 2,
+      "gambar": "sains_buruj_biduk",
+      "soalan": "Berdasarkan rajah buruj di atas yang berbentuk seperti gayung atau senduk dan menunjuk ke arah Utara (U), apakah nama buruj tersebut?",
+      "pilihan": [
+        "Buruj Biduk",
+        "Buruj Pari",
+        "Buruj Skorpio",
+        "Buruj Belantik"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Buruj Biduk terdiri daripada 7 bintang terang yang membentuk corak senduk dan menunjuk ke arah Utara."
+    },
+    {
+      "id": "SAK-132",
+      "tahap": 2,
+      "gambar": "sains_buruj_belantik",
+      "soalan": "Berdasarkan rajah gugusan bintang di atas yang menyerupai seorang pemburu bertali pinggang tiga bintang, apakah nama buruj tersebut?",
+      "pilihan": [
+        "Buruj Pari",
+        "Buruj Skorpio",
+        "Buruj Biduk",
+        "Buruj Belantik"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Buruj Belantik (Orion) mudah dikenali melalui tiga bintang terang yang tersusun sebaris membentuk tali pinggang pemburu."
+    },
+    {
+      "id": "SAK-133",
+      "tahap": 2,
+      "soalan": "Buruj manakah yang mempunyai corak seperti kala jengking dengan ekor melengkung di langit malam?",
+      "pilihan": [
+        "Buruj Skorpio",
+        "Buruj Belantik",
+        "Buruj Biduk",
+        "Buruj Pari"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Buruj Skorpio menyerupai seekor kala jengking dan boleh dilihat di langit malam pada pertengahan tahun."
+    },
+    {
+      "id": "SAK-134",
+      "tahap": 2,
+      "soalan": "Bagaimanakah pelayar dan pengembara pada zaman dahulu menggunakan buruj?",
+      "pilihan": [
+        "Sebagai penunjuk arah mata angin ketika belayar di laut pada waktu malam",
+        "Untuk menyalakan api di atas kapal",
+        "Untuk memancing ikan di dasar laut",
+        "Untuk mengukur kedalaman air laut"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Sebelum terciptanya kompas moden dan sistem GPS, pelayar berpandukan kedudukan buruj untuk menentukan arah Utara dan Selatan."
+    },
+    {
+      "id": "SAK-135",
+      "tahap": 2,
+      "soalan": "Selain menjadi penunjuk arah, apakah kegunaan buruj kepada petani pada zaman dahulu?",
+      "pilihan": [
+        "Untuk menyiram pokok secara automatik",
+        "Sebagai petunjuk musim untuk memulakan aktiviti menanam dan menuai hasil tanaman",
+        "Untuk menghalau serangga perosak di sawah",
+        "Untuk membajak tanah dengan cepat"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Kemunculan buruj tertentu pada bulan-bulan tertentu membantu petani meramal perubahan musim hujan dan musim menuai."
+    },
+    {
+      "id": "SAK-136",
+      "tahap": 2,
+      "gambar": "sains_buruj_biduk",
+      "soalan": "Jika seorang pengembara melihat Buruj Biduk di hadapannya pada waktu malam, arah manakah yang terletak di sebelah kanannya?",
+      "pilihan": [
+        "Selatan",
+        "Timur",
+        "Utara",
+        "Barat"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Buruj Biduk menunjuk ke arah Utara; apabila menghadap ke Utara, arah Timur berada di sebelah kanan dan Barat di sebelah kiri."
+    },
+    {
+      "id": "SAK-137",
+      "tahap": 2,
+      "gambar": "sains_buruj_pari",
+      "soalan": "Berapakah bilangan bintang utama paling terang yang membentuk corak layang-layang pada Buruj Pari?",
+      "pilihan": [
+        "12 bintang",
+        "4 bintang",
+        "7 bintang",
+        "10 bintang"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Buruj Pari dibentuk oleh empat bintang utama yang terang dalam susunan palang atau layang-layang."
+    },
+    {
+      "id": "SAK-138",
+      "tahap": 2,
+      "gambar": "sains_buruj_belantik",
+      "soalan": "Ke arah manakah bahagian kepala pemburu pada Buruj Belantik menunjuk?",
+      "pilihan": [
+        "Arah Selatan",
+        "Arah Timur",
+        "Arah Barat",
+        "Arah Utara"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Buruj Belantik terletak berhampiran garisan khatulistiwa langit dengan bahagian kepalanya menunjuk ke arah Utara."
+    },
+    {
+      "id": "SAK-139",
+      "tahap": 2,
+      "soalan": "Mengapakah buruj-buruj tertentu kelihatan muncul pada bulan yang berbeza sepanjang tahun?",
+      "pilihan": [
+        "Kerana putaran Bumi berhenti setiap enam bulan",
+        "Kerana Bumi beredar mengelilingi Matahari mengikut orbitnya",
+        "Kerana bintang-bintang bertukar tempat setiap minggu",
+        "Kerana Bulan menolak bintang ke galaksi lain"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Peredaran Bumi mengelilingi Matahari menyebabkan bahagian langit malam yang menghadap Bumi berubah mengikut bulan."
+    },
+    {
+      "id": "SAK-140",
+      "tahap": 2,
+      "soalan": "Apakah nama bintang paling terang di langit malam yang sering dicari menggunakan panduan tali pinggang Buruj Belantik?",
+      "pilihan": [
+        "Bintang Kutub",
+        "Matahari",
+        "Planet Zuhrah",
+        "Bintang Sirius"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Garisan tiga bintang tali pinggang Buruj Belantik jika dipanjangkan ke bawah akan menunjuk ke arah Bintang Sirius yang sangat terang."
+    },
+    {
+      "id": "SAK-141",
+      "tahap": 2,
+      "gambar": "sains_gerhana_bulan",
+      "soalan": "Berdasarkan rajah Gerhana Bulan di atas, apakah sifat cahaya yang menyebabkan terbentuknya bayang-bayang Bumi ke atas Bulan?",
+      "pilihan": [
+        "Cahaya bergerak dalam bentuk zig-zag",
+        "Cahaya boleh membengkok mengelilingi Bumi",
+        "Cahaya bergerak lurus dan tidak dapat menembusi objek legap",
+        "Cahaya boleh menembusi batu dan tanah"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Gerhana membuktikan dua sifat cahaya: cahaya bergerak dalam garis lurus dan tidak dapat menembusi objek legap seperti Bumi dan Bulan."
+    },
+    {
+      "id": "SAK-142",
+      "tahap": 2,
+      "gambar": "sains_gerhana_bulan",
+      "soalan": "Berdasarkan rajah di atas, semasa fasa Bulan yang manakah fenomena Gerhana Bulan boleh berlaku?",
+      "pilihan": [
+        "Bulan purnama",
+        "Bulan separa",
+        "Bulan sabit",
+        "Anak bulan"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Gerhana Bulan berlaku pada waktu malam semasa fasa Bulan purnama apabila Matahari, Bumi, dan Bulan berada pada satu garis lurus."
+    },
+    {
+      "id": "SAK-143",
+      "tahap": 2,
+      "gambar": "sains_gerhana_matahari",
+      "soalan": "Berdasarkan rajah di atas, semasa fasa Bulan yang manakah fenomena Gerhana Matahari boleh berlaku?",
+      "pilihan": [
+        "Anak bulan",
+        "Bulan hampir purnama",
+        "Bulan separa akhir",
+        "Bulan purnama"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Gerhana Matahari berlaku pada waktu siang semasa fasa anak bulan apabila Bulan berada tepat di antara Matahari dan Bumi."
+    },
+    {
+      "id": "SAK-144",
+      "tahap": 2,
+      "gambar": "sains_gerhana_matahari",
+      "soalan": "Berdasarkan rajah Gerhana Matahari di atas, mengapakah kawasan yang mengalami Gerhana Matahari penuh adalah lebih kecil berbanding kawasan Gerhana Bulan?",
+      "pilihan": [
+        "Kerana Gerhana Matahari berlaku pada waktu malam",
+        "Kerana Matahari lebih kecil daripada Bulan",
+        "Kerana saiz Bulan jauh lebih kecil daripada Bumi sehingga bayang-bayang Bulan meliputi kawasan kecil sahaja",
+        "Kerana Bulan berada lebih jauh daripada Matahari"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Bulan bersaiz kira-kira satu perempat daripada diameter Bumi, maka bayang-bayang umbra Bulan yang jatuh ke Bumi adalah sempit."
+    },
+    {
+      "id": "SAK-145",
+      "tahap": 2,
+      "gambar": "sains_gerhana_bulan",
+      "soalan": "Mengapakah Bulan kadangkala kelihatan berwarna merah tembaga semasa Gerhana Bulan penuh?",
+      "pilihan": [
+        "Kerana sebahagian cahaya Matahari dibiaskan oleh atmosfera Bumi ke arah Bulan",
+        "Kerana Bulan terbakar oleh api",
+        "Kerana planet Marikh bertembung dengan Bulan",
+        "Kerana debu merah menutupi teleskop"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Atmosfera Bumi menapis cahaya biru dan membiaskan cahaya merah ke permukaan Bulan semasa Gerhana Bulan penuh."
+    },
+    {
+      "id": "SAK-146",
+      "tahap": 2,
+      "soalan": "Alat optik manakah yang digunakan oleh ahli astronomi untuk memerhatikan objek yang sangat jauh di angkasa lepas seperti planet dan galaksi?",
+      "pilihan": [
+        "Teleskop",
+        "Stetoskop",
+        "Periskop",
+        "Mikroskop"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Teleskop mengumpulkan cahaya dari angkasa untuk membesarkan imej objek jauh seperti Bulan, planet, dan nebula."
+    },
+    {
+      "id": "SAK-147",
+      "tahap": 2,
+      "soalan": "Siapakah angkasawan pertama negara Malaysia yang berlepas ke Stesen Angkasa Antarabangsa (ISS) pada tahun 2007?",
+      "pilihan": [
+        "Dato' Dr. Sheikh Muszaphar Shukor",
+        "Dato' Nicol David",
+        "Tun Dr. Mahathir Mohamad",
+        "Tunku Abdul Rahman"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Dato' Dr. Sheikh Muszaphar Shukor melakar sejarah sebagai angkasawan pertama Malaysia yang menjalankan penyelidikan sains di ISS pada Oktober 2007."
+    },
+    {
+      "id": "SAK-148",
+      "tahap": 2,
+      "soalan": "Apakah fungsi utama satelit buatan seperti siri satelit MEASAT milik Malaysia yang mengorbit Bumi?",
+      "pilihan": [
+        "Menarik asteroid supaya jatuh ke laut",
+        "Menghantar isyarat telekomunikasi, siaran televisyen, dan data ramalan cuaca",
+        "Mengawal kejadian siang dan malam",
+        "Menghalang cahaya Matahari daripada sampai ke Bumi"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Satelit buatan membantu manusia dalam bidang komunikasi, navigasi GPS, kaji cuaca, dan penderiaan jauh."
+    },
+    {
+      "id": "SAK-149",
+      "tahap": 2,
+      "soalan": "Kenderaan berkuasa tinggi manakah yang digunakan untuk melancarkan satelit dan kapal angkasa menembusi tarikan graviti Bumi?",
+      "pilihan": [
+        "Belon udara panas",
+        "Roket",
+        "Kapal selam",
+        "Kereta api laju"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Roket menghasilkan daya tujahan yang amat kuat untuk mengatasi tarikan graviti Bumi dan membawa muatan ke orbit."
+    },
+    {
+      "id": "SAK-150",
+      "tahap": 2,
+      "soalan": "Di manakah terletaknya Planetarium Negara di Malaysia yang menjadi pusat pendidikan sains angkasa untuk orang ramai?",
+      "pilihan": [
+        "Kuala Lumpur",
+        "Johor Bahru",
+        "Kota Bharu",
+        "Ipoh"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Planetarium Negara terletak di Kuala Lumpur dan dilengkapi teater angkasa serta balai cerap untuk pencerapan astronomi."
     }
   ]
 }

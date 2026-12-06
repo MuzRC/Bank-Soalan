@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="240dp"
+    android:height="160dp"
+    android:viewportWidth="240"
+    android:viewportHeight="160">
+    <path android:fillColor="#0B1120" android:pathData="M12,0 L228,0 Q240,0 240,12 L240,148 Q240,160 228,160 L12,160 Q0,160 0,148 L0,12 Q0,0 12,0 Z"/>
+    <path android:fillColor="#475569" android:pathData="M28,28 A1.5,1.5 0 1,1 28,31 A1.5,1.5 0 1,1 28,28 Z M212,35 A1.5,1.5 0 1,1 212,38 A1.5,1.5 0 1,1 212,35 Z M205,134 A1.5,1.5 0 1,1 205,137 A1.5,1.5 0 1,1 205,134 Z"/>
+    <!-- Garisan badan, tali pinggang 3 bintang & busur -->
+    <path android:strokeColor="#38BDF8" android:strokeWidth="2" android:fillColor="#00000000"
+        android:pathData="M95,36 L146,42 L130,78 L110,82 Z M110,82 L94,128 L148,124 L130,78 M110,82 L120,80 L130,78 M95,36 L68,56 L64,74 L68,94"/>
+    <!-- Bintang bahu, tali pinggang (3 bintang sebaris), kaki & busur -->
+    <path android:fillColor="#FDE047" android:pathData="M95,31 A5,5 0 1,1 95,41 A5,5 0 1,1 95,31 Z M146,37 A4.5,4.5 0 1,1 146,46 A4.5,4.5 0 1,1 146,37 Z M110,77.5 A4.5,4.5 0 1,1 110,86.5 A4.5,4.5 0 1,1 110,77.5 Z M120,75.5 A4.5,4.5 0 1,1 120,84.5 A4.5,4.5 0 1,1 120,75.5 Z M130,73.5 A4.5,4.5 0 1,1 130,82.5 A4.5,4.5 0 1,1 130,73.5 Z M94,123 A4.5,4.5 0 1,1 94,132 A4.5,4.5 0 1,1 94,123 Z M148,119 A5,5 0 1,1 148,129 A5,5 0 1,1 148,119 Z M68,52 A3.5,3.5 0 1,1 68,59 A3.5,3.5 0 1,1 68,52 Z M64,70.5 A3.5,3.5 0 1,1 64,77.5 A3.5,3.5 0 1,1 64,70.5 Z M68,90.5 A3.5,3.5 0 1,1 68,97.5 A3.5,3.5 0 1,1 68,90.5 Z"/>
+</vector>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="240dp"
+    android:height="160dp"
+    android:viewportWidth="240"
+    android:viewportHeight="160">
+    <path android:fillColor="#E0F2FE" android:pathData="M12,0 L228,0 Q240,0 240,12 L240,148 Q240,160 228,160 L12,160 Q0,160 0,148 L0,12 Q0,0 12,0 Z"/>
+    <!-- Matahari -->
+    <path android:fillColor="#FBBF24" android:pathData="M206,28 A15,15 0 1,1 206,28.1 Z"/>
+    <!-- Bukit hijau di kiri & Laut di kanan -->
+    <path android:fillColor="#22C55E" android:pathData="M0,74 Q48,74 96,126 L130,134 L130,160 L0,160 Z"/>
+    <path android:fillColor="#0284C7" android:pathData="M116,128 L240,128 L240,160 L116,160 Z"/>
+    <!-- Awan -->
+    <path android:fillColor="#94A3B8" android:pathData="M36,36 A12,12 0 0,1 58,31 A15,15 0 0,1 86,34 A11,11 0 0,1 86,54 L36,54 A10,10 0 0,1 36,36 Z"/>
+    <path android:fillColor="#FFFFFF" android:pathData="M118,32 A11,11 0 0,1 138,28 A14,14 0 0,1 164,31 A10,10 0 0,1 164,49 L118,49 A9,9 0 0,1 118,32 Z"/>
+    <!-- Hujan dari awan ke bukit -->
+    <path android:strokeColor="#0284C7" android:strokeWidth="2.5" android:strokeLineCap="round" android:pathData="M45,60 L42,68 M60,60 L57,68 M75,60 L72,68 M52,73 L49,81 M67,73 L64,81"/>
+    <!-- Penyejatan: anak panah naik dari laut -->
+    <path android:strokeColor="#F97316" android:strokeWidth="2.5" android:strokeLineCap="round" android:strokeLineJoin="round" android:fillColor="#00000000"
+        android:pathData="M162,118 L162,64 M157,70 L162,64 L167,70
+                          M192,118 L192,64 M187,70 L192,64 L197,70"/>
+    <!-- Awan bergerak ke kiri -->
+    <path android:strokeColor="#0369A1" android:strokeWidth="2.5" android:strokeLineCap="round" android:strokeLineJoin="round" android:fillColor="#00000000"
+        android:pathData="M112,40 L94,40 M99,35 L94,40 L99,45"/>
+    <!-- Aliran sungai turun ke laut -->
+    <path android:strokeColor="#38BDF8" android:strokeWidth="3.5" android:strokeLineCap="round" android:fillColor="#00000000"
+        android:pathData="M42,96 Q68,104 86,120 L114,132"/>
+</vector>

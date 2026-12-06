@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="240dp"
+    android:height="160dp"
+    android:viewportWidth="240"
+    android:viewportHeight="160">
+    <path android:fillColor="#0F172A" android:pathData="M12,0 L228,0 Q240,0 240,12 L240,148 Q240,160 228,160 L12,160 Q0,160 0,148 L0,12 Q0,0 12,0 Z"/>
+    <!-- Kon bayang Bulan jatuh ke Bumi -->
+    <path android:fillColor="#1E293B" android:pathData="M126,71 L178,78 L178,82 L126,89 Z"/>
+    <path android:strokeColor="#64748B" android:strokeWidth="1.2" android:strokeDasharray="4,3" android:pathData="M48,46 L126,71 L178,78 M48,114 L126,89 L178,82"/>
+    <!-- 1: Matahari (Kiri) -->
+    <path android:fillColor="#F59E0B" android:pathData="M44,44 A36,36 0 1,1 44,116 A36,36 0 1,1 44,44 Z"/>
+    <path android:fillColor="#FBBF24" android:pathData="M44,50 A30,30 0 1,1 44,110 A30,30 0 1,1 44,50 Z"/>
+    <!-- 2: Bulan (Tengah) -->
+    <path android:fillColor="#94A3B8" android:pathData="M126,71 A9,9 0 1,1 126,89 A9,9 0 1,1 126,71 Z"/>
+    <!-- 3: Bumi (Kanan) dengan titik bayang gelap -->
+    <path android:fillColor="#3B82F6" android:pathData="M198,58 A22,22 0 1,1 198,102 A22,22 0 1,1 198,58 Z"/>
+    <path android:fillColor="#22C55E" android:pathData="M194,65 Q204,68 202,80 Q194,80 193,72 Z M202,84 Q210,86 208,96 Q200,96 200,88 Z"/>
+    <path android:fillColor="#020617" android:pathData="M178,76 A4,4 0 1,1 178,84 A4,4 0 1,1 178,76 Z"/>
+    <!-- Label 1, 2, 3 -->
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="1.8" android:strokeLineCap="round" android:strokeLineJoin="round" android:fillColor="#00000000"
+        android:pathData="M44,128 L44,138 M41,131 L44,128
+                          M123,130 Q126,127 129,131 Q129,133 123,138 L130,138
+                          M195,128 L201,128 L198,133 Q201,133 201,136 Q198,139 195,136"/>
+</vector>

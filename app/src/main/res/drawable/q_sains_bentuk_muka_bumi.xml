@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="240dp"
+    android:height="160dp"
+    android:viewportWidth="240"
+    android:viewportHeight="160">
+    <!-- Langit -->
+    <path android:fillColor="#E0F2FE" android:pathData="M12,0 L228,0 Q240,0 240,12 L240,148 Q240,160 228,160 L12,160 Q0,160 0,148 L0,12 Q0,0 12,0 Z"/>
+    <!-- Matahari & Awan -->
+    <path android:fillColor="#FBBF24" android:pathData="M210,24 A13,13 0 1,1 210,24.1 Z"/>
+    <path android:fillColor="#FFFFFF" android:pathData="M115,28 A9,9 0 0,1 131,24 A11,11 0 0,1 151,27 A8,8 0 0,1 151,41 L115,41 A7,7 0 0,1 115,28 Z"/>
+    <!-- 1: Gunung tinggi di kiri -->
+    <path android:fillColor="#475569" android:pathData="M0,130 L42,26 L88,130 Z"/>
+    <path android:fillColor="#FFFFFF" android:pathData="M42,26 L30,55 L37,51 L42,57 L48,51 L54,55 Z"/>
+    <!-- 2: Bukit rendah & 3: Lembah -->
+    <path android:fillColor="#22C55E" android:pathData="M62,130 Q95,72 132,125 Q155,140 185,126 L240,126 L240,160 L0,160 L0,130 Z"/>
+    <!-- 5: Laut di kanan & Pantai -->
+    <path android:fillColor="#FDE047" android:pathData="M178,126 L240,126 L240,135 L172,135 Z"/>
+    <path android:fillColor="#0284C7" android:pathData="M188,132 L240,132 L240,160 L180,160 Q182,144 188,132 Z"/>
+    <!-- 4: Sungai berliku & Tasik -->
+    <path android:strokeColor="#0EA5E9" android:strokeWidth="4.5" android:strokeLineCap="round" android:fillColor="#00000000" android:pathData="M48,78 Q65,95 62,112 Q60,126 95,134 Q135,142 184,145"/>
+    <path android:fillColor="#38BDF8" android:pathData="M118,136 A18,7 0 1,1 118,136.1 Z"/>
+    <!-- Bulatan nombor 1..5 -->
+    <path android:fillColor="#1E293B" android:pathData="M42,68 A9,9 0 1,1 42,68.1 Z M96,95 A9,9 0 1,1 96,95.1 Z M148,116 A9,9 0 1,1 148,116.1 Z M118,148 A8,8 0 1,1 118,148.1 Z M214,146 A9,9 0 1,1 214,146.1 Z"/>
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="1.6" android:strokeLineCap="round" android:strokeLineJoin="round" android:fillColor="#00000000"
+        android:pathData="M42,64 L42,72 M40,66 L42,64
+                          M93,92 Q96,90 99,93 Q99,95 93,99 L99,99
+                          M145,112 L151,112 L148,116 Q151,116 151,119 Q148,121 145,119
+                          M119,144 L115,149 L121,149 M119,144 L119,152
+                          M217,142 L212,142 L212,145 Q217,145 217,149 Q214,151 211,149"/>
+</vector>
