@@ -6,7 +6,7 @@
     {
       "id": "ADB-001",
       "tahap": 1,
-      "soalan": "Apakah ucapan sunnah yang perlu kita baca sebelum mula makan?",
+      "soalan": "Apakah ucapan sunah yang perlu kita baca sebelum mula makan?",
       "pilihan": [
         "Alhamdulillah",
         "Bismillah dan doa makan",
@@ -19,7 +19,7 @@
     {
       "id": "ADB-002",
       "tahap": 1,
-      "soalan": "Tangan manakah yang sunnah digunakan ketika makan dan minum?",
+      "soalan": "Tangan manakah yang sunah digunakan ketika makan dan minum?",
       "pilihan": [
         "Tangan kiri",
         "Tangan kanan",
@@ -40,12 +40,12 @@
         "Masya-Allah"
       ],
       "jawapan_index": 1,
-      "nota_ilmu": "Mengucapkan 'Alhamdulillah' selepas makan adalah tanda kita bersyukur kepada Allah SWT atas nikmat makanan dan minuman."
+      "nota_ilmu": "Mengucapkan 'Alhamdulillah' selepas makan ialah tanda kita bersyukur kepada Allah SWT atas nikmat makanan dan minuman."
     },
     {
       "id": "ADB-004",
       "tahap": 1,
-      "soalan": "Kaki manakah yang sunnah didahulukan ketika melangkah masuk ke dalam tandas?",
+      "soalan": "Kaki manakah yang sunah didahulukan ketika melangkah masuk ke dalam tandas?",
       "pilihan": [
         "Kaki kanan",
         "Kaki kiri",
@@ -58,7 +58,7 @@
     {
       "id": "ADB-005",
       "tahap": 1,
-      "soalan": "Kaki manakah yang sunnah didahulukan ketika melangkah masuk ke dalam masjid?",
+      "soalan": "Kaki manakah yang sunah didahulukan ketika melangkah masuk ke dalam masjid?",
       "pilihan": [
         "Kaki kiri",
         "Kaki kanan",
@@ -92,7 +92,7 @@
         "Selamat jalan"
       ],
       "jawapan_index": 1,
-      "nota_ilmu": "Memberi salam adalah doa kesejahteraan dan dapat mengeratkan kasih sayang sesama umat Islam."
+      "nota_ilmu": "Memberi salam ialah doa kesejahteraan dan dapat mengeratkan kasih sayang sesama umat Islam."
     },
     {
       "id": "ADB-008",
@@ -170,7 +170,7 @@
         "Menambah sampah lagi"
       ],
       "jawapan_index": 1,
-      "nota_ilmu": "Kebersihan adalah sebahagian daripada iman. Menjaga kebersihan persekitaran adalah amalan yang disukai Allah SWT."
+      "nota_ilmu": "Kebersihan ialah sebahagian daripada iman. Menjaga kebersihan persekitaran ialah amalan yang disukai Allah SWT."
     },
     {
       "id": "ADB-014",
@@ -183,7 +183,7 @@
         "Menjerit dari belakang"
       ],
       "jawapan_index": 1,
-      "nota_ilmu": "Menghormati orang yang lebih tua dan menyayangi orang yang lebih muda adalah akhlak mulia yang diajar oleh Rasulullah SAW."
+      "nota_ilmu": "Menghormati orang yang lebih tua dan menyayangi orang yang lebih muda ialah akhlak mulia yang diajar oleh Rasulullah SAW."
     },
     {
       "id": "ADB-015",
@@ -196,7 +196,7 @@
         "Ketawa kuat"
       ],
       "jawapan_index": 1,
-      "nota_ilmu": "Meminta maaf apabila bersalah dan memaafkan kesalahan orang lain adalah sifat orang yang berjiwa besar dan mulia."
+      "nota_ilmu": "Meminta maaf apabila bersalah dan memaafkan kesalahan orang lain ialah sifat orang yang berjiwa besar dan mulia."
     },
     {
       "id": "ADB-016",
@@ -261,7 +261,7 @@
         "Makan makanan pesakit"
       ],
       "jawapan_index": 1,
-      "nota_ilmu": "Menziarahi orang sakit dan mendoakan kesembuhan mereka adalah sunnah yang menggembirakan hati pesakit."
+      "nota_ilmu": "Menziarahi orang sakit dan mendoakan kesembuhan mereka ialah sunah yang menggembirakan hati pesakit."
     },
     {
       "id": "ADB-021",
@@ -347,7 +347,7 @@
       "soalan": "Apakah maksud sikap 'Qanaah'?",
       "pilihan": [
         "Sentiasa tidak puas hati",
-        "Berasa cukup dan redha dengan rezeki kurniaan Allah",
+        "Berasa cukup dan reda dengan rezeki kurniaan Allah",
         "Suka membazir makanan",
         "Suka meminta-minta"
       ],
@@ -378,7 +378,7 @@
         "Sunat"
       ],
       "jawapan_index": 2,
-      "nota_ilmu": "Allah SWT melarang kita walaupun sekadar berkata 'ah' kepada ibu bapa. Redha Allah terletak pada redha kedua-dua ibu bapa."
+      "nota_ilmu": "Allah SWT melarang kita walaupun sekadar berkata 'ah' kepada ibu bapa. Reda Allah terletak pada reda kedua-dua ibu bapa."
     },
     {
       "id": "ADB-030",

@@ -125,7 +125,7 @@
         "Carta alir tidak mempunyai anak panah"
       ],
       "jawapan_index": 0,
-      "nota_ilmu": "Pseudokod menerangkan algoritma secara bertulis (cth: MULA, BACA, PAPAR, TAMAT), manakala Carta Alir melukiskannya secara visual."
+      "nota_ilmu": "Pseudokod menerangkan algoritma secara bertulis (contohnya: MULA, BACA, PAPAR, TAMAT), manakala Carta Alir melukiskannya secara visual."
     },
     {
       "id": "RBK-010",
@@ -151,7 +151,7 @@
         "Notepad"
       ],
       "jawapan_index": 0,
-      "nota_ilmu": "Scratch membolehkan murid menyusun blok-blok arahan berwarna seperti kepingan puzzle untuk menggerakkan watak (Sprite)."
+      "nota_ilmu": "Scratch membolehkan murid menyusun blok-blok arahan berwarna seperti kepingan cantuman untuk menggerakkan watak (Sprite)."
     },
     {
       "id": "RBK-012",
@@ -159,9 +159,9 @@
       "soalan": "Dalam perisian Scratch, apakah nama objek atau watak (seperti kucing oren) yang menerima arahan blok koding?",
       "pilihan": [
         "Sprite",
-        "Backdrop",
-        "Sensor",
-        "Resistor"
+        "Latar Belakang (Backdrop)",
+        "Penderia (Sensor)",
+        "Perintang (Resistor)"
       ],
       "jawapan_index": 0,
       "nota_ilmu": "Sprite ialah watak atau objek yang boleh digerakkan, bersuara, dan bertukar kostum menggunakan blok arahan Scratch."
@@ -237,7 +237,7 @@
       "soalan": "Apakah fungsi 'buzer' (buzzer) dalam projek elektronik atau robotik?",
       "pilihan": [
         "Menghasilkan cahaya warna-warni",
-        "Menukarkan tenaga elektrik kepada isyarat bunyi (cth: penggera)",
+        "Menukarkan tenaga elektrik kepada isyarat bunyi (contohnya: penggera)",
         "Menggerakkan roda robot",
         "Menyimpan tenaga elektrik"
       ],
@@ -281,7 +281,7 @@
         "Penderia sentuhan"
       ],
       "jawapan_index": 1,
-      "nota_ilmu": "Motor servo menghasilkan gerakan, LED menghasilkan cahaya, dan buzer menghasilkan bunyi — semuanya adalah peranti output."
+      "nota_ilmu": "Motor servo menghasilkan gerakan, LED menghasilkan cahaya, dan buzer menghasilkan bunyi — semuanya ialah peranti output."
     },
     {
       "id": "RBK-022",
