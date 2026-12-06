@@ -1,10 +1,10 @@
 {
-  "versionCode": 33,
-  "versionName": "1.0.33",
-  "latestVersion": "1.0.33",
-  "apkUrl": "https://github.com/MuzRC/Bank-Soalan/releases/download/v1.0.33/BankSoalan-v1.0.33-signed.apk",
-  "downloadUrl": "https://github.com/MuzRC/Bank-Soalan/releases/download/v1.0.33/BankSoalan-v1.0.33-signed.apk",
+  "versionCode": 35,
+  "versionName": "1.0.35",
+  "latestVersion": "1.0.35",
+  "apkUrl": "https://github.com/MuzRC/Bank-Soalan/releases/download/v1.0.35/BankSoalan-v1.0.35-signed.apk",
+  "downloadUrl": "https://github.com/MuzRC/Bank-Soalan/releases/download/v1.0.35/BankSoalan-v1.0.35-signed.apk",
   "size": 1374237,
-  "releaseNotes": "- Memperkenalkan 42 pingat legenda baharu untuk pencapaian jangka masa panjang yang lebih mengujakan.\n- Menambah tab pilihan pada antara muka profil untuk memudahkan anak-anak menyemak pencapaian mereka.\n- Menyertakan panduan AI baharu untuk pengalaman pembelajaran yang lebih menyeronokkan dan pintar.\n- Penambahbaikan pada paparan profil untuk pengalaman navigasi yang lebih lancar dan mesra pengguna.",
+  "releaseNotes": "- Penambahbaikan dan pemurnian ejaan serta tatabahasa pada semua soalan mengikut piawaian rasmi Dewan Bahasa dan Pustaka (DBP).\n- Pengalaman menjawab kuiz kini lebih lancar dengan soalan yang lebih tepat, kemas, dan mudah difahami oleh anak-anak.",
   "updatedAt": "2026-12-06"
 }
