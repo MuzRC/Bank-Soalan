@@ -31,6 +31,30 @@
       "lastId": "SRH-030",
       "sha256": "52528cdcbdb3fac2d69dade231312a7f4699a15411d267ef3552bee3166fdb76"
     },
+    "arab/alam.json": {
+      "version": 1,
+      "count": 30,
+      "lastId": "ARA-030",
+      "sha256": "cf210ceca3d23881e3d2d1d8d064acce759808f1458c2f4e14217f1d3ed3c766"
+    },
+    "arab/nombor.json": {
+      "version": 1,
+      "count": 30,
+      "lastId": "ARN-030",
+      "sha256": "2091e9c1e1b5db68c303fb568bba5f33cea9f1e0bdc44e2c1459c64c44c6b5d0"
+    },
+    "arab/sekolah.json": {
+      "version": 1,
+      "count": 30,
+      "lastId": "ARS-030",
+      "sha256": "b4b98ee09a9172241b64a42f7fdfa70e99f14aa9ba0fc0b390cbf5e730afcd64"
+    },
+    "arab/tatabahasa.json": {
+      "version": 1,
+      "count": 30,
+      "lastId": "ART-030",
+      "sha256": "c0df10a934c247c29ce0469360d3fa3bb38b7320cf376caaaec94a5bfd205757"
+    },
     "bm/ejaan.json": {
       "version": 2,
       "count": 30,
