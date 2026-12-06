@@ -224,10 +224,10 @@
       "sha256": "c67331aa41a47805b6aafda27c41e45b14e1b03b5f92a38709a8fe93882cba94"
     },
     "sains/angkasa.json": {
-      "version": 2,
-      "count": 30,
-      "lastId": "SAK-030",
-      "sha256": "2c0afef3d530451249a31ec34f321f30bcc581a696d9d3097d315de10e4ddff0"
+      "version": 3,
+      "count": 150,
+      "lastId": "SAK-150",
+      "sha256": "8b3ccbe0f7261ae34cc0051d7517a54c3840c724939fe1103589791ba19e60c9"
     },
     "sains/bahan.json": {
       "version": 2,
