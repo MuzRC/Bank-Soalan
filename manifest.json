@@ -31,6 +31,30 @@
       "lastId": "SRH-030",
       "sha256": "52528cdcbdb3fac2d69dade231312a7f4699a15411d267ef3552bee3166fdb76"
     },
+    "matematik/bentuk.json": {
+      "version": 1,
+      "count": 30,
+      "lastId": "MBT-030",
+      "sha256": "efb19f6558d49779ef155a7d85d17cc35c8f83c16afcf20387d5c250d4fb061f"
+    },
+    "matematik/operasi.json": {
+      "version": 1,
+      "count": 30,
+      "lastId": "MOP-030",
+      "sha256": "58490c5f96784b344cefc398408e060565a4fb2b2df1e45528800b04ba44f9c4"
+    },
+    "matematik/pecahan.json": {
+      "version": 1,
+      "count": 30,
+      "lastId": "MPC-030",
+      "sha256": "f952d9d1f92a1d569a128c0163eef655de09195bc5db06470e00b4f8f5d77906"
+    },
+    "matematik/ukuran.json": {
+      "version": 1,
+      "count": 30,
+      "lastId": "MUK-030",
+      "sha256": "c0be502af95bcd56c358fbf48fec827e7bad01e4fbb76708da267493db774ba2"
+    },
     "sains/angkasa.json": {
       "version": 1,
       "count": 30,
