@@ -103,6 +103,30 @@
       "lastId": "MUK-030",
       "sha256": "c0be502af95bcd56c358fbf48fec827e7bad01e4fbb76708da267493db774ba2"
     },
+    "rbt/bengkel.json": {
+      "version": 1,
+      "count": 30,
+      "lastId": "RBB-030",
+      "sha256": "84844df4b46979b2266a1abc690c65aa639561e5ede4c9d41922ff90913d8865"
+    },
+    "rbt/koding.json": {
+      "version": 1,
+      "count": 30,
+      "lastId": "RBK-030",
+      "sha256": "5c7d824511709e2f5d92799a8218f8236c7fdb10ff808be628e0e88083a651ad"
+    },
+    "rbt/pertanian.json": {
+      "version": 1,
+      "count": 30,
+      "lastId": "RBP-030",
+      "sha256": "6b65bd9686150e37d8531e85aaa48f3e3b0f2eefdd387610a2ef3b8fe8fa8737"
+    },
+    "rbt/rekabentuk.json": {
+      "version": 1,
+      "count": 30,
+      "lastId": "RBR-030",
+      "sha256": "33439cf9fd4c83f2d686762ad2489194f1efdb01257787696afcc673120a4109"
+    },
     "sains/angkasa.json": {
       "version": 1,
       "count": 30,

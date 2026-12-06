@@ -91,7 +91,7 @@ Syarat medan:
 | Laluan Fail | Kategori | Sub-Kategori | Versi | Jumlah Soalan | ID Terakhir |
 | :--- | :--- | :--- | :---: | :---: | :---: |
 | `bank_soalan/agama/adab.json` | agama | adab | v1 | 30 | `ADB-030` |
-| `bank_soalan/agama/akidah.json` | agama | akidah | v1 | 30 | `AKD-030` |
+| `bank_soalan/agama/akidah.json` | agama | akidah | v2 | 30 | `AKD-030` |
 | `bank_soalan/agama/ibadah.json` | agama | ibadah | v1 | 30 | `IBD-030` |
 | `bank_soalan/agama/quran_jawi.json` | agama | quran_jawi | v1 | 30 | `QRJ-030` |
 | `bank_soalan/agama/sirah.json` | agama | sirah | v1 | 30 | `SRH-030` |
