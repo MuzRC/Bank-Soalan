@@ -41,6 +41,357 @@
       ],
       "jawapan_index": 3,
       "nota_ilmu": "Al-Quran ialah kitab suci terakhir yang diturunkan kepada Nabi Muhammad SAW sebagai panduan seluruh umat manusia."
+    },
+    {
+      "id": "AKD-004",
+      "tahap": 1,
+      "soalan": "Berapakah bilangan Rukun Islam?",
+      "pilihan": [
+        "3 perkara",
+        "4 perkara",
+        "5 perkara",
+        "6 perkara"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Rukun Islam ada 5 perkara: mengucap dua kalimah syahadah, solat lima waktu, berpuasa di bulan Ramadan, membayar zakat, dan menunaikan haji bagi yang mampu."
+    },
+    {
+      "id": "AKD-005",
+      "tahap": 1,
+      "soalan": "Apakah Rukun Islam yang pertama?",
+      "pilihan": [
+        "Solat lima waktu",
+        "Mengucap dua kalimah syahadah",
+        "Berpuasa di bulan Ramadan",
+        "Membayar zakat"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Mengucap dua kalimah syahadah ialah Rukun Islam pertama yang menjadi tanda seseorang memeluk agama Islam."
+    },
+    {
+      "id": "AKD-006",
+      "tahap": 1,
+      "soalan": "Siapakah yang menciptakan langit, bumi, dan seluruh alam semesta?",
+      "pilihan": [
+        "Para malaikat",
+        "Manusia",
+        "Allah SWT",
+        "Matahari"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Allah SWT ialah Al-Khaliq, iaitu Maha Pencipta yang menjadikan seluruh alam tanpa bantuan sesiapa pun."
+    },
+    {
+      "id": "AKD-007",
+      "tahap": 1,
+      "soalan": "Apakah Rukun Iman yang pertama?",
+      "pilihan": [
+        "Beriman kepada Kitab",
+        "Beriman kepada Allah",
+        "Beriman kepada Rasul",
+        "Beriman kepada Malaikat"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Beriman kepada Allah ialah Rukun Iman yang pertama dan paling utama, iaitu meyakini bahawa Allah itu wujud dan Maha Esa."
+    },
+    {
+      "id": "AKD-008",
+      "tahap": 1,
+      "soalan": "Daripada apakah Allah SWT menciptakan para malaikat?",
+      "pilihan": [
+        "Tanah liat",
+        "Api yang menyala",
+        "Cahaya",
+        "Air laut"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Para malaikat diciptakan oleh Allah daripada cahaya dan mereka sentiasa taat kepada segala perintah Allah."
+    },
+    {
+      "id": "AKD-009",
+      "tahap": 1,
+      "soalan": "Malaikat manakah yang ditugaskan menurunkan hujan dan mengatur rezeki?",
+      "pilihan": [
+        "Malaikat Mikail",
+        "Malaikat Izrail",
+        "Malaikat Ridwan",
+        "Malaikat Atid"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Malaikat Mikail ditugaskan oleh Allah SWT untuk menurunkan hujan, menumbuhkan tanaman, dan mengatur rezeki makhluk."
+    },
+    {
+      "id": "AKD-010",
+      "tahap": 1,
+      "soalan": "Apakah maksud nama Allah 'Ar-Rahman'?",
+      "pilihan": [
+        "Maha Mengetahui",
+        "Maha Pemurah",
+        "Maha Mendengar",
+        "Maha Melihat"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Ar-Rahman bermaksud Allah Maha Pemurah yang melimpahkan rahmat dan nikmat kepada semua makhluk di dunia."
+    },
+    {
+      "id": "AKD-011",
+      "tahap": 1,
+      "soalan": "Apakah maksud nama Allah 'Ar-Rahim'?",
+      "pilihan": [
+        "Maha Penyayang",
+        "Maha Berkuasa",
+        "Maha Adil",
+        "Maha Pencipta"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Ar-Rahim bermaksud Allah Maha Penyayang, khususnya kepada hamba-hamba-Nya yang beriman di dunia dan di akhirat."
+    },
+    {
+      "id": "AKD-012",
+      "tahap": 1,
+      "soalan": "Siapakah nabi dan rasul yang terakhir diutuskan oleh Allah SWT?",
+      "pilihan": [
+        "Nabi Isa AS",
+        "Nabi Musa AS",
+        "Nabi Ibrahim AS",
+        "Nabi Muhammad SAW"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Nabi Muhammad SAW ialah Khatamul Anbiya, iaitu penutup segala nabi dan rasul; tiada lagi nabi selepas baginda."
+    },
+    {
+      "id": "AKD-013",
+      "tahap": 1,
+      "soalan": "Berapakah bilangan rasul yang wajib kita ketahui namanya?",
+      "pilihan": [
+        "10 orang",
+        "20 orang",
+        "25 orang",
+        "40 orang"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Terdapat 25 orang rasul yang disebut dalam Al-Quran dan wajib diketahui oleh setiap muslim, bermula dari Nabi Adam AS hingga Nabi Muhammad SAW."
+    },
+    {
+      "id": "AKD-014",
+      "tahap": 1,
+      "soalan": "Malaikat manakah yang bertugas menjaga pintu syurga?",
+      "pilihan": [
+        "Malaikat Malik",
+        "Malaikat Ridwan",
+        "Malaikat Munkar",
+        "Malaikat Nakir"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Malaikat Ridwan bertugas menjaga syurga dan menyambut orang-orang beriman dengan penuh kemuliaan."
+    },
+    {
+      "id": "AKD-015",
+      "tahap": 1,
+      "soalan": "Malaikat manakah yang bertugas menjaga pintu neraka?",
+      "pilihan": [
+        "Malaikat Ridwan",
+        "Malaikat Raqib",
+        "Malaikat Malik",
+        "Malaikat Israfil"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Malaikat Malik ialah ketua malaikat yang ditugaskan oleh Allah SWT untuk menjaga neraka."
+    },
+    {
+      "id": "AKD-016",
+      "tahap": 2,
+      "soalan": "Kitab Taurat telah diturunkan kepada nabi yang mana?",
+      "pilihan": [
+        "Nabi Daud AS",
+        "Nabi Musa AS",
+        "Nabi Isa AS",
+        "Nabi Nuh AS"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Kitab Taurat diturunkan kepada Nabi Musa AS sebagai petunjuk dan hukum bagi kaum Bani Israil."
+    },
+    {
+      "id": "AKD-017",
+      "tahap": 2,
+      "soalan": "Kitab Zabur pula diturunkan kepada nabi yang mana?",
+      "pilihan": [
+        "Nabi Daud AS",
+        "Nabi Sulaiman AS",
+        "Nabi Isa AS",
+        "Nabi Musa AS"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Kitab Zabur diturunkan kepada Nabi Daud AS, mengandungi zikir, doa, dan pujian kepada Allah SWT."
+    },
+    {
+      "id": "AKD-018",
+      "tahap": 2,
+      "soalan": "Kepada siapakah Kitab Injil diturunkan?",
+      "pilihan": [
+        "Nabi Ibrahim AS",
+        "Nabi Musa AS",
+        "Nabi Isa AS",
+        "Nabi Yahya AS"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Kitab Injil diturunkan kepada Nabi Isa AS untuk membenarkan ajaran tauhid dan membimbing umatnya."
+    },
+    {
+      "id": "AKD-019",
+      "tahap": 2,
+      "soalan": "Malaikat manakah yang ditugaskan meniup sangkakala pada Hari Kiamat?",
+      "pilihan": [
+        "Malaikat Izrail",
+        "Malaikat Israfil",
+        "Malaikat Jibril",
+        "Malaikat Mikail"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Malaikat Israfil bertugas meniup sangkakala atas perintah Allah sebagai tanda bermulanya Hari Kiamat dan kebangkitan semula."
+    },
+    {
+      "id": "AKD-020",
+      "tahap": 2,
+      "soalan": "Apakah tugas Malaikat Raqib dan Malaikat Atid?",
+      "pilihan": [
+        "Menjaga syurga dan neraka",
+        "Menyoal di dalam kubur",
+        "Mencatat amalan baik dan buruk manusia",
+        "Mencabut nyawa makhluk"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Malaikat Raqib mencatat setiap amalan baik manusia, manakala Malaikat Atid mencatat setiap amalan buruk."
+    },
+    {
+      "id": "AKD-021",
+      "tahap": 2,
+      "soalan": "Malaikat manakah yang ditugaskan menyoal manusia di dalam alam kubur?",
+      "pilihan": [
+        "Raqib dan Atid",
+        "Munkar dan Nakir",
+        "Jibril dan Mikail",
+        "Malik dan Ridwan"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Malaikat Munkar dan Nakir bertugas menyoal roh manusia di alam barzakh (kubur) tentang Tuhan, agama, dan nabi mereka."
+    },
+    {
+      "id": "AKD-022",
+      "tahap": 2,
+      "soalan": "Apakah maksud sifat wajib bagi Allah iaitu 'Wujud'?",
+      "pilihan": [
+        "Ada",
+        "Sedia ada",
+        "Kekal",
+        "Esa"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Wujud bermaksud Allah SWT itu pasti ada; mustahil Allah itu tiada (Adam). Kewujudan alam ini adalah bukti kebesaran Allah."
+    },
+    {
+      "id": "AKD-023",
+      "tahap": 2,
+      "soalan": "Apakah maksud sifat wajib bagi Allah iaitu 'Baqa'?",
+      "pilihan": [
+        "Berkuasa",
+        "Kekal selamanya",
+        "Mendengar",
+        "Melihat"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Baqa bermaksud Allah SWT Maha Kekal dan tidak akan binasa selama-lamanya, berbeza dengan makhluk yang bersifat sementara."
+    },
+    {
+      "id": "AKD-024",
+      "tahap": 2,
+      "soalan": "Apakah maksud sifat 'Wahdaniyah' bagi Allah SWT?",
+      "pilihan": [
+        "Maha Mengetahui",
+        "Maha Esa (Tunggal)",
+        "Maha Hidup",
+        "Maha Berkata-kata"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Wahdaniyah bermaksud Allah Maha Esa pada zat, sifat, dan perbuatan-Nya; tiada sekutu bagi Allah."
+    },
+    {
+      "id": "AKD-025",
+      "tahap": 2,
+      "soalan": "Berapakah bilangan sifat wajib bagi para Rasul?",
+      "pilihan": [
+        "2 sifat",
+        "4 sifat",
+        "6 sifat",
+        "10 sifat"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Terdapat 4 sifat wajib bagi Rasul: Siddiq (benar), Amanah (jujur), Tabligh (menyampaikan), dan Fatanah (bijaksana)."
+    },
+    {
+      "id": "AKD-026",
+      "tahap": 2,
+      "soalan": "Apakah maksud sifat wajib Rasul iaitu 'Siddiq'?",
+      "pilihan": [
+        "Bijaksana",
+        "Menyampaikan",
+        "Benar",
+        "Jujur"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Siddiq bermaksud benar pada perkataan dan perbuatan; mustahil seorang rasul bersifat dusta (Kizib)."
+    },
+    {
+      "id": "AKD-027",
+      "tahap": 2,
+      "soalan": "Apakah maksud sifat wajib Rasul iaitu 'Fatanah'?",
+      "pilihan": [
+        "Benar",
+        "Bijaksana",
+        "Menyampaikan",
+        "Boleh dipercayai"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Fatanah bermaksud bijaksana. Para rasul dikurniakan kebijaksanaan tinggi untuk berdakwah dan menyelesaikan masalah umat."
+    },
+    {
+      "id": "AKD-028",
+      "tahap": 2,
+      "soalan": "Apakah sifat mustahil bagi Rasul yang berlawanan dengan sifat 'Tabligh' (menyampaikan)?",
+      "pilihan": [
+        "Kizib (Berdusta)",
+        "Khianat (Pecah amanah)",
+        "Kitman (Menyembunyikan)",
+        "Baladah (Bodoh)"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Kitman bermaksud menyembunyikan wahyu. Para rasul wajib menyampaikan (Tabligh) semua perintah Allah dan mustahil menyembunyikannya."
+    },
+    {
+      "id": "AKD-029",
+      "tahap": 2,
+      "soalan": "Berapakah bilangan Rasul yang digelar 'Ulul Azmi'?",
+      "pilihan": [
+        "3 orang",
+        "5 orang",
+        "7 orang",
+        "10 orang"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Terdapat 5 orang Rasul Ulul Azmi yang sangat tabah menghadapi ujian berat: Nabi Nuh AS, Nabi Ibrahim AS, Nabi Musa AS, Nabi Isa AS, dan Nabi Muhammad SAW."
+    },
+    {
+      "id": "AKD-030",
+      "tahap": 2,
+      "soalan": "Apakah Rukun Iman yang keenam?",
+      "pilihan": [
+        "Beriman kepada Hari Kiamat",
+        "Beriman kepada Qada dan Qadar",
+        "Beriman kepada para Rasul",
+        "Beriman kepada Kitab-kitab Allah"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Beriman kepada Qada dan Qadar ialah Rukun Iman keenam, iaitu percaya bahawa segala ketentuan baik dan buruk berlaku dengan ilmu dan kehendak Allah SWT."
     }
   ]
 }

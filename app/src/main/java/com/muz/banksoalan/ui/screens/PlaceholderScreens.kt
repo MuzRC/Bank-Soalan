@@ -9,7 +9,6 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.shape.RoundedCornerShape
-import androidx.compose.material3.Button
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.MaterialTheme
@@ -20,49 +19,8 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.font.FontWeight
-import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
-import androidx.compose.ui.unit.sp
 import com.muz.banksoalan.BuildConfig
-import com.muz.banksoalan.model.PlayerProfile
-import com.muz.banksoalan.model.SubCategory
-
-@Composable
-fun QuizSetupPlaceholderScreen(
-    subCategory: SubCategory,
-    activeProfile: PlayerProfile,
-    onBack: () -> Unit
-) {
-    Column(
-        modifier = Modifier
-            .fillMaxSize()
-            .padding(24.dp),
-        horizontalAlignment = Alignment.CenterHorizontally,
-        verticalArrangement = Arrangement.Center
-    ) {
-        Text(text = activeProfile.avatarEmoji, fontSize = 56.sp)
-        Spacer(modifier = Modifier.height(12.dp))
-        Text(
-            text = "Sedia, ${activeProfile.name}!",
-            style = MaterialTheme.typography.headlineMedium,
-            textAlign = TextAlign.Center
-        )
-        Spacer(modifier = Modifier.height(8.dp))
-        Text(
-            text = "Pilihan 10/20/30 soalan, mod Timer (30s) / Santai, dan Enjin Kuiz ${subCategory.title} akan diaktifkan dalam Fasa 3.",
-            style = MaterialTheme.typography.bodyLarge,
-            textAlign = TextAlign.Center,
-            color = MaterialTheme.colorScheme.onSurfaceVariant
-        )
-        Spacer(modifier = Modifier.height(24.dp))
-        Button(
-            onClick = onBack,
-            shape = RoundedCornerShape(16.dp)
-        ) {
-            Text(text = "Kembali ke Profil")
-        }
-    }
-}
 
 @Composable
 fun SettingsPlaceholderScreen(
