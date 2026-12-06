@@ -1,10 +1,10 @@
 {
-  "versionCode": 52,
-  "versionName": "1.0.52",
-  "latestVersion": "1.0.52",
-  "apkUrl": "https://github.com/MuzRC/Bank-Soalan/releases/download/v1.0.52/BankSoalan-v1.0.52-signed.apk",
-  "downloadUrl": "https://github.com/MuzRC/Bank-Soalan/releases/download/v1.0.52/BankSoalan-v1.0.52-signed.apk",
-  "size": 1487365,
-  "releaseNotes": "- Menambah ciri paparan maklumat kemas kini terkini secara langsung di dalam aplikasi.\n- Membolehkan anda menyemak nota keluaran aplikasi dan sub-topik pembelajaran baharu dengan lebih mudah melalui menu Tetapan.",
+  "versionCode": 57,
+  "versionName": "1.0.57",
+  "latestVersion": "1.0.57",
+  "apkUrl": "https://github.com/MuzRC/Bank-Soalan/releases/download/v1.0.57/BankSoalan-v1.0.57-signed.apk",
+  "downloadUrl": "https://github.com/MuzRC/Bank-Soalan/releases/download/v1.0.57/BankSoalan-v1.0.57-signed.apk",
+  "size": 1516710,
+  "releaseNotes": "- Menambah 150 soalan sains angkasa baharu yang menyeronokkan untuk diterokai.\n- Memperkenalkan 12 grafik vektor baharu yang lebih jelas dan menarik untuk soalan sains.\n- Memperbaiki paparan grafik dan gambar rajah supaya kelihatan lebih kemas.",
   "updatedAt": "2026-12-06"
 }
