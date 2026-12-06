@@ -85,6 +85,7 @@ class QuestionRepository(context: Context) {
                 pilihanList.add(pilihanArr.getString(j))
             }
             val ansIdx = obj.getInt("jawapan_index")
+            val gambarKey = obj.optString("gambar", "").trim().ifEmpty { null }
             if (id.isNotEmpty() && soalanText.isNotEmpty() && pilihanList.size >= 2 && ansIdx in 0 until pilihanList.size) {
                 questions.add(
                     QuizQuestion(
@@ -93,7 +94,8 @@ class QuestionRepository(context: Context) {
                         soalan = soalanText,
                         pilihan = pilihanList,
                         jawapanIndex = ansIdx,
-                        notaIlmu = obj.optString("nota_ilmu", "")
+                        notaIlmu = obj.optString("nota_ilmu", ""),
+                        gambar = gambarKey
                     )
                 )
             }

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="180dp"
+    android:height="100dp"
+    android:viewportWidth="180"
+    android:viewportHeight="100">
+    <!-- Wayar kiri & kanan -->
+    <path
+        android:strokeColor="#263238"
+        android:strokeWidth="4.5"
+        android:strokeLineCap="round"
+        android:pathData="M20,50 L78,50 M102,50 L160,50" />
+    <!-- Garis panjang positif (+) -->
+    <path
+        android:strokeColor="#D32F2F"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:pathData="M78,20 L78,80" />
+    <!-- Garis pendek tebal negatif (-) -->
+    <path
+        android:strokeColor="#263238"
+        android:strokeWidth="9"
+        android:strokeLineCap="round"
+        android:pathData="M102,34 L102,66" />
+    <!-- Tanda + dan - -->
+    <path
+        android:strokeColor="#D32F2F"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:pathData="M56,28 L68,28 M62,22 L62,34" />
+    <path
+        android:strokeColor="#263238"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:pathData="M114,28 L126,28" />
+</vector>

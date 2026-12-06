@@ -1,0 +1,404 @@
+{
+  "kategori": "rbt",
+  "sub_kategori": "koding",
+  "tajuk": "Pengaturcaraan & Elektronik",
+  "soalan": [
+    {
+      "id": "RBK-001",
+      "tahap": 2,
+      "gambar": "rbt_carta_terminal",
+      "soalan": "Apakah maksud simbol carta alir berbentuk bujur (kapsul) yang ditunjukkan dalam rajah di atas?",
+      "pilihan": [
+        "Proses atau tindakan",
+        "Terminal (Mula / Tamat)",
+        "Pilihan / Keputusan",
+        "Aliran data"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Simbol Terminal (bujur) sentiasa digunakan pada permulaan ('MULA') dan penghujung ('TAMAT') sesuatu carta alir."
+    },
+    {
+      "id": "RBK-002",
+      "tahap": 2,
+      "gambar": "rbt_carta_proses",
+      "soalan": "Apakah fungsi simbol carta alir berbentuk segi empat tepat dalam rajah di atas?",
+      "pilihan": [
+        "Menandakan mula dan tamat",
+        "Menunjukkan aktiviti, langkah, atau proses yang dilaksanakan",
+        "Menunjukkan keputusan Ya atau Tidak",
+        "Menyambung halaman"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Simbol Proses (segi empat tepat) mewakili tindakan atau pengiraan yang dijalankan oleh komputer atau pengguna."
+    },
+    {
+      "id": "RBK-003",
+      "tahap": 2,
+      "gambar": "rbt_carta_pilihan",
+      "soalan": "Apakah fungsi simbol carta alir berbentuk rombus (berlian) yang ditunjukkan dalam rajah di atas?",
+      "pilihan": [
+        "Menandakan tamat atur cara",
+        "Menunjukkan syarat pilihan atau keputusan (Ya / Tidak)",
+        "Menyimpan gambar",
+        "Memulakan atur cara"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Simbol Pilihan / Keputusan digunakan apabila atur cara perlu menguji satu syarat dan bercabang kepada jawapan Ya atau Tidak."
+    },
+    {
+      "id": "RBK-004",
+      "tahap": 2,
+      "gambar": "rbt_litar_sel_kering",
+      "soalan": "Apakah nama komponen elektrik yang diwakili oleh simbol litar dalam rajah di atas?",
+      "pilihan": [
+        "Suis tekan",
+        "Sel kering (Bateri)",
+        "Perintang tetap",
+        "Mentol"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Simbol sel kering mempunyai garis panjang untuk terminal positif (+) dan garis pendek tebal untuk terminal negatif (-)."
+    },
+    {
+      "id": "RBK-005",
+      "tahap": 2,
+      "gambar": "rbt_litar_suis",
+      "soalan": "Apakah nama komponen elektrik bagi simbol litar dalam rajah di atas?",
+      "pilihan": [
+        "Diod Pemancar Cahaya (LED)",
+        "Suis",
+        "Buzer",
+        "Motor elektrik"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Suis berfungsi menyambung dan memutuskan aliran arus elektrik dalam litar."
+    },
+    {
+      "id": "RBK-006",
+      "tahap": 2,
+      "gambar": "rbt_litar_led",
+      "soalan": "Apakah nama komponen elektronik yang memancarkan cahaya apabila arus mengalir seperti simbol di atas?",
+      "pilihan": [
+        "Perintang",
+        "Diod Pemancar Cahaya (LED)",
+        "Sel kering",
+        "Suis togel"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "LED (Light Emitting Diode) mempunyai simbol segi tiga diod dengan dua anak panah keluar melambangkan pancaran cahaya."
+    },
+    {
+      "id": "RBK-007",
+      "tahap": 2,
+      "gambar": "rbt_litar_perintang",
+      "soalan": "Apakah nama komponen elektronik yang diwakili oleh simbol zigzag dalam rajah di atas?",
+      "pilihan": [
+        "Bateri",
+        "Perintang tetap",
+        "Suis",
+        "Pembesar suara"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Perintang berfungsi menghadkan aliran arus elektrik dalam litar supaya komponen sensitif seperti LED tidak terbakar."
+    },
+    {
+      "id": "RBK-008",
+      "tahap": 2,
+      "soalan": "Apakah yang dimaksudkan dengan 'Algoritma' dalam pengaturcaraan?",
+      "pilihan": [
+        "Nama sebuah komputer baharu",
+        "Satu urutan langkah-langkah tersusun untuk menyelesaikan sesuatu masalah",
+        "Wayar penyambung internet",
+        "Permainan video sahaja"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Algoritma ialah langkah demi langkah yang jelas dan teratur — contohnya resipi memasak atau langkah menghidupkan lampu."
+    },
+    {
+      "id": "RBK-009",
+      "tahap": 2,
+      "soalan": "Apakah perbezaan antara 'Pseudokod' dan 'Carta Alir'?",
+      "pilihan": [
+        "Pseudokod ditulis menggunakan ayat ringkas manakala Carta Alir menggunakan simbol grafik dan anak panah",
+        "Kedua-duanya ialah jenis bateri",
+        "Pseudokod hanya menggunakan nombor",
+        "Carta alir tidak mempunyai anak panah"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Pseudokod menerangkan algoritma secara bertulis (cth: MULA, BACA, PAPAR, TAMAT), manakala Carta Alir melukiskannya secara visual."
+    },
+    {
+      "id": "RBK-010",
+      "tahap": 2,
+      "soalan": "Apakah fungsi 'garis anak panah' (garis alir) di dalam sesuatu carta alir?",
+      "pilihan": [
+        "Menghias carta",
+        "Menunjukkan arah urutan aliran langkah dari satu simbol ke simbol seterusnya",
+        "Memadam langkah",
+        "Menentukan warna skrin"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Garis alir menghubungkan setiap simbol supaya pembaca tahu langkah mana yang dijalankan dahulu dan seterusnya."
+    },
+    {
+      "id": "RBK-011",
+      "tahap": 2,
+      "soalan": "Apakah nama perisian pengaturcaraan blok visual popular yang digunakan oleh murid sekolah rendah untuk mencipta animasi dan permainan?",
+      "pilihan": [
+        "Scratch",
+        "Microsoft Paint",
+        "Kalkulator",
+        "Notepad"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Scratch membolehkan murid menyusun blok-blok arahan berwarna seperti kepingan puzzle untuk menggerakkan watak (Sprite)."
+    },
+    {
+      "id": "RBK-012",
+      "tahap": 2,
+      "soalan": "Dalam perisian Scratch, apakah nama objek atau watak (seperti kucing oren) yang menerima arahan blok koding?",
+      "pilihan": [
+        "Sprite",
+        "Backdrop",
+        "Sensor",
+        "Resistor"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Sprite ialah watak atau objek yang boleh digerakkan, bersuara, dan bertukar kostum menggunakan blok arahan Scratch."
+    },
+    {
+      "id": "RBK-013",
+      "tahap": 2,
+      "soalan": "Apakah maksud 'Struktur Kawalan Jujukan' (Sequence) dalam pengaturcaraan?",
+      "pilihan": [
+        "Arahan dijalankan satu demi satu mengikut urutan dari atas ke bawah",
+        "Arahan melompat secara rawak",
+        "Arahan diulang tanpa henti",
+        "Arahan tidak dijalankan langsung"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Dalam struktur jujukan, setiap arahan dilaksanakan secara berurutan mengikut susunan yang ditetapkan."
+    },
+    {
+      "id": "RBK-014",
+      "tahap": 2,
+      "soalan": "Apakah maksud 'Struktur Kawalan Ulangan' (Loop / Repeat) dalam koding?",
+      "pilihan": [
+        "Menamatkan atur cara serta-merta",
+        "Mengulang satu set arahan beberapa kali atau selagi syarat dipenuhi",
+        "Menghapuskan kod",
+        "Menukar warna komputer"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Blok ulangan seperti 'repeat 10' atau 'forever' menjimatkan masa kerana kita tidak perlu menulis arahan sama berulang kali."
+    },
+    {
+      "id": "RBK-015",
+      "tahap": 2,
+      "soalan": "Apakah maksud 'Struktur Kawalan Pilihan' (If... Then... Else) dalam pengaturcaraan?",
+      "pilihan": [
+        "Komputer membuat keputusan memilih tindakan berbeza berdasarkan sesuatu syarat",
+        "Komputer sentiasa mengulang bunyi sama",
+        "Komputer ditutup sendiri",
+        "Semua tindakan dijalankan serentak tanpa syarat"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Contoh: JIKA (If) skor >= 10 MAKA (Then) papar 'Menang' JIKA TIDAK (Else) papar 'Cuba Lagi'."
+    },
+    {
+      "id": "RBK-016",
+      "tahap": 2,
+      "soalan": "Apakah yang dimaksudkan dengan 'ralat' (bug) dalam pengaturcaraan komputer?",
+      "pilihan": [
+        "Serangga kecil di dalam papan kekunci",
+        "Kesilapan dalam kod atur cara yang menyebabkan program tidak berfungsi seperti dikehendaki",
+        "Bateri komputer habis",
+        "Lampu skrin terlalu terang"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Proses mencari dan membetulkan kesilapan dalam atur cara dipanggil penyahpepijatan (debugging)."
+    },
+    {
+      "id": "RBK-017",
+      "tahap": 2,
+      "soalan": "Dalam komponen LED, kaki yang LEBIH PANJANG mewakili terminal apa?",
+      "pilihan": [
+        "Terminal Negatif (- / Katod)",
+        "Terminal Positif (+ / Anod)",
+        "Tiada kekutuban",
+        "Terminal Bumi"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "LED mempunyai kekutuban: kaki panjang ialah positif (+) (Anod) dan kaki pendek ialah negatif (-) (Katod). Jika dipasang terbalik, LED tidak akan menyala."
+    },
+    {
+      "id": "RBK-018",
+      "tahap": 2,
+      "soalan": "Apakah fungsi 'buzer' (buzzer) dalam projek elektronik atau robotik?",
+      "pilihan": [
+        "Menghasilkan cahaya warna-warni",
+        "Menukarkan tenaga elektrik kepada isyarat bunyi (cth: penggera)",
+        "Menggerakkan roda robot",
+        "Menyimpan tenaga elektrik"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Buzer ialah peranti output yang mengeluarkan bunyi bip sebagai amaran atau notifikasi."
+    },
+    {
+      "id": "RBK-019",
+      "tahap": 2,
+      "soalan": "Apakah fungsi 'mikropengawal' (microcontroller) seperti micro:bit atau Arduino dalam projek RBT Tahun 6?",
+      "pilihan": [
+        "Sebagai otak elektronik kecil yang memproses input daripada penderia dan mengawal output",
+        "Sebagai kotak plastik simpanan",
+        "Sebagai alat memotong wayar",
+        "Sebagai kertas lukisan"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Mikropengawal menerima data daripada penderia (input), memprosesnya mengikut kod atur cara, lalu menggerakkan motor, LED, atau buzer (output)."
+    },
+    {
+      "id": "RBK-020",
+      "tahap": 2,
+      "soalan": "Manakah antara berikut merupakan contoh peranti INPUT dalam sistem robotik?",
+      "pilihan": [
+        "Penderia cahaya (LDR), penderia ultrasonik, dan suis tekan",
+        "LED dan buzer",
+        "Motor elektrik dan kipas",
+        "Pembesar suara"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Peranti input mengesan maklumat dari persekitaran (cahaya, jarak, sentuhan), manakala peranti output melaksanakan tindakan (cahaya, bunyi, gerakan)."
+    },
+    {
+      "id": "RBK-021",
+      "tahap": 2,
+      "soalan": "Manakah antara berikut merupakan contoh peranti OUTPUT dalam projek elektronik?",
+      "pilihan": [
+        "Butang tekan",
+        "Motor servo, LED, dan buzer",
+        "Penderia suhu",
+        "Penderia sentuhan"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Motor servo menghasilkan gerakan, LED menghasilkan cahaya, dan buzer menghasilkan bunyi — semuanya adalah peranti output."
+    },
+    {
+      "id": "RBK-022",
+      "tahap": 2,
+      "soalan": "Apakah fungsi 'penderia cahaya' (LDR) pada projek lampu jalan automatik?",
+      "pilihan": [
+        "Mengesan paras kecerahan supaya lampu menyala secara automatik apabila persekitaran gelap",
+        "Mengukur suhu air",
+        "Mengeluarkan bunyi siren",
+        "Menghasilkan tenaga bateri"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Penderia cahaya membolehkan lampu jalan atau lampu taman menyala sendiri pada waktu malam dan padam pada waktu siang untuk menjimatkan elektrik."
+    },
+    {
+      "id": "RBK-023",
+      "tahap": 2,
+      "soalan": "Apakah fungsi 'penderia ultrasonik' pada sebuah robot pengelak halangan?",
+      "pilihan": [
+        "Mengesan jarak objek di hadapan robot supaya robot dapat berhenti atau membelok",
+        "Mengecas bateri robot",
+        "Menyala dalam gelap",
+        "Memainkan muzik"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Penderia ultrasonik memancarkan gelombang bunyi berfrekuensi tinggi untuk mengukur jarak halangan di hadapannya."
+    },
+    {
+      "id": "RBK-024",
+      "tahap": 2,
+      "soalan": "Apakah fungsi 'motor elektrik' (motor AT) dalam pembinaan kereta mainan atau kipas mini?",
+      "pilihan": [
+        "Menukarkan tenaga elektrik kepada tenaga kinetik (putaran mekanikal)",
+        "Menyimpan arus elektrik",
+        "Menghadkan arus elektrik",
+        "Mengesan bunyi"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Motor arus terus (AT) memutarkan aci untuk menggerakkan roda, gear, atau bilah kipas."
+    },
+    {
+      "id": "RBK-025",
+      "tahap": 2,
+      "soalan": "Apakah tujuan 'gear' digunakan bersama motor pada robot atau mesin ringkas?",
+      "pilihan": [
+        "Menghantar kuasa putaran serta mengubah kelajuan atau arah gerakan",
+        "Menghasilkan bunyi bising",
+        "Menghalang aliran elektrik",
+        "Menyejukkan bateri"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Susunan gear bersaiz berbeza membolehkan robot bergerak lebih laju atau lebih kuat mengangkat beban."
+    },
+    {
+      "id": "RBK-026",
+      "tahap": 2,
+      "soalan": "Apakah kegunaan 'papan reka' (breadboard) semasa menguji litar elektronik?",
+      "pilihan": [
+        "Memotong roti",
+        "Menyambung dan menguji komponen elektronik sementara tanpa perlu memateri",
+        "Menyimpan buku",
+        "Mengukur panjang wayar"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Papan reka mempunyai lubang-lubang penyambung di dalamnya supaya kita mudah menyusun dan mengubah suai litar percubaan."
+    },
+    {
+      "id": "RBK-027",
+      "tahap": 2,
+      "soalan": "Mengapakah kita dilarang menyambungkan terus wayar dari kutub positif (+) ke kutub negatif (-) bateri tanpa sebarang beban?",
+      "pilihan": [
+        "Boleh menyebabkan litar pintas yang menjadikan wayar dan bateri sangat panas serta berbahaya",
+        "Bateri akan menjadi penuh semula",
+        "Wayar akan bertukar warna biru",
+        "Tiada apa-apa berlaku"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Litar pintas mengalirkan arus terlalu tinggi yang boleh merosakkan bateri, mencairkan penebat wayar, atau mencetuskan kebakaran."
+    },
+    {
+      "id": "RBK-028",
+      "tahap": 2,
+      "soalan": "Apakah yang dimaksudkan dengan 'robot'?",
+      "pilihan": [
+        "Mesin boleh atur cara yang mampu melaksanakan tugas tertentu secara automatik atau separa automatik",
+        "Patung plastik biasa tanpa motor",
+        "Buku teks teknologi",
+        "Sebarang alat tulis"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Robot menggabungkan mekanikal (badan/gear), elektronik (penderia/motor), dan pengaturcaraan (kod arahan) untuk membantu kerja manusia."
+    },
+    {
+      "id": "RBK-029",
+      "tahap": 2,
+      "soalan": "Dalam Scratch, blok 'when green flag clicked' (apabila bendera hijau diklik) berada dalam kategori blok apa?",
+      "pilihan": [
+        "Events (Peristiwa)",
+        "Sound (Bunyi)",
+        "Looks (Rupa)",
+        "Operators (Pengendali)"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Blok Events memulakan atur cara apabila berlaku sesuatu pencetus seperti klik bendera hijau atau tekan kekunci ruang."
+    },
+    {
+      "id": "RBK-030",
+      "tahap": 2,
+      "soalan": "Apakah langkah yang tepat jika projek litar LED kita tidak menyala selepas suis dihidupkan?",
+      "pilihan": [
+        "Buang semua komponen serta-merta",
+        "Semak kekutuban kaki LED (+/-), sambungan wayar, dan keadaan bateri",
+        "Goncangkan bateri kuat-kuat",
+        "Siram litar dengan air"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Semakan sistematik (troubleshooting) terhadap kekutuban LED, bateri, dan wayar longgar ialah kemahiran penting dalam RBT."
+    }
+  ]
+}

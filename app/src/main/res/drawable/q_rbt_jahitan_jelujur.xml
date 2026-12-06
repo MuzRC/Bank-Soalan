@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="180dp"
+    android:height="100dp"
+    android:viewportWidth="180"
+    android:viewportHeight="100">
+    <!-- Kain latar -->
+    <path
+        android:fillColor="#E3F2FD"
+        android:strokeColor="#64B5F6"
+        android:strokeWidth="3"
+        android:pathData="M14,16 L166,16 L166,84 L14,84 Z" />
+    <!-- Mata jahitan jelujur (garisan putus-putus sekata) -->
+    <path
+        android:strokeColor="#D81B60"
+        android:strokeWidth="5.5"
+        android:strokeLineCap="round"
+        android:pathData="M26,50 L44,50 M56,50 L74,50 M86,50 L104,50 M116,50 L134,50 M146,50 L156,50" />
+</vector>

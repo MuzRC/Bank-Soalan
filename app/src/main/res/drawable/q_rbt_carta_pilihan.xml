@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="180dp"
+    android:height="110dp"
+    android:viewportWidth="180"
+    android:viewportHeight="110">
+    <!-- Simbol Pilihan / Keputusan (Rombus / Berlian) -->
+    <path
+        android:fillColor="#FFE0B2"
+        android:strokeColor="#E65100"
+        android:strokeWidth="5"
+        android:strokeLineJoin="round"
+        android:pathData="M90,14 L150,55 L90,96 L30,55 Z" />
+    <!-- Cabang kiri dan kanan -->
+    <path
+        android:strokeColor="#E65100"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:pathData="M10,55 L30,55 M150,55 L170,55" />
+</vector>

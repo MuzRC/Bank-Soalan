@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="180dp"
+    android:height="100dp"
+    android:viewportWidth="180"
+    android:viewportHeight="100">
+    <!-- Wayar kiri & kanan -->
+    <path
+        android:strokeColor="#263238"
+        android:strokeWidth="4.5"
+        android:strokeLineCap="round"
+        android:pathData="M20,60 L70,60 M108,60 L160,60" />
+    <!-- Segi tiga diod -->
+    <path
+        android:fillColor="#FFCA28"
+        android:strokeColor="#263238"
+        android:strokeWidth="4.5"
+        android:strokeLineJoin="round"
+        android:pathData="M70,38 L106,60 L70,82 Z" />
+    <!-- Garis katod -->
+    <path
+        android:strokeColor="#263238"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:pathData="M108,38 L108,82" />
+    <!-- Dua anak panah cahaya keluar -->
+    <path
+        android:strokeColor="#FF7043"
+        android:strokeWidth="3.8"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M92,32 L106,18 M98,18 L106,18 L106,26 M108,38 L122,24 M114,24 L122,24 L122,32" />
+</vector>

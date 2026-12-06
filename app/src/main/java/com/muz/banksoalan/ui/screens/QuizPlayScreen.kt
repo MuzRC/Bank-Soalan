@@ -8,6 +8,7 @@ import androidx.compose.animation.core.tween
 import androidx.compose.animation.fadeIn
 import androidx.compose.animation.slideInVertically
 import androidx.compose.foundation.Canvas
+import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
@@ -58,6 +59,8 @@ import androidx.compose.ui.draw.scale
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.IntOffset
@@ -68,6 +71,7 @@ import com.muz.banksoalan.model.QuizQuestion
 import com.muz.banksoalan.model.QuizSessionConfig
 import com.muz.banksoalan.model.QuizSessionSummary
 import com.muz.banksoalan.model.SubCategory
+import com.muz.banksoalan.ui.components.QuestionVectorArt
 import com.muz.banksoalan.ui.theme.MintGreen
 import com.muz.banksoalan.ui.theme.SkyBlue
 import com.muz.banksoalan.ui.theme.SoftPurple
@@ -113,7 +117,6 @@ fun QuizPlayScreen(
     var bestStreak by remember { mutableIntStateOf(0) }
     var finishedSummary by remember { mutableStateOf<QuizSessionSummary?>(null) }
 
-    // Animasi maklum balas
     val bounceScale = remember { Animatable(1f) }
     val shakeOffset = remember { Animatable(0f) }
     val confettiProgress = remember { Animatable(0f) }
@@ -162,8 +165,10 @@ fun QuizPlayScreen(
     }
 
     val currentQuestion = questions[currentIndex]
+    val vectorResId = remember(currentQuestion.gambar) {
+        QuestionVectorArt.resolve(currentQuestion.gambar)
+    }
 
-    // Pemasa (Timer 30 saat jika aktif)
     LaunchedEffect(currentIndex, isAnswered, config.timerEnabled) {
         if (config.timerEnabled && !isAnswered) {
             timeLeft = config.secondsPerQuestion
@@ -181,7 +186,6 @@ fun QuizPlayScreen(
         }
     }
 
-    // Jalankan animasi apabila jawapan dipilih
     LaunchedEffect(isAnswered, selectedOption, isTimeUp) {
         if (!isAnswered) {
             bounceScale.snapTo(1f)
@@ -323,7 +327,7 @@ fun QuizPlayScreen(
                     .padding(18.dp),
                 verticalArrangement = Arrangement.spacedBy(14.dp)
             ) {
-                // Kad Soalan
+                // Kad Soalan (Kini menyokong gambar vektor pilihan)
                 Card(
                     modifier = Modifier.fillMaxWidth(),
                     shape = RoundedCornerShape(24.dp),
@@ -347,6 +351,29 @@ fun QuizPlayScreen(
                                 color = if (currentQuestion.tahap == 1) MintGreen else SoftPurple
                             )
                         }
+
+                        if (vectorResId != null) {
+                            Spacer(modifier = Modifier.height(14.dp))
+                            Box(
+                                modifier = Modifier
+                                    .fillMaxWidth()
+                                    .clip(RoundedCornerShape(18.dp))
+                                    .background(Color(0xFFF9F7F1))
+                                    .border(1.5.dp, Color(0xFFE8E2D5), RoundedCornerShape(18.dp))
+                                    .padding(vertical = 14.dp, horizontal = 12.dp),
+                                contentAlignment = Alignment.Center
+                            ) {
+                                Image(
+                                    painter = painterResource(id = vectorResId),
+                                    contentDescription = "Rajah Soalan",
+                                    modifier = Modifier
+                                        .fillMaxWidth()
+                                        .height(126.dp),
+                                    contentScale = ContentScale.Fit
+                                )
+                            }
+                        }
+
                         Spacer(modifier = Modifier.height(12.dp))
                         Text(
                             text = currentQuestion.soalan,
@@ -444,7 +471,7 @@ fun QuizPlayScreen(
                     }
                 }
 
-                // Kad Nota Ilmu (Muncul selepas menjawab)
+                // Kad Nota Ilmu
                 AnimatedVisibility(
                     visible = isAnswered,
                     enter = fadeIn(tween(220)) + slideInVertically(initialOffsetY = { it / 3 })
@@ -530,7 +557,6 @@ fun QuizPlayScreen(
             }
         }
 
-        // Lapisan Konfeti & Bintang bila Jawapan Betul
         if (showConfetti) {
             Canvas(modifier = Modifier.fillMaxSize()) {
                 val origin = Offset(size.width / 2f, size.height * 0.42f)

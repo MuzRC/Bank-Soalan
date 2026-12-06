@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="140dp"
+    android:height="120dp"
+    android:viewportWidth="140"
+    android:viewportHeight="120">
+    <!-- Segi tiga amaran kuning -->
+    <path
+        android:fillColor="#FFD54F"
+        android:strokeColor="#212121"
+        android:strokeWidth="6"
+        android:strokeLineJoin="round"
+        android:pathData="M70,12 L126,108 L14,108 Z" />
+    <!-- Ikon Kilat Voltan Tinggi -->
+    <path
+        android:fillColor="#212121"
+        android:pathData="M76,38 L54,70 L69,70 L61,99 L88,63 L72,63 Z" />
+</vector>

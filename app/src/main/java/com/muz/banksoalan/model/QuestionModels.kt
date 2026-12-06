@@ -6,7 +6,8 @@ data class QuizQuestion(
     val soalan: String,
     val pilihan: List<String>,
     val jawapanIndex: Int,
-    val notaIlmu: String
+    val notaIlmu: String,
+    val gambar: String? = null
 )
 
 data class QuestionBank(

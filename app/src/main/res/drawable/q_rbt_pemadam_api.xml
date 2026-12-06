@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="140dp"
+    android:height="120dp"
+    android:viewportWidth="140"
+    android:viewportHeight="120">
+    <!-- Kotak Merah Keselamatan Kebakaran -->
+    <path
+        android:fillColor="#D32F2F"
+        android:pathData="M24,10 L116,10 Q126,10 126,20 L126,100 Q126,110 116,110 L24,110 Q14,110 14,100 L14,20 Q14,10 24,10 Z" />
+    <!-- Badan Tong Pemadam Api -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M58,46 L86,46 Q92,46 92,52 L92,96 Q92,100 88,100 L56,100 Q52,100 52,96 L52,52 Q52,46 58,46 Z" />
+    <!-- Kepala & Pemegang -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M65,36 L79,36 L79,46 L65,46 Z" />
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:pathData="M62,32 L88,24 M68,36 L88,36" />
+    <!-- Hos & Muncung -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:pathData="M64,40 Q42,42 42,66 L42,78" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M36,76 L48,76 L45,88 L39,88 Z" />
+    <!-- Label merah kecil di tong -->
+    <path
+        android:fillColor="#D32F2F"
+        android:pathData="M60,62 L84,62 L84,78 L60,78 Z" />
+</vector>

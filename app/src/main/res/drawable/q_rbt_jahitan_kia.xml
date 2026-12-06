@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="180dp"
+    android:height="100dp"
+    android:viewportWidth="180"
+    android:viewportHeight="100">
+    <!-- Kain latar -->
+    <path
+        android:fillColor="#F3E5F5"
+        android:strokeColor="#BA68C8"
+        android:strokeWidth="3"
+        android:pathData="M14,16 L166,16 L166,84 L14,84 Z" />
+    <!-- Garis belakang (jalinan bertindih) -->
+    <path
+        android:strokeColor="#CE93D8"
+        android:strokeWidth="3"
+        android:pathData="M28,46 L152,46" />
+    <!-- Mata jahitan kia (garisan rapat bersambung seperti jahitan mesin) -->
+    <path
+        android:strokeColor="#6A1B9A"
+        android:strokeWidth="6"
+        android:strokeLineCap="round"
+        android:pathData="M26,52 L42,52 M46,52 L62,52 M66,52 L82,52 M86,52 L102,52 M106,52 L122,52 M126,52 L142,52 M146,52 L156,52" />
+</vector>

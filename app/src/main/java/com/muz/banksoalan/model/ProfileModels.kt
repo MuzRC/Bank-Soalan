@@ -186,7 +186,35 @@ object AchievementCatalog {
         AchievementDef("social_correct_10", "social", "Spelling Bee", "Answer 10 Social Expressions & Spelling questions correctly.", "✨", "Sparkle Spell", AchievementMetric.TOTAL_CORRECT, 10),
         AchievementDef("social_streak_5", "social", "Sharp Scribe", "Get 5 correct answers in a row in Social & Spelling.", "🌟", "Bright Star", AchievementMetric.BEST_STREAK, 5),
         AchievementDef("social_sessions_3", "social", "Polite Star", "Complete 3 Social Expressions & Spelling sessions.", "🏆", "Polite Cup", AchievementMetric.SESSIONS_COMPLETED, 3),
-        AchievementDef("social_correct_30", "social", "English Champion", "Collect 30 correct answers in Social & Spelling.", "👑", "English Crown", AchievementMetric.TOTAL_CORRECT, 30)
+        AchievementDef("social_correct_30", "social", "English Champion", "Collect 30 correct answers in Social & Spelling.", "👑", "English Crown", AchievementMetric.TOTAL_CORRECT, 30),
+
+        // --- RBT: KESELAMATAN BENGKEL & ALATAN ---
+        AchievementDef("bengkel_welcome", "bengkel", "Wira Keselamatan", "Sedia mematuhi peraturan dan simbol keselamatan bengkel!", "🦺", "Jaket Selamat", AchievementMetric.PROFILE_READY, 1),
+        AchievementDef("bengkel_correct_10", "bengkel", "Pakar Alatan", "Jawab 10 soalan Keselamatan Bengkel & Alatan dengan betul.", "🔧", "Sepana Cilik", AchievementMetric.TOTAL_CORRECT, 10),
+        AchievementDef("bengkel_streak_5", "bengkel", "Peka Bahaya", "Capai 5 jawapan betul berturut-turut dalam Bengkel.", "⚠️", "Perisai Bengkel", AchievementMetric.BEST_STREAK, 5),
+        AchievementDef("bengkel_sessions_3", "bengkel", "Pengawas Bengkel", "Tamatkan 3 sesi kuiz Keselamatan Bengkel & Alatan.", "🏆", "Piala Bengkel", AchievementMetric.SESSIONS_COMPLETED, 3),
+        AchievementDef("bengkel_correct_30", "bengkel", "Juara Bengkel RBT", "Kumpul 30 jawapan betul dalam Keselamatan Bengkel & Alatan.", "👑", "Mahkota Bengkel", AchievementMetric.TOTAL_CORRECT, 30),
+
+        // --- RBT: REKA BENTUK & JAHITAN ---
+        AchievementDef("rekabentuk_welcome", "rekabentuk", "Pereka Cilik", "Sedia melakar reka bentuk dan menjahit artikel!", "🧵", "Benang Emas", AchievementMetric.PROFILE_READY, 1),
+        AchievementDef("rekabentuk_correct_10", "rekabentuk", "Tukang Jahit Muda", "Jawab 10 soalan Reka Bentuk & Jahitan dengan betul.", "🪡", "Jarum Pintar", AchievementMetric.TOTAL_CORRECT, 10),
+        AchievementDef("rekabentuk_streak_5", "rekabentuk", "Idea Kreatif", "Capai 5 jawapan betul berturut-turut dalam Reka Bentuk.", "✨", "Kilau Kreatif", AchievementMetric.BEST_STREAK, 5),
+        AchievementDef("rekabentuk_sessions_3", "rekabentuk", "Inovator Sekolah", "Tamatkan 3 sesi kuiz Reka Bentuk & Jahitan.", "🏅", "Pingat Inovasi", AchievementMetric.SESSIONS_COMPLETED, 3),
+        AchievementDef("rekabentuk_correct_30", "rekabentuk", "Juara Reka Bentuk", "Kumpul 30 jawapan betul dalam Reka Bentuk & Jahitan.", "👑", "Mahkota Pereka", AchievementMetric.TOTAL_CORRECT, 30),
+
+        // --- RBT: TEKNOLOGI PERTANIAN MODEN ---
+        AchievementDef("pertanian_welcome", "pertanian", "Petani Bandar", "Sedia meneroka hidroponik, fertigasi dan akuaponik!", "🌱", "Tunas Moden", AchievementMetric.PROFILE_READY, 1),
+        AchievementDef("pertanian_correct_10", "pertanian", "Bijak Hidroponik", "Jawab 10 soalan Teknologi Pertanian Moden dengan betul.", "🥬", "Sayur Segar", AchievementMetric.TOTAL_CORRECT, 10),
+        AchievementDef("pertanian_streak_5", "pertanian", "Tangan Hijau", "Capai 5 jawapan betul berturut-turut dalam Pertanian.", "🌿", "Daun Subur", AchievementMetric.BEST_STREAK, 5),
+        AchievementDef("pertanian_sessions_3", "pertanian", "Usahawan Agro", "Tamatkan 3 sesi kuiz Teknologi Pertanian Moden.", "🏆", "Piala Agro", AchievementMetric.SESSIONS_COMPLETED, 3),
+        AchievementDef("pertanian_correct_30", "pertanian", "Juara Agro Moden", "Kumpul 30 jawapan betul dalam Teknologi Pertanian Moden.", "👑", "Mahkota Agro", AchievementMetric.TOTAL_CORRECT, 30),
+
+        // --- RBT: PENGATURCARAAN & ELEKTRONIK ---
+        AchievementDef("koding_welcome", "koding", "Pengaturcara Cilik", "Sedia membina algoritma, carta alir dan litar!", "🤖", "Robot Cilik", AchievementMetric.PROFILE_READY, 1),
+        AchievementDef("koding_correct_10", "koding", "Pakar Carta Alir", "Jawab 10 soalan Pengaturcaraan & Elektronik dengan betul.", "💻", "Lencana Kod", AchievementMetric.TOTAL_CORRECT, 10),
+        AchievementDef("koding_streak_5", "koding", "Kilat Litar", "Capai 5 jawapan betul berturut-turut dalam Pengaturcaraan.", "⚡", "Kilat Kod", AchievementMetric.BEST_STREAK, 5),
+        AchievementDef("koding_sessions_3", "koding", "Jurutera Robotik", "Tamatkan 3 sesi kuiz Pengaturcaraan & Elektronik.", "🏆", "Piala Robotik", AchievementMetric.SESSIONS_COMPLETED, 3),
+        AchievementDef("koding_correct_30", "koding", "Juara Koding & Litar", "Kumpul 30 jawapan betul dalam Pengaturcaraan & Elektronik.", "👑", "Mahkota Robotik", AchievementMetric.TOTAL_CORRECT, 30)
     )
 
     fun forSubCategory(subCategoryId: String): List<AchievementDef> {

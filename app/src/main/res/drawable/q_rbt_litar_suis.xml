@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="180dp"
+    android:height="100dp"
+    android:viewportWidth="180"
+    android:viewportHeight="100">
+    <!-- Wayar kiri & kanan -->
+    <path
+        android:strokeColor="#263238"
+        android:strokeWidth="4.5"
+        android:strokeLineCap="round"
+        android:pathData="M20,62 L62,62 M118,62 L160,62" />
+    <!-- Tuas suis terbuka -->
+    <path
+        android:strokeColor="#0288D1"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:pathData="M62,62 L114,30" />
+    <!-- Terminal bulatan -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:strokeColor="#263238"
+        android:strokeWidth="4"
+        android:pathData="M62,62m-7,0a7,7 0,1 1,14 0a7,7 0,1 1,-14 0" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:strokeColor="#263238"
+        android:strokeWidth="4"
+        android:pathData="M118,62m-7,0a7,7 0,1 1,14 0a7,7 0,1 1,-14 0" />
+</vector>

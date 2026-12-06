@@ -1,0 +1,397 @@
+{
+  "kategori": "rbt",
+  "sub_kategori": "pertanian",
+  "tajuk": "Teknologi Pertanian Moden",
+  "soalan": [
+    {
+      "id": "RBP-001",
+      "tahap": 2,
+      "soalan": "Apakah yang dimaksudkan dengan 'Pertanian Bandar'?",
+      "pilihan": [
+        "Menanam pokok balak di tengah jalan raya",
+        "Aktiviti menanam tumbuhan makanan di kawasan terhad seperti halaman rumah, balkoni, atau bumbung di bandar",
+        "Membeli sayur di pasar raya bandar",
+        "Menternak lembu di dalam kelas"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Pertanian bandar memanfaatkan ruang terhad di kawasan perumahan untuk menanam sayur dan herba segar sendiri."
+    },
+    {
+      "id": "RBP-002",
+      "tahap": 2,
+      "soalan": "Apakah kaedah penanaman tumbuhan tanpa menggunakan tanah, sebaliknya menggunakan larutan air bernutrien?",
+      "pilihan": [
+        "Hidroponik",
+        "Membajak sawah",
+        "Penanaman atas bukit",
+        "Pertanian pindah"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Hidroponik berasal daripada perkataan 'hidro' (air) dan 'ponos' (kerja) — akar tumbuhan menyerap nutrien terus daripada larutan baja dalam air."
+    },
+    {
+      "id": "RBP-003",
+      "tahap": 2,
+      "soalan": "Apakah nama sistem pertanian moden yang menggabungkan pengairan (air) dan pembajaan secara titisan terus ke pangkal pokok?",
+      "pilihan": [
+        "Fertigasi",
+        "Tebas dan bakar",
+        "Hidroponik takung",
+        "Menyiram dengan baldi"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Fertigasi ialah gabungan 'fertilization' (pembajaan) dan 'irrigation' (pengairan) melalui paip serta penitis terus ke zon akar."
+    },
+    {
+      "id": "RBP-004",
+      "tahap": 2,
+      "soalan": "Apakah nama sistem pertanian yang menggabungkan ternakan ikan (akuakultur) dengan penanaman sayur tanpa tanah (hidroponik)?",
+      "pilihan": [
+        "Fertigasi",
+        "Akuaponik",
+        "Aeroponik",
+        "Kultur tisu"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Dalam sistem akuaponik, sisa najis ikan ditukar menjadi nutrien untuk tumbuhan, manakala akar tumbuhan pula menapis dan membersihkan air untuk ikan."
+    },
+    {
+      "id": "RBP-005",
+      "tahap": 2,
+      "soalan": "Manakah antara berikut merupakan contoh medium tanaman bukan tanah yang popular dalam fertigasi dan hidroponik?",
+      "pilihan": [
+        "Sabut kelapa (cocopeat), sekam padi bakar, dan span",
+        "Batu bata hancur sahaja",
+        "Kepingan kaca",
+        "Plastik kisar"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Sabut kelapa (cocopeat), sekam padi bakar, perlite, dan span bersifat ringan, bersih, dan dapat memegang kelembapan dengan baik."
+    },
+    {
+      "id": "RBP-006",
+      "tahap": 2,
+      "soalan": "Apakah fungsi utama larutan baja A dan baja B dalam sistem hidroponik?",
+      "pilihan": [
+        "Mewarnakan air supaya cantik",
+        "Membekalkan nutrien lengkap yang diperlukan oleh tumbuhan untuk membesar subur",
+        "Menghalau burung",
+        "Menyejukkan air takung"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Baja AB mengandungi unsur nutrien penting (makronutrien dan mikronutrien) yang biasanya diperoleh tumbuhan daripada tanah."
+    },
+    {
+      "id": "RBP-007",
+      "tahap": 2,
+      "soalan": "Apakah kelebihan utama sistem penanaman takungan (hidroponik) di rumah?",
+      "pilihan": [
+        "Tidak perlu menyiram setiap hari, bersih tanpa tanah, dan menjimatkan ruang",
+        "Memerlukan tanah yang sangat luas",
+        "Sayur tidak memerlukan cahaya matahari langsung",
+        "Tidak memerlukan air langsung"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Sistem takungan menyimpan larutan nutrien di dalam bekas tertutup, jadi ia sangat mudah diurus, bersih, dan sesuai untuk kawasan bandar."
+    },
+    {
+      "id": "RBP-008",
+      "tahap": 2,
+      "soalan": "Apakah fungsi sumbu (kain kapas atau tali mop) dalam sistem takungan hidroponik buatan sendiri (botol plastik)?",
+      "pilihan": [
+        "Mengikat botol supaya tidak jatuh",
+        "Menyerap dan mengalirkan larutan nutrien naik ke medium dan akar tanaman",
+        "Menghalang cahaya matahari",
+        "Menjadi makanan pokok"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Sumbu bertindak melalui tindakan kapilari untuk membawa air bernutrien dari bahagian takung bawah naik ke akar pokok."
+    },
+    {
+      "id": "RBP-009",
+      "tahap": 2,
+      "soalan": "Sayur-sayuran manakah yang paling cepat membesar dan sangat sesuai ditanam secara hidroponik takung?",
+      "pilihan": [
+        "Pokok durian dan manggis",
+        "Sawi, kangkung, bayam, dan salad",
+        "Pokok kelapa sawit",
+        "Pokok getah"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Sayuran berdaun seperti sawi, kangkung, bayam, dan salad mempunyai akar cetek dan boleh dituai dalam tempoh 3 hingga 4 minggu."
+    },
+    {
+      "id": "RBP-010",
+      "tahap": 2,
+      "soalan": "Apakah kaedah 'aeroponik' dalam teknologi pertanian moden?",
+      "pilihan": [
+        "Akar tanaman tergantung di udara dan disembur kabus larutan nutrien secara berkala",
+        "Menanam pokok di dalam pasir pantai",
+        "Menanam pokok di bawah air laut",
+        "Menanam pokok di atas bumbung kereta"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Dalam aeroponik, akar mendapat oksigen maksimum di udara sambil menerima semburan halus larutan nutrien."
+    },
+    {
+      "id": "RBP-011",
+      "tahap": 2,
+      "soalan": "Apakah fungsi 'pam air' dalam sistem fertigasi atau akuaponik?",
+      "pilihan": [
+        "Memotong daun rosak",
+        "Mengepam air dan larutan nutrien mengalir melalui paip ke seluruh tanaman",
+        "Menghasilkan cahaya",
+        "Menyukat berat sayur"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Pam air memastikan aliran larutan nutrien atau peredaran air kolam ikan berjalan lancar dan beroksigen."
+    },
+    {
+      "id": "RBP-012",
+      "tahap": 2,
+      "soalan": "Apakah fungsi 'pemasa digital' (timer) dalam sistem fertigasi?",
+      "pilihan": [
+        "Menentukan warna buah",
+        "Mengawal kekerapan dan tempoh masa pam menyalurkan baja secara automatik",
+        "Menghalau serangga perosak",
+        "Mengukur tinggi pokok"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Pemasa automatik memastikan tanaman menerima jumlah air dan baja yang tepat pada waktunya walaupun petani tiada di kebun."
+    },
+    {
+      "id": "RBP-013",
+      "tahap": 2,
+      "soalan": "Apakah yang dimaksudkan dengan 'medium semaian'?",
+      "pilihan": [
+        "Tempat menjual sayur",
+        "Bahan seperti peat moss atau span lembap yang digunakan untuk menyemai biji benih sehingga bercambah",
+        "Racun serangga",
+        "Alat memotong dahan"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Biji benih disemai di dalam medium semaian seperti span lembap atau peat moss sebelum anak benih dipindahkan ke raga tanaman."
+    },
+    {
+      "id": "RBP-014",
+      "tahap": 2,
+      "soalan": "Mengapakah takung larutan nutrien hidroponik perlu menggunakan bekas yang legap (tidak tembus cahaya)?",
+      "pilihan": [
+        "Supaya kelihatan mahal",
+        "Untuk menghalang pertumbuhan lumut (alga) di dalam air nutrien",
+        "Supaya air cepat mendidih",
+        "Supaya akar menjadi gelap"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Jika cahaya matahari menembusi air bernutrien, lumut hijau akan membiak dan bersaing menyerap oksigen serta baja dengan akar tanaman."
+    },
+    {
+      "id": "RBP-015",
+      "tahap": 2,
+      "soalan": "Apakah ciri anak benih yang sihat dan sedia dipindahkan ke dalam bekas hidroponik?",
+      "pilihan": [
+        "Layu dan berdaun kuning",
+        "Mempunyai 2 hingga 4 helai daun hijau segar dan akar putih yang sihat",
+        "Batangnya patah",
+        "Tiada akar langsung"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Anak benih yang sihat mempunyai batang tegap, daun hijau segar, serta bebas daripada serangan serangga."
+    },
+    {
+      "id": "RBP-016",
+      "tahap": 2,
+      "soalan": "Apakah bahan kompos organik yang boleh dihasilkan di rumah daripada sisa dapur?",
+      "pilihan": [
+        "Kulit buah, sisa sayur, dan daun kering yang direputkan menjadi baja semula jadi",
+        "Plastik bungkus makanan",
+        "Besi buruk dan kaca",
+        "Minyak enjin terpakai"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Baja kompos daripada sisa dapur organik menyuburkan tanah, menjimatkan kos baja, dan mengurangkan sampah ke tapak pelupusan."
+    },
+    {
+      "id": "RBP-017",
+      "tahap": 2,
+      "soalan": "Bagaimanakah cara menjaga tanaman bandar secara mesra alam daripada serangan serangga perosak seperti ulat dan afid?",
+      "pilihan": [
+        "Mengutip ulat dengan tangan atau menyembur semburan organik (cth: air bawang putih / minyak neem)",
+        "Menyiram dengan minyak petrol",
+        "Mencabut semua pokok",
+        "Meletakkan garam kasar di daun"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Kawalan perosak secara fizikal dan organik lebih selamat untuk kesihatan keluarga serta tidak mencemarkan alam sekitar."
+    },
+    {
+      "id": "RBP-018",
+      "tahap": 2,
+      "soalan": "Apakah kegunaan 'raga tanaman' (net pot) dalam sistem hidroponik?",
+      "pilihan": [
+        "Menangkap ikan",
+        "Memegang medium dan anak benih sambil membenarkan akar menembusi celah lubang untuk menyerap air",
+        "Menyukat baja",
+        "Menutup matahari"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Raga tanaman berlubang-lubang membolehkan akar menjalar bebas ke dalam larutan nutrien di bawahnya."
+    },
+    {
+      "id": "RBP-019",
+      "tahap": 2,
+      "soalan": "Apakah tanaman berbuah yang amat popular ditanam menggunakan sistem fertigasi polibeg di Malaysia?",
+      "pilihan": [
+        "Cili, rock melon, tomato, dan terung",
+        "Padi huma",
+        "Pokok kelapa tinggi",
+        "Pokok mangga hutan"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Cili fertigasi dan rock melon menghasilkan buah yang seragam, berkualiti tinggi, dan kurang diserang penyakit bawaan tanah."
+    },
+    {
+      "id": "RBP-020",
+      "tahap": 2,
+      "soalan": "Apakah maksud 'pertanian menegak' (vertical farming) di kawasan bandar?",
+      "pilihan": [
+        "Menanam pokok secara bertingkat ke atas menggunakan rak atau menara tanaman untuk jimat ruang",
+        "Menanam pokok secara terbalik",
+        "Menanam pokok di lereng gunung sahaja",
+        "Menanam satu pokok sahaja di padang luas"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Pertanian menegak membolehkan lebih banyak sayur ditanam walaupun di ruang balkoni atau dinding rumah yang sempit."
+    },
+    {
+      "id": "RBP-021",
+      "tahap": 2,
+      "soalan": "Mengapakah tanaman hidroponik tetap memerlukan cahaya matahari (atau lampu khas tanaman) yang cukup?",
+      "pilihan": [
+        "Supaya air menjadi panas",
+        "Untuk menjalankan proses fotosintesis bagi menghasilkan makanan tumbuhan",
+        "Supaya bekas plastik menjadi lembut",
+        "Kerana baja hanya larut pada waktu malam"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Walaupun tanpa tanah, tumbuhan tetap memerlukan cahaya untuk fotosintesis supaya daun tumbuh hijau dan subur."
+    },
+    {
+      "id": "RBP-022",
+      "tahap": 2,
+      "soalan": "Apakah alat yang digunakan oleh petani moden untuk mengukur kepekatan larutan baja dalam sistem hidroponik dan fertigasi?",
+      "pilihan": [
+        "Pembaris keluli",
+        "Meter EC (Electrical Conductivity)",
+        "Termometer klinik",
+        "Jam randik"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Meter EC menyukat kepekatan garam mineral baja dalam air supaya tidak terlalu cair (pokok bantut) atau terlalu pekat (akar melecur)."
+    },
+    {
+      "id": "RBP-023",
+      "tahap": 2,
+      "soalan": "Apakah peranan utama bakteria baik di dalam sistem akuaponik?",
+      "pilihan": [
+        "Memakan daun sayur",
+        "Menukarkan sisa ammonia daripada najis ikan kepada nitrat yang boleh diserap sebagai baja oleh tumbuhan",
+        "Mengotorkan kolam ikan",
+        "Menghasilkan asap"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Bakteria nitrifikasi amat penting dalam akuaponik untuk melengkapkan kitaran nutrien semula jadi antara ikan dan tumbuhan."
+    },
+    {
+      "id": "RBP-024",
+      "tahap": 2,
+      "soalan": "Apakah fungsi 'batu leca' (Expanded Clay) dalam sistem hidroponik dan akuaponik?",
+      "pilihan": [
+        "Menyokong akar tumbuhan sambil membenarkan aliran udara dan air yang baik",
+        "Membunuh kuman",
+        "Sebagai makanan ikan",
+        "Menggantikan baja AB"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Batu leca berbentuk bebola tanah liat ringan yang berliang, boleh dibasuh dan digunakan berulang kali."
+    },
+    {
+      "id": "RBP-025",
+      "tahap": 2,
+      "soalan": "Bilakah waktu paling sesuai untuk menuai sayur-sayuran berdaun seperti sawi atau bayam?",
+      "pilihan": [
+        "Tengah hari ketika cuaca terik",
+        "Awal pagi atau lewat petang supaya sayur kekal segar dan tidak cepat layu",
+        "Tengah malam dalam gelap",
+        "Selepas pokok menjadi tua dan kering"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Menuai pada awal pagi mengekalkan kesegaran, kerangupan, dan kandungan air di dalam daun sayur."
+    },
+    {
+      "id": "RBP-026",
+      "tahap": 2,
+      "soalan": "Apakah kepentingan sistem saliran atau lubang di bahagian bawah pasu tanaman biasa?",
+      "pilihan": [
+        "Membenarkan air berlebihan mengalir keluar supaya akar tidak terendam dan reput",
+        "Supaya tanah keluar semua",
+        "Untuk hiasan pasu",
+        "Supaya serangga masuk"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Air yang bertakung di dalam pasu menyebabkan akar kekurangan udara lalu membusuk."
+    },
+    {
+      "id": "RBP-027",
+      "tahap": 2,
+      "soalan": "Apakah kegunaan 'jaring pelindung hujan / rumah lindungan hujan' dalam pertanian moden?",
+      "pilihan": [
+        "Menghalang cahaya matahari 100%",
+        "Melindungi tanaman daripada hujan lebat, angin kencang, dan serangan serangga perosak",
+        "Menyejukkan suhu menjadi beku",
+        "Menyimpan jentera berat"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Rumah lindungan hujan membantu mengelakkan larutan baja fertigasi menjadi cair akibat air hujan dan mengurangkan penyakit kulat."
+    },
+    {
+      "id": "RBP-028",
+      "tahap": 2,
+      "soalan": "Apakah faedah mengamalkan pertanian bandar bagi sesebuah keluarga?",
+      "pilihan": [
+        "Menjimatkan perbelanjaan dapur, mendapat sayur segar bebas racun, dan mengisi masa lapang berfaedah",
+        "Menambahkan sampah di rumah",
+        "Menjadikan rumah kotor",
+        "Memerlukan kos berjuta ringgit"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Menanam sendiri sayur di rumah menjamin sumber makanan yang lebih sihat, segar, dan menjimatkan belanja harian."
+    },
+    {
+      "id": "RBP-029",
+      "tahap": 2,
+      "soalan": "Dalam sistem hidroponik takung, apakah yang perlu dipantau setiap minggu oleh murid?",
+      "pilihan": [
+        "Paras air larutan nutrien, kesihatan daun, dan kehadiran jentik-jentik",
+        "Warna meja kelas",
+        "Bilangan awan di langit",
+        "Kelajuan angin"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Penutup takung mesti rapat supaya nyamuk tidak bertelur, dan larutan nutrien perlu ditambah jika parasnya berkurang."
+    },
+    {
+      "id": "RBP-030",
+      "tahap": 2,
+      "soalan": "Mengapakah biji benih yang hendak disemai perlu dipilih daripada benih yang matang, bernas, dan tidak rosak?",
+      "pilihan": [
+        "Supaya kadar percambahan tinggi dan menghasilkan tanaman yang sihat serta subur",
+        "Kerana warnanya berkilat",
+        "Supaya tidak perlu disiram",
+        "Supaya tumbuh dalam satu jam"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Pemilihan biji benih berkualiti ialah langkah asas paling penting untuk memastikan hasil tanaman yang subur."
+    }
+  ]
+}

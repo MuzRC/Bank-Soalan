@@ -261,6 +261,51 @@ object CategoryCatalog {
                     accentColor = Color(0xFFEC407A)
                 )
             )
+        ),
+        MainCategory(
+            id = "rbt",
+            title = "RBT (Reka Bentuk & Teknologi)",
+            subtitle = "RBT Sekolah Rendah KSSR Tahap 2 (Tahun 4 - 6)",
+            emoji = "🛠️",
+            accentColor = Color(0xFF00897B),
+            subCategories = listOf(
+                SubCategory(
+                    id = "bengkel",
+                    parentId = "rbt",
+                    title = "Keselamatan Bengkel & Alatan",
+                    subtitle = "Simbol Keselamatan, Peraturan Bengkel & Fungsi Alatan Tangan",
+                    emoji = "🦺",
+                    jsonRelativePath = "rbt/bengkel.json",
+                    accentColor = WarmOrange
+                ),
+                SubCategory(
+                    id = "rekabentuk",
+                    parentId = "rbt",
+                    title = "Reka Bentuk & Jahitan",
+                    subtitle = "Elemen Reka Bentuk, Pembungkusan & Mata Jahitan Asas",
+                    emoji = "🧵",
+                    jsonRelativePath = "rbt/rekabentuk.json",
+                    accentColor = Color(0xFFEC407A)
+                ),
+                SubCategory(
+                    id = "pertanian",
+                    parentId = "rbt",
+                    title = "Teknologi Pertanian Moden",
+                    subtitle = "Pertanian Bandar, Hidroponik, Fertigasi & Akuaponik",
+                    emoji = "🌱",
+                    jsonRelativePath = "rbt/pertanian.json",
+                    accentColor = Color(0xFF43A047)
+                ),
+                SubCategory(
+                    id = "koding",
+                    parentId = "rbt",
+                    title = "Pengaturcaraan & Elektronik",
+                    subtitle = "Algoritma, Carta Alir, Scratch & Simbol Litar Elektronik",
+                    emoji = "🤖",
+                    jsonRelativePath = "rbt/koding.json",
+                    accentColor = DeepSkyBlue
+                )
+            )
         )
     )
 }

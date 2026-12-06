@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="140dp"
+    android:height="120dp"
+    android:viewportWidth="140"
+    android:viewportHeight="120">
+    <!-- Segi tiga amaran kuning -->
+    <path
+        android:fillColor="#FFD54F"
+        android:strokeColor="#212121"
+        android:strokeWidth="6"
+        android:strokeLineJoin="round"
+        android:pathData="M70,12 L126,108 L14,108 Z" />
+    <!-- Ikon Api -->
+    <path
+        android:fillColor="#E53935"
+        android:pathData="M70,40 C75,52 86,58 86,73 C86,84 79,92 70,92 C61,92 54,84 54,73 C54,64 60,57 63,52 C63,58 66,61 68,61 C67,54 67,46 70,40 Z" />
+    <path
+        android:fillColor="#FFF176"
+        android:pathData="M70,63 C74,69 77,73 77,79 C77,84 74,88 70,88 C66,88 63,84 63,79 C63,74 67,69 70,63 Z" />
+    <!-- Garis tapak -->
+    <path
+        android:strokeColor="#212121"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:pathData="M48,96 L92,96" />
+</vector>

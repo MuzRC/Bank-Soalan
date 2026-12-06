@@ -1,0 +1,400 @@
+{
+  "kategori": "rbt",
+  "sub_kategori": "rekabentuk",
+  "tajuk": "Reka Bentuk & Jahitan",
+  "soalan": [
+    {
+      "id": "RBR-001",
+      "tahap": 2,
+      "gambar": "rbt_jahitan_jelujur",
+      "soalan": "Apakah nama mata jahitan asas yang ditunjukkan dalam rajah di atas?",
+      "pilihan": [
+        "Jahitan insang pari",
+        "Jahitan jelujur",
+        "Jahitan silang pangkah",
+        "Jahitan sembat"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Jahitan jelujur kelihatan seperti garisan putus-putus yang sekata dan digunakan untuk menyambung kain sementara atau kekal (jelujur halus)."
+    },
+    {
+      "id": "RBR-002",
+      "tahap": 2,
+      "gambar": "rbt_jahitan_kia",
+      "soalan": "Mata jahitan manakah dalam rajah di atas yang rapat, kukuh, dan kelihatan seperti jahitan mesin?",
+      "pilihan": [
+        "Jahitan jelujur kasar",
+        "Jahitan kia",
+        "Jahitan insang pari",
+        "Jahitan lilit ubi"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Jahitan kia ialah mata jahitan tangan yang paling kukuh untuk memula dan mematikan jahitan serta menggantikan jahitan mesin."
+    },
+    {
+      "id": "RBR-003",
+      "tahap": 2,
+      "gambar": "rbt_jahitan_insang_pari",
+      "soalan": "Apakah nama mata jahitan yang biasa digunakan untuk mengemaskan tepi kain dan hiasan seperti dalam rajah?",
+      "pilihan": [
+        "Jahitan jelujur",
+        "Jahitan kia",
+        "Jahitan insang pari",
+        "Jahitan sembat"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Jahitan insang pari mengemaskan tepi fabrik (seperti kain felt) supaya tidak berbulu serta mencantikkan artikel jahitan."
+    },
+    {
+      "id": "RBR-004",
+      "tahap": 2,
+      "soalan": "Apakah yang dimaksudkan dengan 'Reka Bentuk'?",
+      "pilihan": [
+        "Meniru barang orang lain bulat-bulat",
+        "Pengetahuan menyusun bahan secara terancang untuk menghasilkan produk yang bermanfaat",
+        "Membeli barang siap di kedai",
+        "Melukis tanpa tujuan"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Reka bentuk ialah penyusunan bahan secara kreatif dan terancang bagi menghasilkan produk yang berfungsi dan menarik."
+    },
+    {
+      "id": "RBR-005",
+      "tahap": 2,
+      "soalan": "Manakah antara berikut merupakan elemen penting dalam reka bentuk produk?",
+      "pilihan": [
+        "Garisan, rupa, bentuk, tekstur, saiz, warna, dan ruang",
+        "Harga kedai dan nama penjual sahaja",
+        "Berat lori penghantaran",
+        "Cuaca harian"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Elemen reka bentuk seperti garisan, bentuk, warna, tekstur, dan saiz membantu menjadikan produk kelihatan menarik dan seimbang."
+    },
+    {
+      "id": "RBR-006",
+      "tahap": 2,
+      "soalan": "Apakah tujuan membuat lakaran bermaklumat sebelum membina sesuatu produk projek?",
+      "pilihan": [
+        "Membazir kertas lukisan",
+        "Menunjukkan rupa, ukuran, bahan, dan bahagian produk dengan jelas sebagai panduan",
+        "Menggantikan produk sebenar",
+        "Supaya kerja menjadi lambat"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Lakaran bermaklumat memaparkan ukuran, jenis bahan, warna, dan elemen reka bentuk sebelum kita mula memotong bahan sebenar."
+    },
+    {
+      "id": "RBR-007",
+      "tahap": 2,
+      "soalan": "Apakah fungsi utama pembungkusan bagi sesuatu produk makanan seperti biskut atau kek?",
+      "pilihan": [
+        "Menjadikan makanan cepat basi",
+        "Melindungi makanan daripada kotoran, kerosakan, serta memaparkan maklumat produk",
+        "Menambah berat kotak semata-mata",
+        "Menyembunyikan tarikh luput"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Pembungkusan yang baik melindungi produk, memudahkan penyimpanan, dan menarik perhatian pengguna."
+    },
+    {
+      "id": "RBR-008",
+      "tahap": 2,
+      "soalan": "Maklumat wajib manakah yang mesti ada pada label pembungkusan makanan?",
+      "pilihan": [
+        "Nama makanan, senarai ramuan, berat bersih, tarikh luput, dan tanda halal (jika berkenaan)",
+        "Nombor telefon murid sekolah",
+        "Warna kesukaan pembuat",
+        "Nama jalan di luar negara"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Tarikh luput, senarai ramuan, dan maklumat pemakanan membantu pengguna memilih makanan yang selamat dan halal."
+    },
+    {
+      "id": "RBR-009",
+      "tahap": 2,
+      "soalan": "Apakah maksud 'lakaran 2D' (dua dimensi)?",
+      "pilihan": [
+        "Lakaran yang menunjukkan panjang dan lebar sahaja (rata)",
+        "Lakaran yang boleh dipegang",
+        "Lakaran yang menunjukkan tinggi, lebar, dan kedalaman",
+        "Lakaran yang bergerak"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Lakaran 2D mempunyai dua ukuran (panjang dan lebar), manakala lakaran 3D menampakkan bentuk isi padu (panjang, lebar, dan tinggi)."
+    },
+    {
+      "id": "RBR-010",
+      "tahap": 2,
+      "soalan": "Alatan jahitan manakah yang digunakan untuk menanggalkan mata jahitan yang tersilap?",
+      "pilihan": [
+        "Kapur tukang jahit",
+        "Penetas jahitan",
+        "Pita ukur",
+        "Jidal"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Penetas jahitan mempunyai hujung bercabang tajam untuk memutuskan benang jahitan yang salah tanpa mengoyakkan kain."
+    },
+    {
+      "id": "RBR-011",
+      "tahap": 2,
+      "soalan": "Apakah fungsi pita ukur dalam kerja menjahit artikel?",
+      "pilihan": [
+        "Memotong kain tebal",
+        "Mengukur fabrik dan saiz pola dengan tepat",
+        "Menyemat kain supaya tidak bergerak",
+        "Menekan benang"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Pita ukur yang lembut dan fleksibel memudahkan kerja mengukur fabrik, corak, dan ukuran badan."
+    },
+    {
+      "id": "RBR-012",
+      "tahap": 2,
+      "soalan": "Apakah fungsi jarum peniti semasa menyusun pola kertas di atas fabrik?",
+      "pilihan": [
+        "Menjahit butang",
+        "Menyemat dan menetapkan pola pada fabrik supaya tidak bergerak ketika menggunting",
+        "Menanda garisan kapur",
+        "Menggosok kain"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Jarum peniti memastikan kain dan pola kekal pada kedudukannya supaya potongan kain tepat dan kemas."
+    },
+    {
+      "id": "RBR-013",
+      "tahap": 2,
+      "soalan": "Apakah fungsi kapur tukang jahit?",
+      "pilihan": [
+        "Menulis di papan hitam",
+        "Memindahkan tanda pola dan garisan guntingan pada permukaan fabrik",
+        "Melekatkan zip",
+        "Memotong benang"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Kapur tukang jahit mudah ditanggalkan selepas kain dibasuh dan tidak merosakkan warna fabrik."
+    },
+    {
+      "id": "RBR-014",
+      "tahap": 2,
+      "soalan": "Mengapakah gunting fabrik TIDAK digalakkan digunakan untuk memotong kertas atau kadbod?",
+      "pilihan": [
+        "Kerana ia akan cepat menjadi tumpul",
+        "Kerana ia terlalu berat",
+        "Kerana kertas tidak boleh digunting",
+        "Kerana warnanya akan luntur"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Memotong kertas menyebabkan mata gunting fabrik cepat tumpul dan tidak lagi menghasilkan potongan kain yang licin."
+    },
+    {
+      "id": "RBR-015",
+      "tahap": 2,
+      "soalan": "Apakah kegunaan jidal (sarung jari) semasa menjahit dengan tangan?",
+      "pilihan": [
+        "Mengukur panjang benang",
+        "Melindungi jari tengah daripada tercucuk pangkal jarum semasa menolak jarum",
+        "Memotong benang lebihan",
+        "Menyimpan jarum peniti"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Jidal disarungkan pada jari tengah untuk menolak jarum menembusi kain tebal tanpa melukakan jari."
+    },
+    {
+      "id": "RBR-016",
+      "tahap": 2,
+      "soalan": "Apakah fungsi 'pola' dalam penghasilan artikel jahitan seperti beg pensel?",
+      "pilihan": [
+        "Hiasan akhir di luar beg",
+        "Kertas acuan mengikut bentuk dan ukuran sebenar untuk menggunting fabrik",
+        "Benang pengikat",
+        "Gam kain"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Pola bertindak sebagai templat agar kepingan fabrik yang digunting mempunyai saiz dan bentuk yang tepat."
+    },
+    {
+      "id": "RBR-017",
+      "tahap": 2,
+      "soalan": "Apakah kelebihan kain felt (fabrik bukan tenunan) untuk projek jahitan murid sekolah rendah?",
+      "pilihan": [
+        "Tepinya tidak mudah berbulu atau berjurai walaupun tidak dikelim",
+        "Ia kalis api",
+        "Ia lebih keras daripada kayu",
+        "Tidak perlu dijahit langsung"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Kain felt lembut, berwarna-warni, mudah digunting, dan tepinya tidak berjurai — sangat sesuai untuk projek beg mini atau rantai kunci."
+    },
+    {
+      "id": "RBR-018",
+      "tahap": 2,
+      "soalan": "Apakah yang dimaksudkan dengan 'kancing' pada pakaian atau beg jahitan?",
+      "pilihan": [
+        "Corak bunga pada kain",
+        "Bahan yang digunakan untuk membuka dan menutup belahan seperti butang, zip, atau velkro",
+        "Alat pengukur",
+        "Jenis jarum"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Contoh kancing ialah butang, zip, cangkuk dan palang, serta pita velkro."
+    },
+    {
+      "id": "RBR-019",
+      "tahap": 2,
+      "soalan": "Apakah prinsip 'keseimbangan' dalam reka bentuk makanan (food plating)?",
+      "pilihan": [
+        "Meletakkan semua makanan bertimbun di satu sudut",
+        "Susunan makanan, warna, dan saiz yang sepadan serta menyelerakan di atas pinggan",
+        "Menggunakan satu warna sahaja",
+        "Memilih pinggan paling besar"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Reka bentuk makanan yang seimbang dari segi warna, bentuk, dan susunan menambah selera makan."
+    },
+    {
+      "id": "RBR-020",
+      "tahap": 2,
+      "soalan": "Apakah langkah pertama sebelum mula menghasilkan sesuatu reka bentuk produk baharu?",
+      "pilihan": [
+        "Terus membeli bahan mahal",
+        "Mengenal pasti masalah atau keperluan pengguna",
+        "Membuat iklan di internet",
+        "Mengecat produk"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Setiap reka bentuk yang baik bermula dengan mengenal pasti masalah yang hendak diselesaikan untuk memudahkan pengguna."
+    },
+    {
+      "id": "RBR-021",
+      "tahap": 2,
+      "soalan": "Apakah fungsi 'anggaran kos' sebelum memulakan projek RBT?",
+      "pilihan": [
+        "Mengetahui jumlah perbelanjaan bahan supaya tidak membazir",
+        "Menentukan warna produk",
+        "Mengukur panjang kayu",
+        "Menentukan nama kumpulan"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Mengira anggaran kos (kos bahan + kos upah/overhead) melatih kita merancang bajet dengan bijak."
+    },
+    {
+      "id": "RBR-022",
+      "tahap": 2,
+      "soalan": "Apakah contoh bahan kitar semula yang boleh dijadikan projek reka bentuk kreatif di sekolah?",
+      "pilihan": [
+        "Botol plastik, kotak kadbod terpakai, dan tin aluminium bersih",
+        "Kaca pecah yang tajam",
+        "Bateri bocor",
+        "Sisa makanan basi"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Menggunakan semula botol plastik atau kadbod terpakai membantu menjimatkan kos serta memelihara alam sekitar."
+    },
+    {
+      "id": "RBR-023",
+      "tahap": 2,
+      "soalan": "Apakah nama mata jahitan tangan yang membentuk pangkah (X) untuk hiasan atau mengemaskan kelepet?",
+      "pilihan": [
+        "Jahitan silang pangkah",
+        "Jahitan jelujur kasar",
+        "Jahitan kia",
+        "Jahitan sembat halus"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Jahitan silang pangkah mudah dikenali dengan corak bersilang (X) yang kemas dan sering dijadikan sulaman hiasan."
+    },
+    {
+      "id": "RBR-024",
+      "tahap": 2,
+      "soalan": "Apakah tujuan melakukan 'penilaian dan penambahbaikan' selepas produk projek siap dibina?",
+      "pilihan": [
+        "Membuang produk yang sudah siap",
+        "Mengenal pasti kelemahan produk supaya dapat diperbaiki menjadi lebih berkualiti",
+        "Mengulang semua kerja tanpa sebab",
+        "Menukar tajuk projek"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Penilaian memastikan produk berfungsi dengan baik, selamat digunakan, dan mempunyai kemasan yang memuaskan."
+    },
+    {
+      "id": "RBR-025",
+      "tahap": 2,
+      "soalan": "Apakah ciri pembungkusan yang mesra alam?",
+      "pilihan": [
+        "Menggunakan plastik sekali guna yang tebal",
+        "Mudah terurai secara semula jadi atau boleh dikitar semula seperti kotak kertas",
+        "Diperbuat daripada logam berat",
+        "Sukar dibuka"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Pembungkusan berasaskan kertas atau bahan biodegradasi mengurangkan pencemaran sisa plastik di Bumi."
+    },
+    {
+      "id": "RBR-026",
+      "tahap": 2,
+      "soalan": "Apakah alatan yang digunakan untuk memasukkan benang ke dalam lubang jarum dengan lebih mudah?",
+      "pilihan": [
+        "Pemasuk benang (needle threader)",
+        "Penetas jahitan",
+        "Roda surih",
+        "Gunting kertas"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Pemasuk benang mempunyai gelung dawai halus yang memudahkan benang ditarik menembusi lubang jarum kecil."
+    },
+    {
+      "id": "RBR-027",
+      "tahap": 2,
+      "soalan": "Apakah maksud 'ergonomik' dalam reka bentuk produk seperti kerusi atau beg sekolah?",
+      "pilihan": [
+        "Produk yang sangat mahal",
+        "Reka bentuk yang selesa, selamat, dan sesuai dengan bentuk tubuh manusia",
+        "Produk yang berwarna gelap",
+        "Produk yang bersaiz besar sahaja"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Ciri ergonomik (cth: tali beg sekolah yang lebar dan empuk) memastikan pengguna selesa dan tidak sakit bahu."
+    },
+    {
+      "id": "RBR-028",
+      "tahap": 2,
+      "soalan": "Apakah fungsi bahan hiasan seperti labuci, reben, dan butang warna pada artikel jahitan?",
+      "pilihan": [
+        "Menjadikan artikel lebih berat",
+        "Menambah nilai estetika (kecantikan) dan daya tarikan produk",
+        "Menggantikan kain utama",
+        "Memudahkan kain koyak"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Bahan hiasan yang diletakkan secara kemas dan tidak keterlaluan menyerlahkan kekreatifan hasil jahitan."
+    },
+    {
+      "id": "RBR-029",
+      "tahap": 2,
+      "soalan": "Mengapakah kita perlu membuat 'mock-up' atau model awal sebelum menghasilkan produk sebenar?",
+      "pilihan": [
+        "Untuk menguji bentuk, saiz, dan keseimbangan reka bentuk dengan kos rendah",
+        "Untuk dijual dengan harga tinggi",
+        "Kerana tidak mahu membuat produk sebenar",
+        "Supaya guru memberi markah tanpa kerja"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Mock-up biasanya dibuat daripada kadbod atau kertas bagi melihat rupa 3D dan mengesan kekurangan reka bentuk lebih awal."
+    },
+    {
+      "id": "RBR-030",
+      "tahap": 2,
+      "soalan": "Apakah amalan kebersihan wajib sebelum menyediakan projek reka bentuk makanan?",
+      "pilihan": [
+        "Membasuh tangan dengan sabun, memakai apron bersih, dan memastikan bahan makanan segar",
+        "Memakai kasut sukan kotor",
+        "Menyentuh makanan dengan tangan kotor",
+        "Meninggalkan makanan terdedah kepada lalat"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Kebersihan diri, alatan, dan bahan makanan sangat penting untuk mengelakkan keracunan makanan."
+    }
+  ]
+}

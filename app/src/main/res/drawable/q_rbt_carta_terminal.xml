@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="180dp"
+    android:height="100dp"
+    android:viewportWidth="180"
+    android:viewportHeight="100">
+    <!-- Simbol Terminal (Bujur / Kapsul) -->
+    <path
+        android:fillColor="#C8E6C9"
+        android:strokeColor="#2E7D32"
+        android:strokeWidth="5"
+        android:pathData="M54,24 L126,24 A26,26 0 0,1 126,76 L54,76 A26,26 0 0,1 54,24 Z" />
+</vector>

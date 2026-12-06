@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="180dp"
+    android:height="100dp"
+    android:viewportWidth="180"
+    android:viewportHeight="100">
+    <!-- Kain latar -->
+    <path
+        android:fillColor="#E8F5E9"
+        android:strokeColor="#66BB6A"
+        android:strokeWidth="3"
+        android:pathData="M14,16 L166,16 L166,76 L14,76 Z" />
+    <!-- Jahitan insang pari di tepi kain -->
+    <path
+        android:strokeColor="#1B5E20"
+        android:strokeWidth="4.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M24,76 L156,76 M32,50 L32,76 M56,50 L56,76 M80,50 L80,76 M104,50 L104,76 M128,50 L128,76 M152,50 L152,76" />
+</vector>

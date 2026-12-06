@@ -1,0 +1,401 @@
+{
+  "kategori": "rbt",
+  "sub_kategori": "bengkel",
+  "tajuk": "Keselamatan Bengkel & Alatan",
+  "soalan": [
+    {
+      "id": "RBB-001",
+      "tahap": 2,
+      "gambar": "rbt_mudah_terbakar",
+      "soalan": "Apakah maksud simbol keselamatan bengkel yang ditunjukkan dalam rajah di atas?",
+      "pilihan": [
+        "Bahan mudah terbakar",
+        "Kawasan lantai licin",
+        "Bahan beracun",
+        "Kawasan larangan masuk"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Simbol api di dalam segi tiga kuning menandakan bahan mudah terbakar seperti petrol, spirit, dan cat. Jauhkan daripada percikan api."
+    },
+    {
+      "id": "RBB-002",
+      "tahap": 2,
+      "gambar": "rbt_beracun",
+      "soalan": "Apakah maksud simbol keselamatan yang ditunjukkan dalam rajah di atas?",
+      "pilihan": [
+        "Voltan tinggi",
+        "Bahan beracun atau bertoksik",
+        "Alat pemadam api",
+        "Laluan kecemasan"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Simbol tengkorak dan tulang bersilang menandakan bahan beracun. Jangan sentuh dengan tangan kosong atau menghidunya."
+    },
+    {
+      "id": "RBB-003",
+      "tahap": 2,
+      "gambar": "rbt_voltan_tinggi",
+      "soalan": "Simbol keselamatan dalam rajah di atas memberi amaran tentang bahaya apa?",
+      "pilihan": [
+        "Bahan mudah meletup",
+        "Bahaya elektrik / voltan tinggi",
+        "Sinaran matahari",
+        "Lantai basah"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Simbol kilat dalam segi tiga kuning menandakan bahaya elektrik atau voltan tinggi yang boleh menyebabkan renjatan."
+    },
+    {
+      "id": "RBB-004",
+      "tahap": 2,
+      "gambar": "rbt_pemadam_api",
+      "soalan": "Apakah fungsi peralatan keselamatan yang ditunjukkan oleh simbol merah ini di dalam bengkel RBT?",
+      "pilihan": [
+        "Menyimpan ubat-ubatan",
+        "Memadamkan kebakaran kecil di bengkel",
+        "Menyimpan alatan tangan",
+        "Mencuci tangan selepas kerja"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Simbol merah bertanda tong menunjukkan lokasi alat pemadam api untuk memadamkan kebakaran kecil dengan pantas."
+    },
+    {
+      "id": "RBB-005",
+      "tahap": 2,
+      "soalan": "Apakah yang WAJIB dilakukan oleh murid sebelum masuk ke dalam bengkel RBT?",
+      "pilihan": [
+        "Berlari masuk mencari tempat duduk",
+        "Beratur di luar bengkel dan mendapat kebenaran guru",
+        "Membawa makanan dan minuman",
+        "Membuka semua suis mesin"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Murid mesti beratur dengan tertib di luar bengkel dan hanya masuk selepas dibenarkan oleh guru RBT."
+    },
+    {
+      "id": "RBB-006",
+      "tahap": 2,
+      "soalan": "Mengapakah murid perlu memakai kasut bertutup (kasut sekolah) semasa berada di dalam bengkel?",
+      "pilihan": [
+        "Supaya kelihatan bergaya",
+        "Melindungi kaki daripada terpijak paku, serpihan kayu, atau alatan terjatuh",
+        "Supaya boleh berlari laju",
+        "Supaya kaki tidak sejuk"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Kasut bertutup melindungi kaki daripada kecederaan jika alatan tajam atau bahan berat terjatuh ke lantai."
+    },
+    {
+      "id": "RBB-007",
+      "tahap": 2,
+      "soalan": "Apakah tujuan memakai apron ketika menjalankan kerja amali di bengkel RBT?",
+      "pilihan": [
+        "Melindungi pakaian seragam daripada kekotoran, habuk, dan percikan cat",
+        "Sebagai pengganti baju sekolah",
+        "Supaya senang membawa makanan",
+        "Menghalang bunyi bising"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Apron melindungi pakaian dan badan daripada habuk kayu, glu, atau cat semasa membuat projek."
+    },
+    {
+      "id": "RBB-008",
+      "tahap": 2,
+      "soalan": "Apakah maksud warna KUNING pada tanda keselamatan di dalam bengkel?",
+      "pilihan": [
+        "Larangan keras",
+        "Amaran atau perhatian tentang bahaya",
+        "Laluan selamat",
+        "Peralatan kebakaran"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Kod warna keselamatan: Kuning = Amaran/Waspada, Merah = Larangan/Kebakaran, Biru = Wajib patuhi, Hijau = Zon selamat/Pertolongan cemas."
+    },
+    {
+      "id": "RBB-009",
+      "tahap": 2,
+      "soalan": "Apakah maksud warna HIJAU pada papan tanda keselamatan di bengkel?",
+      "pilihan": [
+        "Bahan beracun",
+        "Zon selamat, laluan keluar kecemasan, dan peti pertolongan cemas",
+        "Kawasan larangan merokok",
+        "Bahaya elektrik"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Warna hijau digunakan untuk laluan keluar kecemasan, tempat berkumpul selamat, dan lokasi peti pertolongan cemas."
+    },
+    {
+      "id": "RBB-010",
+      "tahap": 2,
+      "soalan": "Apakah tindakan pertama yang perlu diambil jika jari rakan kamu terluka kecil di bengkel?",
+      "pilihan": [
+        "Menyembunyikannya daripada guru",
+        "Segera memaklumkan kepada guru untuk rawatan pertolongan cemas",
+        "Membiarkan sahaja tanpa dibasuh",
+        "Menyapu cat pada luka"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Sebarang kemalangan atau kecederaan kecil di bengkel wajib dilaporkan segera kepada guru."
+    },
+    {
+      "id": "RBB-011",
+      "tahap": 2,
+      "soalan": "Mengapakah tingkap dan pintu bengkel perlu dibuka semasa kerja amali dijalankan?",
+      "pilihan": [
+        "Supaya murid boleh keluar bila-bila masa",
+        "Untuk mendapatkan pengudaraan dan pencahayaan yang baik",
+        "Supaya bunyi bising keluar",
+        "Untuk menghalau serangga"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Pengudaraan yang baik menyahkan bau cat atau habuk kayu, manakala pencahayaan cukup mengelakkan kemalangan."
+    },
+    {
+      "id": "RBB-012",
+      "tahap": 2,
+      "soalan": "Apakah alatan yang digunakan untuk melindungi mata daripada serpihan kayu atau habuk halus?",
+      "pilihan": [
+        "Sarung tangan",
+        "Gogal (cermin mata keselamatan)",
+        "Topi keledar",
+        "Penutup telinga"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Gogal melindungi mata daripada percikan habuk kayu, serpihan plastik, atau bahan kimia semasa kerja amali."
+    },
+    {
+      "id": "RBB-013",
+      "tahap": 2,
+      "soalan": "Apakah yang terkandung di dalam Peti Pertolongan Cemas di bengkel?",
+      "pilihan": [
+        "Tukul, paku, dan gergaji",
+        "Plaster luka, kain pembalut, kapas, dan ubat antiseptik",
+        "Kertas pasir dan gam",
+        "Pembaris dan pensel"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Peti Pertolongan Cemas mengandungi ubat antiseptik, kapas, kain kasa, dan plaster untuk rawatan awal kecederaan ringan."
+    },
+    {
+      "id": "RBB-014",
+      "tahap": 2,
+      "soalan": "Apakah fungsi utama pembaris keluli dalam kerja bengkel RBT?",
+      "pilihan": [
+        "Mengetuk paku",
+        "Mengukur jarak, memindah ukuran, dan menguji kerataan permukaan",
+        "Memotong kayu tebal",
+        "Menebuk lubang"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Pembaris keluli tahan lasak dan tepat untuk mengukur dalam unit milimeter (mm) dan sentimeter (cm)."
+    },
+    {
+      "id": "RBB-015",
+      "tahap": 2,
+      "soalan": "Apakah kegunaan sesiku L di dalam bengkel RBT?",
+      "pilihan": [
+        "Memotong kain",
+        "Menguji sudut tepat 90° dan membuat garisan bersudut tepat",
+        "Menyukat berat bahan",
+        "Melonggarkan skru"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Sesiku L digunakan untuk memastikan bucu kayu atau kadbod tepat pada sudut 90° (sudut tegak)."
+    },
+    {
+      "id": "RBB-016",
+      "tahap": 2,
+      "soalan": "Alatan tangan manakah yang digunakan untuk mengetuk dan mencabut paku?",
+      "pilihan": [
+        "Pemutar skru",
+        "Tukul kuku kambing",
+        "Gergaji tangan",
+        "Playar muncung tirus"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Tukul kuku kambing mempunyai bahagian kepala rata untuk mengetuk paku dan bahagian kuku bercabang untuk mencabut paku."
+    },
+    {
+      "id": "RBB-017",
+      "tahap": 2,
+      "soalan": "Apakah fungsi pemutar skru mata Philips (berbentuk palang '+')?",
+      "pilihan": [
+        "Memotong wayar",
+        "Melonggar dan mengetatkan skru berkepala palang",
+        "Mengukur panjang kayu",
+        "Melicinkan permukaan kayu"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Pemutar skru Philips digunakan untuk skru beralur palang (+), manakala pemutar skru mata rata untuk skru beralur lurus (-)."
+    },
+    {
+      "id": "RBB-018",
+      "tahap": 2,
+      "soalan": "Alatan manakah yang paling sesuai untuk memegang komponen kecil dan membengkokkan kaki dawai halus?",
+      "pilihan": [
+        "Tukul besi",
+        "Playar muncung tirus",
+        "Gergaji puting",
+        "Kikir parut"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Playar muncung tirus mempunyai rahang panjang dan tirus yang sangat sesuai untuk kerja elektrik dan elektronik halus."
+    },
+    {
+      "id": "RBB-019",
+      "tahap": 2,
+      "soalan": "Apakah fungsi kertas las (kertas pasir) dalam kemasan projek kayu?",
+      "pilihan": [
+        "Memotong kayu kepada dua bahagian",
+        "Melicinkan permukaan kayu dan membuang bahagian yang kasar",
+        "Melekatkan dua keping kayu",
+        "Menebuk lubang skru"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Kertas las digosok mengikut ira kayu supaya permukaan projek menjadi licin sebelum disapu cat atau syelek."
+    },
+    {
+      "id": "RBB-020",
+      "tahap": 2,
+      "soalan": "Mengapakah kita dilarang bergurau dan berlari di dalam bengkel RBT?",
+      "pilihan": [
+        "Kerana guru tidak suka murid gembira",
+        "Boleh menyebabkan terlanggar rakan atau alatan tajam sehingga cedera",
+        "Kerana lantai terlalu kecil",
+        "Supaya masa cepat tamat"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Bengkel mempunyai banyak alatan tajam dan mesin; bergurau atau berlari amat berisiko mendatangkan kemalangan serius."
+    },
+    {
+      "id": "RBB-021",
+      "tahap": 2,
+      "soalan": "Apakah yang perlu dilakukan terhadap alatan tangan selepas selesai digunakan di bengkel?",
+      "pilihan": [
+        "Biarkan di atas meja kerja",
+        "Bersihkan dan simpan semula pada panel alatan atau tempat asalnya",
+        "Bawa balik ke rumah",
+        "Masukkan ke dalam tong sampah"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Membersihkan dan menyusun semula alatan di panel alatan memastikan ia tahan lama, tidak hilang, dan bengkel sentiasa kemas."
+    },
+    {
+      "id": "RBB-022",
+      "tahap": 2,
+      "soalan": "Apakah peraturan keselamatan bagi murid perempuan berambut panjang atau bertudung di bengkel?",
+      "pilihan": [
+        "Biarkan rambut atau hujung tudung berjuntai",
+        "Ikat rambut dengan kemas dan masukkan hujung tudung ke dalam apron",
+        "Tidak perlu masuk bengkel",
+        "Pakai selipar sahaja"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Rambut panjang dan hujung tudung perlu dikemaskan supaya tidak tersangkut pada alatan atau mesin yang sedang berpusing."
+    },
+    {
+      "id": "RBB-023",
+      "tahap": 2,
+      "soalan": "Apakah fungsi pistol perekat panas (hot glue gun)?",
+      "pilihan": [
+        "Menjahit kain tebal",
+        "Mencairkan rod glu untuk mencantum bahan projek dengan cepat",
+        "Memotong dawai tembaga",
+        "Mengecat permukaan papan"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Pistol perekat panas menggunakan tenaga elektrik untuk mencairkan rod glu. Elakkan menyentuh muncung logamnya yang sangat panas."
+    },
+    {
+      "id": "RBB-024",
+      "tahap": 2,
+      "soalan": "Apakah yang dimaksudkan dengan amalan '5S' yang biasa diterapkan dalam pengurusan bengkel?",
+      "pilihan": [
+        "Sisih, Susun, Sapu, Seragam, Sentiasa amal",
+        "Senyum, Salam, Sapa, Sopan, Santun",
+        "Siap, Simpan, Selesai, Selamat, Sihat",
+        "Sukat, Sedia, Sambung, Sahkan, Simpan"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Amalan 5S (Sisih, Susun, Sapu, Seragam, Sentiasa amal) menjadikan bengkel bersih, teratur, dan selamat untuk semua."
+    },
+    {
+      "id": "RBB-025",
+      "tahap": 2,
+      "soalan": "Apakah fungsi gergaji tangan atau gergaji puting?",
+      "pilihan": [
+        "Melicinkan kayu",
+        "Memotong dan mengerat kepingan kayu atau papan",
+        "Mengetatkan nat",
+        "Menyapu cat"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Gergaji puting digunakan untuk memotong kayu bersaiz kecil dan membuat tanggam dengan potongan yang lurus."
+    },
+    {
+      "id": "RBB-026",
+      "tahap": 2,
+      "soalan": "Apakah yang perlu dilakukan jika terlihat tumpahan minyak atau air di lantai bengkel?",
+      "pilihan": [
+        "Melompat melangkahinya",
+        "Segera mengelapnya sehingga kering dan meletakkan tanda amaran",
+        "Membiarkannya kering sendiri esok",
+        "Berlari di atasnya"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Lantai yang basah atau berminyak mesti segera dilap bagi mengelakkan murid tergelincir dan terjatuh."
+    },
+    {
+      "id": "RBB-027",
+      "tahap": 2,
+      "soalan": "Apakah langkah keselamatan semasa menyentuh suis atau palam elektrik di bengkel?",
+      "pilihan": [
+        "Pastikan tangan benar-benar kering",
+        "Basahkan tangan terlebih dahulu",
+        "Gunakan pembaris besi untuk menekan suis",
+        "Tarik wayar dengan kuat untuk mencabut palam"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Air ialah konduktor elektrik. Menyentuh suis dengan tangan basah boleh menyebabkan renjatan elektrik berbahaya."
+    },
+    {
+      "id": "RBB-028",
+      "tahap": 2,
+      "soalan": "Apakah fungsi penjalur wayar (wire stripper)?",
+      "pilihan": [
+        "Mengetuk kayu",
+        "Memotong dan menanggalkan penebat plastik pada hujung wayar elektrik",
+        "Mengukur sudut 90°",
+        "Menjahit butang"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Penjalur wayar menanggalkan lapisan penebat tanpa memutuskan teras dawai tembaga di dalamnya."
+    },
+    {
+      "id": "RBB-029",
+      "tahap": 2,
+      "soalan": "Sebelum keluar meninggalkan bengkel RBT, apakah tanggungjawab terakhir murid?",
+      "pilihan": [
+        "Membiarkan suis kipas dan lampu menyala",
+        "Membersihkan meja kerja, menyusun kerusi, dan memastikan semua suis elektrik dimatikan",
+        "Membawa balik alatan bengkel",
+        "Mengunci rakan di dalam bengkel"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Memastikan kebersihan meja serta mematikan semua suis lampu, kipas, dan mesin adalah amalan keselamatan dan penjimatan tenaga."
+    },
+    {
+      "id": "RBB-030",
+      "tahap": 2,
+      "soalan": "Apakah tujuan utama peraturan keselamatan bengkel diwujudkan?",
+      "pilihan": [
+        "Menyusahkan murid semasa belajar",
+        "Mencegah kemalangan, melindungi diri, rakan, serta menjaga alatan bengkel",
+        "Memanjangkan masa kelas",
+        "Mengelakkan murid membuat projek"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Mematuhi peraturan keselamatan menjadikan aktiviti amali RBT selamat, lancar, dan menyeronokkan."
+    }
+  ]
+}

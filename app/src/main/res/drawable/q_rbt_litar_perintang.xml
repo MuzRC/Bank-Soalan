@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="180dp"
+    android:height="100dp"
+    android:viewportWidth="180"
+    android:viewportHeight="100">
+    <!-- Simbol Perintang Tetap (Zigzag piawai) -->
+    <path
+        android:strokeColor="#263238"
+        android:strokeWidth="4.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M20,50 L48,50 L56,30 L70,70 L84,30 L98,70 L112,30 L124,70 L132,50 L160,50" />
+</vector>
