@@ -74,7 +74,35 @@ object AchievementCatalog {
         AchievementDef("quran_jawi_correct_10", "quran_jawi", "Pintar Jawi", "Jawab 10 soalan Al-Quran & Jawi dengan betul.", "✒️", "Pena Jawi", AchievementMetric.TOTAL_CORRECT, 10),
         AchievementDef("quran_jawi_streak_5", "quran_jawi", "Fasih Tajwid", "Capai 5 jawapan betul berturut-turut dalam Al-Quran & Jawi.", "🌙", "Bulan Tajwid", AchievementMetric.BEST_STREAK, 5),
         AchievementDef("quran_jawi_sessions_3", "quran_jawi", "Rajin Mengaji", "Tamatkan 3 sesi kuiz Al-Quran & Jawi.", "🏆", "Piala Mengaji", AchievementMetric.SESSIONS_COMPLETED, 3),
-        AchievementDef("quran_jawi_correct_30", "quran_jawi", "Juara Al-Quran & Jawi", "Kumpul 30 jawapan betul dalam Al-Quran & Jawi.", "👑", "Mahkota Al-Quran", AchievementMetric.TOTAL_CORRECT, 30)
+        AchievementDef("quran_jawi_correct_30", "quran_jawi", "Juara Al-Quran & Jawi", "Kumpul 30 jawapan betul dalam Al-Quran & Jawi.", "👑", "Mahkota Al-Quran", AchievementMetric.TOTAL_CORRECT, 30),
+
+        // --- SAINS: HIDUPAN ---
+        AchievementDef("hidupan_welcome", "hidupan", "Peneroka Alam", "Sedia meneroka dunia haiwan dan tumbuhan!", "🌿", "Daun Hijau", AchievementMetric.PROFILE_READY, 1),
+        AchievementDef("hidupan_correct_10", "hidupan", "Sahabat Alam", "Jawab 10 soalan Hidupan dengan betul.", "🦋", "Rama-Rama", AchievementMetric.TOTAL_CORRECT, 10),
+        AchievementDef("hidupan_streak_5", "hidupan", "Pakar Ekosistem", "Capai 5 jawapan betul berturut-turut dalam Hidupan.", "🌻", "Bunga Matahari", AchievementMetric.BEST_STREAK, 5),
+        AchievementDef("hidupan_sessions_3", "hidupan", "Saintis Alam", "Tamatkan 3 sesi kuiz Hidupan.", "🏆", "Piala Alam", AchievementMetric.SESSIONS_COMPLETED, 3),
+        AchievementDef("hidupan_correct_30", "hidupan", "Juara Hidupan", "Kumpul 30 jawapan betul dalam Hidupan.", "👑", "Mahkota Alam", AchievementMetric.TOTAL_CORRECT, 30),
+
+        // --- SAINS: MANUSIA & KESIHATAN ---
+        AchievementDef("manusia_welcome", "manusia", "Doktor Cilik", "Sedia mengenali tubuh badan manusia!", "🩺", "Stetoskop Cilik", AchievementMetric.PROFILE_READY, 1),
+        AchievementDef("manusia_correct_10", "manusia", "Badan Sihat", "Jawab 10 soalan Manusia & Kesihatan dengan betul.", "🍎", "Epal Sihat", AchievementMetric.TOTAL_CORRECT, 10),
+        AchievementDef("manusia_streak_5", "manusia", "Otak Cerdas", "Capai 5 jawapan betul berturut-turut dalam Manusia.", "🧠", "Minda Cerdas", AchievementMetric.BEST_STREAK, 5),
+        AchievementDef("manusia_sessions_3", "manusia", "Wira Kesihatan", "Tamatkan 3 sesi kuiz Manusia & Kesihatan.", "🏅", "Pingat Sihat", AchievementMetric.SESSIONS_COMPLETED, 3),
+        AchievementDef("manusia_correct_30", "manusia", "Juara Kesihatan", "Kumpul 30 jawapan betul dalam Manusia & Kesihatan.", "👑", "Mahkota Kesihatan", AchievementMetric.TOTAL_CORRECT, 30),
+
+        // --- SAINS: FIZIK & BAHAN ---
+        AchievementDef("bahan_welcome", "bahan", "Pencipta Cilik", "Sedia menguji magnet, elektrik dan cahaya!", "🧲", "Magnet Hebat", AchievementMetric.PROFILE_READY, 1),
+        AchievementDef("bahan_correct_10", "bahan", "Bijak Bahan", "Jawab 10 soalan Fizik & Bahan dengan betul.", "💡", "Mentol Pintar", AchievementMetric.TOTAL_CORRECT, 10),
+        AchievementDef("bahan_streak_5", "bahan", "Kilat Fizik", "Capai 5 jawapan betul berturut-turut dalam Fizik & Bahan.", "⚡", "Kilat Tenaga", AchievementMetric.BEST_STREAK, 5),
+        AchievementDef("bahan_sessions_3", "bahan", "Jurutera Muda", "Tamatkan 3 sesi kuiz Fizik & Bahan.", "🏆", "Piala Makmal", AchievementMetric.SESSIONS_COMPLETED, 3),
+        AchievementDef("bahan_correct_30", "bahan", "Juara Fizik & Bahan", "Kumpul 30 jawapan betul dalam Fizik & Bahan.", "👑", "Mahkota Fizik", AchievementMetric.TOTAL_CORRECT, 30),
+
+        // --- SAINS: BUMI & ANGKASA ---
+        AchievementDef("angkasa_welcome", "angkasa", "Angkasawan Cilik", "Sedia meneroka Sistem Suria dan angkasa!", "🚀", "Roket Cilik", AchievementMetric.PROFILE_READY, 1),
+        AchievementDef("angkasa_correct_10", "angkasa", "Peneroka Planet", "Jawab 10 soalan Bumi & Angkasa dengan betul.", "🪐", "Cincin Zuhal", AchievementMetric.TOTAL_CORRECT, 10),
+        AchievementDef("angkasa_streak_5", "angkasa", "Pemburu Bintang", "Capai 5 jawapan betul berturut-turut dalam Angkasa.", "☄️", "Komet Pantas", AchievementMetric.BEST_STREAK, 5),
+        AchievementDef("angkasa_sessions_3", "angkasa", "Kapten Galaksi", "Tamatkan 3 sesi kuiz Bumi & Angkasa.", "🏆", "Piala Galaksi", AchievementMetric.SESSIONS_COMPLETED, 3),
+        AchievementDef("angkasa_correct_30", "angkasa", "Juara Angkasa", "Kumpul 30 jawapan betul dalam Bumi & Angkasa.", "👑", "Mahkota Galaksi", AchievementMetric.TOTAL_CORRECT, 30)
     )
 
     fun forSubCategory(subCategoryId: String): List<AchievementDef> {

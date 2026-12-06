@@ -1,0 +1,397 @@
+{
+  "kategori": "sains",
+  "sub_kategori": "hidupan",
+  "tajuk": "Hidupan: Haiwan & Tumbuhan",
+  "soalan": [
+    {
+      "id": "SHD-001",
+      "tahap": 1,
+      "soalan": "Manakah antara berikut merupakan benda hidup?",
+      "pilihan": [
+        "Batu",
+        "Kucing",
+        "Kerusi",
+        "Pensel"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Kucing ialah benda hidup kerana ia bernafas, memerlukan makanan dan air, bergerak, membesar, serta membiak."
+    },
+    {
+      "id": "SHD-002",
+      "tahap": 1,
+      "soalan": "Apakah bahagian tumbuhan yang menyerap air dan nutrien dari dalam tanah?",
+      "pilihan": [
+        "Daun",
+        "Akar",
+        "Bunga",
+        "Buah"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Akar berfungsi menyerap air serta garam mineral dari tanah dan menyokong tumbuhan supaya berdiri tegak."
+    },
+    {
+      "id": "SHD-003",
+      "tahap": 1,
+      "soalan": "Apakah haiwan yang membiak dengan cara bertelur?",
+      "pilihan": [
+        "Kucing",
+        "Lembu",
+        "Ayam",
+        "Arnab"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Ayam, burung, ikan, dan penyu membiak dengan cara bertelur, manakala kucing dan lembu melahirkan anak."
+    },
+    {
+      "id": "SHD-004",
+      "tahap": 1,
+      "soalan": "Bagaimanakah ikan bernafas di dalam air?",
+      "pilihan": [
+        "Menggunakan peparu",
+        "Menggunakan insang",
+        "Menggunakan kulit lembap",
+        "Menggunakan spirakel"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Ikan mempunyai insang di kiri dan kanan kepalanya untuk menyerap oksigen yang terlarut di dalam air."
+    },
+    {
+      "id": "SHD-005",
+      "tahap": 1,
+      "soalan": "Apakah keperluan asas tumbuhan untuk terus hidup subur?",
+      "pilihan": [
+        "Air, udara, dan cahaya matahari",
+        "Batu, pasir, dan ais",
+        "Minyak, garam, dan gula",
+        "Plastik, kain, dan kayu"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Tumbuhan memerlukan air, udara (karbon dioksida), dan cahaya matahari untuk membuat makanannya sendiri."
+    },
+    {
+      "id": "SHD-006",
+      "tahap": 1,
+      "soalan": "Apakah nama peringkat anak bagi katak yang baru menetas daripada telur?",
+      "pilihan": [
+        "Beluncas",
+        "Berudu",
+        "Jentik-jentik",
+        "Anak ayam"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Kitaran hidup katak bermula daripada telur, kemudian menjadi berudu yang hidup di dalam air sebelum membesar menjadi katak dewasa."
+    },
+    {
+      "id": "SHD-007",
+      "tahap": 1,
+      "soalan": "Apakah bahagian tubuh burung yang membolehkannya terbang di udara?",
+      "pilihan": [
+        "Sirip",
+        "Kepak (Sayap)",
+        "Sesungut",
+        "Cangkerang"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Burung mempunyai kepak yang dilitupi bulu pelepah yang ringan untuk membantunya terbang."
+    },
+    {
+      "id": "SHD-008",
+      "tahap": 1,
+      "soalan": "Haiwan manakah yang mempunyai cangkerang keras untuk melindungi badannya?",
+      "pilihan": [
+        "Kura-kura",
+        "Harimau",
+        "Monyet",
+        "Burung pipit"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Kura-kura dan siput mempunyai cangkerang keras untuk memasukkan kepala dan kakinya apabila diancam musuh."
+    },
+    {
+      "id": "SHD-009",
+      "tahap": 1,
+      "soalan": "Apakah yang dimakan oleh haiwan herbivor seperti lembu dan kambing?",
+      "pilihan": [
+        "Daging haiwan lain sahaja",
+        "Tumbuhan sahaja",
+        "Haiwan dan tumbuhan",
+        "Batu dan pasir"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Haiwan herbivor hanya makan tumbuhan seperti rumput, daun, dan buah-buahan."
+    },
+    {
+      "id": "SHD-010",
+      "tahap": 1,
+      "soalan": "Haiwan manakah yang tergolong dalam kumpulan karnivor (makan haiwan lain sahaja)?",
+      "pilihan": [
+        "Arnab",
+        "Harimau",
+        "Rusa",
+        "Gajah"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Harimau dan singa ialah haiwan karnivor yang mempunyai gigi taring tajam untuk menyiat daging."
+    },
+    {
+      "id": "SHD-011",
+      "tahap": 1,
+      "soalan": "Apakah bahagian tumbuhan yang biasanya berwarna-warni untuk menarik perhatian serangga?",
+      "pilihan": [
+        "Akar",
+        "Batang",
+        "Bunga",
+        "Biji benih"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Bunga yang berwarna cerah dan wangi menarik serangga seperti lebah dan rama-rama untuk membantu pendebungaan."
+    },
+    {
+      "id": "SHD-012",
+      "tahap": 1,
+      "soalan": "Bagaimanakah pokok pisang membiak?",
+      "pilihan": [
+        "Melalui biji benih besar",
+        "Melalui anak pokok",
+        "Melalui spora",
+        "Melalui daun"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Pokok pisang dan pokok buluh membiak melalui anak pokok yang tumbuh di sekeliling pokok induknya."
+    },
+    {
+      "id": "SHD-013",
+      "tahap": 1,
+      "soalan": "Apakah nama peringkat larva dalam kitaran hidup rama-rama?",
+      "pilihan": [
+        "Berudu",
+        "Beluncas",
+        "Pupa",
+        "Nymph"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Telur rama-rama menetas menjadi beluncas yang kuat makan daun sebelum bertukar menjadi pupa (kepompong) dan rama-rama."
+    },
+    {
+      "id": "SHD-014",
+      "tahap": 1,
+      "soalan": "Apakah yang dimaksudkan dengan haiwan omnivor seperti ayam dan monyet?",
+      "pilihan": [
+        "Makan tumbuhan sahaja",
+        "Makan daging sahaja",
+        "Makan tumbuhan dan haiwan lain",
+        "Tidak perlu makan"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Haiwan omnivor makan kedua-dua jenis makanan iaitu tumbuhan dan haiwan lain."
+    },
+    {
+      "id": "SHD-015",
+      "tahap": 1,
+      "soalan": "Tumbuhan manakah yang mempunyai daun berurat selari?",
+      "pilihan": [
+        "Pokok bunga raya",
+        "Pokok padi",
+        "Pokok mangga",
+        "Pokok rambutan"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Pokok padi, jagung, dan kelapa mempunyai daun berurat selari serta akar serabut."
+    },
+    {
+      "id": "SHD-016",
+      "tahap": 2,
+      "soalan": "Apakah nama proses tumbuhan hijau membuat makanannya sendiri dengan bantuan cahaya matahari?",
+      "pilihan": [
+        "Respirasi",
+        "Fotosintesis",
+        "Penyejatan",
+        "Kondensasi"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Fotosintesis menggunakan cahaya matahari, air, karbon dioksida, dan klorofil untuk menghasilkan glukosa (kanji) serta membebaskan gas oksigen."
+    },
+    {
+      "id": "SHD-017",
+      "tahap": 2,
+      "soalan": "Gas apakah yang dibebaskan oleh tumbuhan hijau semasa proses fotosintesis?",
+      "pilihan": [
+        "Karbon dioksida",
+        "Oksigen",
+        "Nitrogen",
+        "Hidrogen"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Tumbuhan menyerap karbon dioksida dan membebaskan oksigen yang sangat penting untuk pernafasan manusia dan haiwan."
+    },
+    {
+      "id": "SHD-018",
+      "tahap": 2,
+      "soalan": "Bagaimanakah serangga seperti belalang dan lipas bernafas?",
+      "pilihan": [
+        "Peparu",
+        "Insang",
+        "Spirakel",
+        "Kulit lembap"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Serangga bernafas melalui liang-liang seni di sisi badannya yang dipanggil spirakel."
+    },
+    {
+      "id": "SHD-019",
+      "tahap": 2,
+      "soalan": "Apakah organ pernafasan bagi cacing tanah?",
+      "pilihan": [
+        "Peparu",
+        "Insang",
+        "Kulit lembap",
+        "Spirakel"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Cacing tanah bernafas melalui kulitnya yang sentiasa lembap untuk membolehkan gas oksigen meresap masuk."
+    },
+    {
+      "id": "SHD-020",
+      "tahap": 2,
+      "soalan": "Bagaimanakah haiwan seperti katak dapat hidup di darat dan juga di dalam air?",
+      "pilihan": [
+        "Bernafas dengan insang sahaja",
+        "Bernafas dengan peparu di darat dan kulit lembap di dalam air",
+        "Tidak perlu bernafas di dalam air",
+        "Menggunakan spirakel"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Katak ialah haiwan amfibia yang mempunyai dua organ pernafasan iaitu peparu dan kulit lembap."
+    },
+    {
+      "id": "SHD-021",
+      "tahap": 2,
+      "soalan": "Mengapakah pokok semalu menutup daunnya apabila disentuh?",
+      "pilihan": [
+        "Kerana hendak tidur",
+        "Kerana bergerak balas terhadap rangsangan sentuhan",
+        "Kerana kekurangan air",
+        "Kerana ingin mati"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Tumbuhan bergerak balas terhadap rangsangan seperti cahaya, air, graviti, dan sentuhan (contohnya pokok semalu)."
+    },
+    {
+      "id": "SHD-022",
+      "tahap": 2,
+      "soalan": "Apakah ciri khas pada pokok kaktus yang membolehkannya hidup di gurun yang panas dan kering?",
+      "pilihan": [
+        "Daun yang sangat lebar",
+        "Daun berbentuk jarum dan batang tebal menyimpan air",
+        "Akar yang sangat pendek",
+        "Buah yang besar"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Daun berbentuk jarum mengurangkan kehilangan air, manakala batang tebal pokok kaktus berfungsi menyimpan air."
+    },
+    {
+      "id": "SHD-023",
+      "tahap": 2,
+      "soalan": "Bagaimanakah buah kelapa memencarkan biji benihnya ke tempat yang jauh?",
+      "pilihan": [
+        "Melalui angin",
+        "Melalui air",
+        "Melalui mekanisme letupan",
+        "Melalui serangga"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Buah kelapa mempunyai sabut yang berongga udara dan kulit kalis air supaya ia boleh terapung dan dihanyutkan oleh air."
+    },
+    {
+      "id": "SHD-024",
+      "tahap": 2,
+      "soalan": "Bagaimanakah haiwan seperti beruang kutub menyesuaikan diri di kawasan yang sangat sejuk?",
+      "pilihan": [
+        "Mempunyai bulu yang sangat nipis",
+        "Mempunyai bulu tebal dan lapisan lemak tebal di bawah kulit",
+        "Sering berjemur di padang pasir",
+        "Menanggalkan bulunya"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Bulu tebal dan lapisan lemak tebal memerangkap haba badan beruang kutub agar kekal panas di kutub."
+    },
+    {
+      "id": "SHD-025",
+      "tahap": 2,
+      "soalan": "Apakah maksud 'rantai makanan' dalam ekosistem?",
+      "pilihan": [
+        "Senarai makanan di kantin",
+        "Hubungan makanan antara hidupan bermula daripada pengeluar hingga pengguna",
+        "Cara memasak makanan",
+        "Tempat haiwan tidur"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Rantai makanan sentiasa bermula dengan tumbuhan hijau sebagai pengeluar (contoh: Padi -> Tikus -> Ular -> Helang)."
+    },
+    {
+      "id": "SHD-026",
+      "tahap": 2,
+      "soalan": "Dalam rantai makanan 'Rumput -> Belalang -> Katak -> Ular', hidupan manakah yang merupakan pengeluar?",
+      "pilihan": [
+        "Rumput",
+        "Belalang",
+        "Katak",
+        "Ular"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Tumbuhan hijau seperti rumput ialah pengeluar kerana ia dapat membuat makanannya sendiri melalui fotosintesis."
+    },
+    {
+      "id": "SHD-027",
+      "tahap": 2,
+      "soalan": "Bagaimanakah sesumpah melindungi dirinya daripada musuh?",
+      "pilihan": [
+        "Menyembur dakwat hitam",
+        "Menukar warna kulit mengikut persekitaran (penyamaran)",
+        "Memutuskan ekornya",
+        "Menggulungkan badan seperti bola"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Sesumpah melakukan penyamaran dengan menukar warna kulitnya supaya sukar dilihat oleh pemangsa."
+    },
+    {
+      "id": "SHD-028",
+      "tahap": 2,
+      "soalan": "Manakah antara berikut merupakan contoh mikroorganisma yang berguna dalam membuat roti dan tapai?",
+      "pilihan": [
+        "Yis (Kulat seni)",
+        "Nyamuk",
+        "Semut",
+        "Cacing"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Yis ialah mikroorganisma jenis kulat yang membebaskan gas karbon dioksida sehingga menyebabkan adunan roti naik dan gebu."
+    },
+    {
+      "id": "SHD-029",
+      "tahap": 2,
+      "soalan": "Apakah yang dimaksudkan dengan 'haiwan vertebrata'?",
+      "pilihan": [
+        "Haiwan yang tidak bertulang belakang",
+        "Haiwan yang bertulang belakang",
+        "Haiwan yang hidup di laut sahaja",
+        "Haiwan yang tidak berkaki"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Haiwan vertebrata mempunyai tulang belakang dan terbahagi kepada 5 kelas: mamalia, burung, reptilia, amfibia, dan ikan."
+    },
+    {
+      "id": "SHD-030",
+      "tahap": 2,
+      "soalan": "Mengapakah haiwan seperti paus dan kelawar dikelaskan sebagai mamalia?",
+      "pilihan": [
+        "Kerana ia bertelur",
+        "Kerana ia melahirkan anak, menyusukan anak, dan bernafas dengan peparu",
+        "Kerana ia mempunyai sisik keras",
+        "Kerana ia bernafas dengan insang"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Walaupun paus hidup di laut dan kelawar boleh terbang, kedua-duanya melahirkan anak, menyusukan anak, dan bernafas menggunakan peparu."
+    }
+  ]
+}

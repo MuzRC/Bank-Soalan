@@ -1,0 +1,397 @@
+{
+  "kategori": "sains",
+  "sub_kategori": "bahan",
+  "tajuk": "Fizik & Bahan",
+  "soalan": [
+    {
+      "id": "SBH-001",
+      "tahap": 1,
+      "soalan": "Objek manakah yang boleh ditarik oleh magnet?",
+      "pilihan": [
+        "Pemadam getah",
+        "Klip kertas besi",
+        "Pembaris plastik",
+        "Kertas tisu"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Magnet hanya menarik bahan magnet seperti besi, keluli, nikel, dan kobalt. Plastik, kayu, dan getah bukan bahan magnet."
+    },
+    {
+      "id": "SBH-002",
+      "tahap": 1,
+      "soalan": "Apakah yang akan berlaku apabila kutub Utara magnet didekatkan dengan kutub Utara magnet lain?",
+      "pilihan": [
+        "Kedua-duanya menarik",
+        "Kedua-duanya menolak",
+        "Kedua-duanya cair",
+        "Tiada apa-apa berlaku"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Kutub magnet yang sama (Utara-Utara atau Selatan-Selatan) akan menolak, manakala kutub yang berlainan (Utara-Selatan) akan menarik."
+    },
+    {
+      "id": "SBH-003",
+      "tahap": 1,
+      "soalan": "Objek manakah yang akan tenggelam apabila dimasukkan ke dalam bekas berisi air?",
+      "pilihan": [
+        "Bola pingpong",
+        "Guli kaca",
+        "Daun kering",
+        "Span kering"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Guli kaca lebih tumpat daripada air maka ia tenggelam, manakala bola pingpong dan daun kering kurang tumpat maka ia timbul."
+    },
+    {
+      "id": "SBH-004",
+      "tahap": 1,
+      "soalan": "Bahan manakah yang dapat menyerap air dengan paling baik?",
+      "pilihan": [
+        "Plastik",
+        "Kain tuala kapas",
+        "Kaca",
+        "Logam"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Kain kapas dan tisu bersifat menyerap air, sebab itu ia sesuai dijadikan tuala mandi dan pengelap."
+    },
+    {
+      "id": "SBH-005",
+      "tahap": 1,
+      "soalan": "Mengapakah baju hujan dan payung diperbuat daripada bahan plastik atau nilon?",
+      "pilihan": [
+        "Kerana ia menyerap banyak air",
+        "Kerana ia kalis air",
+        "Kerana ia mudah koyak",
+        "Kerana ia berat"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Bahan kalis air tidak membenarkan air menembusinya, jadi badan kita kekal kering ketika hujan."
+    },
+    {
+      "id": "SBH-006",
+      "tahap": 1,
+      "soalan": "Apakah sumber cahaya semula jadi yang paling utama bagi Bumi pada waktu siang?",
+      "pilihan": [
+        "Lampu suluh",
+        "Matahari",
+        "Lilin",
+        "Api unggun"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Matahari ialah sumber cahaya dan haba semula jadi utama untuk semua hidupan di Bumi."
+    },
+    {
+      "id": "SBH-007",
+      "tahap": 1,
+      "soalan": "Bagaimanakah bayang-bayang sesuatu objek terbentuk?",
+      "pilihan": [
+        "Apabila cahaya dihalang oleh objek legap",
+        "Apabila lampu dipadamkan",
+        "Apabila objek dicelup ke dalam air",
+        "Apabila angin bertiup kuat"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Cahaya bergerak dalam garis lurus. Apabila laluannya dihalang oleh objek legap (tidak tembus cahaya), bayang-bayang gelap akan terbentuk di belakang objek itu."
+    },
+    {
+      "id": "SBH-008",
+      "tahap": 1,
+      "soalan": "Apakah fungsi suis di dalam satu litar elektrik lengkap?",
+      "pilihan": [
+        "Membekalkan tenaga elektrik",
+        "Menyambung dan memutuskan litar elektrik",
+        "Menghasilkan cahaya",
+        "Menyejukkan wayar"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Apabila suis ditutup (ON), litar menjadi lengkap dan mentol menyala. Apabila suis dibuka (OFF), arus elektrik terputus."
+    },
+    {
+      "id": "SBH-009",
+      "tahap": 1,
+      "soalan": "Apakah bahan yang membekalkan tenaga elektrik dalam lampu suluh mudah alih?",
+      "pilihan": [
+        "Suis",
+        "Sel kering (Bateri)",
+        "Wayar",
+        "Mentol"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Sel kering (bateri) menyimpan tenaga kimia yang ditukarkan kepada tenaga elektrik untuk menyalakan mentol."
+    },
+    {
+      "id": "SBH-010",
+      "tahap": 1,
+      "soalan": "Apakah bahan yang digunakan untuk membuat cermin tingkap supaya cahaya matahari boleh masuk ke dalam rumah?",
+      "pilihan": [
+        "Kayu tebal",
+        "Kaca lutsinar",
+        "Besi",
+        "Kadbod"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Kaca bersifat lutsinar iaitu membenarkan hampir semua cahaya menembusinya dengan jelas."
+    },
+    {
+      "id": "SBH-011",
+      "tahap": 1,
+      "soalan": "Bahan manakah yang boleh larut apabila dikacau di dalam air?",
+      "pilihan": [
+        "Pasir",
+        "Gula",
+        "Batu kecil",
+        "Serbuk kayu"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Gula dan garam ialah bahan larut air; ia akan melarut lebih cepat di dalam air panas dan apabila dikacau."
+    },
+    {
+      "id": "SBH-012",
+      "tahap": 1,
+      "soalan": "Apakah yang berlaku kepada ketulan ais jika dibiarkan di atas meja pada suhu bilik?",
+      "pilihan": [
+        "Membeku menjadi batu",
+        "Melebur menjadi air cecair",
+        "Bertukar menjadi kayu",
+        "Tidak berubah bentuk"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Ais menyerap haba dari persekitaran lalu melebur daripada keadaan pepejal menjadi cecair."
+    },
+    {
+      "id": "SBH-013",
+      "tahap": 1,
+      "soalan": "Bahan manakah yang bersifat kenyal (boleh diregangkan dan kembali ke bentuk asal)?",
+      "pilihan": [
+        "Gelang getah",
+        "Paku besi",
+        "Cawan kaca",
+        "Batu bata"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Getah bersifat kenyal dan kalis air, sesuai dijadikan gelang getah, tayar, dan belon."
+    },
+    {
+      "id": "SBH-014",
+      "tahap": 1,
+      "soalan": "Apakah yang terhasil apabila kita memetik tali gitar atau memukul gendang?",
+      "pilihan": [
+        "Cahaya",
+        "Bunyi",
+        "Magnet",
+        "Ais"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Bunyi dihasilkan oleh getaran dan bergerak ke semua arah sehingga sampai ke telinga kita."
+    },
+    {
+      "id": "SBH-015",
+      "tahap": 1,
+      "soalan": "Daripada apakah bahan asas bagi membuat meja kayu dan kertas?",
+      "pilihan": [
+        "Haiwan",
+        "Tumbuhan (Pokok balak)",
+        "Batuan",
+        "Petroleum"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Kayu, kertas, kapas, dan getah berasal daripada sumber tumbuhan."
+    },
+    {
+      "id": "SBH-016",
+      "tahap": 2,
+      "soalan": "Apakah yang dimaksudkan dengan 'konduktor elektrik'?",
+      "pilihan": [
+        "Bahan yang menghalang aliran elektrik",
+        "Bahan yang membenarkan arus elektrik mengalir melaluinya",
+        "Bahan yang menyerap air",
+        "Bahan yang mengeluarkan cahaya"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Logam seperti kuprum, besi, dan aluminium ialah konduktor elektrik, manakala plastik dan getah ialah penebat elektrik."
+    },
+    {
+      "id": "SBH-017",
+      "tahap": 2,
+      "soalan": "Mengapakah pemegang kuali dan periuk memasak biasanya diperbuat daripada plastik atau kayu?",
+      "pilihan": [
+        "Supaya cepat panas",
+        "Kerana plastik dan kayu ialah penebat haba supaya tangan tidak melecur",
+        "Kerana ia lebih berat",
+        "Supaya kuali cepat berkarat"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Penebat haba tidak mengalirkan haba dengan baik, maka ia melindungi tangan kita daripada kepanasan api dapur."
+    },
+    {
+      "id": "SBH-018",
+      "tahap": 2,
+      "soalan": "Apakah tiga keadaan jirim yang utama?",
+      "pilihan": [
+        "Panas, sejuk, dan suam",
+        "Pepejal, cecair, dan gas",
+        "Besar, sederhana, dan kecil",
+        "Keras, lembut, dan licin"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Semua bahan di alam ini wujud dalam keadaan pepejal (cth: ais), cecair (cth: air), atau gas (cth: wap air)."
+    },
+    {
+      "id": "SBH-019",
+      "tahap": 2,
+      "soalan": "Apakah nama proses perubahan air cecair menjadi wap air (gas) apabila dijemur di bawah cahaya matahari?",
+      "pilihan": [
+        "Pembekuan",
+        "Penyejatan",
+        "Peleburan",
+        "Kondensasi"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Penyejatan berlaku pada permukaan air pada sebarang suhu di bawah takat didih, contohnya baju basah menjadi kering di ampaian."
+    },
+    {
+      "id": "SBH-020",
+      "tahap": 2,
+      "soalan": "Apakah nama proses perubahan wap air menjadi titisan air di luar gelas yang berisi ais?",
+      "pilihan": [
+        "Kondensasi",
+        "Peleburan",
+        "Pendidihan",
+        "Penyejatan"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Kondensasi berlaku apabila gas (wap air) kehilangan haba lalu bertukar semula menjadi cecair. Proses ini juga membentuk awan dan hujan."
+    },
+    {
+      "id": "SBH-021",
+      "tahap": 2,
+      "soalan": "Pada suhu berapakah air tulen mendidih pada tekanan biasa?",
+      "pilihan": [
+        "0°C",
+        "50°C",
+        "100°C",
+        "200°C"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Takat beku air ialah 0°C manakala takat didih air tulen ialah 100°C."
+    },
+    {
+      "id": "SBH-022",
+      "tahap": 2,
+      "soalan": "Apakah yang berlaku kepada bahan pepejal seperti landasan kereta api apabila dipanaskan?",
+      "pilihan": [
+        "Mengecut",
+        "Mengembang",
+        "Melebur serta-merta",
+        "Bertukar menjadi gas"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Bahan mengembang apabila menerima haba dan mengecut apabila kehilangan haba. Sebab itu ada ruang celah kecil pada sambungan landasan kereta api."
+    },
+    {
+      "id": "SBH-023",
+      "tahap": 2,
+      "soalan": "Apakah sifat cahaya yang menyebabkan kita dapat melihat imej wajah sendiri di dalam cermin muka?",
+      "pilihan": [
+        "Cahaya boleh dibiaskan",
+        "Cahaya boleh dipantulkan",
+        "Cahaya boleh diserap",
+        "Cahaya boleh melengkung"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Permukaan yang rata dan berkilat seperti cermin memantulkan cahaya dengan sekata sehingga membentuk imej yang jelas."
+    },
+    {
+      "id": "SBH-024",
+      "tahap": 2,
+      "soalan": "Mengapakah sebatang pensel kelihatan seolah-olah bengkok apabila dicelup separa ke dalam segelas air?",
+      "pilihan": [
+        "Kerana pantulan cahaya",
+        "Kerana pembiasan cahaya",
+        "Kerana pensel itu cair",
+        "Kerana tekanan udara"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Pembiasan cahaya berlaku apabila cahaya bergerak melalui dua medium berbeza ketumpatan seperti daripada udara ke dalam air."
+    },
+    {
+      "id": "SBH-025",
+      "tahap": 2,
+      "soalan": "Apakah dua faktor utama yang menyebabkan objek besi berkarat?",
+      "pilihan": [
+        "Cahaya dan bunyi",
+        "Air dan udara (oksigen)",
+        "Minyak dan gris",
+        "Plastik dan cat"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Besi berkarat apabila terdedah kepada air dan udara. Menyapu cat, minyak, atau menyadur logam dapat mencegah pengaratan."
+    },
+    {
+      "id": "SBH-026",
+      "tahap": 2,
+      "soalan": "Apakah yang dimaksudkan dengan 'daya geseran'?",
+      "pilihan": [
+        "Daya yang menolak objek ke atas",
+        "Daya yang menentang arah pergerakan apabila dua permukaan bersentuhan",
+        "Daya tarikan magnet",
+        "Daya daripada bateri"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Daya geseran memperlahankan objek bergerak dan membolehkan kita berjalan tanpa tergelincir serta memberhentikan basikal dengan brek."
+    },
+    {
+      "id": "SBH-027",
+      "tahap": 2,
+      "soalan": "Apakah bahan yang menunjukkan sifat berasid (berasa masam dan menukarkan kertas litmus biru kepada merah)?",
+      "pilihan": [
+        "Air sabun",
+        "Jus limau nipis",
+        "Air suling",
+        "Ubat gigi"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Bahan berasid seperti jus limau dan cuka menukarkan kertas litmus biru kepada merah. Bahan beralkali seperti sabun menukarkan litmus merah kepada biru."
+    },
+    {
+      "id": "SBH-028",
+      "tahap": 2,
+      "soalan": "Manakah antara berikut merupakan sumber tenaga yang BOLEH diperbaharui?",
+      "pilihan": [
+        "Petroleum",
+        "Arang batu",
+        "Tenaga suria (Matahari) dan angin",
+        "Gas asli"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Tenaga boleh diperbaharui seperti cahaya matahari, angin, dan air sentiasa ada secara berterusan serta tidak mudah habis."
+    },
+    {
+      "id": "SBH-029",
+      "tahap": 2,
+      "soalan": "Apakah kelebihan litar elektrik selari berbanding litar bersiri di dalam rumah kita?",
+      "pilihan": [
+        "Jika satu lampu rosak, lampu lain masih boleh menyala",
+        "Semua lampu akan terpadam serentak",
+        "Tidak memerlukan wayar",
+        "Menggunakan tenaga yang lebih lemah"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Dalam litar selari, setiap peralatan mempunyai laluan arus elektrik sendiri dan boleh dikawal dengan suis berasingan."
+    },
+    {
+      "id": "SBH-030",
+      "tahap": 2,
+      "soalan": "Apakah alat mudah (mesin ringkas) yang digunakan untuk menaikkan bendera ke puncak tiang?",
+      "pilihan": [
+        "Baji",
+        "Takal",
+        "Satah condong",
+        "Skru"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Takal ialah roda beralur yang dilalui tali untuk memudahkan kerja mengangkat beban atau menaikkan bendera."
+    }
+  ]
+}

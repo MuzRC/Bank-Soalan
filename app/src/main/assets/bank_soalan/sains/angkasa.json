@@ -1,0 +1,397 @@
+{
+  "kategori": "sains",
+  "sub_kategori": "angkasa",
+  "tajuk": "Bumi & Angkasa",
+  "soalan": [
+    {
+      "id": "SAK-001",
+      "tahap": 1,
+      "soalan": "Apakah nama planet tempat tinggal manusia dan semua hidupan?",
+      "pilihan": [
+        "Marikh",
+        "Bumi",
+        "Zuhrah",
+        "Musytari"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Bumi ialah planet ketiga dari Matahari dan satu-satunya planet yang diketahui mempunyai air cecair, udara, serta suhu sesuai untuk hidupan."
+    },
+    {
+      "id": "SAK-002",
+      "tahap": 1,
+      "soalan": "Apakah pusat bagi Sistem Suria kita?",
+      "pilihan": [
+        "Bulan",
+        "Bumi",
+        "Matahari",
+        "Planet Zuhal"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Matahari ialah sebuah bintang besar yang menjadi pusat Sistem Suria; semua planet beredar mengelilinginya."
+    },
+    {
+      "id": "SAK-003",
+      "tahap": 1,
+      "soalan": "Berapakah bilangan planet utama di dalam Sistem Suria kita?",
+      "pilihan": [
+        "6 planet",
+        "7 planet",
+        "8 planet",
+        "10 planet"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Terdapat 8 planet mengikut turutan dari Matahari: Utarid, Zuhrah, Bumi, Marikh, Musytari, Zuhal, Uranus, dan Neptun."
+    },
+    {
+      "id": "SAK-004",
+      "tahap": 1,
+      "soalan": "Apakah satelit semula jadi yang beredar mengelilingi Bumi?",
+      "pilihan": [
+        "Matahari",
+        "Bulan",
+        "Marikh",
+        "Bintang"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Bulan ialah satelit semula jadi Bumi. Bulan tidak mengeluarkan cahaya sendiri, sebaliknya memantulkan cahaya daripada Matahari."
+    },
+    {
+      "id": "SAK-005",
+      "tahap": 1,
+      "soalan": "Dari arah manakah Matahari kelihatan terbit pada setiap pagi?",
+      "pilihan": [
+        "Barat",
+        "Timur",
+        "Utara",
+        "Selatan"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Matahari sentiasa terbit di sebelah Timur dan terbenam di sebelah Barat kerana Bumi berputar pada paksinya dari Barat ke Timur."
+    },
+    {
+      "id": "SAK-006",
+      "tahap": 1,
+      "soalan": "Apakah bentuk muka bumi yang tinggi dan mempunyai puncak?",
+      "pilihan": [
+        "Lembah",
+        "Gunung",
+        "Tasik",
+        "Pantai"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Antara bentuk muka bumi di Malaysia termasuklah gunung (seperti Gunung Kinabalu di Sabah), bukit, sungai, tasik, dan laut."
+    },
+    {
+      "id": "SAK-007",
+      "tahap": 1,
+      "soalan": "Apakah sumber air semula jadi yang mengalir dari kawasan tinggi ke laut?",
+      "pilihan": [
+        "Sungai",
+        "Perigi",
+        "Paip",
+        "Tangki air"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Air sentiasa mengalir dari tempat yang tinggi ke tempat yang rendah, bermula daripada mata air di bukit menjadi sungai hingga ke laut."
+    },
+    {
+      "id": "SAK-008",
+      "tahap": 1,
+      "soalan": "Jenis tanah manakah yang paling sesuai untuk menanam pokok kaktus kerana air mudah mengalir melaluinya?",
+      "pilihan": [
+        "Tanah liat",
+        "Tanah pasir",
+        "Tanah lumpur",
+        "Batu kapur"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Tanah pasir mempunyai butiran kasar yang membenarkan air mengalir cepat, manakala tanah kebun sesuai untuk kebanyakan tanaman sayur dan bunga."
+    },
+    {
+      "id": "SAK-009",
+      "tahap": 1,
+      "soalan": "Apakah yang menyebabkan daun pokok bergoyang dan layang-layang boleh terbang tinggi?",
+      "pilihan": [
+        "Angin (udara yang bergerak)",
+        "Cahaya bulan",
+        "Batu kecil",
+        "Bayang-bayang"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Angin ialah udara yang bergerak. Walaupun udara tidak dapat dilihat, kita dapat merasai tiupannya."
+    },
+    {
+      "id": "SAK-010",
+      "tahap": 1,
+      "soalan": "Apakah planet yang paling dekat dengan Matahari?",
+      "pilihan": [
+        "Utarid",
+        "Bumi",
+        "Neptun",
+        "Zuhal"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Utarid ialah planet paling kecil dan paling hampir dengan Matahari dalam Sistem Suria."
+    },
+    {
+      "id": "SAK-011",
+      "tahap": 1,
+      "soalan": "Apakah planet yang paling besar di dalam Sistem Suria?",
+      "pilihan": [
+        "Bumi",
+        "Marikh",
+        "Musytari",
+        "Utarid"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Musytari ialah planet gergasi gas yang paling besar di dalam Sistem Suria kita."
+    },
+    {
+      "id": "SAK-012",
+      "tahap": 1,
+      "soalan": "Planet manakah yang sangat terkenal dengan sistem gelang (cincin) yang cantik di sekelilingnya?",
+      "pilihan": [
+        "Zuhal",
+        "Marikh",
+        "Zuhrah",
+        "Utarid"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Planet Zuhal mempunyai gelang luas dan terang yang terdiri daripada jutaan ketulan ais serta batuan."
+    },
+    {
+      "id": "SAK-013",
+      "tahap": 1,
+      "soalan": "Planet manakah yang digelar 'Planet Merah' kerana permukaan tanahnya berwarna kemerahan?",
+      "pilihan": [
+        "Zuhrah",
+        "Marikh",
+        "Uranus",
+        "Neptun"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Marikh kelihatan berwarna merah kerana permukaannya kaya dengan habuk besi oksida (karat besi)."
+    },
+    {
+      "id": "SAK-014",
+      "tahap": 1,
+      "soalan": "Bagaimanakah hujan terbentuk di langit?",
+      "pilihan": [
+        "Awan menjadi berat dengan titisan air lalu jatuh ke Bumi",
+        "Air melompat terus dari laut",
+        "Bintang mencair di langit",
+        "Angin menolak batu"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Dalam kitaran air semula jadi, air menyejat naik menjadi wap, terkondensasi membentuk awan, dan akhirnya turun semula ke Bumi sebagai hujan."
+    },
+    {
+      "id": "SAK-015",
+      "tahap": 1,
+      "soalan": "Apakah yang kelihatan bersinar di langit pada waktu malam selain Bulan?",
+      "pilihan": [
+        "Pelangi",
+        "Bintang-bintang",
+        "Matahari",
+        "Awan hujan sahaja"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Bintang kelihatan kecil di langit malam kerana jaraknya yang sangat jauh dari Bumi."
+    },
+    {
+      "id": "SAK-016",
+      "tahap": 2,
+      "soalan": "Berapa lamakah masa yang diambil oleh Bumi untuk membuat satu putaran lengkap pada paksinya?",
+      "pilihan": [
+        "12 jam",
+        "24 jam (1 hari)",
+        "30 hari",
+        "365 hari"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Satu putaran lengkap Bumi pada paksinya mengambil masa 24 jam dan menyebabkan kejadian siang dan malam."
+    },
+    {
+      "id": "SAK-017",
+      "tahap": 2,
+      "soalan": "Berapa lamakah masa yang diambil oleh Bumi untuk membuat satu peredaran lengkap mengelilingi Matahari?",
+      "pilihan": [
+        "24 jam",
+        "7 hari",
+        "30 hari",
+        "365¼ hari (1 tahun)"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Bumi beredar mengelilingi Matahari mengikut orbitnya dalam tempoh 365¼ hari atau setahun."
+    },
+    {
+      "id": "SAK-018",
+      "tahap": 2,
+      "soalan": "Apakah yang menyebabkan kejadian siang dan malam di Bumi?",
+      "pilihan": [
+        "Bulan mengelilingi Bumi",
+        "Putaran Bumi pada paksinya",
+        "Pergerakan awan di langit",
+        "Tiupan angin kencang"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Bahagian Bumi yang menghadap Matahari mengalami waktu siang, manakala bahagian yang membelakangi Matahari mengalami waktu malam."
+    },
+    {
+      "id": "SAK-019",
+      "tahap": 2,
+      "soalan": "Apakah daya yang menarik semua objek ke arah pusat Bumi sehingga kita tidak terapung ke angkasa?",
+      "pilihan": [
+        "Daya geseran",
+        "Daya tarikan graviti Bumi",
+        "Daya magnet",
+        "Daya angin"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Daya tarikan graviti Bumi mengekalkan kedudukan manusia, objek, air lautan, dan atmosfera supaya kekal di atas Bumi."
+    },
+    {
+      "id": "SAK-020",
+      "tahap": 2,
+      "soalan": "Planet manakah yang paling panas di dalam Sistem Suria kerana atmosferanya yang tebal memerangkap haba?",
+      "pilihan": [
+        "Utarid",
+        "Zuhrah",
+        "Marikh",
+        "Neptun"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Walaupun Utarid paling dekat dengan Matahari, Zuhrah ialah planet paling panas kerana atmosfera tebalnya memerangkap haba dengan sangat kuat."
+    },
+    {
+      "id": "SAK-021",
+      "tahap": 2,
+      "soalan": "Planet manakah yang paling jauh dari Matahari dan sangat sejuk?",
+      "pilihan": [
+        "Uranus",
+        "Neptun",
+        "Zuhal",
+        "Musytari"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Neptun ialah planet kelapan dan paling jauh dari Matahari, mengambil masa sekitar 165 tahun Bumi untuk melengkapkan satu orbit."
+    },
+    {
+      "id": "SAK-022",
+      "tahap": 2,
+      "soalan": "Apakah nama fasa Bulan apabila keseluruhan permukaan Bulan yang menghadap Bumi kelihatan bulat terang benderang?",
+      "pilihan": [
+        "Anak bulan",
+        "Bulan sabit",
+        "Bulan purnama",
+        "Bulan separa"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Bulan purnama berlaku pada sekitar 14 atau 15 haribulan kalendar Qamari (Hijrah) apabila Bulan berada bertentangan dengan Matahari."
+    },
+    {
+      "id": "SAK-023",
+      "tahap": 2,
+      "soalan": "Mengapakah kita melihat bentuk Bulan berubah-ubah (fasa-fasa Bulan) sepanjang bulan?",
+      "pilihan": [
+        "Kerana Bulan bertukar saiz setiap malam",
+        "Kerana Bulan beredar mengelilingi Bumi sehingga bahagian yang disinari Matahari kelihatan berbeza",
+        "Kerana awan menutup Bulan setiap hari",
+        "Kerana cahaya Bulan padam sendiri"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Fasa Bulan berubah daripada anak bulan, sabit, separa, hampir purnama, hingga purnama mengikut kedudukan Bulan dalam orbitnya mengelilingi Bumi."
+    },
+    {
+      "id": "SAK-024",
+      "tahap": 2,
+      "soalan": "Bagaimanakah fenomena Gerhana Bulan berlaku?",
+      "pilihan": [
+        "Bulan berada di antara Matahari dan Bumi",
+        "Bumi berada di antara Matahari dan Bulan dalam satu garis lurus",
+        "Matahari berada di antara Bumi dan Bulan",
+        "Bintang menghalang Bulan"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Semasa Gerhana Bulan, Bumi menghalang cahaya Matahari daripada sampai ke Bulan sehingga bayang-bayang Bumi jatuh ke atas Bulan."
+    },
+    {
+      "id": "SAK-025",
+      "tahap": 2,
+      "soalan": "Bagaimanakah fenomena Gerhana Matahari berlaku?",
+      "pilihan": [
+        "Bumi berada di antara Matahari dan Bulan",
+        "Bulan berada di antara Matahari dan Bumi dalam satu garis lurus",
+        "Marikh menghalang Matahari",
+        "Awan tebal menutupi langit"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Semasa Gerhana Matahari, Bulan menghalang cahaya Matahari pada waktu siang. Jangan sekali-kali melihat Gerhana Matahari dengan mata kasar tanpa penapis khas."
+    },
+    {
+      "id": "SAK-026",
+      "tahap": 2,
+      "soalan": "Apakah nama gugusan bintang yang membentuk corak tertentu di langit malam dan sering digunakan untuk menentukan arah?",
+      "pilihan": [
+        "Asteroid",
+        "Buruj",
+        "Komet",
+        "Meteor"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Contoh buruj terkenal ialah Buruj Biduk (menunjuk arah Utara), Buruj Pari (menunjuk arah Selatan), Buruj Belantik, dan Buruj Skorpio."
+    },
+    {
+      "id": "SAK-027",
+      "tahap": 2,
+      "soalan": "Buruj manakah yang mempunyai bentuk seperti layang-layang atau palang dan sentiasa menunjukkan arah Selatan?",
+      "pilihan": [
+        "Buruj Biduk",
+        "Buruj Pari",
+        "Buruj Skorpio",
+        "Buruj Belantik"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Buruj Pari ialah buruj paling kecil tetapi sangat berguna kepada pelayar untuk mengenal pasti arah Selatan."
+    },
+    {
+      "id": "SAK-028",
+      "tahap": 2,
+      "soalan": "Apakah nama batuan dan logam kecil yang beredar mengelilingi Matahari di antara orbit planet Marikh dan Musytari?",
+      "pilihan": [
+        "Asteroid",
+        "Satelit buatan",
+        "Awan",
+        "Galaksi"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Kebanyakan asteroid berada di dalam Jaluran Asteroid yang terletak di antara orbit Marikh dan Musytari."
+    },
+    {
+      "id": "SAK-029",
+      "tahap": 2,
+      "soalan": "Apakah nama galaksi tempat terletaknya Sistem Suria dan planet Bumi kita?",
+      "pilihan": [
+        "Galaksi Andromeda",
+        "Galaksi Bima Sakti (Milky Way)",
+        "Galaksi Orion",
+        "Galaksi Zuhal"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Sistem Suria kita merupakan sebahagian kecil daripada Galaksi Bima Sakti yang mengandungi berbilion-bilion bintang."
+    },
+    {
+      "id": "SAK-030",
+      "tahap": 2,
+      "soalan": "Apakah nama jalur cahaya yang kelihatan melintas di langit malam apabila batuan angkasa terbakar memasuki atmosfera Bumi?",
+      "pilihan": [
+        "Pelangi",
+        "Meteor (Tahi bintang)",
+        "Komet",
+        "Gerhana"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Meteoroid yang memasuki atmosfera Bumi akan bergeser dengan udara dan terbakar menghasilkan jalur cahaya terang yang dipanggil meteor."
+    }
+  ]
+}

@@ -1,10 +1,10 @@
 package com.muz.banksoalan.model
 
 import androidx.compose.ui.graphics.Color
+import com.muz.banksoalan.ui.theme.DeepSkyBlue
 import com.muz.banksoalan.ui.theme.MintGreen
 import com.muz.banksoalan.ui.theme.SkyBlue
 import com.muz.banksoalan.ui.theme.SoftPurple
-import com.muz.banksoalan.ui.theme.SunnyYellow
 import com.muz.banksoalan.ui.theme.WarmOrange
 
 data class SubCategory(
@@ -79,6 +79,51 @@ object CategoryCatalog {
                     emoji = "📖",
                     jsonRelativePath = "agama/quran_jawi.json",
                     accentColor = SoftPurple
+                )
+            )
+        ),
+        MainCategory(
+            id = "sains",
+            title = "Sains",
+            subtitle = "Sains Sekolah Rendah KSSR (Tahun 1 - 6)",
+            emoji = "🔬",
+            accentColor = SkyBlue,
+            subCategories = listOf(
+                SubCategory(
+                    id = "hidupan",
+                    parentId = "sains",
+                    title = "Hidupan (Haiwan & Tumbuhan)",
+                    subtitle = "Kitaran Hidup, Fotosintesis, Rantai Makanan & Kemandirian",
+                    emoji = "🌿",
+                    jsonRelativePath = "sains/hidupan.json",
+                    accentColor = Color(0xFF43A047)
+                ),
+                SubCategory(
+                    id = "manusia",
+                    parentId = "sains",
+                    title = "Manusia & Kesihatan",
+                    subtitle = "5 Deria, Gigi, Pernafasan, Rangka & Pencernaan",
+                    emoji = "🫀",
+                    jsonRelativePath = "sains/manusia.json",
+                    accentColor = Color(0xFFEF5350)
+                ),
+                SubCategory(
+                    id = "bahan",
+                    parentId = "sains",
+                    title = "Fizik & Bahan",
+                    subtitle = "Magnet, Elektrik, Cahaya, Haba, Jirim & Daya",
+                    emoji = "⚡",
+                    jsonRelativePath = "sains/bahan.json",
+                    accentColor = WarmOrange
+                ),
+                SubCategory(
+                    id = "angkasa",
+                    parentId = "sains",
+                    title = "Bumi & Angkasa",
+                    subtitle = "Sistem Suria, Planet, Fasa Bulan, Gerhana & Buruj",
+                    emoji = "🪐",
+                    jsonRelativePath = "sains/angkasa.json",
+                    accentColor = DeepSkyBlue
                 )
             )
         )

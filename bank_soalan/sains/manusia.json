@@ -1,0 +1,397 @@
+{
+  "kategori": "sains",
+  "sub_kategori": "manusia",
+  "tajuk": "Manusia & Kesihatan",
+  "soalan": [
+    {
+      "id": "SMN-001",
+      "tahap": 1,
+      "soalan": "Berapakah bilangan deria utama manusia?",
+      "pilihan": [
+        "3 deria",
+        "4 deria",
+        "5 deria",
+        "6 deria"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Manusia mempunyai 5 deria utama: penglihatan (mata), pendengaran (telinga), bau (hidung), rasa (lidah), dan sentuhan (kulit)."
+    },
+    {
+      "id": "SMN-002",
+      "tahap": 1,
+      "soalan": "Organ deria manakah yang kita gunakan untuk menghidu bau bunga yang wangi?",
+      "pilihan": [
+        "Mata",
+        "Telinga",
+        "Hidung",
+        "Lidah"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Hidung ialah organ deria bau yang membolehkan kita membezakan bau wangi dan bau busuk."
+    },
+    {
+      "id": "SMN-003",
+      "tahap": 1,
+      "soalan": "Organ deria manakah yang membolehkan kita merasa manis, masam, masin, dan pahit?",
+      "pilihan": [
+        "Hidung",
+        "Lidah",
+        "Kulit",
+        "Telinga"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Lidah mempunyai tunas rasa yang mengesan pelbagai rasa makanan seperti manis, masin, masam, dan pahit."
+    },
+    {
+      "id": "SMN-004",
+      "tahap": 1,
+      "soalan": "Apakah fungsi utama gigi kacip di bahagian hadapan mulut kita?",
+      "pilihan": [
+        "Mengisar makanan",
+        "Memotong makanan",
+        "Menyiat daging",
+        "Menelan air"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Gigi kacip berbentuk nipis dan tajam di bahagian hadapan untuk memotong makanan seperti buah epal."
+    },
+    {
+      "id": "SMN-005",
+      "tahap": 1,
+      "soalan": "Apakah fungsi gigi geraham yang berbentuk lebar dan rata?",
+      "pilihan": [
+        "Memotong makanan",
+        "Menyiat makanan",
+        "Memecah dan melumatkan makanan",
+        "Menyejukkan makanan"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Gigi geraham terletak di bahagian belakang mulut untuk memecah dan melumatkan makanan supaya mudah ditelan."
+    },
+    {
+      "id": "SMN-006",
+      "tahap": 1,
+      "soalan": "Berapakah bilangan gigi susu yang biasanya dimiliki oleh seorang kanak-kanak?",
+      "pilihan": [
+        "10 batang",
+        "20 batang",
+        "32 batang",
+        "40 batang"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Set gigi susu mempunyai 20 batang gigi dan akan digantikan secara berperingkat dengan 32 batang gigi kekal apabila membesar."
+    },
+    {
+      "id": "SMN-007",
+      "tahap": 1,
+      "soalan": "Apakah amalan terbaik untuk menjaga kesihatan gigi supaya tidak rosak?",
+      "pilihan": [
+        "Makan gula-gula sebelum tidur",
+        "Memberus gigi sekurang-kurangnya dua kali sehari dan kurang makan makanan manis",
+        "Tidak pernah pergi ke doktor gigi",
+        "Menggigit benda keras"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Memberus gigi pada waktu pagi dan sebelum tidur membuang sisa makanan yang boleh menyebabkan bakteria merosakkan gigi."
+    },
+    {
+      "id": "SMN-008",
+      "tahap": 1,
+      "soalan": "Apakah kelas makanan utama dalam nasi, roti, dan mi yang memberi tenaga kepada badan?",
+      "pilihan": [
+        "Karbohidrat",
+        "Protein",
+        "Vitamin",
+        "Mineral"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Karbohidrat membekalkan tenaga utama untuk kita belajar, bermain, dan melakukan aktiviti harian."
+    },
+    {
+      "id": "SMN-009",
+      "tahap": 1,
+      "soalan": "Makanan seperti ikan, ayam, telur, dan kacang kaya dengan nutrien apa untuk tumbesaran badan?",
+      "pilihan": [
+        "Karbohidrat",
+        "Protein",
+        "Lemak",
+        "Pelawas"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Protein sangat penting untuk membina otot, membantu tumbesaran kanak-kanak, dan membaiki tisu badan yang rosak."
+    },
+    {
+      "id": "SMN-010",
+      "tahap": 1,
+      "soalan": "Mengapakah kita perlu makan sayur-sayuran dan buah-buahan setiap hari?",
+      "pilihan": [
+        "Untuk mendapat vitamin, mineral, dan pelawas bagi menjaga kesihatan",
+        "Kerana ia sangat manis",
+        "Supaya cepat mengantuk",
+        "Untuk menggantikan air minuman"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Vitamin dan mineral melindungi badan daripada penyakit, manakala pelawas (serat) mencegah sembelit."
+    },
+    {
+      "id": "SMN-011",
+      "tahap": 1,
+      "soalan": "Apakah yang perlu kita lakukan sebelum makan dan selepas keluar dari tandas?",
+      "pilihan": [
+        "Berlari pantas",
+        "Membasuh tangan dengan sabun dan air bersih",
+        "Mengelap tangan pada baju",
+        "Terus menyentuh makanan"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Membasuh tangan dengan sabun menyingkirkan kuman dan bakteria yang boleh menyebabkan sakit perut atau cirit-birit."
+    },
+    {
+      "id": "SMN-012",
+      "tahap": 1,
+      "soalan": "Apakah perubahan yang berlaku kepada manusia sejak bayi hingga dewasa?",
+      "pilihan": [
+        "Saiz, tinggi, dan berat badan semakin bertambah",
+        "Saiz badan semakin mengecil",
+        "Tiada sebarang perubahan",
+        "Warna mata bertukar setiap hari"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Manusia mengalami proses tumbesaran; saiz, ketinggian, dan berat badan bertambah mengikut peringkat umur."
+    },
+    {
+      "id": "SMN-013",
+      "tahap": 1,
+      "soalan": "Apakah organ utama yang membolehkan kita melihat dunia di sekeliling?",
+      "pilihan": [
+        "Telinga",
+        "Mata",
+        "Hidung",
+        "Kulit"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Mata ialah organ deria penglihatan. Kita perlu menjaga mata dengan tidak membaca di tempat gelap atau terlalu dekat dengan skrin."
+    },
+    {
+      "id": "SMN-014",
+      "tahap": 1,
+      "soalan": "Manakah antara berikut merupakan contoh makanan seimbang?",
+      "pilihan": [
+        "Makan keropok dan minuman bergas sahaja",
+        "Nasi, ikan goreng, sayur bayam, buah betik, dan air kosong",
+        "Makan ais krim sepanjang hari",
+        "Makan coklat dan gula-gula"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Makanan seimbang mengandungi semua kelas makanan dalam kadar yang betul mengikut konsep Suku-Suku Separuh."
+    },
+    {
+      "id": "SMN-015",
+      "tahap": 1,
+      "soalan": "Mengapakah manusia memerlukan air kosong yang mencukupi setiap hari?",
+      "pilihan": [
+        "Untuk mengawal suhu badan dan membantu proses dalam badan berjalan lancar",
+        "Supaya badan menjadi sangat sejuk",
+        "Untuk menggantikan tidur",
+        "Supaya tidak perlu makan nasi"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Air mengawal suhu badan, membantu pencernaan, dan mengangkut nutrien ke seluruh tubuh."
+    },
+    {
+      "id": "SMN-016",
+      "tahap": 2,
+      "soalan": "Apakah laluan udara yang betul semasa manusia menarik nafas?",
+      "pilihan": [
+        "Peparu -> Trakea -> Hidung",
+        "Hidung -> Trakea -> Peparu",
+        "Mulut -> Perut -> Peparu",
+        "Telinga -> Hidung -> Peparu"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Semasa menarik nafas, udara masuk melalui hidung, melalui salur trakea, dan sampai ke peparu; dada pula naik dan mengembang."
+    },
+    {
+      "id": "SMN-017",
+      "tahap": 2,
+      "soalan": "Gas apakah yang lebih banyak terdapat dalam udara hembusan nafas manusia berbanding udara sedutan?",
+      "pilihan": [
+        "Oksigen",
+        "Karbon dioksida",
+        "Helium",
+        "Ozon"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Udara yang disedut kaya dengan oksigen, manakala udara yang dihembus mengandungi lebih banyak karbon dioksida dan wap air."
+    },
+    {
+      "id": "SMN-018",
+      "tahap": 2,
+      "soalan": "Apakah organ yang berfungsi menyingkirkan air kencing (perkumuhan) daripada darah?",
+      "pilihan": [
+        "Jantung",
+        "Ginjal (Buah pinggang)",
+        "Perut",
+        "Otak"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Ginjal menapis bahan buangan berlebihan daripada darah dan menyingkirkannya sebagai air kencing."
+    },
+    {
+      "id": "SMN-019",
+      "tahap": 2,
+      "soalan": "Apakah nama proses penyingkiran sisa makanan yang tidak tercerna (tinja) melalui dubur?",
+      "pilihan": [
+        "Perkumuhan",
+        "Penyahtinjaan",
+        "Pernafasan",
+        "Pencernaan"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Penyahtinjaan penting untuk membuang sisa makanan yang tidak diperlukan oleh badan supaya tidak menjadi toksik."
+    },
+    {
+      "id": "SMN-020",
+      "tahap": 2,
+      "soalan": "Apakah fungsi utama sistem rangka (tulang) dalam tubuh manusia?",
+      "pilihan": [
+        "Mengepam darah",
+        "Menyokong badan, memberi bentuk, dan melindungi organ dalaman",
+        "Menghadam makanan",
+        "Menghasilkan peluh"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Tengkorak melindungi otak, manakala tulang rusuk melindungi organ penting seperti jantung dan peparu."
+    },
+    {
+      "id": "SMN-021",
+      "tahap": 2,
+      "soalan": "Apakah nama bahagian tempat pertemuan antara dua atau lebih tulang yang membolehkan badan dibengkokkan?",
+      "pilihan": [
+        "Otot",
+        "Sendi",
+        "Kulit",
+        "Saraf"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Sendi di bahu, siku, lutut, dan jari membolehkan kita bergerak dengan fleksibel dan lancar."
+    },
+    {
+      "id": "SMN-022",
+      "tahap": 2,
+      "soalan": "Organ manakah yang mengepam darah ke seluruh bahagian tubuh manusia?",
+      "pilihan": [
+        "Peparu",
+        "Jantung",
+        "Hati",
+        "Ginjal"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Jantung berdegup tanpa henti untuk mengepam darah yang membawa oksigen dan nutrien ke seluruh badan melalui salur darah."
+    },
+    {
+      "id": "SMN-023",
+      "tahap": 2,
+      "soalan": "Mengapakah kadar pernafasan kita meningkat apabila kita berlari laju?",
+      "pilihan": [
+        "Kerana badan memerlukan lebih banyak oksigen untuk menghasilkan tenaga",
+        "Kerana peparu mengecil",
+        "Kerana kita mengantuk",
+        "Kerana udara menjadi panas"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Aktiviti cergas memerlukan lebih banyak tenaga, jadi kita bernafas lebih pantas untuk membekalkan lebih banyak oksigen kepada otot."
+    },
+    {
+      "id": "SMN-024",
+      "tahap": 2,
+      "soalan": "Di manakah proses pencernaan makanan bermula dalam badan manusia?",
+      "pilihan": [
+        "Di dalam perut",
+        "Di dalam mulut",
+        "Di dalam usus besar",
+        "Di dalam esofagus"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Pencernaan bermula di dalam mulut apabila gigi menghancurkan makanan dan air liur mula melembutkan serta mencernakan kanji."
+    },
+    {
+      "id": "SMN-025",
+      "tahap": 2,
+      "soalan": "Apakah organ yang menyerap nutrien makanan yang telah dicerna ke dalam aliran darah?",
+      "pilihan": [
+        "Esofagus",
+        "Usus kecil",
+        "Trakea",
+        "Tengkorak"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Selepas dihancurkan di dalam perut, nutrien makanan diserap di usus kecil manakala air diserap semula di usus besar."
+    },
+    {
+      "id": "SMN-026",
+      "tahap": 2,
+      "soalan": "Apakah tindakan spontan yang berlaku apabila tangan kita tersentuh cerek yang sangat panas?",
+      "pilihan": [
+        "Terus memegang cerek itu",
+        "Menarik tangan dengan pantas (gerak balas terhadap rangsangan)",
+        "Menutup telinga",
+        "Berdiri tegak"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Gerak balas pantas terhadap rangsangan melindungi manusia daripada kecederaan berbahaya."
+    },
+    {
+      "id": "SMN-027",
+      "tahap": 2,
+      "soalan": "Tabiat buruk manakah yang boleh merosakkan peparu dan mengganggu kesihatan pernafasan?",
+      "pilihan": [
+        "Bersenam pada waktu pagi",
+        "Merokok dan menghidu asap rokok",
+        "Minum air kosong",
+        "Tidur awal"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Asap rokok mengandungi bahan kimia beracun seperti tar dan nikotin yang boleh menghitamkan dan merosakkan peparu."
+    },
+    {
+      "id": "SMN-028",
+      "tahap": 2,
+      "soalan": "Apakah fungsi utama sistem saraf yang dikawal oleh otak?",
+      "pilihan": [
+        "Mengepam darah",
+        "Mengawal dan menyelaras semua aktiviti serta gerak balas tubuh",
+        "Menghasilkan air kencing",
+        "Menghadam lemak"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Otak dan saraf tunjang menerima maklumat daripada organ deria dan menghantar arahan kepada anggota badan untuk bertindak."
+    },
+    {
+      "id": "SMN-029",
+      "tahap": 2,
+      "soalan": "Apakah cara paling berkesan untuk mencegah penyakit berjangkit seperti demam denggi?",
+      "pilihan": [
+        "Membiarkan air bertakung di luar rumah",
+        "Memusnahkan tempat pembiakan nyamuk Aedes",
+        "Tidak mandi selama seminggu",
+        "Makan makanan sejuk"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Demam denggi disebarkan oleh nyamuk Aedes yang membiak di dalam air jernih yang bertakung."
+    },
+    {
+      "id": "SMN-030",
+      "tahap": 2,
+      "soalan": "Apakah nama bahan buangan yang disingkirkan melalui kulit apabila badan berasa panas atau selepas bersenam?",
+      "pilihan": [
+        "Air mata",
+        "Peluh",
+        "Air liur",
+        "Oksigen"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Peluh mengandungi air dan garam mineral berlebihan; proses berpeluh juga membantu menyejukkan suhu badan kita."
+    }
+  ]
+}

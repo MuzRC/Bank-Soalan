@@ -41,12 +41,12 @@ Jika pengguna meminta menambah sub-kategori baharu (bukan sekadar menambah soala
 
 ```json
 {
-  "kategori": "agama",
-  "sub_kategori": "akidah",
-  "tajuk": "Akidah Sekolah Rendah",
+  "kategori": "sains",
+  "sub_kategori": "hidupan",
+  "tajuk": "Hidupan: Haiwan & Tumbuhan",
   "soalan": [
     {
-      "id": "AKD-001",
+      "id": "SHD-001",
       "tahap": 1,
       "soalan": "Teks soalan pendek dan jelas?",
       "pilihan": ["Pilihan A", "Pilihan B", "Pilihan C", "Pilihan D"],
@@ -57,12 +57,18 @@ Jika pengguna meminta menambah sub-kategori baharu (bukan sekadar menambah soala
 }
 ```
 
-Kod awalan ID standard (Kategori Agama):
-- `akidah.json` → `AKD-001`, `AKD-002`, ...
-- `ibadah.json` → `IBD-001`, `IBD-002`, ...
-- `sirah.json` → `SRH-001`, `SRH-002`, ...
-- `adab.json` → `ADB-001`, `ADB-002`, ...
-- `quran_jawi.json` → `QRJ-001`, `QRJ-002`, ...
+Kod awalan ID standard:
+- **Kategori Agama (`agama/`):**
+  - `akidah.json` → `AKD-001`, ...
+  - `ibadah.json` → `IBD-001`, ...
+  - `sirah.json` → `SRH-001`, ...
+  - `adab.json` → `ADB-001`, ...
+  - `quran_jawi.json` → `QRJ-001`, ...
+- **Kategori Sains (`sains/`):**
+  - `hidupan.json` → `SHD-001`, ...
+  - `manusia.json` → `SMN-001`, ...
+  - `bahan.json` → `SBH-001`, ...
+  - `angkasa.json` → `SAK-001`, ...
 
 Syarat medan:
 - `tahap`: `1` (Tahun 1–3) atau `2` (Tahun 4–6).
@@ -77,8 +83,12 @@ Syarat medan:
 | Laluan Fail | Kategori | Sub-Kategori | Versi | Jumlah Soalan | ID Terakhir |
 | :--- | :--- | :--- | :---: | :---: | :---: |
 | `bank_soalan/agama/adab.json` | agama | adab | v1 | 30 | `ADB-030` |
-| `bank_soalan/agama/akidah.json` | agama | akidah | v2 | 30 | `AKD-030` |
+| `bank_soalan/agama/akidah.json` | agama | akidah | v1 | 30 | `AKD-030` |
 | `bank_soalan/agama/ibadah.json` | agama | ibadah | v1 | 30 | `IBD-030` |
 | `bank_soalan/agama/quran_jawi.json` | agama | quran_jawi | v1 | 30 | `QRJ-030` |
 | `bank_soalan/agama/sirah.json` | agama | sirah | v1 | 30 | `SRH-030` |
+| `bank_soalan/sains/angkasa.json` | sains | angkasa | v1 | 30 | `SAK-030` |
+| `bank_soalan/sains/bahan.json` | sains | bahan | v1 | 30 | `SBH-030` |
+| `bank_soalan/sains/hidupan.json` | sains | hidupan | v1 | 30 | `SHD-030` |
+| `bank_soalan/sains/manusia.json` | sains | manusia | v1 | 30 | `SMN-030` |
 <!-- AUTO_FOLDER_MAP_END -->
