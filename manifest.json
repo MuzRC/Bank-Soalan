@@ -31,6 +31,30 @@
       "lastId": "SRH-030",
       "sha256": "52528cdcbdb3fac2d69dade231312a7f4699a15411d267ef3552bee3166fdb76"
     },
+    "am_iq/dunia.json": {
+      "version": 1,
+      "count": 30,
+      "lastId": "PAD-030",
+      "sha256": "892a06ecfb7e72c9b7660f624c9967c965fd3d461b9a5eb019e14f220c0a732b"
+    },
+    "am_iq/fakta.json": {
+      "version": 1,
+      "count": 30,
+      "lastId": "PAF-030",
+      "sha256": "db87432f2b7fc02da520874ff3d02fc79d157b48452741609af0a8ed78c1aeeb"
+    },
+    "am_iq/logik.json": {
+      "version": 1,
+      "count": 30,
+      "lastId": "PAL-030",
+      "sha256": "53e998c735c6865d480a4268eefdba16682ea919a4f34d4ed8a9ff783688973f"
+    },
+    "am_iq/malaysia.json": {
+      "version": 1,
+      "count": 30,
+      "lastId": "PAM-030",
+      "sha256": "1b67954ea7cc98372f52082e859b6567f69ef6354541339ef4b5a90039815655"
+    },
     "arab/alam.json": {
       "version": 1,
       "count": 30,
