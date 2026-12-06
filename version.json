@@ -1,10 +1,10 @@
 {
-  "versionCode": 45,
-  "versionName": "1.0.45",
-  "latestVersion": "1.0.45",
-  "apkUrl": "https://github.com/MuzRC/Bank-Soalan/releases/download/v1.0.45/BankSoalan-v1.0.45-signed.apk",
-  "downloadUrl": "https://github.com/MuzRC/Bank-Soalan/releases/download/v1.0.45/BankSoalan-v1.0.45-signed.apk",
-  "size": 1449726,
-  "releaseNotes": "- Tambahan kategori baharu untuk Pendidikan Seni Visual dan Muzik.\n- Lebih 120 soalan menarik berdasarkan silibus DBP.\n- Grafik vektor baharu yang lebih ceria untuk soalan.\n- Koleksi 26 pingat pencapaian baharu untuk dimenangi anak-anak.\n- Panduan AI baharu untuk membantu pembelajaran anak-anak.",
+  "versionCode": 48,
+  "versionName": "1.0.48",
+  "latestVersion": "1.0.48",
+  "apkUrl": "https://github.com/MuzRC/Bank-Soalan/releases/download/v1.0.48/BankSoalan-v1.0.48-signed.apk",
+  "downloadUrl": "https://github.com/MuzRC/Bank-Soalan/releases/download/v1.0.48/BankSoalan-v1.0.48-signed.apk",
+  "size": 1470981,
+  "releaseNotes": "- Penambahan kategori baharu untuk Pengetahuan Am dan Ujian IQ dengan 120 soalan menarik daripada DBP.\n- Pelbagai ilustrasi vektor baharu yang menarik untuk soalan-soalan.\n- Koleksi 26 pingat pencapaian baharu untuk dikumpul oleh anak-anak.\n- Panduan AI kini disertakan untuk membantu anak-anak sepanjang sesi kuiz.",
   "updatedAt": "2026-12-06"
 }
