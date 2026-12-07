@@ -321,17 +321,41 @@
       "size": 52378,
       "sha256": "26fc9982b22606e5212372c5ec4213a7706aae0a9c97672dc37403627ff32dd4"
     },
+    "sains_bahagian_tumbuhan": {
+      "file": "gambar/sains_bahagian_tumbuhan.webp",
+      "version": 1,
+      "size": 36528,
+      "sha256": "e6d4734b4fe084ef3d9fdd463c653d105c40c94cfd3ac4000a6f3a96e5e616cc"
+    },
     "sains_bentuk_muka_bumi": {
       "file": "gambar/sains_bentuk_muka_bumi.webp",
       "version": 1,
       "size": 73830,
       "sha256": "a6ad69ee436df6d1016e362b7b71dbf7875750c3cad8a646957f3fb1f36f070d"
     },
+    "sains_gigi_haiwan": {
+      "file": "gambar/sains_gigi_haiwan.webp",
+      "version": 1,
+      "size": 16108,
+      "sha256": "51bd9cc49f47b2b73f8a6628176082d394570449f0c9abb2aa563a5dbbff3cb7"
+    },
+    "sains_jenis_akar": {
+      "file": "gambar/sains_jenis_akar.webp",
+      "version": 1,
+      "size": 31062,
+      "sha256": "f514eabc85d0683b49caf2f14ba62f33a4bdebe59490bd61f69897f8bce34c74"
+    },
     "sains_jenis_tanah": {
       "file": "gambar/sains_jenis_tanah.webp",
       "version": 1,
       "size": 25500,
       "sha256": "ee857a24efc82b5ac987be3e38c15ce565470cced5e9f54ee3d106b7861539e3"
+    },
+    "sains_kitar_katak": {
+      "file": "gambar/sains_kitar_katak.webp",
+      "version": 1,
+      "size": 43512,
+      "sha256": "827a08a4a8e338c2f85be99921d3b8c240228a5814c9d8ce058d42705bd0402b"
     },
     "sej_a_famosa": {
       "file": "gambar/sej_a_famosa.webp",
@@ -377,29 +401,11 @@
     }
   },
   "vectors": {
-    "sains_bahagian_tumbuhan": {
-      "file": "vektor/sains_bahagian_tumbuhan.xml",
-      "version": 1,
-      "size": 4553,
-      "sha256": "b005ac1f036656cc2e40ce1151541a6e79f27113af31a96cd80ede3a51f07995"
-    },
     "sains_fotosintesis": {
       "file": "vektor/sains_fotosintesis.xml",
       "version": 1,
       "size": 2916,
       "sha256": "32ff201a06ac0bbabd2d2a60258276f35ddd977125b38eb00850eb564b533a32"
-    },
-    "sains_gigi_haiwan": {
-      "file": "vektor/sains_gigi_haiwan.xml",
-      "version": 1,
-      "size": 3872,
-      "sha256": "38a30326815c12b2cbcebd4c78e2efb81e49b0e09cffc9e0fa98491e9e8276d9"
-    },
-    "sains_jenis_akar": {
-      "file": "vektor/sains_jenis_akar.xml",
-      "version": 1,
-      "size": 2838,
-      "sha256": "9d6e935392d070af72d3634eca4ea0a65e7d64dbb328551c2e113d9ef8b20eab"
     },
     "sains_kitar_katak": {
       "file": "vektor/sains_kitar_katak.xml",
