@@ -296,6 +296,12 @@
       "version": 1,
       "size": 25500,
       "sha256": "ee857a24efc82b5ac987be3e38c15ce565470cced5e9f54ee3d106b7861539e3"
+    },
+    "sej_keris": {
+      "file": "gambar/sej_keris.webp",
+      "version": 1,
+      "size": 9698,
+      "sha256": "77256649c7a40bacc306ccc4dd534364567db644737e93da277455a65df0b5bb"
     }
   },
   "vectors": {}
