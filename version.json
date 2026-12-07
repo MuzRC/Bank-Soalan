@@ -1,10 +1,10 @@
 {
-  "versionCode": 71,
-  "versionName": "1.0.71",
-  "latestVersion": "1.0.71",
-  "apkUrl": "https://github.com/MuzRC/Bank-Soalan/releases/download/v1.0.71/BankSoalan-v1.0.71-signed.apk",
-  "downloadUrl": "https://github.com/MuzRC/Bank-Soalan/releases/download/v1.0.71/BankSoalan-v1.0.71-signed.apk",
-  "size": 1549478,
-  "releaseNotes": "- Menambah pengurus gambar soalan baharu dalam mod pembangun untuk memudahkan penyusunan gambar.\n- Menyokong muat naik format gambar moden yang lebih pantas dan berkualiti tinggi.\n- Membolehkan anda melihat pratonton kuiz secara terus semasa proses penyediaan soalan.\n- Penambahbaikan pada paparan galeri vektor untuk pengalaman penggunaan yang lebih lancar.",
+  "versionCode": 73,
+  "versionName": "1.0.73",
+  "latestVersion": "1.0.73",
+  "apkUrl": "https://github.com/MuzRC/Bank-Soalan/releases/download/v1.0.73/BankSoalan-v1.0.73-signed.apk",
+  "downloadUrl": "https://github.com/MuzRC/Bank-Soalan/releases/download/v1.0.73/BankSoalan-v1.0.73-signed.apk",
+  "size": 1565862,
+  "releaseNotes": "- Memperkenalkan ciri muat naik gambar baharu terus ke repositori untuk kemas kini kandungan yang lebih pantas.\n- Penambahbaikan pada galeri vektor untuk pengalaman pemilihan imej yang lebih lancar.\n- Menambahkan tetapan kawalan keselamatan dan pengurusan data di bahagian tetapan aplikasi.\n- Peningkatan kestabilan aplikasi secara menyeluruh untuk pengalaman pembelajaran anak-anak yang lebih menyeronokkan.",
   "updatedAt": "2026-12-07"
 }
