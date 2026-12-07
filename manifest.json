@@ -489,11 +489,23 @@
       "size": 21318,
       "sha256": "d7c423a95ac22dc3f6d8e6b95891bacf43e3bf2d9d06e0cb8c6d78a4dba4a090"
     },
+    "sains_rantai_makanan": {
+      "file": "gambar/sains_rantai_makanan.webp",
+      "version": 1,
+      "size": 21548,
+      "sha256": "c6daf793a4d3b1a89cc964b2dc3fe07b691350e92671be9cb6fc68bcbed5e08d"
+    },
     "sains_siang_malam": {
       "file": "gambar/sains_siang_malam.webp",
       "version": 1,
       "size": 21160,
       "sha256": "c8f99ed9c2b8a7e6ab7b2762d55b92b3a888487169f2ebc4869fe63a071abda5"
+    },
+    "sains_simbiosis_hidupan": {
+      "file": "gambar/sains_simbiosis_hidupan.webp",
+      "version": 1,
+      "size": 22368,
+      "sha256": "eaf1775ce73ca197feb4a409ef07c1e2bf072ab8e5950cc27f3977587409fdf8"
     },
     "sains_sistem_suria": {
       "file": "gambar/sains_sistem_suria.webp",
@@ -550,18 +562,5 @@
       "sha256": "114c1878d69066d058e9ea1e4bc84640ab57603240be4fbaf9d950fb1c8558d3"
     }
   },
-  "vectors": {
-    "sains_rantai_makanan": {
-      "file": "vektor/sains_rantai_makanan.xml",
-      "version": 1,
-      "size": 4440,
-      "sha256": "ed832a2f1561be51da87055957a4de4b88b4d478918de054126e756b04b17b26"
-    },
-    "sains_simbiosis_hidupan": {
-      "file": "vektor/sains_simbiosis_hidupan.xml",
-      "version": 1,
-      "size": 3372,
-      "sha256": "b8e3f79956ad30b4f7b7844035d00e70ff86fe1a0c82033ef7440d8d946aee3c"
-    }
-  }
+  "vectors": {}
 }
