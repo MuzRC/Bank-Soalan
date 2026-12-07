@@ -399,6 +399,30 @@
       "size": 7632,
       "sha256": "0b3e5608d8f7c98d8af57557828ac02cd2d4a65d57d3a91ac0829570ecb39b90"
     },
+    "sains_buruj_pari": {
+      "file": "gambar/sains_buruj_pari.webp",
+      "version": 1,
+      "size": 6946,
+      "sha256": "896af9a1f87fa05a2b184d6b3877ebbc1d078ef0b59a392e59a614d39c66a0de"
+    },
+    "sains_fotosintesis": {
+      "file": "gambar/sains_fotosintesis.webp",
+      "version": 1,
+      "size": 22600,
+      "sha256": "d6d57388c7d4dcbe4daf59f56d3812b32013f7296f7734b463cd04bdd78cbeeb"
+    },
+    "sains_gerhana_bulan": {
+      "file": "gambar/sains_gerhana_bulan.webp",
+      "version": 1,
+      "size": 11580,
+      "sha256": "07d3a457c0f63f5fc6ccee93acd234257ae833292e8c889f04ec626613aa64cf"
+    },
+    "sains_gerhana_matahari": {
+      "file": "gambar/sains_gerhana_matahari.webp",
+      "version": 1,
+      "size": 12036,
+      "sha256": "622efa791ec4bb297ec06915e827ecd9c23e6fc6a69b9b2473c4c77944676acb"
+    },
     "sains_gigi_haiwan": {
       "file": "gambar/sains_gigi_haiwan.webp",
       "version": 1,
@@ -413,9 +437,9 @@
     },
     "sains_jenis_tanah": {
       "file": "gambar/sains_jenis_tanah.webp",
-      "version": 1,
-      "size": 25500,
-      "sha256": "ee857a24efc82b5ac987be3e38c15ce565470cced5e9f54ee3d106b7861539e3"
+      "version": 2,
+      "size": 21622,
+      "sha256": "86d0d8bc98c4373e12df807971b128cceb0d95eb8cbf3f043abd93f92066227c"
     },
     "sains_kitar_katak": {
       "file": "gambar/sains_kitar_katak.webp",
@@ -428,6 +452,18 @@
       "version": 1,
       "size": 15692,
       "sha256": "f4a91a36f6c303b0b971ef9f3dfe6bf2debc82658068a244ba621ebd1195db34"
+    },
+    "sains_kitaran_air": {
+      "file": "gambar/sains_kitaran_air.webp",
+      "version": 1,
+      "size": 19374,
+      "sha256": "3bd795638f85389ab21d09d359a7a5bec7ca0dba879d699bb7dd76c1438b297f"
+    },
+    "sains_pencaran_biji_benih": {
+      "file": "gambar/sains_pencaran_biji_benih.webp",
+      "version": 1,
+      "size": 17920,
+      "sha256": "d21651cc948532dff499e129c427093ac7596fc6cb8bde8c561caae82e96d91f"
     },
     "sains_urat_daun": {
       "file": "gambar/sains_urat_daun.webp",
@@ -479,12 +515,6 @@
     }
   },
   "vectors": {
-    "sains_fotosintesis": {
-      "file": "vektor/sains_fotosintesis.xml",
-      "version": 1,
-      "size": 2916,
-      "sha256": "32ff201a06ac0bbabd2d2a60258276f35ddd977125b38eb00850eb564b533a32"
-    },
     "sains_pencaran_biji_benih": {
       "file": "vektor/sains_pencaran_biji_benih.xml",
       "version": 1,
