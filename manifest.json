@@ -8,16 +8,16 @@
       "sha256": "ae7fe4d8217a1fb83f24db86ec14bc711c21335b6060657fcf666326df908495"
     },
     "agama/akidah.json": {
-      "version": 3,
-      "count": 30,
-      "lastId": "AKD-030",
-      "sha256": "730e089961d1b733bbff9e2c5714382eb7c7e47d31857de35aa083c8018b01f0"
+      "version": 4,
+      "count": 150,
+      "lastId": "AKD-150",
+      "sha256": "147641191a3c49ba4bcf79db8a84edd1624a054acdd8349c83a95e94682ac2f0"
     },
     "agama/ibadah.json": {
-      "version": 2,
-      "count": 30,
-      "lastId": "IBD-030",
-      "sha256": "bed023c6bf009e445f7b38883e6908036e67223eebd0ee99ee8317f3d9a4b94e"
+      "version": 3,
+      "count": 150,
+      "lastId": "IBD-150",
+      "sha256": "10c7d303d8d390916836e94454b0ee20a46d560e22cfb2a65d647141283a87af"
     },
     "agama/quran_jawi.json": {
       "version": 1,
@@ -706,6 +706,90 @@
       "version": 1,
       "size": 3468,
       "sha256": "62ad11393d65e9ca04982e5295fa05a48c256666468feaa3e5cfa896c7533891"
+    },
+    "akd_alam_ciptaan": {
+      "file": "vektor/akd_alam_ciptaan.xml",
+      "version": 1,
+      "size": 3258,
+      "sha256": "3c2d12153805453c391ad3006f068427eaa385349150888acb6d0984543e6283"
+    },
+    "akd_kitab_suci": {
+      "file": "vektor/akd_kitab_suci.xml",
+      "version": 1,
+      "size": 5135,
+      "sha256": "3f177a5c3a7f8a56f90a6f97c6b645d75b29eae30c378e4dd3d4673f0ddcaae5"
+    },
+    "akd_malaikat_cahaya": {
+      "file": "vektor/akd_malaikat_cahaya.xml",
+      "version": 1,
+      "size": 3349,
+      "sha256": "a20354d4de0b16acbc290dcb3ffdcac9b1e1862f3bfab96b3c018088333eabea"
+    },
+    "akd_mizan_akhirat": {
+      "file": "vektor/akd_mizan_akhirat.xml",
+      "version": 1,
+      "size": 3813,
+      "sha256": "2967bea25f03fa1397c93d4b52a9094958c1c7a4255a8a0ebf47f2e27d04bf21"
+    },
+    "akd_rukun_iman": {
+      "file": "vektor/akd_rukun_iman.xml",
+      "version": 1,
+      "size": 4678,
+      "sha256": "21ba3eb6b95a935c85c0fea6758890d0aefaefeef9d9503dbd033e71f562b13c"
+    },
+    "akd_rukun_islam": {
+      "file": "vektor/akd_rukun_islam.xml",
+      "version": 1,
+      "size": 7219,
+      "sha256": "496308ffe86205102723b760d50d18b3889bf7867d40104a5c2a5c3c95dcce28"
+    },
+    "ibd_air_mutlak": {
+      "file": "vektor/ibd_air_mutlak.xml",
+      "version": 1,
+      "size": 2531,
+      "sha256": "33116d36d56b09b87ec0640e29860aeafd27283705c732e29103cae6ae1caf74"
+    },
+    "ibd_arah_kiblat": {
+      "file": "vektor/ibd_arah_kiblat.xml",
+      "version": 1,
+      "size": 3341,
+      "sha256": "ff3fdca89ec88f3432044ebe37459826a9b3ad5266b7e263b51ebad1e7b8bf6b"
+    },
+    "ibd_pergerakan_solat": {
+      "file": "vektor/ibd_pergerakan_solat.xml",
+      "version": 1,
+      "size": 5798,
+      "sha256": "f73dada909875db0af1c8c61ef2a5a5ad5cf8ec2c2927520dfc8b0e2e9c9f9b7"
+    },
+    "ibd_rukun_wuduk": {
+      "file": "vektor/ibd_rukun_wuduk.xml",
+      "version": 1,
+      "size": 6838,
+      "sha256": "d05a18abf3300a989beda23bf6422b1db2feb942e8260c7b27a7a7fb4da2aebe"
+    },
+    "ibd_saf_jemaah": {
+      "file": "vektor/ibd_saf_jemaah.xml",
+      "version": 1,
+      "size": 8227,
+      "sha256": "0bf19efc662190e2c61c215e72b3b2e046a751d87fec4e0a59ae98e92c5fe628"
+    },
+    "ibd_sertu_tujuh": {
+      "file": "vektor/ibd_sertu_tujuh.xml",
+      "version": 1,
+      "size": 6797,
+      "sha256": "8f88ff04513fe80f18d5a2a235f9bf5cd491746ffd9876f5bcccce9840c38c2c"
+    },
+    "ibd_tayamum": {
+      "file": "vektor/ibd_tayamum.xml",
+      "version": 1,
+      "size": 6093,
+      "sha256": "97f7be95d13c004e6c87979cedbf623d0baffb57badb462d2425fa109be75b68"
+    },
+    "ibd_waktu_solat": {
+      "file": "vektor/ibd_waktu_solat.xml",
+      "version": 1,
+      "size": 5157,
+      "sha256": "88898af09e4af8ea47011106a009b6759458cc614eb92e8713cba870a4f81010"
     },
     "sains_kertas_litmus": {
       "file": "vektor/sains_kertas_litmus.xml",

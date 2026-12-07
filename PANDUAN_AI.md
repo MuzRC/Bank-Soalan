@@ -166,8 +166,8 @@ Semua skrin (`QuizPlayScreen.kt` dan `VectorGalleryScreen.kt`) memaparkan rajah 
 | Laluan Fail | Kategori | Sub-Kategori | Versi | Jumlah Soalan | ID Terakhir |
 | :--- | :--- | :--- | :---: | :---: | :---: |
 | `bank_soalan/agama/adab.json` | agama | adab | v3 | 150 | `ADB-150` |
-| `bank_soalan/agama/akidah.json` | agama | akidah | v3 | 30 | `AKD-030` |
-| `bank_soalan/agama/ibadah.json` | agama | ibadah | v2 | 30 | `IBD-030` |
+| `bank_soalan/agama/akidah.json` | agama | akidah | v4 | 150 | `AKD-150` |
+| `bank_soalan/agama/ibadah.json` | agama | ibadah | v3 | 150 | `IBD-150` |
 | `bank_soalan/agama/quran_jawi.json` | agama | quran_jawi | v1 | 30 | `QRJ-030` |
 | `bank_soalan/agama/sirah.json` | agama | sirah | v1 | 30 | `SRH-030` |
 | `bank_soalan/am_iq/dunia.json` | am_iq | dunia | v1 | 30 | `PAD-030` |
