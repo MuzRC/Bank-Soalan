@@ -40,6 +40,7 @@ import androidx.compose.material.icons.rounded.CloudUpload
 import androidx.compose.material.icons.rounded.Code
 import androidx.compose.material.icons.rounded.ContentCopy
 import androidx.compose.material.icons.rounded.Download
+import androidx.compose.material.icons.rounded.DriveFolderUpload
 import androidx.compose.material.icons.rounded.ExpandLess
 import androidx.compose.material.icons.rounded.ExpandMore
 import androidx.compose.material.icons.rounded.FolderZip
@@ -89,6 +90,7 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import com.muz.banksoalan.data.BulkDraftImportResult
 import com.muz.banksoalan.data.DevSecurityManager
 import com.muz.banksoalan.data.ExportZipSummary
 import com.muz.banksoalan.data.GitHubImagePublisher
@@ -183,6 +185,10 @@ fun VectorGalleryScreen(
     var pasteXmlContent by remember { mutableStateOf("") }
     var targetPasteKey by remember { mutableStateOf<String?>(null) }
 
+    // Keadaan Muat Naik Pukal (.zip / .xml / Gambar)
+    var isBulkImporting by remember { mutableStateOf(false) }
+    var bulkImportResult by remember { mutableStateOf<BulkDraftImportResult?>(null) }
+
     // Keadaan Hantar ke GitHub (OTA) & Eksport ZIP
     var isPublishing by remember { mutableStateOf(false) }
     var publishProgress by remember { mutableStateOf(PublishProgressState()) }
@@ -192,7 +198,7 @@ fun VectorGalleryScreen(
     var exportedZipSummary by remember { mutableStateOf<ExportZipSummary?>(null) }
     var isExportingZip by remember { mutableStateOf(false) }
 
-    BackHandler(enabled = !isPublishing, onBack = onNavigateBack)
+    BackHandler(enabled = !isPublishing && !isBulkImporting, onBack = onNavigateBack)
 
     // Imbas semua bank soalan JSON secara latar belakang untuk mendapatkan soalan bergambar
     LaunchedEffect(Unit) {
@@ -202,6 +208,26 @@ fun VectorGalleryScreen(
         }
         allGroups = scanned
         isLoading = false
+    }
+
+    // Pemilih Fail Pukal (1 fail .zip atau banyak fail .xml / gambar serentak)
+    val bulkMediaPickerLauncher = rememberLauncherForActivityResult(
+        contract = ActivityResultContracts.OpenMultipleDocuments()
+    ) { uris ->
+        if (uris.isNotEmpty()) {
+            isBulkImporting = true
+            val validKeys = allGroups.map { it.imageKey }.toSet()
+            scope.launch {
+                val result = withContext(Dispatchers.IO) {
+                    questionImageRepository.importBulkDevDraftsFromUris(uris, validKeys)
+                }
+                isBulkImporting = false
+                if (result.totalImportedCount > 0) {
+                    imageRefreshTick += 1
+                }
+                bulkImportResult = result
+            }
+        }
     }
 
     // Pemilih Fail Gambar (WebP / PNG / JPG)
@@ -407,8 +433,8 @@ fun VectorGalleryScreen(
                 },
                 navigationIcon = {
                     IconButton(
-                        onClick = { if (!isPublishing) onNavigateBack() },
-                        enabled = !isPublishing
+                        onClick = { if (!isPublishing && !isBulkImporting) onNavigateBack() },
+                        enabled = !isPublishing && !isBulkImporting
                     ) {
                         Icon(
                             imageVector = Icons.AutoMirrored.Rounded.ArrowBack,
@@ -452,7 +478,7 @@ fun VectorGalleryScreen(
                 contentPadding = PaddingValues(14.dp),
                 verticalArrangement = Arrangement.spacedBy(12.dp)
             ) {
-                // 1. Kad Ringkasan & Panel Hantar Kemas Kini Akhir ke Pengguna
+                // 1. Kad Ringkasan, Muat Naik Pukal & Panel Hantar Kemas Kini Akhir ke Pengguna
                 item(key = "summary_card") {
                     Card(
                         modifier = Modifier.fillMaxWidth(),
@@ -502,11 +528,61 @@ fun VectorGalleryScreen(
                             }
 
                             Text(
-                                text = "Muat turun fail XML asal untuk dibaiki, kemudian muat naik Vektor (.xml) baharu supaya saiz kekal ringan — atau tukar kepada Gambar (WebP/PNG/JPG) jika perlukan visual realistik.",
+                                text = "Muat naik secara pukal menggunakan fail .zip atau pilih banyak fail .xml / gambar sekali gus — sistem akan memadankan nama fail dengan kunci rajah secara automatik.",
                                 fontSize = 12.sp,
                                 lineHeight = 17.sp,
                                 color = Color(0xFF455A64)
                             )
+
+                            // Butang Muat Naik Pukal (.zip / .xml / Gambar)
+                            Button(
+                                onClick = {
+                                    onPlayClick()
+                                    bulkMediaPickerLauncher.launch(
+                                        arrayOf(
+                                            "application/zip",
+                                            "application/x-zip-compressed",
+                                            "text/xml",
+                                            "application/xml",
+                                            "image/webp",
+                                            "image/png",
+                                            "image/jpeg",
+                                            "*/*"
+                                        )
+                                    )
+                                },
+                                enabled = !isBulkImporting && !isPublishing && busyImageKey == null,
+                                modifier = Modifier.fillMaxWidth(),
+                                shape = RoundedCornerShape(12.dp),
+                                contentPadding = PaddingValues(horizontal = 12.dp, vertical = 11.dp),
+                                colors = ButtonDefaults.buttonColors(containerColor = SoftPurple)
+                            ) {
+                                if (isBulkImporting) {
+                                    CircularProgressIndicator(
+                                        modifier = Modifier.size(16.dp),
+                                        color = Color.White,
+                                        strokeWidth = 2.dp
+                                    )
+                                    Spacer(modifier = Modifier.width(8.dp))
+                                    Text(
+                                        text = "Memproses fail muat naik pukal...",
+                                        fontSize = 12.sp,
+                                        fontWeight = FontWeight.ExtraBold
+                                    )
+                                } else {
+                                    Icon(
+                                        imageVector = Icons.Rounded.DriveFolderUpload,
+                                        contentDescription = null,
+                                        modifier = Modifier.size(18.dp)
+                                    )
+                                    Spacer(modifier = Modifier.width(8.dp))
+                                    Text(
+                                        text = "Muat Naik Pukal (.zip / .xml / Gambar)",
+                                        fontSize = 13.sp,
+                                        fontWeight = FontWeight.ExtraBold
+                                    )
+                                }
+                            }
 
                             // Panel Hantar Kemas Kini (Muncul apabila ada draf tempatan atau sedang menghantar)
                             if (draftCount > 0 || isPublishing) {
@@ -576,7 +652,7 @@ fun VectorGalleryScreen(
                                                         showMissingTokenDialog = true
                                                     }
                                                 },
-                                                enabled = !isExportingZip,
+                                                enabled = !isExportingZip && !isBulkImporting,
                                                 modifier = Modifier.weight(1.3f),
                                                 shape = RoundedCornerShape(12.dp),
                                                 contentPadding = PaddingValues(horizontal = 10.dp, vertical = 10.dp),
@@ -601,7 +677,7 @@ fun VectorGalleryScreen(
                                                     onPlayClick()
                                                     exportZipLauncher.launch(GitHubImagePublisher.DEFAULT_EXPORT_ZIP_NAME)
                                                 },
-                                                enabled = !isExportingZip,
+                                                enabled = !isExportingZip && !isBulkImporting,
                                                 modifier = Modifier.weight(0.95f),
                                                 shape = RoundedCornerShape(12.dp),
                                                 contentPadding = PaddingValues(horizontal = 8.dp, vertical = 10.dp)
@@ -741,7 +817,7 @@ fun VectorGalleryScreen(
                             group = group,
                             imageRepository = questionImageRepository,
                             refreshToken = imageRefreshTick,
-                            isBusy = busyImageKey == group.imageKey || isPublishing,
+                            isBusy = busyImageKey == group.imageKey || isPublishing || isBulkImporting,
                             onUploadVectorClick = {
                                 onPlayClick()
                                 pendingVectorUploadKey = group.imageKey
@@ -798,6 +874,133 @@ fun VectorGalleryScreen(
                 }
             }
         }
+    }
+
+    // Dialog Keputusan Muat Naik Pukal
+    bulkImportResult?.let { res ->
+        AlertDialog(
+            onDismissRequest = { bulkImportResult = null },
+            icon = {
+                Icon(
+                    imageVector = if (res.totalImportedCount > 0 && res.failedDetails.isEmpty()) {
+                        Icons.Rounded.CheckCircle
+                    } else {
+                        Icons.Rounded.Warning
+                    },
+                    contentDescription = null,
+                    tint = if (res.totalImportedCount > 0 && res.failedDetails.isEmpty()) MintGreen else WarmOrange
+                )
+            },
+            title = {
+                Text(
+                    text = "Keputusan Muat Naik Pukal",
+                    fontWeight = FontWeight.ExtraBold
+                )
+            },
+            text = {
+                Column(
+                    modifier = Modifier.verticalScroll(rememberScrollState()),
+                    verticalArrangement = Arrangement.spacedBy(8.dp)
+                ) {
+                    if (res.totalImportedCount > 0) {
+                        val parts = buildList {
+                            if (res.importedVectorKeys.isNotEmpty()) {
+                                add("${res.importedVectorKeys.size} vektor XML")
+                            }
+                            if (res.importedWebpKeys.isNotEmpty()) {
+                                add("${res.importedWebpKeys.size} gambar WebP")
+                            }
+                        }.joinToString(" dan ")
+                        Text(
+                            text = "Berjaya menyimpan ${res.totalImportedCount} draf ($parts) daripada ${res.totalFilesProcessed} fail diproses.",
+                            fontWeight = FontWeight.Bold,
+                            color = Color(0xFF2E7D32)
+                        )
+                    } else {
+                        Text(
+                            text = "Tiada draf baharu berjaya disimpan daripada ${res.totalFilesProcessed} fail yang dipilih.",
+                            fontWeight = FontWeight.Bold,
+                            color = Color(0xFFE65100)
+                        )
+                    }
+
+                    if (res.skippedFiles.isNotEmpty()) {
+                        Column(
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .clip(RoundedCornerShape(10.dp))
+                                .background(Color(0xFFFFF8E1))
+                                .padding(10.dp),
+                            verticalArrangement = Arrangement.spacedBy(3.dp)
+                        ) {
+                            Text(
+                                text = "Dilangkau (${res.skippedFiles.size}):",
+                                fontSize = 12.sp,
+                                fontWeight = FontWeight.ExtraBold,
+                                color = Color(0xFFE65100)
+                            )
+                            res.skippedFiles.take(8).forEach { item ->
+                                Text(
+                                    text = "• $item",
+                                    fontSize = 11.sp,
+                                    color = Color(0xFF5D4037)
+                                )
+                            }
+                            if (res.skippedFiles.size > 8) {
+                                Text(
+                                    text = "... dan ${res.skippedFiles.size - 8} fail lagi",
+                                    fontSize = 11.sp,
+                                    fontWeight = FontWeight.Bold,
+                                    color = Color(0xFFE65100)
+                                )
+                            }
+                        }
+                    }
+
+                    if (res.failedDetails.isNotEmpty()) {
+                        Column(
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .clip(RoundedCornerShape(10.dp))
+                                .background(Color(0xFFFFEBEE))
+                                .padding(10.dp),
+                            verticalArrangement = Arrangement.spacedBy(3.dp)
+                        ) {
+                            Text(
+                                text = "Ralat (${res.failedDetails.size}):",
+                                fontSize = 12.sp,
+                                fontWeight = FontWeight.ExtraBold,
+                                color = Color(0xFFC62828)
+                            )
+                            res.failedDetails.take(8).forEach { err ->
+                                Text(
+                                    text = "• $err",
+                                    fontSize = 11.sp,
+                                    color = Color(0xFFB71C1C)
+                                )
+                            }
+                            if (res.failedDetails.size > 8) {
+                                Text(
+                                    text = "... dan ${res.failedDetails.size - 8} ralat lagi",
+                                    fontSize = 11.sp,
+                                    fontWeight = FontWeight.Bold,
+                                    color = Color(0xFFC62828)
+                                )
+                            }
+                        }
+                    }
+                }
+            },
+            confirmButton = {
+                Button(
+                    onClick = { bulkImportResult = null },
+                    shape = RoundedCornerShape(12.dp),
+                    colors = ButtonDefaults.buttonColors(containerColor = DeepSkyBlue)
+                ) {
+                    Text("Tutup")
+                }
+            }
+        )
     }
 
     // Dialog Pratonton Kad Kuiz Sebenar
@@ -907,7 +1110,9 @@ fun VectorGalleryScreen(
             title = { Text("Token GitHub Belum Ditetapkan", fontWeight = FontWeight.ExtraBold) },
             text = {
                 Text(
-                    text = "Untuk menghantar vektor atau gambar terus ke GitHub dari dalam aplikasi, kembali ke Dev Menu di tab Tetapan dan simpan Fine-grained PAT bagi repositori MuzRC/Bank-Soalan (kebenaran Contents: Read and write).\n\nSebagai alternatif tanpa token, anda boleh menekan butang Eksport ZIP dan memuat naik secara manual melalui Termux."
+                    text = "Untuk menghantar vektor atau gambar terus ke GitHub dari dalam aplikasi, kembali ke Dev Menu di tab Tetapan dan simpan Fine-grained PAT bagi repositori MuzRC/Bank-Soalan (kebenaran Contents: Read and write).
+
+Sebagai alternatif tanpa token, anda boleh menekan butang Eksport ZIP dan memuat naik secara manual melalui Termux."
                 )
             },
             confirmButton = {
@@ -1077,7 +1282,6 @@ fun VectorGalleryScreen(
         )
     }
 
-
     // Dialog Tampal Kod XML
     if (showPasteXmlDialog && targetPasteKey != null) {
         AlertDialog(
@@ -1095,7 +1299,9 @@ fun VectorGalleryScreen(
                         modifier = Modifier
                             .fillMaxWidth()
                             .height(200.dp),
-                        placeholder = { Text("<?xml version=\"1.0\"...\n<vector>\n...", fontSize = 12.sp) },
+                        placeholder = { Text("<?xml version="1.0"...
+<vector>
+...", fontSize = 12.sp) },
                         textStyle = androidx.compose.ui.text.TextStyle(
                             fontFamily = FontFamily.Monospace,
                             fontSize = 11.sp
@@ -1114,7 +1320,7 @@ fun VectorGalleryScreen(
                                 questionImageRepository.saveDevVectorDraftXml(key, pasteXmlContent)
                             }
                             busyImageKey = null
-                            result.onSuccess { savedFile ->
+                            result.onSuccess {
                                 imageRefreshTick += 1
                                 Toast.makeText(
                                     context,
@@ -1462,7 +1668,7 @@ private fun ManagedImageCard(
                         maxLines = 1
                     )
                 }
-                
+
                 Button(
                     onClick = onPasteXmlClick,
                     enabled = !isBusy,
@@ -1507,7 +1713,7 @@ private fun ManagedImageCard(
                     )
                 }
             }
-            
+
             // Baris Butang 2: Muat Turun XML | Pratonton | Tetap Semula
             Row(
                 modifier = Modifier.fillMaxWidth(),

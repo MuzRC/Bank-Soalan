@@ -7,13 +7,16 @@ import android.graphics.Matrix
 import android.media.ExifInterface
 import android.net.Uri
 import android.os.Build
+import android.provider.OpenableColumns
 import android.util.LruCache
 import com.muz.banksoalan.ui.components.QuestionVectorArt
+import java.io.ByteArrayOutputStream
 import java.io.File
 import java.io.FileOutputStream
 import java.security.MessageDigest
 import java.util.Locale
 import java.util.concurrent.atomic.AtomicInteger
+import java.util.zip.ZipInputStream
 
 enum class ImageSourceType {
     DEV_DRAFT,
@@ -32,6 +35,17 @@ enum class QuestionMediaStatus {
     BUNDLED_VECTOR,
     VECTOR_ORIGINAL,
     MISSING
+}
+
+data class BulkDraftImportResult(
+    val totalFilesProcessed: Int,
+    val importedVectorKeys: List<String>,
+    val importedWebpKeys: List<String>,
+    val skippedFiles: List<String>,
+    val failedDetails: List<String>
+) {
+    val totalImportedCount: Int
+        get() = importedVectorKeys.size + importedWebpKeys.size
 }
 
 class QuestionImageRepository(context: Context) {
@@ -361,6 +375,240 @@ class QuestionImageRepository(context: Context) {
     }
 
     /**
+     * Mengimport secara pukal daripada satu atau lebih fail yang dipilih pengguna (sama ada fail .zip
+     * yang mengandungi vektor .xml / gambar, atau banyak fail .xml / .webp / .png / .jpg serentak).
+     */
+    fun importBulkDevDraftsFromUris(
+        uris: List<Uri>,
+        validKeys: Set<String>
+    ): BulkDraftImportResult {
+        val importedVectors = linkedSetOf<String>()
+        val importedWebps = linkedSetOf<String>()
+        val skipped = mutableListOf<String>()
+        val failed = mutableListOf<String>()
+        var processedFiles = 0
+
+        val normalizedValidKeys = validKeys.map { sanitizeKey(it) }.filter { it.isNotEmpty() }.toSet()
+
+        for (uri in uris) {
+            val displayName = resolveDisplayName(uri) ?: "fail_${processedFiles + 1}"
+            val lowerName = displayName.lowercase(Locale.US)
+            val mimeType = try {
+                appContext.contentResolver.getType(uri)?.lowercase(Locale.US).orEmpty()
+            } catch (_: Exception) {
+                ""
+            }
+
+            val isZip = lowerName.endsWith(".zip") ||
+                mimeType == "application/zip" ||
+                mimeType == "application/x-zip-compressed" ||
+                hasZipMagicHeader(uri)
+
+            if (isZip) {
+                try {
+                    val inputStream = appContext.contentResolver.openInputStream(uri)
+                    if (inputStream == null) {
+                        failed.add("$displayName: Gagal membuka arkib ZIP.")
+                        continue
+                    }
+                    inputStream.use { rawIn ->
+                        ZipInputStream(rawIn).use { zis ->
+                            var entry = zis.nextEntry
+                            var entryCounter = 0
+                            while (entry != null && entryCounter < MAX_BULK_ZIP_ENTRIES) {
+                                val entryPath = entry.name
+                                val baseName = entryPath.substringAfterLast('/')
+                                val isHiddenSystem = entry.isDirectory ||
+                                    baseName.isBlank() ||
+                                    baseName.startsWith(".") ||
+                                    entryPath.contains("__MACOSX/")
+
+                                if (!isHiddenSystem) {
+                                    entryCounter += 1
+                                    processedFiles += 1
+                                    val entryLower = baseName.lowercase(Locale.US)
+                                    val rawStem = baseName.substringBeforeLast('.', "")
+                                    val candidateKey = sanitizeKey(rawStem)
+
+                                    when {
+                                        entryLower.endsWith(".xml") -> {
+                                            if (candidateKey.isEmpty() || candidateKey !in normalizedValidKeys) {
+                                                skipped.add("$baseName (tiada kunci rajah sepadan)")
+                                            } else {
+                                                val xmlBytes = readBoundedZipEntryBytes(zis, VectorXmlRenderer.MAX_XML_BYTES)
+                                                if (xmlBytes == null) {
+                                                    failed.add("$baseName: Saiz melebihi had 512 KB.")
+                                                } else if (xmlBytes.isEmpty()) {
+                                                    failed.add("$baseName: Fail XML kosong.")
+                                                } else {
+                                                    val xmlText = String(xmlBytes, Charsets.UTF_8)
+                                                    saveDevVectorDraftXml(candidateKey, xmlText)
+                                                        .onSuccess {
+                                                            importedWebps.remove(candidateKey)
+                                                            importedVectors.add(candidateKey)
+                                                        }
+                                                        .onFailure { err ->
+                                                            failed.add("$baseName: ${err.message ?: "Vektor tidak sah"}")
+                                                        }
+                                                }
+                                            }
+                                        }
+                                        isSupportedRasterExtension(entryLower) -> {
+                                            if (candidateKey.isEmpty() || candidateKey !in normalizedValidKeys) {
+                                                skipped.add("$baseName (tiada kunci rajah sepadan)")
+                                            } else {
+                                                val imgBytes = readBoundedZipEntryBytes(zis, MAX_RASTER_ENTRY_BYTES)
+                                                if (imgBytes == null || imgBytes.isEmpty()) {
+                                                    failed.add("$baseName: Fail gambar kosong atau terlalu besar.")
+                                                } else {
+                                                    val tempFile = File(
+                                                        appContext.cacheDir,
+                                                        "bulk_zip_${candidateKey}_${System.currentTimeMillis()}.tmp"
+                                                    )
+                                                    try {
+                                                        tempFile.writeBytes(imgBytes)
+                                                        processImageFileToDevDraft(tempFile, candidateKey)
+                                                            .onSuccess {
+                                                                importedVectors.remove(candidateKey)
+                                                                importedWebps.add(candidateKey)
+                                                            }
+                                                            .onFailure { err ->
+                                                                failed.add("$baseName: ${err.message ?: "Gambar tidak sah"}")
+                                                            }
+                                                    } finally {
+                                                        if (tempFile.exists()) tempFile.delete()
+                                                    }
+                                                }
+                                            }
+                                        }
+                                        else -> {
+                                            skipped.add("$baseName (format tidak disokong)")
+                                        }
+                                    }
+                                }
+                                zis.closeEntry()
+                                entry = zis.nextEntry
+                            }
+                        }
+                    }
+                } catch (e: Exception) {
+                    failed.add("$displayName: Ralat membaca ZIP (${e.message ?: "arkib rosak"})")
+                }
+            } else {
+                processedFiles += 1
+                val rawStem = displayName.substringBeforeLast('.', "")
+                val candidateKey = sanitizeKey(rawStem)
+
+                val isXml = lowerName.endsWith(".xml") ||
+                    mimeType == "text/xml" ||
+                    mimeType == "application/xml"
+                val isRaster = isSupportedRasterExtension(lowerName) || mimeType.startsWith("image/")
+
+                when {
+                    isXml -> {
+                        if (candidateKey.isEmpty() || candidateKey !in normalizedValidKeys) {
+                            skipped.add("$displayName (tiada kunci rajah sepadan)")
+                        } else {
+                            saveDevVectorDraftFromUri(uri, candidateKey)
+                                .onSuccess {
+                                    importedWebps.remove(candidateKey)
+                                    importedVectors.add(candidateKey)
+                                }
+                                .onFailure { err ->
+                                    failed.add("$displayName: ${err.message ?: "Vektor tidak sah"}")
+                                }
+                        }
+                    }
+                    isRaster -> {
+                        if (candidateKey.isEmpty() || candidateKey !in normalizedValidKeys) {
+                            skipped.add("$displayName (tiada kunci rajah sepadan)")
+                        } else {
+                            saveDevDraftFromUri(uri, candidateKey)
+                                .onSuccess {
+                                    importedVectors.remove(candidateKey)
+                                    importedWebps.add(candidateKey)
+                                }
+                                .onFailure { err ->
+                                    failed.add("$displayName: ${err.message ?: "Gambar tidak sah"}")
+                                }
+                        }
+                    }
+                    else -> {
+                        skipped.add("$displayName (format tidak disokong)")
+                    }
+                }
+            }
+        }
+
+        return BulkDraftImportResult(
+            totalFilesProcessed = processedFiles,
+            importedVectorKeys = importedVectors.toList(),
+            importedWebpKeys = importedWebps.toList(),
+            skippedFiles = skipped,
+            failedDetails = failed
+        )
+    }
+
+    private fun isSupportedRasterExtension(lowerFileName: String): Boolean {
+        return lowerFileName.endsWith(".webp") ||
+            lowerFileName.endsWith(".png") ||
+            lowerFileName.endsWith(".jpg") ||
+            lowerFileName.endsWith(".jpeg")
+    }
+
+    private fun resolveDisplayName(uri: Uri): String? {
+        try {
+            appContext.contentResolver.query(
+                uri,
+                arrayOf(OpenableColumns.DISPLAY_NAME),
+                null,
+                null,
+                null
+            )?.use { cursor ->
+                if (cursor.moveToFirst()) {
+                    val idx = cursor.getColumnIndex(OpenableColumns.DISPLAY_NAME)
+                    if (idx >= 0) {
+                        val name = cursor.getString(idx)?.trim()
+                        if (!name.isNullOrEmpty()) return name
+                    }
+                }
+            }
+        } catch (_: Exception) {
+        }
+        return uri.lastPathSegment?.substringAfterLast('/')?.takeIf { it.isNotBlank() }
+    }
+
+    private fun hasZipMagicHeader(uri: Uri): Boolean {
+        return try {
+            appContext.contentResolver.openInputStream(uri)?.use { input ->
+                val header = ByteArray(4)
+                val read = input.read(header)
+                read == 4 &&
+                    header[0] == 0x50.toByte() &&
+                    header[1] == 0x4B.toByte() &&
+                    (header[2] == 0x03.toByte() || header[2] == 0x05.toByte()) &&
+                    (header[3] == 0x04.toByte() || header[3] == 0x06.toByte())
+            } ?: false
+        } catch (_: Exception) {
+            false
+        }
+    }
+
+    private fun readBoundedZipEntryBytes(zis: ZipInputStream, maxBytes: Int): ByteArray? {
+        val baos = ByteArrayOutputStream()
+        val buf = ByteArray(4096)
+        var total = 0
+        while (true) {
+            val n = zis.read(buf)
+            if (n < 0) break
+            total += n
+            if (total > maxBytes) return null
+            baos.write(buf, 0, n)
+        }
+        return baos.toByteArray()
+    }
+
+    /**
      * Memuat naik gambar daripada URI telefon (WebP/JPG/PNG), menyalin sekali ke cache sementara,
      * mengecilkan lebar maksimum ke 720px, membetulkan orientasi EXIF, dan menyimpan sebagai fail
      * WebP termampat di dev_images/ (serta memadam sebarang draf vektor bagi kunci yang sama).
@@ -395,8 +643,25 @@ class QuestionImageRepository(context: Context) {
                 return Result.failure(IllegalArgumentException("Fail gambar yang dipilih kosong atau tidak dapat dibaca."))
             }
 
+            processImageFileToDevDraft(tempSrc, safeKey, maxWidth, quality)
+        } catch (e: Exception) {
+            Result.failure(Exception("Gagal memproses gambar: ${e.message ?: "Ralat tidak diketahui"}"))
+        } finally {
+            if (tempSrc.exists()) {
+                tempSrc.delete()
+            }
+        }
+    }
+
+    private fun processImageFileToDevDraft(
+        sourceFile: File,
+        safeKey: String,
+        maxWidth: Int = DEFAULT_MAX_WIDTH,
+        quality: Int = DEFAULT_WEBP_QUALITY
+    ): Result<File> {
+        return try {
             val bounds = BitmapFactory.Options().apply { inJustDecodeBounds = true }
-            BitmapFactory.decodeFile(tempSrc.absolutePath, bounds)
+            BitmapFactory.decodeFile(sourceFile.absolutePath, bounds)
             if (bounds.outWidth <= 0 || bounds.outHeight <= 0) {
                 return Result.failure(IllegalArgumentException("Fail yang dipilih bukan gambar yang sah."))
             }
@@ -407,10 +672,10 @@ class QuestionImageRepository(context: Context) {
                 inPreferredConfig = Bitmap.Config.ARGB_8888
             }
 
-            val rawBitmap = BitmapFactory.decodeFile(tempSrc.absolutePath, decodeOpts)
+            val rawBitmap = BitmapFactory.decodeFile(sourceFile.absolutePath, decodeOpts)
                 ?: return Result.failure(IllegalArgumentException("Gagal menyahkod fail gambar."))
 
-            val rotationDegrees = readExifRotationDegrees(tempSrc)
+            val rotationDegrees = readExifRotationDegrees(sourceFile)
             val orientedBitmap = if (rotationDegrees != 0f) {
                 val matrix = Matrix().apply { postRotate(rotationDegrees) }
                 val rotated = Bitmap.createBitmap(
@@ -472,10 +737,6 @@ class QuestionImageRepository(context: Context) {
             Result.success(target)
         } catch (e: Exception) {
             Result.failure(Exception("Gagal memproses gambar: ${e.message ?: "Ralat tidak diketahui"}"))
-        } finally {
-            if (tempSrc.exists()) {
-                tempSrc.delete()
-            }
         }
     }
 
@@ -521,7 +782,8 @@ class QuestionImageRepository(context: Context) {
             devVectorsDir.mkdirs()
             val target = File(devVectorsDir, "$safeKey.xml")
             val tempOut = File(devVectorsDir, "$safeKey.xml.tmp")
-            tempOut.writeText(xmlText.trim() + "\n", Charsets.UTF_8)
+            tempOut.writeText(xmlText.trim() + "
+", Charsets.UTF_8)
             replaceFileAtomically(tempOut, target)
 
             // Pastikan tiada draf WebP yang bertindih bagi kunci yang sama
@@ -772,6 +1034,8 @@ class QuestionImageRepository(context: Context) {
         private const val ASSET_IMAGES_DIR = "gambar_soalan"
         private const val ASSET_VECTORS_DIR = "vektor_soalan"
         private const val MAX_BITMAP_CACHE_KB = 16 * 1024
+        private const val MAX_BULK_ZIP_ENTRIES = 250
+        private const val MAX_RASTER_ENTRY_BYTES = 12 * 1024 * 1024
         const val DEFAULT_MAX_WIDTH = 720
         const val DEFAULT_WEBP_QUALITY = 82
     }
