@@ -782,8 +782,7 @@ class QuestionImageRepository(context: Context) {
             devVectorsDir.mkdirs()
             val target = File(devVectorsDir, "$safeKey.xml")
             val tempOut = File(devVectorsDir, "$safeKey.xml.tmp")
-            tempOut.writeText(xmlText.trim() + "
-", Charsets.UTF_8)
+            tempOut.writeText(xmlText.trim() + "\n", Charsets.UTF_8)
             replaceFileAtomically(tempOut, target)
 
             // Pastikan tiada draf WebP yang bertindih bagi kunci yang sama

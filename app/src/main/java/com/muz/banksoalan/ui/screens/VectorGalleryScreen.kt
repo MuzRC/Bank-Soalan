@@ -1110,9 +1110,7 @@ fun VectorGalleryScreen(
             title = { Text("Token GitHub Belum Ditetapkan", fontWeight = FontWeight.ExtraBold) },
             text = {
                 Text(
-                    text = "Untuk menghantar vektor atau gambar terus ke GitHub dari dalam aplikasi, kembali ke Dev Menu di tab Tetapan dan simpan Fine-grained PAT bagi repositori MuzRC/Bank-Soalan (kebenaran Contents: Read and write).
-
-Sebagai alternatif tanpa token, anda boleh menekan butang Eksport ZIP dan memuat naik secara manual melalui Termux."
+                    text = "Untuk menghantar vektor atau gambar terus ke GitHub dari dalam aplikasi, kembali ke Dev Menu di tab Tetapan dan simpan Fine-grained PAT bagi repositori MuzRC/Bank-Soalan (kebenaran Contents: Read and write).\n\nSebagai alternatif tanpa token, anda boleh menekan butang Eksport ZIP dan memuat naik secara manual melalui Termux."
                 )
             },
             confirmButton = {
@@ -1299,9 +1297,7 @@ Sebagai alternatif tanpa token, anda boleh menekan butang Eksport ZIP dan memuat
                         modifier = Modifier
                             .fillMaxWidth()
                             .height(200.dp),
-                        placeholder = { Text("<?xml version="1.0"...
-<vector>
-...", fontSize = 12.sp) },
+                        placeholder = { Text("<?xml version=\"1.0\"...\n<vector>\n...", fontSize = 12.sp) },
                         textStyle = androidx.compose.ui.text.TextStyle(
                             fontFamily = FontFamily.Monospace,
                             fontSize = 11.sp
