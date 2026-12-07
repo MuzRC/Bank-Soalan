@@ -1,10 +1,10 @@
 {
-  "versionCode": 67,
-  "versionName": "1.0.67",
-  "latestVersion": "1.0.67",
-  "apkUrl": "https://github.com/MuzRC/Bank-Soalan/releases/download/v1.0.67/BankSoalan-v1.0.67-signed.apk",
-  "downloadUrl": "https://github.com/MuzRC/Bank-Soalan/releases/download/v1.0.67/BankSoalan-v1.0.67-signed.apk",
+  "versionCode": 69,
+  "versionName": "1.0.69",
+  "latestVersion": "1.0.69",
+  "apkUrl": "https://github.com/MuzRC/Bank-Soalan/releases/download/v1.0.69/BankSoalan-v1.0.69-signed.apk",
+  "downloadUrl": "https://github.com/MuzRC/Bank-Soalan/releases/download/v1.0.69/BankSoalan-v1.0.69-signed.apk",
   "size": 1533094,
-  "releaseNotes": "- Kini anda boleh memuat turun fail grafik vektor (XML) dengan mudah terus daripada galeri.",
+  "releaseNotes": "- Memperkenalkan paparan gambar soalan 4 lapisan baharu untuk pengalaman visual yang lebih menarik dan lancar semasa kuiz.\n- Penambahbaikan pada sistem muat turun soalan dan gambar supaya berjalan lebih pantas serta lancar.\n- Kemas kini automatik di sebalik tabir yang lebih efisien untuk memastikan aplikasi sentiasa terkini tanpa gangguan.",
   "updatedAt": "2026-12-07"
 }
