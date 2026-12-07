@@ -1,0 +1,20 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="240dp"
+    android:height="150dp"
+    android:viewportWidth="240"
+    android:viewportHeight="150">
+    <path android:fillColor="#0F172A" android:pathData="M0,0h240v150h-240z"/>
+    <!-- Sinar cahaya putih masuk dari kiri -->
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="4" android:pathData="M18,92 L92,74"/>
+    <!-- 7 Jalur Spektrum Pelangi keluar dari prisma -->
+    <path android:strokeColor="#EF4444" android:strokeWidth="3.5" android:pathData="M126,64 L222,42"/>
+    <path android:strokeColor="#F97316" android:strokeWidth="3.5" android:pathData="M128,68 L222,52"/>
+    <path android:strokeColor="#EAB308" android:strokeWidth="3.5" android:pathData="M130,72 L222,62"/>
+    <path android:strokeColor="#22C55E" android:strokeWidth="3.5" android:pathData="M132,76 L222,72"/>
+    <path android:strokeColor="#3B82F6" android:strokeWidth="3.5" android:pathData="M134,80 L222,82"/>
+    <path android:strokeColor="#6366F1" android:strokeWidth="3.5" android:pathData="M136,84 L222,92"/>
+    <path android:strokeColor="#A855F7" android:strokeWidth="3.5" android:pathData="M138,88 L222,102"/>
+    <!-- Prisma Kaca Segi Tiga -->
+    <path android:fillColor="#80BAE6FD" android:strokeColor="#38BDF8" android:strokeWidth="2.5"
+        android:pathData="M110,28 L154,116 L66,116 Z"/>
+</vector>

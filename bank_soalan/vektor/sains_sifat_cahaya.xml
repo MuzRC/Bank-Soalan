@@ -1,0 +1,28 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="240dp"
+    android:height="150dp"
+    android:viewportWidth="240"
+    android:viewportHeight="150">
+    <path android:fillColor="#FFFBEB" android:pathData="M0,0h240v150h-240z"/>
+    <!-- Panel 1 (Kiri): Cahaya bergerak lurus & bayang-bayang -->
+    <path android:fillColor="#F59E0B" android:pathData="M22,42m-9,0a9,9 0,1 1,18 0a9,9 0,1 1,-18 0"/>
+    <path android:strokeColor="#FBBF24" android:strokeWidth="2" android:pathData="M32,42 L54,32 M32,42 L54,52"/>
+    <path android:fillColor="#1E293B" android:pathData="M54,28h8v28h-8z"/>
+    <path android:fillColor="#94A3B8" android:pathData="M62,24 L76,20 L76,64 L62,60 Z"/>
+    <!-- Panel 2 (Tengah): Pantulan cahaya pada cermin -->
+    <path android:fillColor="#38BDF8" android:pathData="M92,62h56v6h-56z"/>
+    <path android:strokeColor="#EF4444" android:strokeWidth="2.2" android:fillColor="#00000000"
+        android:pathData="M98,24 L120,62 L142,24"/>
+    <path android:fillColor="#EF4444" android:pathData="M142,24 L136,28 L142,32 Z"/>
+    <!-- Panel 3 (Kanan): Pembiasan cahaya dalam gelas air -->
+    <path android:fillColor="#BAE6FD" android:pathData="M168,46h52v46h-52z"/>
+    <path android:strokeColor="#334155" android:strokeWidth="2" android:fillColor="#00000000"
+        android:pathData="M168,24 L168,92 L220,92 L220,24"/>
+    <!-- Pensel kelihatan bengkok di sempadan air -->
+    <path android:strokeColor="#D97706" android:strokeWidth="3.5" android:pathData="M206,20 L194,46"/>
+    <path android:strokeColor="#B45309" android:strokeWidth="3.5" android:pathData="M198,46 L184,84"/>
+    <!-- Penanda 1, 2, 3 bawah -->
+    <path android:fillColor="#F59E0B" android:pathData="M48,124m-8,0a8,8 0,1 1,16 0a8,8 0,1 1,-16 0"/>
+    <path android:fillColor="#EF4444" android:pathData="M120,124m-8,0a8,8 0,1 1,16 0a8,8 0,1 1,-16 0"/>
+    <path android:fillColor="#0284C7" android:pathData="M194,124m-8,0a8,8 0,1 1,16 0a8,8 0,1 1,-16 0"/>
+</vector>

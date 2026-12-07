@@ -1,0 +1,32 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="240dp"
+    android:height="150dp"
+    android:viewportWidth="240"
+    android:viewportHeight="150">
+    <path android:fillColor="#F8FAFC" android:pathData="M0,0h240v150h-240z"/>
+    <!-- KIRI: Litar Bersiri (1 Gelung) -->
+    <path android:strokeColor="#334155" android:strokeWidth="2.5" android:fillColor="#00000000"
+        android:pathData="M24,32 L98,32 L98,112 L24,112 Z"/>
+    <!-- Bateri kiri -->
+    <path android:fillColor="#0F172A" android:pathData="M18,64h12v16h-12z"/>
+    <!-- Dua mentol bersiri di atas -->
+    <path android:fillColor="#FACC15" android:strokeColor="#CA8A04" android:strokeWidth="2"
+        android:pathData="M46,32m-9,0a9,9 0,1 1,18 0a9,9 0,1 1,-18 0"/>
+    <path android:fillColor="#FACC15" android:strokeColor="#CA8A04" android:strokeWidth="2"
+        android:pathData="M78,32m-9,0a9,9 0,1 1,18 0a9,9 0,1 1,-18 0"/>
+    <!-- Garis pemisah tengah -->
+    <path android:strokeColor="#CBD5E1" android:strokeWidth="1.5" android:pathData="M120,16 L120,134"/>
+    <!-- KANAN: Litar Selari (2 Cabang) -->
+    <path android:strokeColor="#334155" android:strokeWidth="2.5" android:fillColor="#00000000"
+        android:pathData="M140,28 L216,28 L216,116 L140,116 Z M140,72 L216,72"/>
+    <!-- Bateri kanan -->
+    <path android:fillColor="#0F172A" android:pathData="M134,64h12v16h-12z"/>
+    <!-- Dua mentol selari pada cabang berasingan -->
+    <path android:fillColor="#FACC15" android:strokeColor="#CA8A04" android:strokeWidth="2"
+        android:pathData="M182,28m-9,0a9,9 0,1 1,18 0a9,9 0,1 1,-18 0"/>
+    <path android:fillColor="#FACC15" android:strokeColor="#CA8A04" android:strokeWidth="2"
+        android:pathData="M182,72m-9,0a9,9 0,1 1,18 0a9,9 0,1 1,-18 0"/>
+    <!-- Penanda 1 & 2 bawah -->
+    <path android:fillColor="#2563EB" android:pathData="M61,134m-7,0a7,7 0,1 1,14 0a7,7 0,1 1,-14 0"/>
+    <path android:fillColor="#059669" android:pathData="M178,134m-7,0a7,7 0,1 1,14 0a7,7 0,1 1,-14 0"/>
+</vector>

@@ -392,6 +392,1587 @@
       ],
       "jawapan_index": 1,
       "nota_ilmu": "Takal ialah roda beralur yang dilalui tali untuk memudahkan kerja mengangkat beban atau menaikkan bendera."
+    },
+    {
+      "id": "SBH-031",
+      "tahap": 1,
+      "gambar": "sains_kutub_magnet",
+      "soalan": "Berdasarkan rajah tindakan dua magnet di atas, apakah yang berlaku pada pasangan magnet di bahagian atas apabila kutub yang berlainan didekatkan?",
+      "pilihan": [
+        "Kedua-dua magnet menarik antara satu sama lain",
+        "Kedua-dua magnet menolak antara satu sama lain",
+        "Kedua-dua magnet kehilangan daya tarikan",
+        "Kedua-dua magnet berputar dengan laju"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Kutub magnet yang berlainan (Utara dan Selatan) akan menarik antara satu sama lain apabila didekatkan."
+    },
+    {
+      "id": "SBH-032",
+      "tahap": 1,
+      "gambar": "sains_kutub_magnet",
+      "soalan": "Merujuk pasangan magnet di bahagian bawah rajah di atas, mengapakah kedua-dua magnet bergerak menjauhi antara satu sama lain?",
+      "pilihan": [
+        "Kerana dua kutub yang sama (Utara dengan Utara) didekatkan lalu menolak",
+        "Kerana magnet tersebut diperbuat daripada kayu",
+        "Kerana satu daripada magnet itu telah patah",
+        "Kerana suhu bilik terlalu panas"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Apabila dua kutub magnet yang sama didekatkan (Utara-Utara atau Selatan-Selatan), kedua-duanya akan saling menolak."
+    },
+    {
+      "id": "SBH-033",
+      "tahap": 1,
+      "soalan": "Bahagian manakah pada sebatang magnet bar yang mempunyai daya tarikan magnet paling kuat?",
+      "pilihan": [
+        "Di kedua-dua hujung kutub magnet (kutub Utara dan kutub Selatan)",
+        "Di bahagian tengah magnet sahaja",
+        "Di bahagian permukaan atas sahaja",
+        "Semua bahagian mempunyai kekuatan yang sama"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Daya tarikan magnet paling kuat tertumpu pada kedua-dua hujungnya yang dipanggil kutub Utara dan kutub Selatan."
+    },
+    {
+      "id": "SBH-034",
+      "tahap": 1,
+      "soalan": "Manakah antara bentuk magnet berikut yang sering digunakan di dalam kompas untuk menunjukkan arah?",
+      "pilihan": [
+        "Magnet jarum",
+        "Magnet ladam",
+        "Magnet butang",
+        "Magnet cincin"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Jarum kompas bermagnet sentiasa menunjuk ke arah Utara dan Selatan bumi apabila berada dalam keadaan bebas."
+    },
+    {
+      "id": "SBH-035",
+      "tahap": 1,
+      "soalan": "Bagaimanakah cara mengasingkan jarum peniti besi yang terjatuh ke dalam bekas berisi pasir dengan cepat?",
+      "pilihan": [
+        "Menggunakan sebatang magnet untuk menarik semua jarum peniti besi",
+        "Menuang air mendidih ke dalam pasir",
+        "Menjemur pasir di bawah cahaya matahari",
+        "Mengacau pasir dengan pembaris kayu"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Jarum peniti diperbuat daripada besi (bahan magnet) manakala pasir bukan bahan magnet, jadi magnet akan menarik jarum sahaja."
+    },
+    {
+      "id": "SBH-036",
+      "tahap": 1,
+      "soalan": "Antara kumpulan objek berikut, manakah kesemuanya merupakan bahan bukan magnet?",
+      "pilihan": [
+        "Sudu plastik, pensel kayu, dan gelang getah",
+        "Paku besi, jarum jahit, dan klip kertas keluli",
+        "Kunci besi, skru keluli, dan duit syiling nikel",
+        "Pin baju logam, tin sardin, dan dawai besi"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Plastik, kayu, getah, kaca, dan kertas ialah contoh bahan bukan magnet yang tidak ditarik oleh magnet."
+    },
+    {
+      "id": "SBH-037",
+      "tahap": 1,
+      "soalan": "Apakah kegunaan jalur magnet pada pintu peti sejuk di rumah kita?",
+      "pilihan": [
+        "Memastikan pintu peti sejuk tertutup rapat supaya udara sejuk tidak keluar",
+        "Menghasilkan ais di dalam peti sejuk",
+        "Menyalakan lampu di bahagian dalam peti sejuk",
+        "Menyejukkan makanan dengan lebih pantas"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Jalur magnet di sekeliling getah pintu peti sejuk melekat pada kerangka logam peti sejuk agar tertutup kedap."
+    },
+    {
+      "id": "SBH-038",
+      "tahap": 1,
+      "soalan": "Apakah yang akan berlaku kepada kekuatan magnet sekiranya magnet tersebut kerap dijatuhkan atau diketuk dengan tukul?",
+      "pilihan": [
+        "Magnet akan menjadi lemah dan kehilangan daya kemagnetannya",
+        "Magnet akan menjadi dua kali lebih kuat",
+        "Magnet akan bertukar menjadi emas",
+        "Magnet akan menyerap air di udara"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Hentakan kuat, pemanasan, dan penyimpanan yang salah boleh merosakkan susunan zarah magnet lalu melemahkannya."
+    },
+    {
+      "id": "SBH-039",
+      "tahap": 1,
+      "gambar": "sains_timbul_tenggelam",
+      "soalan": "Berdasarkan rajah bikar berisi air di atas, mengapakah bola pingpong dan gabus berada di permukaan air manakala batu berada di dasar bikar?",
+      "pilihan": [
+        "Bola pingpong dan gabus kurang tumpat daripada air, manakala batu lebih tumpat daripada air",
+        "Bola pingpong menyerap air lebih banyak daripada batu",
+        "Air di bahagian atas lebih panas daripada air di bahagian bawah",
+        "Batu diperbuat daripada bahan yang larut dalam air"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Objek yang kurang tumpat daripada air akan timbul di permukaan air, manakala objek yang lebih tumpat daripada air akan tenggelam."
+    },
+    {
+      "id": "SBH-040",
+      "tahap": 1,
+      "gambar": "sains_timbul_tenggelam",
+      "soalan": "Merujuk rajah di atas, bagaimanakah cara menjadikan air di dalam bikar lebih tumpat supaya objek yang tenggelam boleh timbul?",
+      "pilihan": [
+        "Melarutkan garam atau gula yang banyak ke dalam air",
+        "Menyejukkan air dengan kipas angin",
+        "Menuang air kosong tambahan ke dalam bikar",
+        "Menutup bikar dengan sehelai kertas"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Melarutkan garam atau gula meningkatkan ketumpatan air sehingga mampu mengapungkan objek seperti telur ayam."
+    },
+    {
+      "id": "SBH-041",
+      "tahap": 1,
+      "soalan": "Mengapakah pelampung renang dan jaket keselamatan diisi dengan udara?",
+      "pilihan": [
+        "Udara menjadikan pelampung kurang tumpat daripada air supaya pemakainya dapat terapung",
+        "Udara menjadikan jaket keselamatan lebih berat",
+        "Udara menyerap semua air kolam renang",
+        "Udara menukarkan air menjadi pepejal"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Pelampung berisi udara mempunyai ketumpatan keseluruhan yang jauh lebih rendah daripada air, membantu keselamatan di air."
+    },
+    {
+      "id": "SBH-042",
+      "tahap": 1,
+      "soalan": "Antara bahan berikut, susunan manakah yang betul daripada keupayaan menyerap air paling tinggi kepada paling rendah?",
+      "pilihan": [
+        "Tisu dapur -> Kain kapas -> Kertas surat khabar -> Beg plastik",
+        "Beg plastik -> Kertas surat khabar -> Kain kapas -> Tisu dapur",
+        "Kain kapas -> Beg plastik -> Tisu dapur -> Kertas surat khabar",
+        "Kertas surat khabar -> Tisu dapur -> Beg plastik -> Kain kapas"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Tisu dapur dan kain kapas mempunyai banyak rongga halus yang menyerap air dengan cepat, manakala plastik ialah bahan kalis air."
+    },
+    {
+      "id": "SBH-043",
+      "tahap": 1,
+      "soalan": "Apakah bahan yang paling sesuai digunakan untuk mengelap air minuman yang tumpah di atas meja?",
+      "pilihan": [
+        "Kain pengelap kapas atau span",
+        "Kepingan aluminium",
+        "Pembalut plastik",
+        "Kepingan kaca"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Span dan kain kapas ialah bahan penyerap air yang dapat menampung banyak cecair."
+    },
+    {
+      "id": "SBH-044",
+      "tahap": 1,
+      "soalan": "Daripada sumber asas manakah kain sutera dan jaket kulit diperoleh?",
+      "pilihan": [
+        "Haiwan (ulat sutera dan kulit haiwan)",
+        "Tumbuhan (pokok getah dan kapas)",
+        "Batuan (logam dan tanah liat)",
+        "Petroleum (plastik dan kain sintetik)"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Sutera dihasilkan daripada kepompong ulat sutera manakala kulit diperoleh daripada lembu atau kambing."
+    },
+    {
+      "id": "SBH-045",
+      "tahap": 1,
+      "soalan": "Pasu bunga tembikar, batu bata, dan cermin kaca diperbuat daripada bahan sumber asas apa?",
+      "pilihan": [
+        "Batuan (tanah liat dan pasir silika)",
+        "Tumbuhan",
+        "Haiwan",
+        "Petroleum"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Tanah liat (membuat tembikar), pasir (membuat kaca), dan bijih logam berasal daripada sumber batuan."
+    },
+    {
+      "id": "SBH-046",
+      "tahap": 1,
+      "soalan": "Bahan sintetik seperti plastik, nilon, dan polistirena dihasilkan daripada sumber asas mana?",
+      "pilihan": [
+        "Petroleum",
+        "Haiwan",
+        "Tumbuhan",
+        "Air laut"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Petroleum merupakan sumber asas bagi penghasilan pelbagai jenis plastik dan kain sintetik seperti poliester serta nilon."
+    },
+    {
+      "id": "SBH-047",
+      "tahap": 1,
+      "soalan": "Apakah sifat bahan yang membolehkan bola getah melantun apabila dijatuhkan ke lantai?",
+      "pilihan": [
+        "Kekenyalan",
+        "Kebolehan menyerap air",
+        "Ketelusan cahaya",
+        "Kekonduksian elektrik"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Bahan kenyal seperti getah berubah bentuk apabila dikenakan daya dan kembali ke bentuk asal apabila daya dilepaskan."
+    },
+    {
+      "id": "SBH-048",
+      "tahap": 1,
+      "soalan": "Apakah maksud bahan 'lut cahaya' seperti kertas surih dan cermin tingkap kabur?",
+      "pilihan": [
+        "Bahan yang membenarkan sebahagian cahaya sahaja menembusinya",
+        "Bahan yang membenarkan semua cahaya menembusinya dengan jelas",
+        "Bahan yang menghalang semua cahaya menembusinya",
+        "Bahan yang menghasilkan cahaya sendiri pada waktu malam"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Bahan lut cahaya membenarkan hanya sebahagian cahaya melaluinya sehingga objek di belakangnya kelihatan kabur."
+    },
+    {
+      "id": "SBH-049",
+      "tahap": 1,
+      "soalan": "Manakah antara objek berikut merupakan objek legap?",
+      "pilihan": [
+        "Buku tebal dan pintu kayu",
+        "Cermin mata jernih",
+        "Bikar kaca lutsinar",
+        "Plastik pembalut makanan jernih"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Objek legap tidak membenarkan cahaya menembusinya langsung dan menghasilkan bayang-bayang yang jelas apabila disuluh."
+    },
+    {
+      "id": "SBH-050",
+      "tahap": 1,
+      "soalan": "Bagaimanakah cara mempercepatkan gula pasir melarut di dalam segelas air?",
+      "pilihan": [
+        "Menggunakan air panas, mengacau larutan, dan menggunakan gula bersaiz halus",
+        "Menggunakan air berais tanpa mengacaunya",
+        "Menggunakan ketulan gula batu yang sangat besar dalam air sejuk",
+        "Membiarkan gelas di dalam peti sejuk beku"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Tiga faktor mempercepatkan kadar keterlarutan bahan ialah suhu pelarut tinggi, kadar kacauan pantas, dan saiz bahan terlarut yang kecil."
+    },
+    {
+      "id": "SBH-051",
+      "tahap": 2,
+      "gambar": "sains_sifat_cahaya",
+      "soalan": "Berdasarkan rajah tiga sifat cahaya di atas, panel di sebelah kiri menunjukkan pembentukan bayang-bayang. Apakah sifat cahaya yang dibuktikan?",
+      "pilihan": [
+        "Cahaya bergerak dalam garis lurus",
+        "Cahaya boleh diserap oleh air",
+        "Cahaya bergerak dalam bentuk lingkaran",
+        "Cahaya tidak dapat bergerak di udara"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Cahaya bergerak lurus; apabila dihalang oleh objek legap, kawasan gelap (bayang-bayang) terbentuk di belakang objek tersebut."
+    },
+    {
+      "id": "SBH-052",
+      "tahap": 2,
+      "gambar": "sains_sifat_cahaya",
+      "soalan": "Merujuk panel tengah pada rajah di atas, alat manakah yang menggunakan prinsip pantulan cahaya untuk melihat objek di sebalik dinding atau di atas permukaan air dari kapal selam?",
+      "pilihan": [
+        "Periskop",
+        "Termometer",
+        "Stetoskop",
+        "Kompas magnet"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Periskop menggunakan dua cermin satah yang disusun pada sudut 45 darjah untuk memantulkan cahaya ke mata pemerhati."
+    },
+    {
+      "id": "SBH-053",
+      "tahap": 2,
+      "gambar": "sains_sifat_cahaya",
+      "soalan": "Berdasarkan panel kanan dalam rajah di atas, mengapakah ikan di dalam kolam kelihatan lebih cetek daripada kedalaman sebenarnya?",
+      "pilihan": [
+        "Kerana cahaya mengalami pembiasan apabila bergerak dari air ke udara",
+        "Kerana cahaya dipantulkan semula ke dasar kolam",
+        "Kerana air kolam menyerap semua warna cahaya",
+        "Kerana ikan membesar di dalam air"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Pembiasan cahaya membengkokkan arah sinar cahaya apabila merentas sempadan dua medium berbeza ketumpatan optik."
+    },
+    {
+      "id": "SBH-054",
+      "tahap": 2,
+      "gambar": "sains_spektrum_pelangi",
+      "soalan": "Berdasarkan rajah prisma kaca di atas, apakah yang berlaku apabila alur cahaya putih melalui prisma kaca tersebut?",
+      "pilihan": [
+        "Cahaya putih dibiaskan dan diserakkan kepada spektrum tujuh warna pelangi",
+        "Cahaya putih bertukar menjadi bayang-bayang hitam",
+        "Cahaya putih berhenti bergerak di tengah prisma",
+        "Prisma kaca menyerap semua cahaya tanpa mengeluarkan warna"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Cahaya putih terdiri daripada tujuh warna asas yang bergerak pada kelajuan sedikit berbeza di dalam kaca lalu terpisah menjadi pelangi."
+    },
+    {
+      "id": "SBH-055",
+      "tahap": 2,
+      "gambar": "sains_spektrum_pelangi",
+      "soalan": "Dalam kejadian alam semula jadi selepas hujan, apakah objek yang bertindak seperti prisma kaca dalam rajah di atas untuk membentuk pelangi di langit?",
+      "pilihan": [
+        "Titisan air hujan yang terapung di udara",
+        "Butiran pasir di padang",
+        "Daun-daun pokok yang kering",
+        "Asap kenderaan di jalan raya"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Apabila cahaya matahari menyinari titisan air hujan selepas hujan, titisan air membiaskan dan menyerakkan cahaya menjadi pelangi."
+    },
+    {
+      "id": "SBH-056",
+      "tahap": 2,
+      "soalan": "Bagaimanakah cara menjadikan saiz bayang-bayang sesuatu objek pada skrin menjadi lebih besar?",
+      "pilihan": [
+        "Mendekatkan objek kepada sumber cahaya atau menjauhkan skrin daripada objek",
+        "Menjauhkan objek daripada sumber cahaya",
+        "Mengurangkan kecerahan lampu suluh",
+        "Menukar objek legap kepada kaca lutsinar"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Saiz bayang-bayang dipengaruhi oleh jarak antara objek dengan sumber cahaya serta jarak antara objek dengan skrin."
+    },
+    {
+      "id": "SBH-057",
+      "tahap": 2,
+      "soalan": "Apakah yang menentukan bentuk bayang-bayang sesuatu objek?",
+      "pilihan": [
+        "Kedudukan sumber cahaya dan orientasi (kedudukan) objek yang disuluh",
+        "Warna asal objek tersebut",
+        "Suhu persekitaran bilik",
+        "Berat objek dalam kilogram"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Silinder yang disuluh dari sisi menghasilkan bayang-bayang segi empat tepat, manakala dari atas menghasilkan bayang-bayang bulat."
+    },
+    {
+      "id": "SBH-058",
+      "tahap": 2,
+      "soalan": "Mengapakah cermin sisi kereta dan cermin keselamatan di selekoh jalan raya menggunakan cermin cembung?",
+      "pilihan": [
+        "Untuk memberikan medan penglihatan yang lebih luas bagi melihat kenderaan lain",
+        "Untuk membesarkan imej wajah pemandu",
+        "Untuk menyerap cahaya lampu kereta pada waktu malam",
+        "Untuk menukarkan warna kenderaan di belakang"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Cermin cembung memantulkan cahaya mencapah keluar, menghasilkan imej lebih kecil tetapi meliputi kawasan pandangan yang luas."
+    },
+    {
+      "id": "SBH-059",
+      "tahap": 2,
+      "soalan": "Bagaimanakah bunyi dihasilkan dan bergerak sehingga sampai ke telinga pendengar?",
+      "pilihan": [
+        "Objek bergetar menghasilkan gelombang bunyi yang bergerak melalui medium seperti udara ke semua arah",
+        "Bunyi bergerak dalam garis lurus seperti cahaya laser sahaja",
+        "Bunyi hanya bergerak di ruang vakum tanpa udara",
+        "Bunyi terhasil apabila objek berada dalam keadaan pegun sepenuhnya"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Bunyi memerlukan medium (pepejal, cecair, atau gas) untuk merambat dan tidak dapat bergerak di dalam vakum (angkasa lepas)."
+    },
+    {
+      "id": "SBH-060",
+      "tahap": 2,
+      "soalan": "Apakah fenomena yang berlaku apabila gelombang bunyi melanggar permukaan keras dan rata seperti dinding gua lalu melantun semula ke telinga kita?",
+      "pilihan": [
+        "Gema (pantulan bunyi)",
+        "Pembiasan bunyi",
+        "Penyejatan bunyi",
+        "Pengaratan bunyi"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Gema ialah bunyi yang dipantulkan semula apabila gelombang bunyi mengenai permukaan keras dan luas."
+    },
+    {
+      "id": "SBH-061",
+      "tahap": 2,
+      "soalan": "Bagaimanakah teknologi sonar yang menggunakan prinsip pantulan bunyi membantu nelayan dan kapal laut?",
+      "pilihan": [
+        "Mengesan kedudukan kumpulan ikan dan mengukur kedalaman dasar laut",
+        "Menyejukkan enjin kapal laut",
+        "Menukarkan air laut menjadi air tawar",
+        "Menghasilkan tenaga elektrik daripada ombak"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Sonar menghantar gelombang bunyi ultrasonik ke dasar laut dan mengira masa pantulan kembali untuk menentukan jarak objek."
+    },
+    {
+      "id": "SBH-062",
+      "tahap": 2,
+      "soalan": "Apakah kesan pencemaran bunyi yang terlalu kuat seperti bunyi mesin gerudi dan kapal terbang secara berterusan?",
+      "pilihan": [
+        "Boleh merosakkan gegendang telinga dan menyebabkan masalah pendengaran",
+        "Menguatkan deria penglihatan manusia",
+        "Mempercepatkan pertumbuhan tulang",
+        "Membersihkan saluran pernafasan"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Pekerja di kawasan bising perlu memakai pelindung telinga bagi mengurangkan bunyi kuat sampai ke gegendang telinga."
+    },
+    {
+      "id": "SBH-063",
+      "tahap": 2,
+      "gambar": "sains_litar_bersiri_selari",
+      "soalan": "Berdasarkan rajah dua jenis litar elektrik di atas, apakah perbezaan susunan mentol dalam litar di sebelah kiri (litar bersiri)?",
+      "pilihan": [
+        "Mentol disusun bersebelahan dalam satu laluan arus elektrik yang sama",
+        "Mentol disusun pada cabang laluan elektrik yang berasingan",
+        "Mentol disambung tanpa menggunakan sebarang wayar",
+        "Setiap mentol mempunyai bateri masing-masing"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Dalam litar bersiri, semua komponen elektrik disambung secara berurutan dalam satu gelung tunggal."
+    },
+    {
+      "id": "SBH-064",
+      "tahap": 2,
+      "gambar": "sains_litar_bersiri_selari",
+      "soalan": "Merujuk rajah di atas, jika satu mentol terbakar atau ditanggalkan dalam litar di sebelah kanan (litar selari), apakah yang akan berlaku kepada mentol yang satu lagi?",
+      "pilihan": [
+        "Mentol yang satu lagi tetap menyala seperti biasa kerana mempunyai laluan arus tersendiri",
+        "Mentol yang satu lagi turut terpadam serta-merta",
+        "Bateri akan meletup dengan kuat",
+        "Wayar akan menjadi sejuk beku"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Litar selari mempunyai lebih daripada satu laluan arus elektrik, membolehkan setiap mentol menyala secara bebas."
+    },
+    {
+      "id": "SBH-065",
+      "tahap": 2,
+      "gambar": "sains_litar_bersiri_selari",
+      "soalan": "Jika bilangan sel kering yang digunakan adalah sama pada kedua-dua litar dalam rajah di atas, bagaimanakah kecerahan nyalaan mentol dalam litar selari berbanding litar bersiri?",
+      "pilihan": [
+        "Mentol dalam litar selari menyala lebih cerah berbanding mentol dalam litar bersiri",
+        "Mentol dalam litar bersiri menyala lebih cerah",
+        "Semua mentol langsung tidak menyala",
+        "Kecerahan kedua-dua litar sentiasa malap"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Dalam litar selari, setiap cabang menerima voltan penuh daripada sel kering, manakala dalam litar bersiri tenaga dikongsi oleh semua mentol."
+    },
+    {
+      "id": "SBH-066",
+      "tahap": 2,
+      "soalan": "Apakah perubahan bentuk tenaga yang berlaku apabila sebuah seterika elektrik dihidupkan?",
+      "pilihan": [
+        "Tenaga elektrik -> Tenaga haba",
+        "Tenaga elektrik -> Tenaga bunyi",
+        "Tenaga kimia -> Tenaga cahaya",
+        "Tenaga suria -> Tenaga kinetik"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Tenaga tidak boleh dicipta atau dimusnahkan, tetapi boleh berubah daripada satu bentuk kepada bentuk yang lain."
+    },
+    {
+      "id": "SBH-067",
+      "tahap": 2,
+      "soalan": "Apakah perubahan bentuk tenaga yang berlaku apabila kereta mainan yang menggunakan bateri bergerak laju sambil membunyikan siren?",
+      "pilihan": [
+        "Tenaga kimia -> Tenaga elektrik -> Tenaga kinetik + Tenaga bunyi",
+        "Tenaga cahaya -> Tenaga haba -> Tenaga keupayaan",
+        "Tenaga angin -> Tenaga nuklear -> Tenaga kimia",
+        "Tenaga bunyi -> Tenaga elektrik -> Tenaga suria"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Bateri membekalkan tenaga kimia yang ditukar kepada tenaga elektrik, seterusnya menjadi tenaga kinetik (gerakan) dan bunyi."
+    },
+    {
+      "id": "SBH-068",
+      "tahap": 2,
+      "soalan": "Mengapakah bahan api fosil seperti petroleum, arang batu, dan gas asli dikelaskan sebagai sumber tenaga tidak boleh diperbaharui?",
+      "pilihan": [
+        "Kerana sumber ini mengambil masa berjuta-juta tahun untuk terbentuk dan akan habis apabila digunakan berterusan",
+        "Kerana sumber ini boleh dihasilkan semula dalam masa sehari",
+        "Kerana sumber ini sentiasa turun bersama air hujan",
+        "Kerana sumber ini diperbuat daripada udara bersih"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Bahan api fosil terbentuk daripada sisa tumbuhan dan haiwan purba yang tertimbus berjuta-juta tahun dahulu."
+    },
+    {
+      "id": "SBH-069",
+      "tahap": 2,
+      "soalan": "Apakah kebaikan menggunakan panel suria (solar) untuk menjana tenaga elektrik di rumah?",
+      "pilihan": [
+        "Sumber tenaga bersih yang tidak mencemarkan alam sekitar dan tidak akan habis",
+        "Menghasilkan asap hitam yang banyak",
+        "Hanya berfungsi di dalam bilik gelap tanpa cahaya",
+        "Menggunakan arang batu yang banyak"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Sel suria menukarkan tenaga cahaya matahari terus kepada tenaga elektrik tanpa membebaskan gas rumah hijau."
+    },
+    {
+      "id": "SBH-070",
+      "tahap": 2,
+      "soalan": "Manakah antara tindakan berikut berbahaya dan boleh menyebabkan renjatan elektrik?",
+      "pilihan": [
+        "Menyentuh suis elektrik dengan tangan yang basah",
+        "Mematikan suis lampu selepas keluar dari bilik",
+        "Menggunakan wayar elektrik yang berpenebat sempurna",
+        "Meminta juruelektrik bertauliah membaiki plag yang rosak"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Air paip mengandungi garam terlarut yang boleh mengalirkan arus elektrik, menjadikan tangan basah sangat berisiko terkena renjatan."
+    },
+    {
+      "id": "SBH-071",
+      "tahap": 2,
+      "soalan": "Mengapakah menyambung terlalu banyak plag peralatan elektrik pada satu soket dinding (beban lampau) sangat berbahaya?",
+      "pilihan": [
+        "Boleh menyebabkan litar pintas, wayar terlalu panas, dan kebakaran",
+        "Menjadikan bil elektrik menjadi percuma",
+        "Menyejukkan suhu di dalam bilik dengan pantas",
+        "Memanjangkan jangka hayat semua peralatan elektrik"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Arus elektrik yang terlalu tinggi mengalir melalui satu soket menghasilkan haba berlebihan yang boleh mencairkan penebat wayar."
+    },
+    {
+      "id": "SBH-072",
+      "tahap": 2,
+      "soalan": "Apakah bentuk tenaga yang tersimpan di dalam makanan yang kita makan serta kayu api?",
+      "pilihan": [
+        "Tenaga kimia",
+        "Tenaga bunyi",
+        "Tenaga elektrik",
+        "Tenaga cahaya"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Makanan, bateri, dan bahan api menyimpan tenaga kimia yang dibebaskan apabila dicernakan atau dibakar."
+    },
+    {
+      "id": "SBH-073",
+      "tahap": 2,
+      "gambar": "sains_perubahan_jirim",
+      "soalan": "Berdasarkan rajah kitaran perubahan jirim di atas, anak panah merah di bahagian atas menunjukkan proses yang memerlukan apa?",
+      "pilihan": [
+        "Penyerapan haba (pemanasan)",
+        "Pembebasan haba (penyejukan)",
+        "Pengurangan isi padu udara",
+        "Penambahan tekanan magnet"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Peleburan (pepejal kepada cecair) dan pendidihan/penyejatan (cecair kepada gas) berlaku apabila bahan menerima haba."
+    },
+    {
+      "id": "SBH-074",
+      "tahap": 2,
+      "gambar": "sains_perubahan_jirim",
+      "soalan": "Merujuk rajah di atas, apakah nama proses perubahan keadaan jirim dari gas (awan wap) kembali kepada cecair (titisan air) apabila kehilangan haba?",
+      "pilihan": [
+        "Kondensasi",
+        "Peleburan",
+        "Pendidihan",
+        "Pembekuan"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Kondensasi berlaku apabila wap air menyejuk dan kehilangan haba lalu bertukar menjadi titisan air cecair."
+    },
+    {
+      "id": "SBH-075",
+      "tahap": 2,
+      "gambar": "sains_pengembangan_haba",
+      "soalan": "Berdasarkan eksperimen bola dan gelang logam dalam rajah di atas, mengapakah bola logam tidak dapat melepasi gelang selepas dipanaskan?",
+      "pilihan": [
+        "Bola logam menerima haba dan mengembang menyebabkan saiznya bertambah besar",
+        "Gelang logam mengecut menjadi sangat kecil",
+        "Bola logam berubah menjadi magnet yang melekat pada gelang",
+        "Bola logam telah melebur menjadi cecair"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Bahan pepejal mengembang apabila dipanaskan dan akan mengecut kembali ke saiz asal apabila disejukkan."
+    },
+    {
+      "id": "SBH-076",
+      "tahap": 2,
+      "gambar": "sains_pengembangan_haba",
+      "soalan": "Merujuk rajah di atas, bagaimanakah cara membolehkan bola logam yang mengembang itu melepasi semula gelang tersebut?",
+      "pilihan": [
+        "Merendam bola logam di dalam air sejuk supaya ia kehilangan haba dan mengecut",
+        "Memanaskan bola logam dengan api yang lebih besar",
+        "Menyapu minyak masak pada permukaan meja",
+        "Menimbang bola logam dengan neraca"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Apabila disejukkan, bola logam membebaskan haba ke persekitaran lalu mengecut kembali kepada saiz asalnya."
+    },
+    {
+      "id": "SBH-077",
+      "tahap": 2,
+      "soalan": "Mengapakah kabel elektrik di tepi jalan dipasang sedikit kendur dan tidak tegang sepenuhnya?",
+      "pilihan": [
+        "Untuk mengelakkan kabel daripada putus apabila mengecut pada waktu malam atau cuaca sejuk",
+        "Supaya burung mudah bertenggek di atas kabel",
+        "Untuk menjimatkan panjang wayar yang digunakan",
+        "Supaya arus elektrik mengalir lebih perlahan"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Pada waktu malam yang sejuk, kabel logam kehilangan haba dan mengecut; ruang kendur menghalang kabel daripada tegang dan terputus."
+    },
+    {
+      "id": "SBH-078",
+      "tahap": 2,
+      "soalan": "Bagaimanakah cara membuka penutup logam botol jem yang terlalu ketat dengan menggunakan prinsip pengembangan haba?",
+      "pilihan": [
+        "Merendam bahagian penutup logam ke dalam air panas selama beberapa saat supaya penutup mengembang",
+        "Meletakkan ketulan ais di atas penutup logam selama satu jam",
+        "Mengetuk botol kaca dengan batu yang berat",
+        "Memasukkan botol ke dalam peti sejuk beku"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Logam mengembang lebih cepat daripada kaca apabila dipanaskan, menjadikan penutup logam sedikit longgar dan mudah dipulas."
+    },
+    {
+      "id": "SBH-079",
+      "tahap": 2,
+      "soalan": "Apakah perbezaan utama antara proses penyejatan dengan proses pendidihan air?",
+      "pilihan": [
+        "Penyejatan berlaku pada sebarang suhu di permukaan air sahaja, manakala pendidihan berlaku pada suhu 100°C di seluruh bahagian air",
+        "Penyejatan hanya berlaku pada waktu malam, manakala pendidihan pada waktu siang",
+        "Penyejatan menukarkan air menjadi ais, manakala pendidihan menukarkan air menjadi garam",
+        "Penyejatan memerlukan api besar, manakala pendidihan berlaku di dalam peti sejuk"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Penyejatan berlaku perlahan-lahan pada permukaan air pada bila-bila masa, manakala pendidihan berlaku pantas pada takat didih."
+    },
+    {
+      "id": "SBH-080",
+      "tahap": 2,
+      "soalan": "Apakah unit piawai (SI) yang digunakan di Malaysia untuk menyukat suhu?",
+      "pilihan": [
+        "Darjah Celsius (°C)",
+        "Kilogram (kg)",
+        "Sentimeter (cm)",
+        "Mililiter (ml)"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Suhu ialah ukuran darjah kepanasan sesuatu bahan dan disukat menggunakan termometer dalam unit darjah Celsius (°C)."
+    },
+    {
+      "id": "SBH-081",
+      "tahap": 2,
+      "soalan": "Apakah ciri susunan dan pergerakan zarah bagi bahan dalam keadaan pepejal?",
+      "pilihan": [
+        "Zarah tersusun sangat padat, teratur, dan hanya bergetar pada kedudukan tetap",
+        "Zarah bergerak bebas dengan sangat laju ke semua arah",
+        "Zarah berjauhan antara satu sama lain dan mudah dimampatkan",
+        "Zarah tidak mempunyai sebarang jisim atau isi padu"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Susunan zarah yang rapat dan teratur menyebabkan pepejal mempunyai bentuk dan isi padu yang tetap."
+    },
+    {
+      "id": "SBH-082",
+      "tahap": 2,
+      "soalan": "Mengapakah gas seperti udara di dalam belon tidak mempunyai bentuk dan isi padu yang tetap?",
+      "pilihan": [
+        "Kerana zarah gas berada sangat berjauhan dan bergerak bebas memenuhi ruang bekasnya",
+        "Kerana zarah gas melekat kuat antara satu sama lain",
+        "Kerana gas lebih berat daripada batu",
+        "Kerana gas tidak mempunyai jisim"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Gas mengikut bentuk dan memenuhi keseluruhan ruang bekas yang diisinya serta boleh dimampatkan."
+    },
+    {
+      "id": "SBH-083",
+      "tahap": 2,
+      "gambar": "sains_kertas_litmus",
+      "soalan": "Berdasarkan rajah ujian kertas litmus di atas, larutan dalam bikar kiri menukarkan kertas litmus biru menjadi merah. Apakah sifat kimia larutan tersebut?",
+      "pilihan": [
+        "Berasid",
+        "Beralkali",
+        "Neutral",
+        "Berlogam"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Bahan berasid menukarkan kertas litmus biru kepada merah dan tidak mengubah warna kertas litmus merah."
+    },
+    {
+      "id": "SBH-084",
+      "tahap": 2,
+      "gambar": "sains_kertas_litmus",
+      "soalan": "Merujuk bikar sebelah kanan dalam rajah di atas, bahan manakah yang boleh menghasilkan perubahan warna kertas litmus merah menjadi biru seperti yang ditunjukkan?",
+      "pilihan": [
+        "Larutan sabun mandi atau ubat gigi",
+        "Cuka masakan atau jus asam jawa",
+        "Air suling atau larutan garam",
+        "Air hujan yang berasid"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Bahan beralkali lazimnya berasa pahit dan licin apabila disentuh, serta menukarkan kertas litmus merah kepada biru."
+    },
+    {
+      "id": "SBH-085",
+      "tahap": 2,
+      "soalan": "Apakah yang berlaku apabila kertas litmus biru dan kertas litmus merah dicelup ke dalam larutan bahan neutral seperti air suling atau larutan gula?",
+      "pilihan": [
+        "Kedua-dua kertas litmus tidak berubah warna",
+        "Kedua-dua kertas litmus bertukar menjadi hitam",
+        "Kertas litmus biru bertukar menjadi hijau",
+        "Kertas litmus merah larut di dalam air"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Bahan neutral tidak bersifat asid mahupun alkali, maka kedua-dua kertas litmus kekal dengan warna asalnya."
+    },
+    {
+      "id": "SBH-086",
+      "tahap": 2,
+      "soalan": "Selain menggunakan kertas litmus, bahan semula jadi manakah yang boleh dijadikan penunjuk asid dan alkali?",
+      "pilihan": [
+        "Ekstrak kubis ungu, bunga raya, dan kunyit",
+        "Serbuk pasir halus dan tanah liat",
+        "Garam bukit dan gula pasir",
+        "Minyak pelincir dan lilin"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Pigmen semula jadi dalam kubis ungu dan kunyit berubah warna apabila bertindak balas dengan bahan berasid atau beralkali."
+    },
+    {
+      "id": "SBH-087",
+      "tahap": 2,
+      "soalan": "Mengapakah seseorang yang disengat lebah (bersifat asid) disapu dengan losen kalamina atau pes soda bikarbonat yang beralkali ringan?",
+      "pilihan": [
+        "Untuk meneutralkan bisa asid sengatan lebah dan mengurangkan rasa sakit",
+        "Untuk membekukan kulit di kawasan sengatan",
+        "Untuk menarik lebah lain datang semula",
+        "Untuk menukarkan sengatan menjadi karat"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Tindak balas peneutralan berlaku apabila alkali bertindak balas dengan asid untuk mengurangkan sifat keasidannya."
+    },
+    {
+      "id": "SBH-088",
+      "tahap": 2,
+      "soalan": "Antara objek berikut, manakah yang BOLEH berkarat apabila dibiarkan terdedah kepada hujan dan udara?",
+      "pilihan": [
+        "Paku besi dan pagar keluli",
+        "Sudu plastik dan botol kaca",
+        "Cincin emas dan gelang perak",
+        "Kerusi kayu dan pasu seramik"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Hanya objek yang diperbuat daripada besi atau aloi berasaskan besi (seperti keluli) mengalami pengaratan."
+    },
+    {
+      "id": "SBH-089",
+      "tahap": 2,
+      "soalan": "Dalam satu eksperimen, sebatang paku besi dimasukkan ke dalam tabung uji berisi air didih yang disejukkan dan dilitupi lapisan minyak di atasnya. Mengapakah paku besi itu tidak berkarat?",
+      "pilihan": [
+        "Kerana lapisan minyak menghalang udara (oksigen) daripada masuk ke dalam air",
+        "Kerana air didih telah menukarkan besi menjadi plastik",
+        "Kerana minyak menyaluti paku menjadi kayu",
+        "Kerana tiada cahaya matahari di dalam tabung uji"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Pengaratan memerlukan kehadiran kedua-dua air dan udara secara serentak; ketiadaan salah satunya menghalang pengaratan."
+    },
+    {
+      "id": "SBH-090",
+      "tahap": 2,
+      "soalan": "Bagaimanakah cara mencegah rantai basikal dan engsel pintu besi daripada berkarat?",
+      "pilihan": [
+        "Menyapu minyak pelincir atau gris pada bahagian besi tersebut",
+        "Merendam rantai basikal di dalam air garam",
+        "Menggosok rantai basikal dengan jus limau setiap hari",
+        "Membungkus rantai basikal dengan kain basah"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Lapisan minyak atau gris menghalang air dan udara daripada bersentuhan terus dengan permukaan besi di samping mengurangkan geseran."
+    },
+    {
+      "id": "SBH-091",
+      "tahap": 2,
+      "soalan": "Apakah keburukan objek besi yang telah berkarat?",
+      "pilihan": [
+        "Menjadi rapuh, mudah patah, kelihatan buruk, dan tidak selamat digunakan",
+        "Menjadi lebih kuat dan berkilat seperti baharu",
+        "Menjadi ringan dan boleh terapung di atas air",
+        "Menjadi penebat elektrik yang sangat baik"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Lapisan karat berwarna perang kemerahan mereputkan struktur logam sehingga boleh meruntuhkan jambatan atau mencederakan pengguna."
+    },
+    {
+      "id": "SBH-092",
+      "tahap": 2,
+      "soalan": "Mengapakah tin makanan yang diperbuat daripada besi disadur dengan lapisan timah yang nipis?",
+      "pilihan": [
+        "Untuk melindungi besi di bahagian dalam daripada berkarat dan mencemarkan makanan",
+        "Supaya tin makanan mudah larut di dalam air",
+        "Untuk menjadikan tin makanan lutsinar",
+        "Supaya makanan di dalamnya cepat menjadi masam"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Penyaduran dengan logam tahan karat seperti timah atau kromium menghalang udara dan kelembapan mengenai besi."
+    },
+    {
+      "id": "SBH-093",
+      "tahap": 2,
+      "soalan": "Apakah yang dimaksudkan dengan 'daya' dalam sains fizikal?",
+      "pilihan": [
+        "Tarikan atau tolakan yang bertindak ke atas sesuatu objek",
+        "Jumlah jirim di dalam sesuatu objek",
+        "Darjah kepanasan sesuatu bahan",
+        "Ruang yang diisi oleh sesuatu cecair"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Daya tidak dapat dilihat tetapi kesannya dapat diperhatikan apabila objek mula bergerak, berhenti, berubah arah, atau berubah bentuk."
+    },
+    {
+      "id": "SBH-094",
+      "tahap": 2,
+      "soalan": "Manakah antara situasi berikut menunjukkan kesan daya dapat mengubah bentuk sesuatu objek?",
+      "pilihan": [
+        "Menekan plastisin atau memerah tin minuman aluminium sehingga kemik",
+        "Menolak troli pasar raya di lorong lurus",
+        "Menangkap bola yang dibaling oleh rakan",
+        "Menendang bola yang sedang bergolek supaya bergerak lebih laju"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Daya boleh mengubah bentuk, saiz, kelajuan, dan arah pergerakan sesuatu objek."
+    },
+    {
+      "id": "SBH-095",
+      "tahap": 2,
+      "soalan": "Mengapakah tapak kasut sukan dan permukaan tayar kenderaan dibuat mempunyai corak bunga yang kasar dan beralur?",
+      "pilihan": [
+        "Untuk menambahkan daya geseran supaya mencengkam permukaan jalan dan mengelakkan tergelincir",
+        "Untuk mengurangkan berat kasut dan tayar",
+        "Untuk menjadikan kenderaan bergerak tanpa bahan api",
+        "Untuk menyerap air hujan ke dalam tayar"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Permukaan yang kasar meningkatkan daya geseran, memberikan cengkaman lebih baik terutama di permukaan basah."
+    },
+    {
+      "id": "SBH-096",
+      "tahap": 2,
+      "soalan": "Faktor manakah yang mempengaruhi besar atau kecilnya daya geseran antara dua permukaan?",
+      "pilihan": [
+        "Jenis permukaan (kasar atau licin) dan jisim (berat) objek",
+        "Warna objek dan suhu cahaya lampu",
+        "Bentuk awan dan arah angin",
+        "Bunyi yang dihasilkan oleh objek"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Permukaan kasar dan objek yang lebih berat menghasilkan daya geseran yang lebih besar."
+    },
+    {
+      "id": "SBH-097",
+      "tahap": 2,
+      "soalan": "Bagaimanakah cara mengurangkan daya geseran semasa menolak sebuah almari kayu yang berat di atas lantai?",
+      "pilihan": [
+        "Meletakkan roda atau pengguling di bawah almari tersebut",
+        "Meletakkan kepingan kertas pasir di bawah almari",
+        "Menambah lebih banyak buku berat di dalam almari",
+        "Menolak almari di atas permaidani yang sangat tebal"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Penggunaan roda, pengguling, bebola keluli, pelincir, dan bedak talkum membantu mengurangkan daya geseran."
+    },
+    {
+      "id": "SBH-098",
+      "tahap": 2,
+      "soalan": "Mengapakah pelocok getah dapat melekat kuat pada permukaan jubin bilik air yang licin apabila ditekan?",
+      "pilihan": [
+        "Kerana tekanan udara di luar pelocok lebih tinggi daripada tekanan udara di dalamnya",
+        "Kerana pelocok mempunyai magnet yang kuat",
+        "Kerana jubin bilik air menyerap getah pelocok",
+        "Kerana daya graviti menarik pelocok ke dinding"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Apabila udara di dalam pelocok ditolak keluar, tekanan udara luar yang tinggi menekan pelocok rapat ke permukaan jubin."
+    },
+    {
+      "id": "SBH-099",
+      "tahap": 2,
+      "soalan": "Bagaimanakah air minuman dapat disedut naik melalui penyedut minuman ke dalam mulut kita?",
+      "pilihan": [
+        "Tekanan udara di luar menolak permukaan air masuk ke dalam penyedut yang bertekanan lebih rendah",
+        "Air minuman ditarik oleh daya magnet di dalam mulut",
+        "Penyedut minuman mengecut dan menolak air ke atas",
+        "Suhu air meningkat mendadak di dalam penyedut"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Apabila udara di dalam penyedut disedut, tekanan di dalamnya berkurang lalu tekanan atmosfera luar menolak cecair naik."
+    },
+    {
+      "id": "SBH-100",
+      "tahap": 2,
+      "soalan": "Sebuah kereta bergerak sejauh 180 km dalam masa 2 jam. Berapakah kelajuan kereta tersebut?",
+      "pilihan": [
+        "90 km/j",
+        "180 km/j",
+        "360 km/j",
+        "60 km/j"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Kelajuan dikira menggunakan rumus: Kelajuan = Jarak dibahagi Masa (180 km ÷ 2 jam = 90 km/j)."
+    },
+    {
+      "id": "SBH-101",
+      "tahap": 2,
+      "soalan": "Dalam satu perlumbaan lari 100 meter, pelari A mencatat masa 13 saat manakala pelari B mencatat masa 15 saat. Siapakah yang lebih laju dan mengapa?",
+      "pilihan": [
+        "Pelari A lebih laju kerana mengambil masa yang lebih singkat untuk menamatkan jarak yang sama",
+        "Pelari B lebih laju kerana mengambil masa yang lebih panjang",
+        "Kedua-dua pelari mempunyai kelajuan yang sama",
+        "Pelari B lebih laju kerana langkahnya lebih perlahan"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Bagi jarak yang tetap, objek yang bergerak lebih laju mengambil masa yang lebih singkat untuk sampai ke garisan penamat."
+    },
+    {
+      "id": "SBH-102",
+      "tahap": 2,
+      "soalan": "Manakah antara unit berikut merupakan unit kelajuan yang sesuai digunakan untuk mengukur pergerakan seekor siput babi?",
+      "pilihan": [
+        "Sentimeter per saat (cm/s)",
+        "Kilometer per jam (km/j)",
+        "Kilogram per meter (kg/m)",
+        "Darjah Celsius per minit (°C/min)"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Unit cm/s sesuai untuk objek bergerak perlahan pada jarak dekat, manakala km/j sesuai untuk kenderaan di jalan raya."
+    },
+    {
+      "id": "SBH-103",
+      "tahap": 2,
+      "gambar": "sains_mesin_ringkas_tuas",
+      "soalan": "Berdasarkan rajah mesin ringkas tuas di atas, apakah nama titik penyokong berbentuk segi tiga di bahagian tengah yang menampung batang tuas?",
+      "pilihan": [
+        "Fulkrum",
+        "Beban",
+        "Daya",
+        "Gear"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Tuas terdiri daripada tiga bahagian utama: beban (objek yang digerakkan), fulkrum (titik tetap penyokong), dan daya (tolakan atau tarikan)."
+    },
+    {
+      "id": "SBH-104",
+      "tahap": 2,
+      "gambar": "sains_mesin_ringkas_tuas",
+      "soalan": "Merujuk rajah tuas di atas, bagaimanakah cara mengurangkan daya yang diperlukan untuk mengangkat beban kotak merah tersebut?",
+      "pilihan": [
+        "Menggerakkan fulkrum lebih dekat dengan beban supaya jarak daya ke fulkrum lebih panjang",
+        "Menggerakkan fulkrum lebih dekat dengan tangan yang menekan daya",
+        "Menambah berat kotak merah tersebut",
+        "Memendekkan batang tuas di sebelah kanan"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Semakin dekat kedudukan fulkrum dengan beban, semakin sedikit daya yang diperlukan untuk mengangkat beban berat."
+    },
+    {
+      "id": "SBH-105",
+      "tahap": 2,
+      "gambar": "sains_mesin_ringkas_takal",
+      "soalan": "Berdasarkan rajah mesin ringkas takal di atas, bagaimanakah takal tetap memudahkan kerja mengangkat beban hijau?",
+      "pilihan": [
+        "Mengubah arah daya supaya kita dapat menarik tali ke bawah untuk mengangkat beban ke atas",
+        "Mengurangkan jisim sebenar beban kepada sifar",
+        "Menukarkan beban menjadi bentuk cecair",
+        "Menghasilkan tenaga elektrik untuk menarik tali"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Takal tetap memudahkan kerja kerana menarik ke bawah dibantu oleh berat badan sendiri berbanding mengangkat terus ke atas."
+    },
+    {
+      "id": "SBH-106",
+      "tahap": 2,
+      "soalan": "Apakah jenis mesin ringkas yang terdapat pada mata kapak, pisau, dan paku untuk membelah atau memotong objek?",
+      "pilihan": [
+        "Baji",
+        "Takal",
+        "Roda dan gandar",
+        "Gear"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Baji mempunyai satu atau dua satah condong yang tajam di hujungnya untuk memisahkan atau membelah objek."
+    },
+    {
+      "id": "SBH-107",
+      "tahap": 2,
+      "soalan": "Tangga, jalan berliku di lereng bukit, dan papan landai untuk menolak tong ke atas lori menggunakan prinsip mesin ringkas apa?",
+      "pilihan": [
+        "Satah condong",
+        "Gear",
+        "Skru",
+        "Takal"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Satah condong ialah permukaan rata yang dicondongkan untuk menggerakkan beban ke aras lebih tinggi dengan daya yang lebih kecil."
+    },
+    {
+      "id": "SBH-108",
+      "tahap": 2,
+      "soalan": "Tombol pintu bulat, stereng kereta, dan pengasah pensel menggunakan mesin ringkas jenis apa?",
+      "pilihan": [
+        "Roda dan gandar",
+        "Baji",
+        "Satah condong",
+        "Tuas"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Roda dan gandar terdiri daripada roda besar yang dipasang pada batang gandar kecil untuk memudahkan putaran."
+    },
+    {
+      "id": "SBH-109",
+      "tahap": 2,
+      "soalan": "Apakah yang dimaksudkan dengan 'mesin kompleks' seperti basikal dan gunting?",
+      "pilihan": [
+        "Alat yang terdiri daripada gabungan lebih daripada satu mesin ringkas",
+        "Alat yang hanya menggunakan kuasa bateri sahaja",
+        "Alat yang tidak mempunyai sebarang bahagian bergerak",
+        "Alat yang diperbuat daripada satu jenis logam sahaja"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Gunting ialah mesin kompleks yang menggabungkan tuas dan baji; basikal pula menggabungkan roda dan gandar, gear, tuas, serta skru."
+    },
+    {
+      "id": "SBH-110",
+      "tahap": 2,
+      "soalan": "Apakah dua faktor utama yang mempengaruhi kestabilan sesuatu struktur binaan seperti menara atau meja?",
+      "pilihan": [
+        "Ketinggian struktur dan luas tapak struktur",
+        "Warna cat dinding dan jenis lampu",
+        "Bilangan tingkap dan arah mata angin",
+        "Harga bahan binaan dan tahun dibina"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Struktur yang lebih rendah (pusat graviti rendah) dan mempunyai luas tapak yang lebih besar adalah lebih stabil serta sukar tumbang."
+    },
+    {
+      "id": "SBH-111",
+      "tahap": 2,
+      "soalan": "Mengapakah zirafah mengangkangkan kedua-dua belah kaki hadapannya seluas mungkin semasa menunduk untuk minum air di sungai?",
+      "pilihan": [
+        "Untuk meluaskan keluasan tapak dan merendahkan pusat graviti supaya lebih stabil dan tidak terjatuh",
+        "Untuk menyejukkan kakinya di dalam pasir",
+        "Untuk menakutkan ikan di dalam sungai",
+        "Untuk memanjangkan lagi lehernya"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Menambah luas tapak meningkatkan kestabilan supaya pusat graviti kekal berada di atas kawasan tapak."
+    },
+    {
+      "id": "SBH-112",
+      "tahap": 2,
+      "soalan": "Antara bahan binaan berikut, manakah yang paling kuat untuk membina tiang jambatan besar yang menampung kenderaan berat?",
+      "pilihan": [
+        "Konkrit bertetulang keluli",
+        "Kadbod beralun",
+        "Plastik nipis",
+        "Kayu lembut"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Kekuatan struktur bergantung pada jenis bahan yang digunakan dan bentuk struktur seperti lengkung atau silinder."
+    },
+    {
+      "id": "SBH-113",
+      "tahap": 2,
+      "soalan": "Apakah tujuan utama proses pengawetan makanan seperti pengeringan, penyejukbekuan, dan pengetinan?",
+      "pilihan": [
+        "Melambatkan atau menghalang pertumbuhan mikroorganisma supaya makanan tahan lebih lama",
+        "Menukarkan warna makanan menjadi lebih cerah",
+        "Mengurangkan kandungan nutrien di dalam makanan",
+        "Mempercepatkan makanan menjadi basi"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Mikroorganisma memerlukan air, udara, suhu sesuai, dan keasidan sesuai untuk membiak; pengawetan menghapuskan syarat ini."
+    },
+    {
+      "id": "SBH-114",
+      "tahap": 2,
+      "soalan": "Bagaimanakah kaedah penyejukbekuan pada suhu di bawah takat beku (0°C) dapat mengawet daging dan ikan?",
+      "pilihan": [
+        "Suhu yang sangat rendah menjadikan mikroorganisma tidak aktif dan tidak dapat membiak",
+        "Suhu sejuk membunuh semua bakteria serta-merta dalam satu saat",
+        "Suhu sejuk menukarkan daging menjadi garam",
+        "Suhu sejuk menghilangkan semua air di dalam ikan"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Pada suhu sejuk beku, mikroorganisma menjadi dorman (tidak aktif), melambatkan kerosakan makanan."
+    },
+    {
+      "id": "SBH-115",
+      "tahap": 2,
+      "soalan": "Mengapakah ikan masin dan asam boi yang diawet melalui kaedah pengasinan dan penjerukan dapat disimpan lama?",
+      "pilihan": [
+        "Kepekatan garam atau gula yang tinggi menyingkirkan kelembapan daripada sel mikroorganisma",
+        "Garam dan gula membekalkan oksigen kepada bakteria",
+        "Ikan masin tidak mengandungi sebarang protein",
+        "Garam menukarkan ikan menjadi bahan logam"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Pengasinan menggunakan garam yang banyak manakala penjerukan menggunakan larutan gula pekat atau cuka untuk menghalang pembiakan kuman."
+    },
+    {
+      "id": "SBH-116",
+      "tahap": 2,
+      "soalan": "Apakah yang dilakukan semasa proses pembungkusan vakum pada kacang tanah atau sosej?",
+      "pilihan": [
+        "Semua udara dikeluarkan daripada bungkusan supaya bakteria dan kulat tidak dapat bernafas dan membiak",
+        "Gas oksigen dipam masuk sebanyak mungkin",
+        "Makanan direndam di dalam air panas selama sehari",
+        "Bungkusan diisi dengan air garam"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Tanpa udara (oksigen), kebanyakan mikroorganisma aerob tidak dapat hidup dan makanan kekal segar."
+    },
+    {
+      "id": "SBH-117",
+      "tahap": 2,
+      "soalan": "Apakah maksud 'bahan buangan terbiodegradasi'?",
+      "pilihan": [
+        "Bahan buangan yang boleh direputkan dan diuraikan oleh mikroorganisma secara semula jadi",
+        "Bahan buangan yang tidak akan reput walaupun selepas beratus-ratus tahun",
+        "Bahan buangan beracun yang datang dari kilang kimia",
+        "Bahan buangan yang diperbuat daripada kaca dan logam"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Sisa makanan, kertas, kayu, dan najis haiwan ialah bahan terbiodegradasi yang mereput menjadi nutrien tanah."
+    },
+    {
+      "id": "SBH-118",
+      "tahap": 2,
+      "soalan": "Manakah antara bahan buangan berikut merupakan bahan TIDAK terbiodegradasi yang mencemarkan alam sekitar jika dibuang merata-rata?",
+      "pilihan": [
+        "Beg plastik, botol kaca, dan tin aluminium",
+        "Kulit pisang dan sisa sayur-sayuran",
+        "Daun-daun kering dan ranting kayu",
+        "Tulang ikan dan kulit telur"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Plastik, kaca, dan logam tidak dapat diuraikan oleh mikroorganisma dan mengambil masa ratusan tahun untuk terurai."
+    },
+    {
+      "id": "SBH-119",
+      "tahap": 2,
+      "soalan": "Dalam program kitar semula 3R (Reduce, Reuse, Recycle), apakah warna tong kitar semula yang dikhaskan untuk membuang bahan kertas?",
+      "pilihan": [
+        "Biru",
+        "Coklat",
+        "Jingga",
+        "Hijau"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Kod warna tong kitar semula di Malaysia: Biru untuk kertas, Coklat untuk kaca, dan Jingga untuk tin aluminium, keluli, serta plastik."
+    },
+    {
+      "id": "SBH-120",
+      "tahap": 2,
+      "soalan": "Apakah amalan 'Guna Semula' (Reuse) yang baik untuk mengurangkan pembuangan botol kaca dan balang plastik?",
+      "pilihan": [
+        "Membersihkan balang kaca dan menggunakannya semula sebagai bekas menyimpan rempah atau alat tulis",
+        "Membakar semua balang plastik di belakang rumah",
+        "Membuang balang kaca ke dalam sungai",
+        "Memecahkan botol kaca menjadi serpihan kecil"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Menggunakan semula barangan terpakai menjimatkan sumber bahan mentah dan mengurangkan jumlah sampah di tapak pelupusan."
+    },
+    {
+      "id": "SBH-121",
+      "tahap": 1,
+      "soalan": "Mengapakah pembaris kayu dan pensel kayu akan timbul apabila diletakkan di dalam besen berisi air?",
+      "pilihan": [
+        "Kerana kayu kurang tumpat daripada air",
+        "Kerana kayu menyerap semua air dalam besen",
+        "Kerana kayu diperbuat daripada logam ringan",
+        "Kerana air menolak semua objek panjang ke atas"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Bahan kayu mempunyai ketumpatan yang lebih rendah daripada air, membolehkan rakit dan sampan kayu terapung."
+    },
+    {
+      "id": "SBH-122",
+      "tahap": 1,
+      "soalan": "Apakah yang akan berlaku jika seketul span kering diletakkan di atas sedikit air yang tumpah di lantai?",
+      "pilihan": [
+        "Air akan diserap masuk ke dalam ruang-ruang kosong di dalam span",
+        "Air akan melantun keluar dari span",
+        "Span akan bertukar menjadi batu keras",
+        "Air akan bertukar menjadi ais"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Span mempunyai banyak liang seni yang menyerap dan memerangkap air."
+    },
+    {
+      "id": "SBH-123",
+      "tahap": 1,
+      "soalan": "Manakah antara objek berikut digunakan untuk menyambung dan memutuskan aliran elektrik pada lampu bilik?",
+      "pilihan": [
+        "Suis",
+        "Mentol",
+        "Pembaris",
+        "Magnet"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Suis mengawal litar elektrik dengan melengkapkan atau memutuskan laluan arus elektrik."
+    },
+    {
+      "id": "SBH-124",
+      "tahap": 1,
+      "soalan": "Mengapakah mentol dalam satu litar elektrik lengkap gagal menyala walaupun suis telah ditutup?",
+      "pilihan": [
+        "Sel kering telah kehabisan tenaga atau filamen mentol telah terbakar",
+        "Wayar kuprum terlalu bersih",
+        "Suis diperbuat daripada plastik",
+        "Litar dipasang di atas meja kayu"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Mentol tidak menyala jika bateri lemah, mentol rosak, pemegang mentol longgar, atau wayar tidak disambung kemas."
+    },
+    {
+      "id": "SBH-125",
+      "tahap": 1,
+      "soalan": "Apakah sumber bunyi semula jadi yang dapat kita dengar ketika ribut petir melanda?",
+      "pilihan": [
+        "Bunyi guruh dan deruan angin kencang",
+        "Bunyi hon kereta di jalan raya",
+        "Bunyi loceng sekolah berbunyi",
+        "Bunyi pengisar makanan di dapur"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Guruh, ombak laut, hujan, dan kicauan burung ialah contoh sumber bunyi semula jadi."
+    },
+    {
+      "id": "SBH-126",
+      "tahap": 1,
+      "soalan": "Bagaimanakah bayang-bayang pokok pada waktu tengah hari berbeza dengan bayang-bayang pada waktu awal pagi?",
+      "pilihan": [
+        "Bayang-bayang pada waktu tengah hari lebih pendek berbanding waktu awal pagi",
+        "Bayang-bayang pada waktu tengah hari lebih panjang daripada bangunan",
+        "Bayang-bayang hilang terus pada waktu awal pagi",
+        "Bayang-bayang berwarna merah terang pada waktu tengah hari"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Apabila Matahari berada tegak di atas kepala pada waktu tengah hari, bayang-bayang yang terbentuk adalah paling pendek."
+    },
+    {
+      "id": "SBH-127",
+      "tahap": 1,
+      "soalan": "Apakah yang berlaku apabila dua magnet butang dilekatkan pada papan putih logam?",
+      "pilihan": [
+        "Magnet menarik papan putih logam dan melekat padanya",
+        "Magnet menolak papan putih logam sehingga jatuh",
+        "Papan putih menjadi panas dan cair",
+        "Magnet hilang warna asalnya"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Papan putih bermagnet mempunyai lapisan keluli di dalamnya yang ditarik oleh magnet."
+    },
+    {
+      "id": "SBH-128",
+      "tahap": 1,
+      "soalan": "Apakah bahan yang sesuai digunakan untuk membuat kanta cermin mata supaya pemakainya dapat melihat dengan jelas?",
+      "pilihan": [
+        "Kaca atau plastik lutsinar",
+        "Kepingan kayu nipis",
+        "Kertas kadbod tebal",
+        "Kepingan logam keluli"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Bahan lutsinar membenarkan cahaya melaluinya tanpa menghalang pandangan."
+    },
+    {
+      "id": "SBH-129",
+      "tahap": 2,
+      "soalan": "Apakah bahan yang digunakan di bahagian dalam wayar elektrik untuk mengalirkan arus elektrik dengan cekap?",
+      "pilihan": [
+        "Logam kuprum (tembaga)",
+        "Getah tiruan",
+        "Plastik PVC",
+        "Benang kapas"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Kuprum ialah konduktor elektrik yang sangat baik dan mudah dilenturkan, manakala sarung luarnya diperbuat daripada penebat plastik."
+    },
+    {
+      "id": "SBH-130",
+      "tahap": 2,
+      "soalan": "Apakah alat yang digunakan di makmal sains untuk menyukat isi padu cecair dengan tepat seperti 50 ml air?",
+      "pilihan": [
+        "Silinder penyukat",
+        "Neraca tiga palang",
+        "Jam randik",
+        "Pembaris meter"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Bacaan pada silinder penyukat hendaklah diambil pada aras meniskus dengan kedudukan mata yang sejajar."
+    },
+    {
+      "id": "SBH-131",
+      "tahap": 2,
+      "soalan": "Apakah nama proses perubahan keadaan jirim apabila air cecair disejukkan di dalam ruang sejuk beku sehingga mencapai suhu 0°C?",
+      "pilihan": [
+        "Pembekuan",
+        "Penyejatan",
+        "Kondensasi",
+        "Peleburan"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Pembekuan berlaku apabila cecair kehilangan haba sehingga bertukar menjadi pepejal (ais)."
+    },
+    {
+      "id": "SBH-132",
+      "tahap": 2,
+      "soalan": "Mengapakah permukaan cermin di dalam bilik air sering menjadi kabur dan berwap selepas seseorang mandi air panas?",
+      "pilihan": [
+        "Wap air panas terkondensasi menjadi titisan air halus apabila terkena permukaan cermin yang sejuk",
+        "Air panas melarutkan permukaan kaca cermin",
+        "Cermin mengeluarkan peluh kerana cuaca panas",
+        "Sabun mandi melekat di seluruh siling bilik air"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Wap air daripada mandian air panas kehilangan haba apabila menyentuh cermin sejuk lalu membentuk titisan air kecil."
+    },
+    {
+      "id": "SBH-133",
+      "tahap": 2,
+      "soalan": "Antara faktor berikut, manakah yang mempercepatkan proses penyejatan air pada baju basah yang dijemur?",
+      "pilihan": [
+        "Cuaca panas, angin bertiup kencang, dan baju disidai terbuka luas",
+        "Baju dilipat tebal di dalam bakul tertutup",
+        "Cuaca mendung dengan kelembapan udara yang sangat tinggi",
+        "Baju diletakkan di dalam bilik gelap tanpa pengudaraan"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Kadar penyejatan meningkat apabila suhu persekitaran tinggi, pergerakan udara laju, dan luas permukaan terdedah besar."
+    },
+    {
+      "id": "SBH-134",
+      "tahap": 2,
+      "soalan": "Apakah yang akan berlaku kepada cecair berwarna di dalam bebuli termometer apabila termometer dimasukkan ke dalam bikar berisi air panas?",
+      "pilihan": [
+        "Cecair mengembang dan arasnya naik di dalam tiub termometer",
+        "Cecair mengecut dan arasnya turun ke bawah",
+        "Cecair membeku menjadi pepejal",
+        "Cecair bertukar warna menjadi biru"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Termometer berfungsi berdasarkan prinsip cecair (merkuri atau alkohol) mengembang apabila dipanaskan dan mengecut apabila disejukkan."
+    },
+    {
+      "id": "SBH-135",
+      "tahap": 2,
+      "soalan": "Mengapakah lantai konkrit jambatan dan jalan raya dibina dengan celah-celah kecil yang diisi dengan bahan kenyal?",
+      "pilihan": [
+        "Memberi ruang untuk konkrit mengembang pada hari panas supaya tidak merekah atau melengkung",
+        "Untuk membenarkan rumput tumbuh di atas jambatan",
+        "Untuk memudahkan air hujan bertakung di atas jalan",
+        "Untuk mengurangkan berat keseluruhan jambatan"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Celah pengembangan mengelakkan kerosakan struktur akibat pengembangan haba pada cuaca terik."
+    },
+    {
+      "id": "SBH-136",
+      "tahap": 2,
+      "soalan": "Apakah sifat cahaya yang digunakan oleh doktor gigi apabila menggunakan cermin kecil untuk memeriksa bahagian belakang gigi pesakit?",
+      "pilihan": [
+        "Pantulan cahaya",
+        "Pembiasan cahaya",
+        "Penyerapan cahaya",
+        "Penyejatan cahaya"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Cermin pergigian memantulkan imej bahagian dalam gigi yang tersorok supaya mudah dilihat oleh doktor gigi."
+    },
+    {
+      "id": "SBH-137",
+      "tahap": 2,
+      "soalan": "Mengapakah baju berwarna putih atau cerah lebih selesa dipakai di bawah terik matahari berbanding baju berwarna hitam?",
+      "pilihan": [
+        "Permukaan cerah memantulkan lebih banyak cahaya dan haba manakala warna hitam menyerap lebih banyak haba",
+        "Baju putih diperbuat daripada ais",
+        "Baju hitam tidak membenarkan udara masuk langsung",
+        "Baju putih menghasilkan angin sejuk sendiri"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Objek berwarna gelap menyerap haba dengan lebih baik, manakala objek berwarna cerah dan berkilat memantulkan haba."
+    },
+    {
+      "id": "SBH-138",
+      "tahap": 2,
+      "soalan": "Apakah fungsi fius di dalam palam 3-pin peralatan elektrik rumah?",
+      "pilihan": [
+        "Memutuskan aliran elektrik secara automatik jika arus berlebihan mengalir untuk mengelakkan kebakaran",
+        "Menambah kelajuan kipas angin",
+        "Menyimpan tenaga elektrik apabila bekalan terputus",
+        "Menukarkan arus elektrik menjadi bunyi muzik"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Dawai halus di dalam fius akan melebur dan memutuskan litar apabila arus melebihi had selamat."
+    },
+    {
+      "id": "SBH-139",
+      "tahap": 2,
+      "soalan": "Apakah sumber tenaga utama yang menggerakkan turbin di stesen jana kuasa hidroelektrik seperti Empangan Bakun?",
+      "pilihan": [
+        "Tenaga air yang mengalir deras dari tempat tinggi",
+        "Tenaga angin di kawasan pantai",
+        "Tenaga haba daripada pembakaran arang batu",
+        "Tenaga cahaya daripada lampu limpah"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Air yang disimpan di empangan tinggi mempunyai tenaga keupayaan yang bertukar kepada tenaga kinetik untuk memutarkan turbin penjana."
+    },
+    {
+      "id": "SBH-140",
+      "tahap": 2,
+      "soalan": "Apakah perubahan tenaga yang berlaku semasa lampu suluh menggunakan bateri dinyalakan?",
+      "pilihan": [
+        "Tenaga kimia -> Tenaga elektrik -> Tenaga cahaya + Tenaga haba",
+        "Tenaga kinetik -> Tenaga bunyi -> Tenaga keupayaan",
+        "Tenaga suria -> Tenaga angin -> Tenaga kimia",
+        "Tenaga haba -> Tenaga kimia -> Tenaga bunyi"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Bateri membekalkan tenaga kimia yang ditukar menjadi tenaga elektrik dan menghasilkan cahaya serta sedikit haba pada mentol."
+    },
+    {
+      "id": "SBH-141",
+      "tahap": 2,
+      "soalan": "Manakah antara bahan berikut mempunyai sifat beralkali dan sering digunakan dalam pembuatan sabun serta bahan pencuci?",
+      "pilihan": [
+        "Natrium hidroksida (soda kaustik) dan abu kayu",
+        "Asid sitrik dalam buah lemon",
+        "Cuka makan (asid asetik)",
+        "Air suling tulen"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Bahan pencuci bersifat alkali membantu menanggalkan kotoran berminyak dan menukarkan kertas litmus merah kepada biru."
+    },
+    {
+      "id": "SBH-142",
+      "tahap": 2,
+      "soalan": "Mengapakah petani menabur kapur tohor (kalsium oksida) yang bersifat alkali di atas tanah kebun yang terlalu berasid?",
+      "pilihan": [
+        "Untuk meneutralkan keasidan tanah supaya tanaman dapat tumbuh dengan subur",
+        "Untuk menjadikan tanah lebih keras seperti batu",
+        "Untuk membunuh semua cacing tanah yang berfaedah",
+        "Untuk menghalang air hujan menyerap ke dalam tanah"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Tanah yang terlalu berasid menjejaskan penyerapan nutrien oleh akar pokok; kapur bersifat alkali meneutralkan tanah tersebut."
+    },
+    {
+      "id": "SBH-143",
+      "tahap": 2,
+      "soalan": "Apakah cara yang digunakan untuk mencegah pagar besi sekolah daripada berkarat dalam jangka masa panjang?",
+      "pilihan": [
+        "Mengecat keseluruhan permukaan pagar besi dengan cat kalis karat",
+        "Menyiram pagar besi dengan air paip setiap petang",
+        "Menggosok pagar besi dengan kertas pasir setiap minggu",
+        "Menyapu jus limau nipis pada palang besi"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Lapisan cat bertindak sebagai penghalang fizikal yang menghalang udara dan air menyentuh permukaan besi."
+    },
+    {
+      "id": "SBH-144",
+      "tahap": 2,
+      "soalan": "Mengapakah ahli sukan angkat berat menyapu serbuk kapur (magnesium karbonat) pada tapak tangan sebelum mengangkat palang besi?",
+      "pilihan": [
+        "Untuk menyerap peluh dan meningkatkan daya geseran supaya palang besi tidak tergelincir",
+        "Untuk mengurangkan berat palang besi tersebut",
+        "Untuk menyejukkan suhu palang besi",
+        "Untuk menjadikan tangan lebih licin"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Tapak tangan yang kering dan kasar meningkatkan daya geseran serta kekuatan genggaman."
+    },
+    {
+      "id": "SBH-145",
+      "tahap": 2,
+      "soalan": "Apakah kesan negatif daya geseran yang terlalu tinggi pada bahagian enjin kereta yang bergerak?",
+      "pilihan": [
+        "Menghasilkan haba berlebihan dan menyebabkan bahagian logam cepat haus",
+        "Menjadikan kereta bergerak tanpa menggunakan petrol",
+        "Menyejukkan enjin kereta secara semula jadi",
+        "Menambahkan isi padu minyak enjin"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Minyak pelincir digunakan di dalam enjin untuk mengurangkan geseran, haba, dan kehausan komponen logam."
+    },
+    {
+      "id": "SBH-146",
+      "tahap": 2,
+      "soalan": "Mengapakah tin susu pekat manis memerlukan DUA lubang ditebuk pada bahagian atasnya supaya susu mudah dituang keluar?",
+      "pilihan": [
+        "Lubang kedua membenarkan udara luar masuk untuk menolak susu keluar melalui lubang pertama",
+        "Lubang kedua menyejukkan susu di dalam tin",
+        "Lubang kedua mengurangkan rasa manis susu",
+        "Lubang kedua mengelakkan tin daripada berkarat"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Dengan adanya dua lubang, tekanan atmosfera bertindak masuk melalui satu lubang dan menolak cecair keluar dengan lancar."
+    },
+    {
+      "id": "SBH-147",
+      "tahap": 2,
+      "soalan": "Sebuah bas ekspres bergerak pada kelajuan tetap 80 km/j selama 3 jam. Berapakah jumlah jarak yang dilalui oleh bas tersebut?",
+      "pilihan": [
+        "240 km",
+        "160 km",
+        "83 km",
+        "27 km"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Jarak dikira dengan mendarabkan kelajuan dengan masa: 80 km/j × 3 jam = 240 km."
+    },
+    {
+      "id": "SBH-148",
+      "tahap": 2,
+      "soalan": "Apakah jenis mesin ringkas yang terdapat pada bahagian luar pembuka penutup botol dan kereta sorong?",
+      "pilihan": [
+        "Tuas",
+        "Takal",
+        "Skru",
+        "Baji"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Kereta sorong dan pembuka botol menggunakan prinsip tuas untuk menggandakan daya bagi mengangkat atau membuka beban."
+    },
+    {
+      "id": "SBH-149",
+      "tahap": 2,
+      "soalan": "Apakah kaedah pengawetan makanan yang digunakan pada susu kotak UHT untuk membunuh bakteria tanpa merosakkan rasa asal susu?",
+      "pilihan": [
+        "Pempasteuran atau pemanasan suhu ultra tinggi diikuti pembungkusan kedap udara",
+        "Pengasinan dengan garam kasar yang banyak",
+        "Pengeringan di bawah cahaya matahari selama seminggu",
+        "Penjerukan di dalam larutan cuka"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Pempasteuran memanaskan susu pada suhu tertentu untuk memusnahkan bakteria berbahaya sambil mengekalkan nutrien."
+    },
+    {
+      "id": "SBH-150",
+      "tahap": 2,
+      "soalan": "Apakah amalan pengurusan bahan buangan terbaik untuk sisa dapur seperti kulit buah-buahan dan sisa sayur di rumah?",
+      "pilihan": [
+        "Menjadikannya baja kompos organik untuk menyuburkan tanaman",
+        "Membuangnya ke dalam longkang di hadapan rumah",
+        "Membungkusnya bersama bateri lama dan kaca pecah",
+        "Membakarnya di dalam plastik bertutup"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Pengkomposan menguraikan bahan buangan organik terbiodegradasi menjadi baja semula jadi yang mesra alam."
     }
   ]
 }

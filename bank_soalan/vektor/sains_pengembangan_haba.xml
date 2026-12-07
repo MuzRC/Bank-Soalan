@@ -1,0 +1,22 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="240dp"
+    android:height="150dp"
+    android:viewportWidth="240"
+    android:viewportHeight="150">
+    <path android:fillColor="#FFF7ED" android:pathData="M0,0h240v150h-240z"/>
+    <!-- Kiri: Sebelum Dipanaskan (Bola muat melepasi gelang) -->
+    <path android:strokeColor="#475569" android:strokeWidth="3" android:fillColor="#00000000"
+        android:pathData="M42,88 A22,8 0,1 0,86,88 A22,8 0,1 0,42,88"/>
+    <path android:fillColor="#64748B" android:pathData="M64,114m-13,0a13,13 0,1 1,26 0a13,13 0,1 1,-26 0"/>
+    <path android:strokeColor="#059669" android:strokeWidth="2.5" android:fillColor="#00000000"
+        android:pathData="M64,46 L64,94 M59,88 L64,95 L69,88"/>
+    <!-- Garis pemisah tengah -->
+    <path android:strokeColor="#FDBA74" android:strokeWidth="1.5" android:pathData="M120,18 L120,132"/>
+    <!-- Kanan: Selepas Dipanaskan (Bola mengembang merah & sangkut di atas gelang) -->
+    <path android:fillColor="#EF4444" android:strokeColor="#991B1B" android:strokeWidth="2"
+        android:pathData="M176,66m-20,0a20,20 0,1 1,40 0a20,20 0,1 1,-40 0"/>
+    <path android:strokeColor="#475569" android:strokeWidth="3" android:fillColor="#00000000"
+        android:pathData="M154,88 A22,8 0,1 0,198,88 A22,8 0,1 0,154,88"/>
+    <!-- Api kecil di bawah -->
+    <path android:fillColor="#F97316" android:pathData="M176,108 Q184,120 176,128 Q168,120 176,108 Z"/>
+</vector>

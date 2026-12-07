@@ -1,0 +1,25 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="240dp"
+    android:height="150dp"
+    android:viewportWidth="240"
+    android:viewportHeight="150">
+    <path android:fillColor="#F8FAFC" android:pathData="M0,0h240v150h-240z"/>
+    <!-- Pasangan 1 (Atas): Tarikan (Selatan biru menghadap Utara merah) -->
+    <path android:fillColor="#EF4444" android:pathData="M24,26h32v24h-32z"/>
+    <path android:fillColor="#2563EB" android:pathData="M56,26h32v24h-32z"/>
+    <path android:fillColor="#EF4444" android:pathData="M152,26h32v24h-32z"/>
+    <path android:fillColor="#2563EB" android:pathData="M184,26h32v24h-32z"/>
+    <!-- Anak panah menarik ke dalam -->
+    <path android:strokeColor="#059669" android:strokeWidth="2.5" android:fillColor="#00000000"
+        android:pathData="M96,38 L113,38 M107,33 L114,38 L107,43 M144,38 L127,38 M133,33 L126,38 L133,43"/>
+    <!-- Garis pemisah -->
+    <path android:strokeColor="#CBD5E1" android:strokeWidth="1.5" android:pathData="M20,75 L220,75"/>
+    <!-- Pasangan 2 (Bawah): Tolakan (Utara merah menghadap Utara merah) -->
+    <path android:fillColor="#2563EB" android:pathData="M34,98h32v24h-32z"/>
+    <path android:fillColor="#EF4444" android:pathData="M66,98h32v24h-32z"/>
+    <path android:fillColor="#EF4444" android:pathData="M142,98h32v24h-32z"/>
+    <path android:fillColor="#2563EB" android:pathData="M174,98h32v24h-32z"/>
+    <!-- Anak panah menolak ke luar -->
+    <path android:strokeColor="#DC2626" android:strokeWidth="2.5" android:fillColor="#00000000"
+        android:pathData="M116,110 L102,110 M108,105 L101,110 L108,115 M124,110 L138,110 M132,105 L139,110 L132,115"/>
+</vector>

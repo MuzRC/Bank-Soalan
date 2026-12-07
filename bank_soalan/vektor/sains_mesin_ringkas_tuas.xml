@@ -1,0 +1,20 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="240dp"
+    android:height="150dp"
+    android:viewportWidth="240"
+    android:viewportHeight="150">
+    <path android:fillColor="#F0FDF4" android:pathData="M0,0h240v150h-240z"/>
+    <!-- Lantai -->
+    <path android:strokeColor="#64748B" android:strokeWidth="2.5" android:pathData="M24,130 L216,130"/>
+    <!-- Fulkrum (Segi tiga tengah) -->
+    <path android:fillColor="#F59E0B" android:strokeColor="#B45309" android:strokeWidth="2"
+        android:pathData="M108,96 L124,130 L92,130 Z"/>
+    <!-- Batang Tuas -->
+    <path android:strokeColor="#334155" android:strokeWidth="5" android:pathData="M36,112 L204,72"/>
+    <!-- Beban (Kotak besar di kiri) -->
+    <path android:fillColor="#EF4444" android:strokeColor="#991B1B" android:strokeWidth="2"
+        android:pathData="M34,76h34v32h-34z"/>
+    <!-- Anak panah Daya (Tekan ke bawah di hujung kanan) -->
+    <path android:strokeColor="#2563EB" android:strokeWidth="3.5" android:fillColor="#00000000"
+        android:pathData="M198,26 L198,64 M191,56 L198,65 L205,56"/>
+</vector>

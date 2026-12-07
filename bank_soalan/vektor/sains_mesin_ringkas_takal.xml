@@ -1,0 +1,23 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="240dp"
+    android:height="150dp"
+    android:viewportWidth="240"
+    android:viewportHeight="150">
+    <path android:fillColor="#EFF6FF" android:pathData="M0,0h240v150h-240z"/>
+    <!-- Palang penyokong atas -->
+    <path android:fillColor="#475569" android:pathData="M56,14h128v10h-128z"/>
+    <path android:strokeColor="#475569" android:strokeWidth="3" android:pathData="M120,24 L120,46"/>
+    <!-- Roda Takal Beralur -->
+    <path android:fillColor="#94A3B8" android:strokeColor="#1E293B" android:strokeWidth="2.5"
+        android:pathData="M120,46m-18,0a18,18 0,1 1,36 0a18,18 0,1 1,-36 0"/>
+    <path android:fillColor="#1E293B" android:pathData="M120,46m-4,0a4,4 0,1 1,8 0a4,4 0,1 1,-8 0"/>
+    <!-- Tali melalui takal -->
+    <path android:strokeColor="#D97706" android:strokeWidth="2.5" android:fillColor="#00000000"
+        android:pathData="M102,46 L102,96 M138,46 L138,118"/>
+    <!-- Beban di kiri -->
+    <path android:fillColor="#10B981" android:strokeColor="#065F46" android:strokeWidth="2"
+        android:pathData="M84,96h36v32h-36z"/>
+    <!-- Anak panah tarikan tali ke bawah di kanan -->
+    <path android:strokeColor="#2563EB" android:strokeWidth="2.5" android:fillColor="#00000000"
+        android:pathData="M148,84 L148,118 M143,111 L148,119 L153,111"/>
+</vector>

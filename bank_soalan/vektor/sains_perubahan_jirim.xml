@@ -1,0 +1,26 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="240dp"
+    android:height="150dp"
+    android:viewportWidth="240"
+    android:viewportHeight="150">
+    <path android:fillColor="#F0FDFA" android:pathData="M0,0h240v150h-240z"/>
+    <!-- 1. Pepejal (Ais kiub - Kiri) -->
+    <path android:fillColor="#7DD3FC" android:strokeColor="#0284C7" android:strokeWidth="2"
+        android:pathData="M24,52h44v44h-44z"/>
+    <!-- 2. Cecair (Titisan air - Tengah) -->
+    <path android:fillColor="#38BDF8" android:strokeColor="#0369A1" android:strokeWidth="2"
+        android:pathData="M120,46 Q138,72 138,84 A18,18 0,1 1,102,84 Q102,72 120,46 Z"/>
+    <!-- 3. Gas (Awan wap - Kanan) -->
+    <path android:fillColor="#E2E8F0" android:strokeColor="#64748B" android:strokeWidth="2"
+        android:pathData="M174,88 Q166,88 166,78 Q166,68 178,68 Q182,56 196,58 Q210,58 212,70 Q222,72 220,82 Q218,88 208,88 Z"/>
+    <!-- Anak panah atas (Terima Haba - Merah) -->
+    <path android:strokeColor="#EF4444" android:strokeWidth="2.5" android:fillColor="#00000000"
+        android:pathData="M56,42 Q84,22 110,40 M103,38 L111,41 L108,33"/>
+    <path android:strokeColor="#EF4444" android:strokeWidth="2.5" android:fillColor="#00000000"
+        android:pathData="M132,40 Q160,22 188,44 M181,42 L189,45 L186,37"/>
+    <!-- Anak panah bawah (Kehilangan Haba - Biru) -->
+    <path android:strokeColor="#2563EB" android:strokeWidth="2.5" android:fillColor="#00000000"
+        android:pathData="M188,104 Q160,124 132,106 M139,108 L131,105 L134,113"/>
+    <path android:strokeColor="#2563EB" android:strokeWidth="2.5" android:fillColor="#00000000"
+        android:pathData="M108,106 Q82,124 54,104 M61,106 L53,103 L56,111"/>
+</vector>

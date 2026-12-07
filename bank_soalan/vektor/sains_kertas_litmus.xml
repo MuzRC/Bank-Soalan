@@ -1,0 +1,21 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="240dp"
+    android:height="150dp"
+    android:viewportWidth="240"
+    android:viewportHeight="150">
+    <path android:fillColor="#F8FAFC" android:pathData="M0,0h240v150h-240z"/>
+    <!-- Bikar Kiri: Bahan Berasid (Jus Limau - Kuning) -->
+    <path android:fillColor="#FEF08A" android:pathData="M34,74h68v56h-68z"/>
+    <path android:strokeColor="#334155" android:strokeWidth="2.5" android:fillColor="#00000000"
+        android:pathData="M34,48 L34,130 L102,130 L102,48"/>
+    <!-- Kertas litmus biru bertukar merah di bahagian tercelup -->
+    <path android:fillColor="#3B82F6" android:pathData="M62,24h12v50h-12z"/>
+    <path android:fillColor="#EF4444" android:pathData="M62,74h12v34h-12z"/>
+    <!-- Bikar Kanan: Bahan Beralkali (Air Sabun - Biru muda) -->
+    <path android:fillColor="#BAE6FD" android:pathData="M138,74h68v56h-68z"/>
+    <path android:strokeColor="#334155" android:strokeWidth="2.5" android:fillColor="#00000000"
+        android:pathData="M138,48 L138,130 L206,130 L206,48"/>
+    <!-- Kertas litmus merah bertukar biru di bahagian tercelup -->
+    <path android:fillColor="#EF4444" android:pathData="M166,24h12v50h-12z"/>
+    <path android:fillColor="#3B82F6" android:pathData="M166,74h12v34h-12z"/>
+</vector>
