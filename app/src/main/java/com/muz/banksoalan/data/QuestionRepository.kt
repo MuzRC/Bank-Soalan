@@ -131,7 +131,7 @@ class QuestionRepository(context: Context) {
             clearUsedIds(profileId, subCategoryId)
         }
 
-        return chosen.shuffled()
+        return SmartOptionShuffler.shuffleAll(chosen.shuffled())
     }
 
     fun markQuestionAnswered(profileId: String, subCategoryId: String, questionId: String) {
