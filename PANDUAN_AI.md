@@ -203,7 +203,7 @@ Semua skrin (`QuizPlayScreen.kt` dan `VectorGalleryScreen.kt`) memaparkan rajah 
 | `bank_soalan/rbt/pertanian.json` | rbt | pertanian | v2 | 30 | `RBP-030` |
 | `bank_soalan/rbt/rekabentuk.json` | rbt | rekabentuk | v2 | 30 | `RBR-030` |
 | `bank_soalan/sains/angkasa.json` | sains | angkasa | v3 | 150 | `SAK-150` |
-| `bank_soalan/sains/bahan.json` | sains | bahan | v2 | 30 | `SBH-030` |
+| `bank_soalan/sains/bahan.json` | sains | bahan | v3 | 150 | `SBH-150` |
 | `bank_soalan/sains/hidupan.json` | sains | hidupan | v2 | 30 | `SHD-030` |
 | `bank_soalan/sains/manusia.json` | sains | manusia | v2 | 30 | `SMN-030` |
 | `bank_soalan/sejarah/asas.json` | sejarah | asas | v2 | 30 | `SJA-030` |

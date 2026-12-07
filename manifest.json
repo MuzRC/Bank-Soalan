@@ -230,10 +230,10 @@
       "sha256": "8b3ccbe0f7261ae34cc0051d7517a54c3840c724939fe1103589791ba19e60c9"
     },
     "sains/bahan.json": {
-      "version": 2,
-      "count": 30,
-      "lastId": "SBH-030",
-      "sha256": "87e735a2f8e992e458d12167fbcf6f446c81836c72241116f8f79575544204d9"
+      "version": 3,
+      "count": 150,
+      "lastId": "SBH-150",
+      "sha256": "9f2072bc1cc8082c6e2fcf0cd6bcb41f800bf9ff7a7d25b564bb10b466356a6a"
     },
     "sains/hidupan.json": {
       "version": 2,
@@ -634,5 +634,66 @@
       "sha256": "114c1878d69066d058e9ea1e4bc84640ab57603240be4fbaf9d950fb1c8558d3"
     }
   },
-  "vectors": {}
+  "vectors": {
+    "sains_kertas_litmus": {
+      "file": "vektor/sains_kertas_litmus.xml",
+      "version": 1,
+      "size": 1317,
+      "sha256": "90351a91ca6a7cd0826a43964b6acbc57e1696de79907f18c7509a3d6c265ed1"
+    },
+    "sains_kutub_magnet": {
+      "file": "vektor/sains_kutub_magnet.xml",
+      "version": 1,
+      "size": 1677,
+      "sha256": "829981c7d09155b8032336c3a4e8dc39c10dbf3bc22f51f2979fd511eedc1883"
+    },
+    "sains_litar_bersiri_selari": {
+      "file": "vektor/sains_litar_bersiri_selari.xml",
+      "version": 1,
+      "size": 2032,
+      "sha256": "83b4b074a5b8f551c769365494e1f8a6ba6763079d56fd85ac3c583f852c2c4f"
+    },
+    "sains_mesin_ringkas_takal": {
+      "file": "vektor/sains_mesin_ringkas_takal.xml",
+      "version": 1,
+      "size": 1374,
+      "sha256": "481150810159c9e0282243bd17a835311f1896dd2be074031b7507e7f8ba677b"
+    },
+    "sains_mesin_ringkas_tuas": {
+      "file": "vektor/sains_mesin_ringkas_tuas.xml",
+      "version": 1,
+      "size": 1119,
+      "sha256": "65d83c34a19ebaa3965fa5bf2eee80f0f93954d772da3b13566d2edac7132e88"
+    },
+    "sains_pengembangan_haba": {
+      "file": "vektor/sains_pengembangan_haba.xml",
+      "version": 1,
+      "size": 1475,
+      "sha256": "5964c31bda1224990bedb0081a92568a6e7152af4e03b2277803040eb688bbc7"
+    },
+    "sains_perubahan_jirim": {
+      "file": "vektor/sains_perubahan_jirim.xml",
+      "version": 1,
+      "size": 1741,
+      "sha256": "8ec87cd526a10409fe3f501cf4369a957013e293d0a315709365b7c4b51ad560"
+    },
+    "sains_sifat_cahaya": {
+      "file": "vektor/sains_sifat_cahaya.xml",
+      "version": 1,
+      "size": 1990,
+      "sha256": "be7eae15950da8b0f1b29ffd6f73a422fe3a3278df78bd8d7be98efc2c4b5603"
+    },
+    "sains_spektrum_pelangi": {
+      "file": "vektor/sains_spektrum_pelangi.xml",
+      "version": 1,
+      "size": 1387,
+      "sha256": "bade09d4543cad71df2604f233f7bc292ea140a5a2d387efc293aba3e49c2900"
+    },
+    "sains_timbul_tenggelam": {
+      "file": "vektor/sains_timbul_tenggelam.xml",
+      "version": 1,
+      "size": 1462,
+      "sha256": "dccc6c4d36c7b8496833806f5f98f8026bb24a55153485ae03c4b6cbee08bbd0"
+    }
+  }
 }
