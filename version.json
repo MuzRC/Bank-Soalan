@@ -1,10 +1,10 @@
 {
-  "versionCode": 60,
-  "versionName": "1.0.60",
-  "latestVersion": "1.0.60",
-  "apkUrl": "https://github.com/MuzRC/Bank-Soalan/releases/download/v1.0.60/BankSoalan-v1.0.60-signed.apk",
-  "downloadUrl": "https://github.com/MuzRC/Bank-Soalan/releases/download/v1.0.60/BankSoalan-v1.0.60-signed.apk",
+  "versionCode": 62,
+  "versionName": "1.0.62",
+  "latestVersion": "1.0.62",
+  "apkUrl": "https://github.com/MuzRC/Bank-Soalan/releases/download/v1.0.62/BankSoalan-v1.0.62-signed.apk",
+  "downloadUrl": "https://github.com/MuzRC/Bank-Soalan/releases/download/v1.0.62/BankSoalan-v1.0.62-signed.apk",
   "size": 1516710,
-  "releaseNotes": "- Penambahbaikan visual untuk gambar Rafflesia, Menara Petronas, A Famosa, keris, alat batu, dan tengkolok diraja supaya kelihatan lebih kemas dan menarik.\n- Kemas kini reka bentuk ilustrasi arah bayang agar lebih jelas untuk soalan sains.",
+  "releaseNotes": "- Menambah galeri vektor baharu khusus untuk pembangun menguji reka bentuk grafik dengan lebih mudah.",
   "updatedAt": "2026-12-07"
 }
