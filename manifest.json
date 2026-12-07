@@ -356,6 +356,12 @@
       "version": 1,
       "size": 9698,
       "sha256": "77256649c7a40bacc306ccc4dd534364567db644737e93da277455a65df0b5bb"
+    },
+    "sej_tengkolok_diraja": {
+      "file": "gambar/sej_tengkolok_diraja.webp",
+      "version": 1,
+      "size": 78372,
+      "sha256": "114c1878d69066d058e9ea1e4bc84640ab57603240be4fbaf9d950fb1c8558d3"
     }
   },
   "vectors": {}
