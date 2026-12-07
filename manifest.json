@@ -290,6 +290,12 @@
       "version": 1,
       "size": 73830,
       "sha256": "a6ad69ee436df6d1016e362b7b71dbf7875750c3cad8a646957f3fb1f36f070d"
+    },
+    "sains_jenis_tanah": {
+      "file": "gambar/sains_jenis_tanah.webp",
+      "version": 1,
+      "size": 25500,
+      "sha256": "ee857a24efc82b5ac987be3e38c15ce565470cced5e9f54ee3d106b7861539e3"
     }
   },
   "vectors": {}
