@@ -297,6 +297,12 @@
       "size": 19668,
       "sha256": "7c8075d34b5e441759d8e43a0fbcac73096ec24b6332d9a2ef9ad965fa21d190"
     },
+    "pjpk_lintasan_belang": {
+      "file": "gambar/pjpk_lintasan_belang.webp",
+      "version": 1,
+      "size": 20846,
+      "sha256": "9b0f5e4acb987b7a59ba86a2e7c8cf2c24d85ca01fd1fc148fcf472859d1ec23"
+    },
     "pjpk_pinggan_sihat": {
       "file": "gambar/pjpk_pinggan_sihat.webp",
       "version": 1,
@@ -344,6 +350,12 @@
       "version": 1,
       "size": 66030,
       "sha256": "8a6fdd9d64281c17254eb45d1156b5f12015f01bcde25637bdf4d13fd93add83"
+    },
+    "sej_bunga_raya": {
+      "file": "gambar/sej_bunga_raya.webp",
+      "version": 1,
+      "size": 10544,
+      "sha256": "b8de79615b00856f966414b83fe122f430cd60b800624863ff287e32b9856e58"
     },
     "sej_jalur_gemilang": {
       "file": "gambar/sej_jalur_gemilang.webp",
