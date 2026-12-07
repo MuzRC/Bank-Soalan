@@ -1,10 +1,10 @@
 {
-  "versionCode": 81,
-  "versionName": "1.0.81",
-  "latestVersion": "1.0.81",
-  "apkUrl": "https://github.com/MuzRC/Bank-Soalan/releases/download/v1.0.81/BankSoalan-v1.0.81-signed.apk",
-  "downloadUrl": "https://github.com/MuzRC/Bank-Soalan/releases/download/v1.0.81/BankSoalan-v1.0.81-signed.apk",
-  "size": 1717504,
-  "releaseNotes": "- Penambahbaikan pada galeri vektor dengan paparan yang lebih menarik dan lancar.\n- Kemudahan muat turun dan muat naik fail vektor XML terus melalui aplikasi.\n- Sokongan kemas kini grafik secara langsung tanpa perlu memasang semula aplikasi.\n- Peningkatan prestasi pada bahagian tetapan untuk pengalaman pengguna yang lebih baik.",
+  "versionCode": 84,
+  "versionName": "1.0.84",
+  "latestVersion": "1.0.84",
+  "apkUrl": "https://github.com/MuzRC/Bank-Soalan/releases/download/v1.0.84/BankSoalan-v1.0.84-signed.apk",
+  "downloadUrl": "https://github.com/MuzRC/Bank-Soalan/releases/download/v1.0.84/BankSoalan-v1.0.84-signed.apk",
+  "size": 1717592,
+  "releaseNotes": "- Menambah ilustrasi bayang-bayang tengah hari untuk soalan kuiz topik sains.\n- Mempertingkatkan kualiti paparan imej dan grafik vektor dalam aplikasi supaya lebih jelas dan menarik.",
   "updatedAt": "2026-12-07"
 }
