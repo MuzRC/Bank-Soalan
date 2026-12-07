@@ -1,10 +1,10 @@
 {
-  "versionCode": 75,
-  "versionName": "1.0.75",
-  "latestVersion": "1.0.75",
-  "apkUrl": "https://github.com/MuzRC/Bank-Soalan/releases/download/v1.0.75/BankSoalan-v1.0.75-signed.apk",
-  "downloadUrl": "https://github.com/MuzRC/Bank-Soalan/releases/download/v1.0.75/BankSoalan-v1.0.75-signed.apk",
-  "size": 1565862,
-  "releaseNotes": "- Memperbaiki masalah muat naik gambar soalan supaya lebih lancar dan tidak mudah gagal.\n- Meningkatkan kestabilan aplikasi apabila anak-anak menambah gambar pada kuiz.",
+  "versionCode": 79,
+  "versionName": "1.0.79",
+  "latestVersion": "1.0.79",
+  "apkUrl": "https://github.com/MuzRC/Bank-Soalan/releases/download/v1.0.79/BankSoalan-v1.0.79-signed.apk",
+  "downloadUrl": "https://github.com/MuzRC/Bank-Soalan/releases/download/v1.0.79/BankSoalan-v1.0.79-signed.apk",
+  "size": 1701120,
+  "releaseNotes": "- Memperkenalkan paparan grafik soalan yang lebih lancar dan berteknologi tinggi untuk pengalaman kuiz yang lebih menarik.\n- Menambah imej baharu yang cantik dan jelas untuk soalan mengenai Bunga Rafflesia.\n- Kemas kini di sebalik tabir untuk memastikan aplikasi berjalan dengan lebih pantas dan stabil.",
   "updatedAt": "2026-12-07"
 }
