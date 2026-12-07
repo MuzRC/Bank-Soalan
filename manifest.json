@@ -297,6 +297,18 @@
       "size": 19668,
       "sha256": "7c8075d34b5e441759d8e43a0fbcac73096ec24b6332d9a2ef9ad965fa21d190"
     },
+    "pjpk_pinggan_sihat": {
+      "file": "gambar/pjpk_pinggan_sihat.webp",
+      "version": 1,
+      "size": 22598,
+      "sha256": "e5729fadfb61d661bb31d2539b4019e2b5535223bf2e5d5d20ce4748842809ab"
+    },
+    "pjpk_piramid_makanan": {
+      "file": "gambar/pjpk_piramid_makanan.webp",
+      "version": 1,
+      "size": 44666,
+      "sha256": "2b0c3cf881d7172117d2051a3b373169c0700b6dc7dcef46e11898f13f97ae9b"
+    },
     "sains_arah_bayang": {
       "file": "gambar/sains_arah_bayang.webp",
       "version": 1,
