@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-07",
   "files": {
     "agama/adab.json": {
       "version": 2,
@@ -270,6 +270,14 @@
       "count": 30,
       "lastId": "SJW-030",
       "sha256": "3dd5c2990825467060ec93e1ff60d5141d171b0beb5a9ef82b3a800763cd124d"
+    }
+  },
+  "images": {
+    "am_bunga_rafflesia": {
+      "file": "gambar/am_bunga_rafflesia.webp",
+      "version": 1,
+      "size": 118998,
+      "sha256": "b0ba1925c0597fd3e4897baf68d8f938070cf09d8a2050561a2a613c2e8f04ab"
     }
   }
 }
