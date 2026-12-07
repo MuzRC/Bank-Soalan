@@ -52,6 +52,7 @@ import com.muz.banksoalan.ui.screens.SubCategoryScreen
 import com.muz.banksoalan.ui.theme.BankSoalanTheme
 import kotlinx.coroutines.delay
 import java.io.File
+import com.muz.banksoalan.ui.screens.VectorGalleryScreen
 
 class MainActivity : ComponentActivity() {
     private lateinit var soundEngine: SoundEngine
@@ -182,6 +183,7 @@ fun BankSoalanApp(
     var selectedMainCategory by remember { mutableStateOf<MainCategory?>(null) }
     var selectedSubCategory by remember { mutableStateOf<SubCategory?>(null) }
     var showQuizSetup by remember { mutableStateOf(false) }
+    var showVectorGallery by remember { mutableStateOf(false) }
 
     var activeSessionConfig by remember { mutableStateOf<QuizSessionConfig?>(null) }
     var activeSessionQuestions by remember { mutableStateOf<List<QuizQuestion>>(emptyList()) }
@@ -388,27 +390,40 @@ fun BankSoalanApp(
                     }
                 }
             } else {
-                SettingsScreen(
-                    bgmEnabled = bgmEnabled,
-                    sfxEnabled = sfxEnabled,
-                    onToggleBgm = { enabled ->
-                        bgmEnabled = enabled
-                        soundEngine.bgmEnabled = enabled
-                    },
-                    onToggleSfx = { enabled ->
-                        sfxEnabled = enabled
-                        soundEngine.sfxEnabled = enabled
-                        if (enabled) soundEngine.playClick()
-                    },
-                    updateManager = updateManager,
-                    questionRepository = questionRepository,
-                    devSecurityManager = devSecurityManager,
-                    apkDownloadProgress = apkDownloadProgress,
-                    onStartApkDownload = onStartApkDownload,
-                    onInstallApk = onInstallApk,
-                    onPlayClick = { soundEngine.playClick() }
-                )
-            }
+                    if (showVectorGallery) {
+                        VectorGalleryScreen(
+                            onNavigateBack = { 
+                                soundEngine.playClick()
+                                showVectorGallery = false 
+                            }
+                        )
+                    } else {
+                        SettingsScreen(
+                            bgmEnabled = bgmEnabled,
+                            sfxEnabled = sfxEnabled,
+                            onToggleBgm = { enabled ->
+                                bgmEnabled = enabled
+                                soundEngine.bgmEnabled = enabled
+                            },
+                            onToggleSfx = { enabled ->
+                                sfxEnabled = enabled
+                                soundEngine.sfxEnabled = enabled
+                                if (enabled) soundEngine.playClick()
+                            },
+                            updateManager = updateManager,
+                            questionRepository = questionRepository,
+                            devSecurityManager = devSecurityManager,
+                            apkDownloadProgress = apkDownloadProgress,
+                            onStartApkDownload = onStartApkDownload,
+                            onInstallApk = onInstallApk,
+                            onPlayClick = { soundEngine.playClick() },
+                            onOpenVectorGallery = { 
+                                soundEngine.playClick()
+                                showVectorGallery = true 
+                            }
+                        )
+                    }
+                }
         }
     }
 }
