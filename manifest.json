@@ -339,6 +339,12 @@
       "size": 5096,
       "sha256": "561dbf14d52c6bb55c68eba3c0e1985526a4af16ba6cf924fc3f518b19dbcbaa"
     },
+    "rbt_jahitan_insang_pari": {
+      "file": "gambar/rbt_jahitan_insang_pari.webp",
+      "version": 1,
+      "size": 9296,
+      "sha256": "cb59a6a772416e80ff8fdb46e9ada72ee90b35a7ed3c98e6d64015ef2807abc2"
+    },
     "rbt_jahitan_jelujur": {
       "file": "gambar/rbt_jahitan_jelujur.webp",
       "version": 1,
@@ -405,6 +411,12 @@
       "size": 6946,
       "sha256": "896af9a1f87fa05a2b184d6b3877ebbc1d078ef0b59a392e59a614d39c66a0de"
     },
+    "sains_fasa_bulan": {
+      "file": "gambar/sains_fasa_bulan.webp",
+      "version": 1,
+      "size": 14296,
+      "sha256": "93675aaae68093cd9a8d5a49996179aaffefed6427f144938f96d53a6a7c09fe"
+    },
     "sains_fotosintesis": {
       "file": "gambar/sains_fotosintesis.webp",
       "version": 1,
@@ -464,6 +476,12 @@
       "version": 1,
       "size": 17920,
       "sha256": "d21651cc948532dff499e129c427093ac7596fc6cb8bde8c561caae82e96d91f"
+    },
+    "sains_pernafasan_haiwan": {
+      "file": "gambar/sains_pernafasan_haiwan.webp",
+      "version": 1,
+      "size": 19884,
+      "sha256": "74da7718a76c1f935b8a63ebb7a0b5962ef61f6249905d8b356de0c2a1b61656"
     },
     "sains_rangsangan_tumbuhan": {
       "file": "gambar/sains_rangsangan_tumbuhan.webp",
