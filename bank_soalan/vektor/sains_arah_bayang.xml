@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="240dp"
+    android:height="160dp"
+    android:viewportWidth="240"
+    android:viewportHeight="160">
+    <!-- Langit Biru Muda -->
+    <path android:fillColor="#E0F2FE" android:pathData="M12,0 L228,0 Q240,0 240,12 L240,148 Q240,160 228,160 L12,160 Q0,160 0,148 L0,12 Q0,0 12,0 Z"/>
+    
+    <!-- Tanah Rumput -->
+    <path android:fillColor="#4ADE80" android:pathData="M0,115 L240,115 L240,160 L0,160 Z"/>
+    <path android:fillColor="#22C55E" android:pathData="M0,115 Q60,110 120,115 T240,115 L240,160 L0,160 Z"/>
+
+    <!-- Bayang-bayang Tengah Hari (Matahari 2 di Atas -> Bayang paling pendek di pangkal pokok) -->
+    <path android:fillColor="#166534" android:fillAlpha="0.4" android:pathData="M112,120 L128,120 Q131,123 128,124 L112,124 Q109,123 112,120 Z"/>
+
+    <!-- Bayang-bayang Pagi (Matahari 1 di Timur/Kanan -> Bayang ke Barat/Kiri) -->
+    <path android:fillColor="#166534" android:fillAlpha="0.3" android:pathData="M120,115 L40,135 Q30,138 40,140 L120,125 Z"/>
+
+    <!-- Bayang-bayang Petang (Matahari 3 di Barat/Kiri -> Bayang ke Timur/Kanan) -->
+    <path android:fillColor="#166534" android:fillAlpha="0.2" android:pathData="M120,115 L200,135 Q210,138 200,140 L120,125 Z"/>
+
+    <!-- Pokok Tengah (Lebih cantik dan mesra kanak-kanak) -->
+    <!-- Batang Pokok -->
+    <path android:fillColor="#78350F" android:pathData="M114,80 L126,80 L128,120 L112,120 Z"/>
+    <path android:fillColor="#92400E" android:pathData="M114,80 L120,80 L120,120 L112,120 Z"/>
+    <!-- Daun Pokok -->
+    <path android:fillColor="#16A34A" android:pathData="M120,40 C145,40 155,60 145,80 C135,95 105,95 95,80 C85,60 95,40 120,40 Z"/>
+    <path android:fillColor="#15803D" android:pathData="M120,40 C145,40 155,60 145,80 C135,90 120,90 120,40 Z"/>
+
+    <!-- Matahari 1 (Timur - Kanan) -->
+    <path android:fillColor="#FBBF24" android:pathData="M200,45 A14,14 0 1,1 200,45.1 Z"/>
+    <path android:strokeColor="#F59E0B" android:strokeWidth="2" android:strokeLineCap="round" android:pathData="M200,26 L200,31 M200,59 L200,64 M181,45 L186,45 M214,45 L219,45 M186,31 L190,35 M210,55 L214,59 M186,59 L190,55 M210,35 L214,31"/>
+    
+    <!-- Matahari 2 (Tengah Hari - Atas) -->
+    <path android:fillColor="#FBBF24" android:pathData="M120,20 A12,12 0 1,1 120,20.1 Z"/>
+    <path android:strokeColor="#F59E0B" android:strokeWidth="2" android:strokeLineCap="round" android:pathData="M120,4 L120,8 M120,32 L120,36 M104,20 L108,20 M132,20 L136,20 M108,8 L111,11 M129,29 L132,32 M108,32 L111,29 M129,11 L132,8"/>
+
+    <!-- Matahari 3 (Barat - Kiri) -->
+    <path android:fillColor="#FBBF24" android:pathData="M40,45 A14,14 0 1,1 40,45.1 Z"/>
+    <path android:strokeColor="#F59E0B" android:strokeWidth="2" android:strokeLineCap="round" android:pathData="M40,26 L40,31 M40,59 L40,64 M21,45 L26,45 M54,45 L59,45 M26,31 L30,35 M50,55 L54,59 M26,59 L30,55 M50,35 L54,31"/>
+
+    <!-- Pancaran cahaya dari Matahari 1 ke pokok -->
+    <path android:strokeColor="#F59E0B" android:strokeWidth="1.5" android:strokeLineCap="round" android:pathData="M180,55 L172,59 M164,63 L156,67 M148,71 L140,75"/>
+    
+    <!-- Pancaran cahaya dari Matahari 3 ke pokok -->
+    <path android:strokeColor="#F59E0B" android:strokeWidth="1.5" android:strokeLineCap="round" android:pathData="M60,55 L68,59 M76,63 L84,67 M92,71 L100,75"/>
+
+    <!-- Nombor 1, 2, 3 di dalam Matahari (Putih dengan bayang hitam supaya jelas) -->
+    <path android:strokeColor="#B45309" android:strokeWidth="2" android:strokeLineCap="round" android:strokeLineJoin="round" android:fillColor="#00000000"
+        android:pathData="M200,41 L200,49 M198,43 L200,41
+                          M117,17 Q120,15 123,18 Q123,20 117,24 L123,24
+                          M37,41 L43,41 L40,45 Q43,45 43,48 Q40,50 37,48"/>
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="1.5" android:strokeLineCap="round" android:strokeLineJoin="round" android:fillColor="#00000000"
+        android:pathData="M200,41 L200,49 M198,43 L200,41
+                          M117,17 Q120,15 123,18 Q123,20 117,24 L123,24
+                          M37,41 L43,41 L40,45 Q43,45 43,48 Q40,50 37,48"/>
+
+    <!-- Label B (Barat) & T (Timur) - Papan Tanda Kecil -->
+    <path android:fillColor="#FDE047" android:pathData="M15,135 L35,135 L35,150 L15,150 Z"/>
+    <path android:fillColor="#FDE047" android:pathData="M205,135 L225,135 L225,150 L205,150 Z"/>
+    <path android:strokeColor="#92400E" android:strokeWidth="2" android:pathData="M25,150 L25,155 M215,150 L215,155"/>
+    <path android:strokeColor="#0F172A" android:strokeWidth="1.5" android:strokeLineCap="round" android:strokeLineJoin="round" android:fillColor="#00000000"
+        android:pathData="M20,138 L20,147 L25,147 Q28,145 25,142 L20,142 L24,142 Q27,139 24,138 Z
+                          M210,138 L220,138 M215,138 L215,147"/>
+</vector>
