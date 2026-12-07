@@ -383,9 +383,21 @@
     },
     "sains_bentuk_muka_bumi": {
       "file": "gambar/sains_bentuk_muka_bumi.webp",
+      "version": 2,
+      "size": 20244,
+      "sha256": "86b7947dfaf6539f92bf5288287f97c3bf075d9378cf356c89d37434942f42ba"
+    },
+    "sains_buruj_belantik": {
+      "file": "gambar/sains_buruj_belantik.webp",
       "version": 1,
-      "size": 73830,
-      "sha256": "a6ad69ee436df6d1016e362b7b71dbf7875750c3cad8a646957f3fb1f36f070d"
+      "size": 12122,
+      "sha256": "6a76b9a6156ffa4a77a208fea7f58c2786a6be0a5d5e2ec57c340f3395cbd072"
+    },
+    "sains_buruj_biduk": {
+      "file": "gambar/sains_buruj_biduk.webp",
+      "version": 1,
+      "size": 7632,
+      "sha256": "0b3e5608d8f7c98d8af57557828ac02cd2d4a65d57d3a91ac0829570ecb39b90"
     },
     "sains_gigi_haiwan": {
       "file": "gambar/sains_gigi_haiwan.webp",
