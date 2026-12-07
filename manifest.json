@@ -376,5 +376,78 @@
       "sha256": "114c1878d69066d058e9ea1e4bc84640ab57603240be4fbaf9d950fb1c8558d3"
     }
   },
-  "vectors": {}
+  "vectors": {
+    "sains_bahagian_tumbuhan": {
+      "file": "vektor/sains_bahagian_tumbuhan.xml",
+      "version": 1,
+      "size": 4553,
+      "sha256": "b005ac1f036656cc2e40ce1151541a6e79f27113af31a96cd80ede3a51f07995"
+    },
+    "sains_fotosintesis": {
+      "file": "vektor/sains_fotosintesis.xml",
+      "version": 1,
+      "size": 2916,
+      "sha256": "32ff201a06ac0bbabd2d2a60258276f35ddd977125b38eb00850eb564b533a32"
+    },
+    "sains_gigi_haiwan": {
+      "file": "vektor/sains_gigi_haiwan.xml",
+      "version": 1,
+      "size": 3872,
+      "sha256": "38a30326815c12b2cbcebd4c78e2efb81e49b0e09cffc9e0fa98491e9e8276d9"
+    },
+    "sains_jenis_akar": {
+      "file": "vektor/sains_jenis_akar.xml",
+      "version": 1,
+      "size": 2838,
+      "sha256": "9d6e935392d070af72d3634eca4ea0a65e7d64dbb328551c2e113d9ef8b20eab"
+    },
+    "sains_kitar_katak": {
+      "file": "vektor/sains_kitar_katak.xml",
+      "version": 1,
+      "size": 5112,
+      "sha256": "bfa12e532085702147603c3db730a0f416f2b42007fe40d25894fc2c9cd544e6"
+    },
+    "sains_kitar_rama_rama": {
+      "file": "vektor/sains_kitar_rama_rama.xml",
+      "version": 1,
+      "size": 5216,
+      "sha256": "68c3374fff62ea2cf208cecde681c943de018a8f110f8b30339b448e75149f31"
+    },
+    "sains_pencaran_biji_benih": {
+      "file": "vektor/sains_pencaran_biji_benih.xml",
+      "version": 1,
+      "size": 3929,
+      "sha256": "b0de59caa6c147a9728c5d30b794ebc2f5f868a055ce6542981c54737455b768"
+    },
+    "sains_pernafasan_haiwan": {
+      "file": "vektor/sains_pernafasan_haiwan.xml",
+      "version": 1,
+      "size": 3759,
+      "sha256": "ee1c9e6931a659c164f8ec5b0b132eb12c9d24ef4946a64e4c685053232c4332"
+    },
+    "sains_rangsangan_tumbuhan": {
+      "file": "vektor/sains_rangsangan_tumbuhan.xml",
+      "version": 1,
+      "size": 3463,
+      "sha256": "d1cbcefc71991ad440c47e62f62eef69f3c2991856ac638fe811c18f8b28b517"
+    },
+    "sains_rantai_makanan": {
+      "file": "vektor/sains_rantai_makanan.xml",
+      "version": 1,
+      "size": 4440,
+      "sha256": "ed832a2f1561be51da87055957a4de4b88b4d478918de054126e756b04b17b26"
+    },
+    "sains_simbiosis_hidupan": {
+      "file": "vektor/sains_simbiosis_hidupan.xml",
+      "version": 1,
+      "size": 3372,
+      "sha256": "b8e3f79956ad30b4f7b7844035d00e70ff86fe1a0c82033ef7440d8d946aee3c"
+    },
+    "sains_urat_daun": {
+      "file": "vektor/sains_urat_daun.xml",
+      "version": 1,
+      "size": 2855,
+      "sha256": "e900755ede3b15d48ff58c76248830de9f91a1b6209d198c3144f29714d14f02"
+    }
+  }
 }
