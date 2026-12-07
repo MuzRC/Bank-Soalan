@@ -1,10 +1,10 @@
 {
-  "versionCode": 119,
-  "versionName": "1.1.9",
-  "latestVersion": "1.1.9",
-  "apkUrl": "https://github.com/MuzRC/Bank-Soalan/releases/download/v1.1.9/BankSoalan-v1.1.9-signed.apk",
-  "downloadUrl": "https://github.com/MuzRC/Bank-Soalan/releases/download/v1.1.9/BankSoalan-v1.1.9-signed.apk",
-  "size": 2259597,
-  "releaseNotes": "- Pilihan jawapan kini lebih bijak dan rawak untuk setiap pusingan kuiz yang dimainkan.\n- Kemas kini paparan gambar soalan supaya lebih jelas, cantik, dan menarik untuk anak-anak.",
+  "versionCode": 125,
+  "versionName": "1.2.5",
+  "latestVersion": "1.2.5",
+  "apkUrl": "https://github.com/MuzRC/Bank-Soalan/releases/download/v1.2.5/BankSoalan-v1.2.5-signed.apk",
+  "downloadUrl": "https://github.com/MuzRC/Bank-Soalan/releases/download/v1.2.5/BankSoalan-v1.2.5-signed.apk",
+  "size": 2272980,
+  "releaseNotes": "- fix: betulkan escape string kotlin pada muat naik pukal\n- feat: tambah muat naik pukal vektor dan gambar di dev mode\n- feat: tambah 12 vektor soalan sains hidupan\n- docs: kemas kini PANDUAN_AI.md dengan panduan Smart Shuffle",
   "updatedAt": "2026-12-07"
 }
