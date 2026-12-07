@@ -417,6 +417,12 @@
       "size": 6946,
       "sha256": "896af9a1f87fa05a2b184d6b3877ebbc1d078ef0b59a392e59a614d39c66a0de"
     },
+    "sains_deria_mata": {
+      "file": "gambar/sains_deria_mata.webp",
+      "version": 1,
+      "size": 14414,
+      "sha256": "28a11a90d8a5e3d32a60c2fc4f9b147107a9013ac8d45b9d4f15fee3fa9ccf16"
+    },
     "sains_fasa_bulan": {
       "file": "gambar/sains_fasa_bulan.webp",
       "version": 1,
@@ -453,6 +459,12 @@
       "size": 31062,
       "sha256": "f514eabc85d0683b49caf2f14ba62f33a4bdebe59490bd61f69897f8bce34c74"
     },
+    "sains_jenis_gigi": {
+      "file": "gambar/sains_jenis_gigi.webp",
+      "version": 1,
+      "size": 14024,
+      "sha256": "0c42244deec198f8c7f3c06c3ae98fe510634a220e4a083fddac202a2db51a86"
+    },
     "sains_jenis_tanah": {
       "file": "gambar/sains_jenis_tanah.webp",
       "version": 2,
@@ -477,6 +489,12 @@
       "size": 19374,
       "sha256": "3bd795638f85389ab21d09d359a7a5bec7ca0dba879d699bb7dd76c1438b297f"
     },
+    "sains_organ_perkumuhan": {
+      "file": "gambar/sains_organ_perkumuhan.webp",
+      "version": 1,
+      "size": 13798,
+      "sha256": "7d892dde7ec1a1d816158883018addf2a67b2ad084ea8cc84ad6ed67a5cd37d1"
+    },
     "sains_pencaran_biji_benih": {
       "file": "gambar/sains_pencaran_biji_benih.webp",
       "version": 1,
@@ -488,6 +506,18 @@
       "version": 1,
       "size": 19884,
       "sha256": "74da7718a76c1f935b8a63ebb7a0b5962ef61f6249905d8b356de0c2a1b61656"
+    },
+    "sains_piramid_makanan": {
+      "file": "gambar/sains_piramid_makanan.webp",
+      "version": 1,
+      "size": 4922,
+      "sha256": "e0c4850eda7bd4dc9b883c4a468f13d81549ba2d72d0e8574dcb0f0d925fe56c"
+    },
+    "sains_rangka_manusia": {
+      "file": "gambar/sains_rangka_manusia.webp",
+      "version": 1,
+      "size": 10634,
+      "sha256": "09b85044ed6927ac4bc7e77e1233acfab920ddf4ad45f0c2dba8548ae268d692"
     },
     "sains_rangsangan_tumbuhan": {
       "file": "gambar/sains_rangsangan_tumbuhan.webp",
@@ -512,6 +542,18 @@
       "version": 1,
       "size": 22368,
       "sha256": "eaf1775ce73ca197feb4a409ef07c1e2bf072ab8e5950cc27f3977587409fdf8"
+    },
+    "sains_sistem_pencernaan": {
+      "file": "gambar/sains_sistem_pencernaan.webp",
+      "version": 1,
+      "size": 6782,
+      "sha256": "f96fa4377f91b08a71225b82375d783fe2b9902c4129507a0f8e6e7a27803d20"
+    },
+    "sains_sistem_peredaran_darah": {
+      "file": "gambar/sains_sistem_peredaran_darah.webp",
+      "version": 1,
+      "size": 7216,
+      "sha256": "38c4a3c20f2964a7de5a2d344e7d9bf860dece12e5379f2f61f0e81177e39041"
     },
     "sains_sistem_suria": {
       "file": "gambar/sains_sistem_suria.webp",
