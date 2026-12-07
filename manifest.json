@@ -495,6 +495,12 @@
       "size": 21160,
       "sha256": "c8f99ed9c2b8a7e6ab7b2762d55b92b3a888487169f2ebc4869fe63a071abda5"
     },
+    "sains_sistem_suria": {
+      "file": "gambar/sains_sistem_suria.webp",
+      "version": 1,
+      "size": 18182,
+      "sha256": "2cee0c45155031692e084597c318f4d048b5f95050bfd6a97b4829c611f70955"
+    },
     "sains_urat_daun": {
       "file": "gambar/sains_urat_daun.webp",
       "version": 1,
