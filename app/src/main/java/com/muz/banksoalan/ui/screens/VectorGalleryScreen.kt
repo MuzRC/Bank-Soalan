@@ -179,6 +179,9 @@ fun VectorGalleryScreen(
     var busyImageKey by remember { mutableStateOf<String?>(null) }
     var previewGroup by remember { mutableStateOf<ManagedImageGroup?>(null) }
     var resetConfirmKey by remember { mutableStateOf<String?>(null) }
+    var showPasteXmlDialog by remember { mutableStateOf(false) }
+    var pasteXmlContent by remember { mutableStateOf("") }
+    var targetPasteKey by remember { mutableStateOf<String?>(null) }
 
     // Keadaan Hantar ke GitHub (OTA) & Eksport ZIP
     var isPublishing by remember { mutableStateOf(false) }
@@ -753,6 +756,11 @@ fun VectorGalleryScreen(
                                     arrayOf("image/webp", "image/png", "image/jpeg", "image/*")
                                 )
                             },
+                            onPasteXmlClick = {
+                                targetPasteKey = group.imageKey
+                                pasteXmlContent = ""
+                                showPasteXmlDialog = true
+                            },
                             onDownloadXmlClick = {
                                 onPlayClick()
                                 busyImageKey = group.imageKey
@@ -1068,6 +1076,73 @@ fun VectorGalleryScreen(
         )
     }
 
+
+    // Dialog Tampal Kod XML
+    if (showPasteXmlDialog && targetPasteKey != null) {
+        AlertDialog(
+            onDismissRequest = { showPasteXmlDialog = false },
+            title = { Text("Tampal Kod Vektor XML", fontWeight = FontWeight.ExtraBold) },
+            text = {
+                Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                    Text(
+                        text = "Tampal keseluruhan teks Android Vector Drawable (<vector>...</vector>) bagi kunci '${targetPasteKey}'.",
+                        fontSize = 13.sp
+                    )
+                    OutlinedTextField(
+                        value = pasteXmlContent,
+                        onValueChange = { pasteXmlContent = it },
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .height(200.dp),
+                        placeholder = { Text("<?xml version=\"1.0\"...\n<vector>\n...", fontSize = 12.sp) },
+                        textStyle = androidx.compose.ui.text.TextStyle(
+                            fontFamily = FontFamily.Monospace,
+                            fontSize = 11.sp
+                        )
+                    )
+                }
+            },
+            confirmButton = {
+                Button(
+                    onClick = {
+                        showPasteXmlDialog = false
+                        val key = targetPasteKey!!
+                        busyImageKey = key
+                        scope.launch {
+                            val result = withContext(Dispatchers.IO) {
+                                questionImageRepository.saveDevVectorDraftXml(key, pasteXmlContent)
+                            }
+                            busyImageKey = null
+                            result.onSuccess { savedFile ->
+                                imageRefreshTick += 1
+                                Toast.makeText(
+                                    context,
+                                    "Vektor XML berjaya disimpan!",
+                                    Toast.LENGTH_SHORT
+                                ).show()
+                            }.onFailure { err ->
+                                Toast.makeText(
+                                    context,
+                                    err.message ?: "Ralat menyimpan Vektor XML.",
+                                    Toast.LENGTH_LONG
+                                ).show()
+                            }
+                        }
+                    },
+                    enabled = pasteXmlContent.isNotBlank(),
+                    colors = ButtonDefaults.buttonColors(containerColor = DeepSkyBlue)
+                ) {
+                    Text("Simpan Draf")
+                }
+            },
+            dismissButton = {
+                TextButton(onClick = { showPasteXmlDialog = false }) {
+                    Text("Batal")
+                }
+            }
+        )
+    }
+
     // Dialog Pengesahan Tetap Semula Draf Tempatan
     resetConfirmKey?.let { keyToReset ->
         AlertDialog(
@@ -1143,6 +1218,7 @@ private fun ManagedImageCard(
     isBusy: Boolean,
     onUploadVectorClick: () -> Unit,
     onUploadImageClick: () -> Unit,
+    onPasteXmlClick: () -> Unit,
     onDownloadXmlClick: () -> Unit,
     onPreviewClick: () -> Unit,
     onResetClick: () -> Unit
@@ -1379,7 +1455,29 @@ private fun ManagedImageCard(
                     )
                     Spacer(modifier = Modifier.width(5.dp))
                     Text(
-                        text = "Vektor (.xml)",
+                        text = "Vektor XML",
+                        fontSize = 12.sp,
+                        fontWeight = FontWeight.ExtraBold,
+                        maxLines = 1
+                    )
+                }
+                
+                Button(
+                    onClick = { onPlayClick(); onPasteXmlClick() },
+                    enabled = !isBusy,
+                    modifier = Modifier.weight(1f),
+                    shape = RoundedCornerShape(12.dp),
+                    contentPadding = PaddingValues(horizontal = 8.dp, vertical = 10.dp),
+                    colors = ButtonDefaults.buttonColors(containerColor = DeepSkyBlue)
+                ) {
+                    Icon(
+                        imageVector = Icons.Rounded.ContentCopy,
+                        contentDescription = null,
+                        modifier = Modifier.size(16.dp)
+                    )
+                    Spacer(modifier = Modifier.width(5.dp))
+                    Text(
+                        text = "Tampal",
                         fontSize = 12.sp,
                         fontWeight = FontWeight.ExtraBold,
                         maxLines = 1
@@ -1401,315 +1499,13 @@ private fun ManagedImageCard(
                     )
                     Spacer(modifier = Modifier.width(5.dp))
                     Text(
-                        text = "Gambar (WebP)",
+                        text = "WebP",
                         fontSize = 12.sp,
                         fontWeight = FontWeight.ExtraBold,
                         maxLines = 1
                     )
                 }
             }
-
-            // Baris Butang 2: Muat Turun XML | Pratonton | Tetap Semula
-            Row(
-                modifier = Modifier.fillMaxWidth(),
-                horizontalArrangement = Arrangement.spacedBy(8.dp)
-            ) {
-                OutlinedButton(
-                    onClick = onDownloadXmlClick,
-                    enabled = !isBusy,
-                    modifier = Modifier.weight(1.15f),
-                    shape = RoundedCornerShape(12.dp),
-                    contentPadding = PaddingValues(horizontal = 8.dp, vertical = 10.dp)
-                ) {
-                    Icon(
-                        imageVector = Icons.Rounded.Download,
-                        contentDescription = null,
-                        tint = DeepSkyBlue,
-                        modifier = Modifier.size(16.dp)
-                    )
-                    Spacer(modifier = Modifier.width(5.dp))
-                    Text(
-                        text = "Muat Turun XML",
-                        fontSize = 11.sp,
-                        fontWeight = FontWeight.Bold,
-                        maxLines = 1
-                    )
-                }
-
-                OutlinedButton(
-                    onClick = onPreviewClick,
-                    enabled = !isBusy && group.questions.isNotEmpty(),
-                    modifier = Modifier.weight(0.95f),
-                    shape = RoundedCornerShape(12.dp),
-                    contentPadding = PaddingValues(horizontal = 8.dp, vertical = 10.dp)
-                ) {
-                    Icon(
-                        imageVector = Icons.Rounded.Visibility,
-                        contentDescription = null,
-                        modifier = Modifier.size(16.dp)
-                    )
-                    Spacer(modifier = Modifier.width(4.dp))
-                    Text(
-                        text = "Pratonton",
-                        fontSize = 11.sp,
-                        fontWeight = FontWeight.Bold,
-                        maxLines = 1
-                    )
-                }
-
-                OutlinedButton(
-                    onClick = onResetClick,
-                    enabled = !isBusy && hasDraft,
-                    shape = RoundedCornerShape(12.dp),
-                    contentPadding = PaddingValues(horizontal = 10.dp, vertical = 10.dp)
-                ) {
-                    Icon(
-                        imageVector = Icons.Rounded.RestartAlt,
-                        contentDescription = "Tetap Semula Draf",
-                        tint = if (hasDraft) Color(0xFFD32F2F) else Color(0xFFB0BEC5),
-                        modifier = Modifier.size(18.dp)
-                    )
-                }
-            }
-        }
-    }
-}
-
-@Composable
-private fun QuizCardPreviewDialog(
-    group: ManagedImageGroup,
-    imageRepository: QuestionImageRepository,
-    refreshToken: Int,
-    onPlayClick: () -> Unit,
-    onDismiss: () -> Unit
-) {
-    if (group.questions.isEmpty()) {
-        onDismiss()
-        return
-    }
-
-    var currentIndex by remember(group.imageKey) { mutableIntStateOf(0) }
-    val safeIndex = currentIndex.coerceIn(0, group.questions.lastIndex)
-    val ref = group.questions[safeIndex]
-    val q = ref.question
-    val isRaster = remember(group.imageKey, refreshToken) {
-        imageRepository.hasRasterImage(group.imageKey)
-    }
-    val optionLabels = listOf("A", "B", "C", "D")
-
-    AlertDialog(
-        onDismissRequest = onDismiss,
-        title = {
-            Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
-                Text(
-                    text = "Pratonton Kad Kuiz",
-                    fontWeight = FontWeight.ExtraBold,
-                    fontSize = 17.sp
-                )
-                Text(
-                    text = "${ref.subCategory.emoji} ${ref.subCategory.title} • ${q.id}",
-                    fontSize = 12.sp,
-                    color = DeepSkyBlue,
-                    fontWeight = FontWeight.Bold
-                )
-            }
-        },
-        text = {
-            Column(
-                modifier = Modifier.verticalScroll(rememberScrollState()),
-                verticalArrangement = Arrangement.spacedBy(10.dp)
-            ) {
-                if (group.questions.size > 1) {
-                    Row(
-                        modifier = Modifier
-                            .fillMaxWidth()
-                            .clip(RoundedCornerShape(12.dp))
-                            .background(Color(0xFFF1F5F9))
-                            .padding(horizontal = 6.dp, vertical = 2.dp),
-                        horizontalArrangement = Arrangement.SpaceBetween,
-                        verticalAlignment = Alignment.CenterVertically
-                    ) {
-                        IconButton(
-                            onClick = {
-                                onPlayClick()
-                                currentIndex = if (safeIndex > 0) safeIndex - 1 else group.questions.lastIndex
-                            },
-                            modifier = Modifier.size(34.dp)
-                        ) {
-                            Icon(imageVector = Icons.Rounded.ChevronLeft, contentDescription = "Sebelumnya")
-                        }
-                        Text(
-                            text = "Soalan ${safeIndex + 1} / ${group.questions.size}",
-                            fontSize = 12.sp,
-                            fontWeight = FontWeight.ExtraBold,
-                            color = Color(0xFF334155)
-                        )
-                        IconButton(
-                            onClick = {
-                                onPlayClick()
-                                currentIndex = if (safeIndex < group.questions.lastIndex) safeIndex + 1 else 0
-                            },
-                            modifier = Modifier.size(34.dp)
-                        ) {
-                            Icon(imageVector = Icons.Rounded.ChevronRight, contentDescription = "Seterusnya")
-                        }
-                    }
-                }
-
-                // Kad Soalan (Meniru paparan sebenar QuizPlayScreen)
-                Column(
-                    modifier = Modifier
-                        .fillMaxWidth()
-                        .clip(RoundedCornerShape(18.dp))
-                        .background(Color.White)
-                        .border(1.dp, Color(0xFFE0E4EA), RoundedCornerShape(18.dp))
-                        .padding(14.dp),
-                    verticalArrangement = Arrangement.spacedBy(10.dp)
-                ) {
-                    Box(
-                        modifier = Modifier
-                            .clip(RoundedCornerShape(8.dp))
-                            .background(
-                                if (q.tahap == 1) MintGreen.copy(alpha = 0.16f)
-                                else SoftPurple.copy(alpha = 0.16f)
-                            )
-                            .padding(horizontal = 8.dp, vertical = 3.dp)
-                    ) {
-                        Text(
-                            text = if (q.tahap == 1) "Tahap 1 (Tahun 1–3)" else "Tahap 2 (Tahun 4–6)",
-                            fontSize = 11.sp,
-                            fontWeight = FontWeight.Bold,
-                            color = if (q.tahap == 1) MintGreen else SoftPurple
-                        )
-                    }
-
-                    Box(
-                        modifier = Modifier
-                            .fillMaxWidth()
-                            .clip(RoundedCornerShape(14.dp))
-                            .background(Color(0xFFF9F7F1))
-                            .border(1.5.dp, Color(0xFFE8E2D5), RoundedCornerShape(14.dp))
-                            .padding(
-                                vertical = if (isRaster) 6.dp else 12.dp,
-                                horizontal = if (isRaster) 6.dp else 10.dp
-                            ),
-                        contentAlignment = Alignment.Center
-                    ) {
-                        QuestionImageView(
-                            imageKey = group.imageKey,
-                            imageRepository = imageRepository,
-                            contentDescription = "Pratonton Rajah Soalan",
-                            modifier = Modifier
-                                .fillMaxWidth()
-                                .height(if (isRaster) 164.dp else 120.dp)
-                                .clip(RoundedCornerShape(10.dp)),
-                            contentScale = ContentScale.Fit,
-                            refreshToken = refreshToken
-                        )
-                    }
-
-                    Text(
-                        text = q.soalan,
-                        fontSize = 15.sp,
-                        fontWeight = FontWeight.ExtraBold,
-                        lineHeight = 22.sp,
-                        color = Color(0xFF1E293B)
-                    )
-                }
-
-                // Pilihan Jawapan (Jawapan betul ditanda hijau)
-                q.pilihan.forEachIndexed { idx, opt ->
-                    val isCorrect = idx == q.jawapanIndex
-                    Row(
-                        modifier = Modifier
-                            .fillMaxWidth()
-                            .clip(RoundedCornerShape(14.dp))
-                            .background(if (isCorrect) Color(0xFFE8F5E9) else Color.White)
-                            .border(
-                                width = 1.5.dp,
-                                color = if (isCorrect) Color(0xFF43A047) else Color(0xFFE0E0E0),
-                                shape = RoundedCornerShape(14.dp)
-                            )
-                            .padding(10.dp),
-                        verticalAlignment = Alignment.CenterVertically
-                    ) {
-                        Box(
-                            modifier = Modifier
-                                .size(28.dp)
-                                .clip(CircleShape)
-                                .background(if (isCorrect) Color(0xFF43A047) else SkyBlue),
-                            contentAlignment = Alignment.Center
-                        ) {
-                            Text(
-                                text = optionLabels.getOrElse(idx) { "${idx + 1}" },
-                                color = Color.White,
-                                fontWeight = FontWeight.ExtraBold,
-                                fontSize = 13.sp
-                            )
-                        }
-                        Spacer(modifier = Modifier.width(10.dp))
-                        Text(
-                            text = opt,
-                            fontSize = 13.sp,
-                            fontWeight = FontWeight.Bold,
-                            modifier = Modifier.weight(1f)
-                        )
-                        if (isCorrect) {
-                            Icon(
-                                imageVector = Icons.Rounded.CheckCircle,
-                                contentDescription = "Jawapan Betul",
-                                tint = Color(0xFF43A047),
-                                modifier = Modifier.size(18.dp)
-                            )
-                        }
-                    }
-                }
-
-                // Nota Ilmu
-                if (q.notaIlmu.isNotBlank()) {
-                    Column(
-                        modifier = Modifier
-                            .fillMaxWidth()
-                            .clip(RoundedCornerShape(14.dp))
-                            .background(Color(0xFFFFF8E1))
-                            .padding(12.dp),
-                        verticalArrangement = Arrangement.spacedBy(4.dp)
-                    ) {
-                        Row(verticalAlignment = Alignment.CenterVertically) {
-                            Icon(
-                                imageVector = Icons.Rounded.Lightbulb,
-                                contentDescription = null,
-                                tint = WarmOrange,
-                                modifier = Modifier.size(16.dp)
-                            )
-                            Spacer(modifier = Modifier.width(6.dp))
-                            Text(
-                                text = "Nota Ilmu",
-                                fontSize = 12.sp,
-                                fontWeight = FontWeight.ExtraBold,
-                                color = Color(0xFFE65100)
-                            )
-                        }
-                        Text(
-                            text = q.notaIlmu,
-                            fontSize = 12.sp,
-                            lineHeight = 18.sp,
-                            color = Color(0xFF37474F)
-                        )
-                    }
-                }
-            }
-        },
-        confirmButton = {
-            Button(
-                onClick = onDismiss,
-                shape = RoundedCornerShape(12.dp),
-                colors = ButtonDefaults.buttonColors(containerColor = DeepSkyBlue)
-            ) {
-                Text("Tutup")
-            }
-        }
-    )
 }
 
 private fun scanPicturedQuestions(
