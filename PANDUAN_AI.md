@@ -1,52 +1,56 @@
 # PANDUAN AI — Repositori Bank Soalan (`MuzRC/Bank-Soalan`)
 
-Fail ini ialah panduan rasmi untuk mana-mana AI yang membantu membangunkan aplikasi **Bank Soalan** atau menjana/mengemas kini bank soalan kuiz.
+Fail ini ialah panduan rasmi untuk mana-mana AI yang membantu membangunkan aplikasi **Bank Soalan** atau menjana serta mengemas kini bank soalan, gambar WebP, dan vektor XML kuiz.
 
 ---
 
 ## 1. Peraturan Wajib Untuk AI
 1. **JANGAN jana sebarang fail kod atau skrip tanpa arahan eksplisit daripada pengguna.** Bincang dahulu jika diminta atau jika ada perkara yang perlu disahkan.
-2. **Jangan ubah fail `manifest.json` secara manual.** GitHub Actions (`update-manifest.yml`) akan mengira versi, jumlah soalan, hash SHA-256, dan mengemas kini jadual folder dalam fail ini secara automatik setiap kali fail JSON di dalam `bank_soalan/` dikemas kini.
-3. **Semak zon Peta Folder Automatik di bawah** sebelum menjana soalan baharu supaya ID soalan tidak bertindih dan sambung terus dari ID terakhir.
+2. **Jangan ubah fail `manifest.json` secara manual.** GitHub Actions (`update-manifest.yml`) akan mengira versi, jumlah soalan, saiz fail, hash SHA-256 bagi bank soalan JSON (`files`), gambar WebP (`images`), serta vektor XML (`vectors`), dan mengemas kini jadual folder dalam fail ini secara automatik setiap kali fail di dalam `bank_soalan/` dikemas kini.
+3. **Semak zon Peta Folder Automatik di bawah** sebelum menjana soalan baharu supaya ID soalan tidak bertindih dan sambung terus daripada ID terakhir.
 4. **Piawaian Bahasa Melayu Rasmi DBP (Wajib):**
    - Semua soalan, pilihan jawapan, `nota_ilmu`, dan teks antara muka (UI) dalam Bahasa Melayu **WAJIB mematuhi ejaan rasmi Kamus Dewan (DBP) dan Tatabahasa Dewan** mengikut sukatan KSSR / KAFA Malaysia.
-   - **Dilarang** menggunakan dialek daerah, bahasa pasar, singkatan tidak rasmi (`cth:`, `dll.`, `yg`, `dgn`), kata lewah (`hanya ... sahaja`, `saling bantu-membantu`, `amat ... sekali`), atau kesilapan tatabahasa lazim (`adalah` di hadapan frasa nama — gunakan `ialah`; `oleh kerana` — gunakan `oleh sebab`).
-   - Patuhi ejaan rasmi DBP (contohnya: `aiskrim`, `sunah`, `reda`, `hari bulan`, `bandar raya`, `pesisiran`, `overhed`, `perlit`, `wang syiling`, `mi goreng`, `nanas`, `pensel`, `istirahat`, `kuih`).
-   - **Subjek English (CEFR Year 1–6):** Gunakan Bahasa Inggeris yang tepat serta `nota_ilmu` dwibahasa ringkas (penerangan English + terjemahan Bahasa Melayu rasmi dalam kurungan).
+   - **Dilarang** menggunakan dialek daerah, bahasa pasar, singkatan tidak rasmi (`cth:`, `cth.`, `dll.`, `yg`, `dgn`), kata lewah (`hanya ... sahaja`, `saling bantu-membantu`, `amat ... sekali`), atau kesilapan tatabahasa lazim (`adalah` di hadapan frasa nama — gunakan `ialah`; `oleh kerana` — gunakan `oleh sebab`).
+   - Patuhi ejaan rasmi DBP (contohnya: `aiskrim`, `sunah`, `reda`, `hari bulan`, `bandar raya`, `pesisiran`, `overhed`, `perlit`, `wang syiling`, `mi goreng`, `nanas`, `pensel`, `istirahat`, `kuih`, `kemas kini`, `mengemas kini`).
+   - **Subjek English (CEFR Year 1–6):** Gunakan Bahasa Inggeris yang tepat serta `nota_ilmu` dwibahasa ringkas (penerangan English bersama terjemahan Bahasa Melayu rasmi dalam kurungan).
    - **Subjek Bahasa Arab (KSSR & KAFA Tahun 1–6):** Semua perkataan dan ayat Arab **wajib berbaris penuh** (harakat/baris lengkap, contohnya `كِتَابٌ`, `مَدْرَسَةٌ`) bagi memudahkan murid sekolah rendah membaca, manakala `nota_ilmu` wajib menyertakan sebutan Rumi dan maksud Bahasa Melayu rasmi.
    - **Subjek Tahap 2 (RBT & Sejarah):** Gunakan `tahap: 2`. Wajib sertakan `nota_ilmu` yang pendek dan mendidik bagi setiap soalan.
-5. **R8 Minify & Shrink Resources Wajib Aktif:** Pastikan `isMinifyEnabled = true` dan `isShrinkResources = true` kekal aktif dalam `app/build.gradle.kts` serta tambah peraturan selamat dalam `app/proguard-rules.pro` jika menambah kelas model baharu.
-6. **Format Penghantaran (Wajib `.sh` dalam `.zip`):** Sediakan fail skrip `.sh` (berformat `base64` agar selamat di Termux) dan **bungkus ke dalam fail `.zip`** (contohnya: `update_soalan.zip`) supaya paparan chat kekal bersih tanpa kod panjang terpapar. Sertakan arahan Termux ringkas (masuk folder, `git pull`, `unzip -o`, jalankan skrip, `git push`).
+5. **R8 Minify & Shrink Resources Wajib Aktif:** Pastikan `isMinifyEnabled = true` dan `isShrinkResources = true` kekal aktif dalam `app/build.gradle.kts` (`minSdk = 24`, `compileSdk = 35`, `targetSdk = 35`), kekalkan seni bina ringan tanpa pustaka pihak ketiga yang tidak perlu, serta lindungi kelas model dan data melalui `app/proguard-rules.pro` (`com.muz.banksoalan.model.**` dan `com.muz.banksoalan.data.**`).
+6. **Format Penghantaran (Wajib `.sh` Tulen Bash + Base64 dalam `.zip`):**
+   - Sediakan fail skrip `.sh` berformat `base64` dan **bungkus ke dalam fail `.zip`** (contohnya: `update_soalan.zip`) supaya paparan sembang kekal bersih tanpa kod panjang terpapar.
+   - Semua skrip `.sh` yang dijalankan di Termux **wajib menggunakan `bash`, `base64`, `awk`, atau `sed` tulen** — **DILARANG bergantung pada `python3`** di dalam skrip Termux kerana `python3` tidak dipasang pada persekitaran Termux pengguna.
+   - Sertakan arahan Termux ringkas (masuk folder, `git pull --rebase`, `unzip -o`, jalankan skrip, padam skrip, `git push`).
 
 ---
 
-## 2. Aliran Kerja Termux Standard (Rujukan Untuk AI)
+## 2. Aliran Kerja Termux Standard & Automasi GitHub Actions
 Setiap kali menghantar fail `.zip` kemas kini (contohnya: `update_soalan.zip` yang mengandungi `update_soalan.sh`), sertakan arahan Termux mengikut turutan ini:
 
 ```bash
 cd ~/Bank-Soalan && git pull --rebase && unzip -o ~/storage/downloads/NAMA_FAIL.zip -d ~/Bank-Soalan && chmod +x NAMA_SKRIP.sh && bash NAMA_SKRIP.sh && rm -f NAMA_SKRIP.sh && git add . && git commit -m "kemaskini: penerangan ringkas" && git push origin main
 ```
 
-Nota Workflow:
-- **Tambah soalan sahaja** (ubah fail di `bank_soalan/**/*.json`): Hanya mencetuskan **Auto Kemaskini Manifest & Panduan AI** (`update-manifest.yml`) tanpa membina semula APK. Pengguna sedia ada boleh tarik soalan baharu melalui butang **Semak Kemaskini Manual** di Tab 2 (OTA Sync).
-- **Tambah kategori/sub-kategori baharu, gambar vektor baharu, atau ubah kod aplikasi** (`app/`, `build.gradle.kts`, dll.): Mencetuskan **Build Bank Soalan Release APK** (`build-apk.yml`) secara automatik.
-- Untuk trigger manual dari GitHub CLI (jika perlu): `gh workflow run build-apk.yml`
+Nota Workflow GitHub Actions:
+- **Kemas kini kandungan OTA sahaja** (`bank_soalan/**/*.json`, `bank_soalan/gambar/*.webp`, atau `bank_soalan/vektor/*.xml`): Mencetuskan **Auto Kemaskini Manifest & Panduan AI** (`update-manifest.yml`) secara beratur (`concurrency: update-manifest-sync`, lengkap `git pull --rebase`) **tanpa membina semula APK** (kerana `build-apk.yml` mengabaikan `bank_soalan/**`). Pengguna sedia ada boleh menarik soalan, gambar WebP, dan vektor XML baharu melalui butang **Semak Kemas Kini Manual** di Tab 2.
+- **Kemas kini kod aplikasi atau aset drawable** (`app/`, `build.gradle.kts`, dan sebagainya): Mencetuskan **Build Bank Soalan Release APK** (`build-apk.yml`) secara automatik. Pada langkah `6a`, workflow menyalin semua fail `bank_soalan/gambar/*.webp` ke `app/src/main/assets/gambar_soalan/` serta `bank_soalan/vektor/*.xml` ke `app/src/main/assets/vektor_soalan/` supaya pemasangan APK baharu tersedia secara luar talian sepenuhnya.
+- Untuk pencetus manual daripada GitHub CLI (jika perlu): `gh workflow run build-apk.yml`
 
 ---
 
-## 3. Cara Menambah Sub-Kategori, Pencapaian & Gambar Vektor Baharu
+## 3. Cara Menambah Sub-Kategori, Pencapaian & Rajah Baharu
 Jika pengguna meminta menambah sub-kategori atau kategori utama baharu:
 1. Cipta fail JSON baharu di **kedua-dua lokasi**: `bank_soalan/<kategori>/<sub_kategori>.json` **dan** `app/src/main/assets/bank_soalan/<kategori>/<sub_kategori>.json`.
-2. Daftarkan `SubCategory` (atau `MainCategory`) baharu dalam `app/src/main/java/com/muz/banksoalan/model/CategoryModels.kt`. Pastikan `SubCategory.id` adalah unik merentas seluruh aplikasi (contohnya: gunakan `tatabahasa_arab` agar tidak bertindih dengan `tatabahasa` Bahasa Melayu).
+2. Daftarkan `SubCategory` (atau `MainCategory`) baharu dalam `app/src/main/java/com/muz/banksoalan/model/CategoryModels.kt`. Pastikan `SubCategory.id` unik merentas seluruh aplikasi (contohnya: gunakan `tatabahasa_arab` agar tidak bertindih dengan `tatabahasa` Bahasa Melayu).
 3. Tambah senarai `AchievementDef` dalam `app/src/main/java/com/muz/banksoalan/model/ProfileModels.kt`:
    - **5 Pencapaian Sub-Topik** (`isLongTerm = false`) bagi setiap sub-kategori baharu.
-   - **6 Pencapaian Jangka Masa Panjang** (`isLongTerm = true`, `mainCategoryId = "<id>"`) bagi setiap kategori utama baharu: **100 Betul** (berasingan), **500 Betul** (berasingan), **15 Sesi**, **15 Streak**, **5× Skor Penuh 100%**, dan **Pakar Semua Sub-Topik** (≥30 betul bagi setiap sub-topik). Semua pencapaian kekal terkunci **sekali claim sahaja** per profil.
-4. Dev Menu (`SettingsScreen.kt`) akan memaparkan sub-kategori baharu secara automatik daripada `CategoryCatalog`.
+   - **6 Pencapaian Jangka Masa Panjang** (`isLongTerm = true`, `mainCategoryId = "<id>"`) bagi setiap kategori utama baharu: **100 Betul** (berasingan), **500 Betul** (berasingan), **15 Sesi**, **15 Streak**, **5× Skor Penuh 100%**, dan **Pakar Semua Sub-Topik** (sekurang-kurangnya 30 betul bagi setiap sub-topik). Semua pencapaian kekal terkunci **sekali tuntutan per profil**.
+4. Dev Menu (`SettingsScreen.kt`) dan Pengurus Gambar Soalan (`VectorGalleryScreen.kt`) akan mengesan sub-kategori serta soalan bergambar baharu secara automatik daripada `CategoryCatalog`.
 
-Jika soalan memerlukan **gambar vektor** (medan pilihan `"gambar"` dalam JSON):
+Jika soalan memerlukan **kunci rajah/gambar baharu** (medan pilihan `"gambar"` dalam JSON):
 1. Lukis Android Vector Drawable XML baharu di `app/src/main/res/drawable/q_<kunci>.xml`.
 2. Daftarkan pemetaan statik `"<kunci>" -> R.drawable.q_<kunci>` dalam `app/src/main/java/com/muz/banksoalan/ui/components/QuestionVectorArt.kt` supaya **kebal daripada R8 `isShrinkResources = true`**.
 3. Gunakan `"gambar": "<kunci>"` dalam objek soalan JSON.
+4. Untuk menaik taraf rajah sedia ada tanpa membina semula APK, gunakan aliran **OTA Vektor XML / Gambar WebP** seperti yang dihuraikan dalam Bahagian 5 di bawah.
 
 ---
 
@@ -84,7 +88,7 @@ Kod awalan ID standard (11 Kategori Utama, 45 Sub-Kategori):
 - **Kategori PSV & Muzik (`psv/`):** `PSW` (warna), `PSK` (kraf), `PSM` (media), `PSZ` (muzik).
 - **Kategori Pengetahuan Am & IQ (`am_iq/`):** `PAM` (malaysia), `PAD` (dunia), `PAL` (logik), `PAF` (fakta).
 
-Kunci gambar vektor tersedia dalam `QuestionVectorArt.kt` (44 vektor):
+Kunci rajah vektor tersedia dalam `QuestionVectorArt.kt` (56 vektor):
 - **RBT Keselamatan Bengkel:** `rbt_mudah_terbakar`, `rbt_beracun`, `rbt_voltan_tinggi`, `rbt_pemadam_api`
 - **RBT Mata Jahitan Asas:** `rbt_jahitan_jelujur`, `rbt_jahitan_kia`, `rbt_jahitan_insang_pari`
 - **RBT Simbol Carta Alir:** `rbt_carta_terminal`, `rbt_carta_proses`, `rbt_carta_pilihan`
@@ -93,33 +97,57 @@ Kunci gambar vektor tersedia dalam `QuestionVectorArt.kt` (44 vektor):
 - **PJPK Pemakanan & Keselamatan:** `pjpk_piramid_makanan`, `pjpk_pinggan_sihat`, `pjpk_lintasan_belang`, `pjpk_dilarang_berenang`, `pjpk_peti_cemas`, `pjpk_larangan_merokok`
 - **PSV & Muzik:** `psv_roda_warna`, `psv_garisan_beralun`, `psv_garisan_zig_zag`, `psv_anyaman_kelarai`, `psv_not_semibrif`, `psv_not_minim`, `psv_not_krocet`, `psv_not_kuaver`
 - **Pengetahuan Am & IQ:** `am_bendera_sabah`, `am_bendera_sarawak`, `am_menara_petronas`, `am_bunga_rafflesia`, `am_pola_bentuk`, `am_pola_putaran`, `am_pola_bilangan`, `am_pola_warna`
+- **Sains (Bumi & Angkasa):** `sains_sistem_suria`, `sains_bentuk_muka_bumi`, `sains_jenis_tanah`, `sains_kitaran_air`, `sains_arah_bayang`, `sains_siang_malam`, `sains_fasa_bulan`, `sains_gerhana_bulan`, `sains_gerhana_matahari`, `sains_buruj_biduk`, `sains_buruj_pari`, `sains_buruj_belantik`
 
 Syarat medan:
 - `tahap`: `1` (Tahun 1–3) atau `2` (Tahun 4–6).
-- `gambar`: Pilihan (boleh digugurkan jika soalan berasaskan teks sahaja).
+- `gambar`: Pilihan (boleh digugurkan jika soalan berasaskan teks semata-mata).
 - `pilihan`: Tepat 3 atau 4 pilihan jawapan.
 - `jawapan_index`: Indeks berasaskan 0 (`0` = A, `1` = B, `2` = C, `3` = D).
 
 ---
 
-### Sistem Gambar WebP & Vektor XML OTA (`bank_soalan/gambar/` & `bank_soalan/vektor/`)
-- **Keutamaan baiki vektor dahulu:** Apabila menaik taraf rajah soalan, cuba baiki fail Android Vector Drawable XML terlebih dahulu supaya saiz fail kekal kecil (beberapa KB). Jika subjek terlalu kompleks atau realistik, gantikan dengan gambar WebP.
-- **4 Lapisan Keutamaan Pemuatan Media:**
-  1. **Draf Tempatan Dev Mode:** `filesDir/dev_images/<kunci>.webp` atau `filesDir/dev_vectors/<kunci>.xml` (saling eksklusif per kunci).
-  2. **Kemas Kini OTA Rasmi:** `filesDir/ota_images/<kunci>.webp` atau `filesDir/ota_vectors/<kunci>.xml` (disegerakkan melalui `manifest.json` di Tab 2 tanpa membina semula APK).
-  3. **Aset Terbenam dalam APK:** `app/src/main/assets/gambar_soalan/` dan `app/src/main/assets/vektor_soalan/` (disalin secara automatik oleh `build-apk.yml` daripada `bank_soalan/gambar/` dan `bank_soalan/vektor/`).
-  4. **Vektor Asal Drawable:** `app/src/main/res/drawable/q_<kunci>.xml` melalui pemetaan statik `QuestionVectorArt.kt`.
-- **Piawaian Vektor XML Masa Nyata (`VectorXmlRenderer.kt`):**
-  - Mesti menggunakan tag akar `<vector>` dengan `android:viewportWidth` dan `android:viewportHeight` melebihi 0.
-  - Menyokong `<group>` (putaran, skala, anjakan), `<clip-path>`, `<path>`, `fillType`, serta gradien `linear`, `radial`, dan `sweep` melalui `<aapt:attr>`.
-  - Panjang `pathData` wajib di bawah 32,766 aksara (had AAPT2) dan kod warna wajib menggunakan format heksadesimal (`#RGB`, `#ARGB`, `#RRGGBB`, `#AARRGGBB`) tanpa rujukan `@color/`.
-- **Automasi Manifest & Skrip Termux:**
-  - Setiap kemas kini fail dalam `bank_soalan/gambar/*.webp` atau `bank_soalan/vektor/*.xml` akan mencetuskan `update-manifest.yml` untuk mengemas kini bahagian `"images"` dan `"vectors"` dalam `manifest.json` secara automatik tanpa mencetuskan `build-apk.yml`.
-  - Semua skrip `.sh` penghantaran untuk Termux **wajib menggunakan `bash` dan `base64` tulen** (dilarang bergantung kepada `python3` di dalam skrip Termux).
+## 5. Sistem Pengurusan Media Soalan (Vektor XML & Gambar WebP OTA)
+
+### Prinsip Keutamaan Media
+- **Utamakan baiki vektor dahulu:** Apabila menaik taraf rajah soalan, muat turun fail XML asal terlebih dahulu dan cuba baiki fail Android Vector Drawable XML supaya saiz fail kekal ringan (beberapa KB). Gantikan dengan gambar WebP apabila subjek terlalu kompleks atau memerlukan imej fotorealistik.
+
+### Seni Bina 4 Lapisan Pemuatan (`QuestionImageRepository.kt` & `QuestionImageView.kt`)
+Semua skrin (`QuizPlayScreen.kt` dan `VectorGalleryScreen.kt`) memaparkan rajah melalui komponen tunggal `QuestionImageView` dengan keutamaan berikut (dilengkapi `LruCache` 16 MB bagi kelancaran tatalan):
+1. **Lapisan 1 — Draf Tempatan Dev Mode:** `filesDir/dev_images/<kunci>.webp` atau `filesDir/dev_vectors/<kunci>.xml`. Kedua-duanya saling eksklusif per kunci; memuat naik draf jenis baharu akan memadam draf jenis berlawanan bagi kunci yang sama.
+2. **Lapisan 2 — Kemas Kini OTA Rasmi:** `filesDir/ota_images/<kunci>.webp` atau `filesDir/ota_vectors/<kunci>.xml`. Disegerakkan melalui `UpdateManager.kt` daripada bahagian `"images"` dan `"vectors"` dalam `manifest.json` berasaskan hash SHA-256, termasuk pembersihan automatik fail OTA lama yang dikeluarkan daripada manifest.
+3. **Lapisan 3 — Aset Terbenam dalam APK:** `app/src/main/assets/gambar_soalan/<kunci>.webp` dan `app/src/main/assets/vektor_soalan/<kunci>.xml` (disalin secara automatik oleh `build-apk.yml`).
+4. **Lapisan 4 — Vektor Asal Drawable:** `app/src/main/res/drawable/q_<kunci>.xml` melalui `QuestionVectorArt.kt`.
+
+*(Nota paparan kuiz: `QuizPlayScreen.kt` melaraskan tinggi kotak rajah secara automatik — `172dp` untuk gambar WebP dan `126dp` untuk vektor XML.)*
+
+### Enjin Pemprosesan Gambar WebP & Vektor XML Masa Nyata
+- **Pemprosesan Gambar (`QuestionImageRepository.kt`):**
+  - Menerima fail `.webp`, `.png`, dan `.jpg` daripada pemilih fail Android.
+  - Menyalin aliran `Uri` sekali ke fail sementara dalam `cacheDir` (mengelakkan sekatan aliran berganda penyedia fail Android serta ralat `inJustDecodeBounds`), membetulkan orientasi EXIF, mengecilkan lebar maksimum kepada `720px`, memampatkan ke format WebP kualiti `82%` (`WEBP_LOSSY` pada Android 11+, `WEBP` pada Android 7–10), dan memadam fail sementara dalam blok `finally`.
+- **Penghurai & Pelukis Vektor XML (`VectorXmlRenderer.kt`):**
+  - Menghurai dan melukis fail Android Vector Drawable XML teks biasa pada masa jalan menggunakan `XmlPullParser` dan `androidx.core.graphics.PathParser` tanpa pustaka luar.
+  - Menyokong `<vector>`, `<group>` (putaran, skala, anjakan), `<clip-path>`, `<path>`, `fillType`, serta gradien `linear`, `radial`, dan `sweep` melalui `<aapt:attr>`.
+  - Menjalankan semakan keselamatan sebelum simpan: tag akar `<vector>`, `viewportWidth` dan `viewportHeight` melebihi 0, saiz fail maksimum `512 KB`, panjang `pathData` di bawah had AAPT2 (`32,766` aksara), serta warna heksadesimal sah (`#RGB`, `#ARGB`, `#RRGGBB`, `#AARRGGBB`; tanpa rujukan `@color/`).
+
+### Mod Pembangun: Pengurus Gambar Soalan (`VectorGalleryScreen.kt` & `SettingsScreen.kt`)
+- **Imbasan Automatik Soalan Bergambar:** Mengimbas semua fail bank soalan JSON secara latar belakang (`Dispatchers.IO`) dan menghimpunkan semua soalan yang mempunyai medan `"gambar"` mengikut kunci gambar (`imageKey`), berserta carian pantas (kunci, ID soalan, atau teks soalan), penapis status (`Semua`, `Ada Draf`, `OTA / Rasmi`, `Vektor Asal`), dan penapis kategori.
+- **Lencana Status & Kawalan Pada Setiap Kad:**
+  - Memaparkan status semasa (`Draf Vektor`, `Draf WebP`, `Vektor OTA`, `WebP OTA`, `Vektor Terbenam`, `WebP Terbenam`, atau `Vektor Asal`) berserta saiz fail dan senarai soalan berkaitan.
+  - **Baris Butang 1 (Muat Naik):** `Vektor (.xml)` dan `Gambar (WebP)`.
+  - **Baris Butang 2 (Tindakan):** `Muat Turun XML` (menarik teks XML bersih daripada draf/OTA tempatan atau mentah daripada GitHub `bank_soalan/vektor/<kunci>.xml` / `app/src/main/res/drawable/q_<kunci>.xml`, bukan binari APK), `Pratonton` (dialog kad kuiz sebenar lengkap jawapan betul, nota ilmu, dan penukar soalan), serta `Tetap Semula` (padam draf tempatan).
+- **Kotak Kemas Kini Terakhir (`SettingsScreen.kt`):** Memaparkan ringkasan segerakan lengkap meliputi bilangan fail sub-topik, jumlah soalan, gambar WebP, dan vektor OTA.
+
+### Penerbitan Kemas Kini Akhir ke Pengguna & Keselamatan Token (`DevSecurityManager.kt` & `GitHubImagePublisher.kt`)
+- **Penyimpanan Token GitHub (PAT) Tersulit:**
+  - Token disimpan secara tempatan pada peranti pembangun melalui penyulitan **AES-256-GCM (Android Keystore)** di sebalik kunci PIN Dev (`SettingsScreen.kt` menyediakan butang **Simpan**, **Uji**, dan **Padam**).
+  - Gunakan **Fine-grained Personal Access Token (PAT)** yang dikunci khusus kepada repositori `MuzRC/Bank-Soalan` dengan kebenaran **Contents (Read and write)** dan **Metadata (Read-only)**. **Dilarang keras** meletakkan token di dalam kod sumber atau repositori GitHub.
+- **Hantar Terus ke GitHub (OTA):** `GitHubImagePublisher.publishAllDraftMedia()` memuat naik draf WebP ke `bank_soalan/gambar/<kunci>.webp` dan draf vektor ke `bank_soalan/vektor/<kunci>.xml` melalui GitHub Contents API, memadam fail jenis berlawanan di GitHub secara automatik jika pembangun menukar jenis media bagi kunci yang sama, serta memindahkan draf ke storan OTA rasmi selepas berjaya.
+- **Sandaran Eksport ZIP:** `exportAllDraftsToZip()` membungkus semua draf tempatan ke dalam `media_soalan_ota.zip` (dengan struktur folder `bank_soalan/gambar/` dan `bank_soalan/vektor/`) berserta arahan Termux sedia disalin jika mahu menerbitkan kemas kini secara manual tanpa PAT.
 
 ---
 
-## 5. Peta Folder & Status Bank Soalan (Dikemas Kini Automatik oleh GitHub Actions)
+## 6. Peta Folder & Status Bank Soalan (Dikemas Kini Automatik oleh GitHub Actions)
 
 <!-- AUTO_FOLDER_MAP_START -->
 | Laluan Fail | Kategori | Sub-Kategori | Versi | Jumlah Soalan | ID Terakhir |
