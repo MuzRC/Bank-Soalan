@@ -357,6 +357,18 @@
       "size": 43512,
       "sha256": "827a08a4a8e338c2f85be99921d3b8c240228a5814c9d8ce058d42705bd0402b"
     },
+    "sains_kitar_rama_rama": {
+      "file": "gambar/sains_kitar_rama_rama.webp",
+      "version": 1,
+      "size": 15692,
+      "sha256": "f4a91a36f6c303b0b971ef9f3dfe6bf2debc82658068a244ba621ebd1195db34"
+    },
+    "sains_urat_daun": {
+      "file": "gambar/sains_urat_daun.webp",
+      "version": 1,
+      "size": 20052,
+      "sha256": "d9f1d231025919ff6ce838e95467f112dd55502f5f209b799618a40fa0b36061"
+    },
     "sej_a_famosa": {
       "file": "gambar/sej_a_famosa.webp",
       "version": 1,
@@ -407,18 +419,6 @@
       "size": 2916,
       "sha256": "32ff201a06ac0bbabd2d2a60258276f35ddd977125b38eb00850eb564b533a32"
     },
-    "sains_kitar_katak": {
-      "file": "vektor/sains_kitar_katak.xml",
-      "version": 1,
-      "size": 5112,
-      "sha256": "bfa12e532085702147603c3db730a0f416f2b42007fe40d25894fc2c9cd544e6"
-    },
-    "sains_kitar_rama_rama": {
-      "file": "vektor/sains_kitar_rama_rama.xml",
-      "version": 1,
-      "size": 5216,
-      "sha256": "68c3374fff62ea2cf208cecde681c943de018a8f110f8b30339b448e75149f31"
-    },
     "sains_pencaran_biji_benih": {
       "file": "vektor/sains_pencaran_biji_benih.xml",
       "version": 1,
@@ -448,12 +448,6 @@
       "version": 1,
       "size": 3372,
       "sha256": "b8e3f79956ad30b4f7b7844035d00e70ff86fe1a0c82033ef7440d8d946aee3c"
-    },
-    "sains_urat_daun": {
-      "file": "vektor/sains_urat_daun.xml",
-      "version": 1,
-      "size": 2855,
-      "sha256": "e900755ede3b15d48ff58c76248830de9f91a1b6209d198c3144f29714d14f02"
     }
   }
 }
