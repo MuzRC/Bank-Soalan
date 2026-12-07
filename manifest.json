@@ -489,6 +489,12 @@
       "size": 21318,
       "sha256": "d7c423a95ac22dc3f6d8e6b95891bacf43e3bf2d9d06e0cb8c6d78a4dba4a090"
     },
+    "sains_siang_malam": {
+      "file": "gambar/sains_siang_malam.webp",
+      "version": 1,
+      "size": 21160,
+      "sha256": "c8f99ed9c2b8a7e6ab7b2762d55b92b3a888487169f2ebc4869fe63a071abda5"
+    },
     "sains_urat_daun": {
       "file": "gambar/sains_urat_daun.webp",
       "version": 1,
@@ -539,12 +545,6 @@
     }
   },
   "vectors": {
-    "sains_pernafasan_haiwan": {
-      "file": "vektor/sains_pernafasan_haiwan.xml",
-      "version": 1,
-      "size": 3759,
-      "sha256": "ee1c9e6931a659c164f8ec5b0b132eb12c9d24ef4946a64e4c685053232c4332"
-    },
     "sains_rantai_makanan": {
       "file": "vektor/sains_rantai_makanan.xml",
       "version": 1,
