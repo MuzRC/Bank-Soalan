@@ -339,6 +339,18 @@
       "size": 18134,
       "sha256": "db83b74ae7b28b9ad7fac255b422c25ff64b232add4e380ef010c46e7ecc103a"
     },
+    "sej_batu_bersurat": {
+      "file": "gambar/sej_batu_bersurat.webp",
+      "version": 1,
+      "size": 66030,
+      "sha256": "8a6fdd9d64281c17254eb45d1156b5f12015f01bcde25637bdf4d13fd93add83"
+    },
+    "sej_jalur_gemilang": {
+      "file": "gambar/sej_jalur_gemilang.webp",
+      "version": 1,
+      "size": 3774,
+      "sha256": "c9940023a5dc78bec5092739dbef5da32fa00fb06bfb09267497e2f2e8ae0480"
+    },
     "sej_keris": {
       "file": "gambar/sej_keris.webp",
       "version": 1,
