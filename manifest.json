@@ -339,11 +339,41 @@
       "size": 5096,
       "sha256": "561dbf14d52c6bb55c68eba3c0e1985526a4af16ba6cf924fc3f518b19dbcbaa"
     },
+    "rbt_jahitan_jelujur": {
+      "file": "gambar/rbt_jahitan_jelujur.webp",
+      "version": 1,
+      "size": 9986,
+      "sha256": "fe33fa62e54d2e93c8755ca1fb31112cf2e55bb5d6d90d08d3078ead7465d506"
+    },
+    "rbt_jahitan_kia": {
+      "file": "gambar/rbt_jahitan_kia.webp",
+      "version": 1,
+      "size": 12010,
+      "sha256": "90829393c9f9760aed2dc7355cf9d56917349189a1b81e1e854a7c46f720cf4c"
+    },
+    "rbt_mudah_terbakar": {
+      "file": "gambar/rbt_mudah_terbakar.webp",
+      "version": 1,
+      "size": 16534,
+      "sha256": "a2f8bea5444aac4c014e05058ae161b358eff8afc26e7ff947a9fccc08ef75bc"
+    },
+    "rbt_pemadam_api": {
+      "file": "gambar/rbt_pemadam_api.webp",
+      "version": 1,
+      "size": 6706,
+      "sha256": "e7e8c729ccc4d5e198c60de3aedb041ee36d54e36eb62a1f9f13da36ca8613aa"
+    },
+    "rbt_voltan_tinggi": {
+      "file": "gambar/rbt_voltan_tinggi.webp",
+      "version": 1,
+      "size": 12680,
+      "sha256": "5d780aeeb9b5eaaa3f652821fcb50a83b08bfc84c408a0c7cb05a8751d13d5af"
+    },
     "sains_arah_bayang": {
       "file": "gambar/sains_arah_bayang.webp",
-      "version": 1,
-      "size": 52378,
-      "sha256": "26fc9982b22606e5212372c5ec4213a7706aae0a9c97672dc37403627ff32dd4"
+      "version": 2,
+      "size": 18606,
+      "sha256": "ac42d988030b57a5905a9d737e10e6fce59381c9b815312862a4a61ce55d7502"
     },
     "sains_bahagian_tumbuhan": {
       "file": "gambar/sains_bahagian_tumbuhan.webp",
