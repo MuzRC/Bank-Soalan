@@ -757,6 +757,7 @@ fun VectorGalleryScreen(
                                 )
                             },
                             onPasteXmlClick = {
+                                onPlayClick()
                                 targetPasteKey = group.imageKey
                                 pasteXmlContent = ""
                                 showPasteXmlDialog = true
@@ -1463,7 +1464,7 @@ private fun ManagedImageCard(
                 }
                 
                 Button(
-                    onClick = { onPlayClick(); onPasteXmlClick() },
+                    onClick = onPasteXmlClick,
                     enabled = !isBusy,
                     modifier = Modifier.weight(1f),
                     shape = RoundedCornerShape(12.dp),
@@ -1876,4 +1877,3 @@ private fun inferMainCategoryFromKey(
         else -> null
     }
 }
-// Pembaikan Akhir Dialog XML
