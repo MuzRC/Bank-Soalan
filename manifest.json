@@ -315,6 +315,30 @@
       "size": 44666,
       "sha256": "2b0c3cf881d7172117d2051a3b373169c0700b6dc7dcef46e11898f13f97ae9b"
     },
+    "rbt_beracun": {
+      "file": "gambar/rbt_beracun.webp",
+      "version": 1,
+      "size": 18228,
+      "sha256": "13671dcff2ff71ec556dd85c07523d753ab5bfd7622a8ad7b88029356b53d7a5"
+    },
+    "rbt_carta_pilihan": {
+      "file": "gambar/rbt_carta_pilihan.webp",
+      "version": 1,
+      "size": 6054,
+      "sha256": "e469a8286443d7a38a3bd8ced39578dff2579cbce7fe5ffc66d72de22f71fc92"
+    },
+    "rbt_carta_proses": {
+      "file": "gambar/rbt_carta_proses.webp",
+      "version": 1,
+      "size": 2224,
+      "sha256": "7f50e756d985a23b3044e22f84b1cb5687279d61f8a476a32f1061fc35dab630"
+    },
+    "rbt_carta_terminal": {
+      "file": "gambar/rbt_carta_terminal.webp",
+      "version": 1,
+      "size": 5096,
+      "sha256": "561dbf14d52c6bb55c68eba3c0e1985526a4af16ba6cf924fc3f518b19dbcbaa"
+    },
     "sains_arah_bayang": {
       "file": "gambar/sains_arah_bayang.webp",
       "version": 1,
