@@ -465,6 +465,12 @@
       "size": 17920,
       "sha256": "d21651cc948532dff499e129c427093ac7596fc6cb8bde8c561caae82e96d91f"
     },
+    "sains_rangsangan_tumbuhan": {
+      "file": "gambar/sains_rangsangan_tumbuhan.webp",
+      "version": 1,
+      "size": 21318,
+      "sha256": "d7c423a95ac22dc3f6d8e6b95891bacf43e3bf2d9d06e0cb8c6d78a4dba4a090"
+    },
     "sains_urat_daun": {
       "file": "gambar/sains_urat_daun.webp",
       "version": 1,
@@ -515,23 +521,11 @@
     }
   },
   "vectors": {
-    "sains_pencaran_biji_benih": {
-      "file": "vektor/sains_pencaran_biji_benih.xml",
-      "version": 1,
-      "size": 3929,
-      "sha256": "b0de59caa6c147a9728c5d30b794ebc2f5f868a055ce6542981c54737455b768"
-    },
     "sains_pernafasan_haiwan": {
       "file": "vektor/sains_pernafasan_haiwan.xml",
       "version": 1,
       "size": 3759,
       "sha256": "ee1c9e6931a659c164f8ec5b0b132eb12c9d24ef4946a64e4c685053232c4332"
-    },
-    "sains_rangsangan_tumbuhan": {
-      "file": "vektor/sains_rangsangan_tumbuhan.xml",
-      "version": 1,
-      "size": 3463,
-      "sha256": "d1cbcefc71991ad440c47e62f62eef69f3c2991856ac638fe811c18f8b28b517"
     },
     "sains_rantai_makanan": {
       "file": "vektor/sains_rantai_makanan.xml",
