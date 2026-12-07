@@ -14,6 +14,7 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.ArrowBack
 import androidx.compose.material.icons.filled.ContentCopy
+import androidx.compose.material.icons.filled.Download
 import androidx.compose.material3.*
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
@@ -37,7 +38,6 @@ fun VectorGalleryScreen(
 ) {
     val context = LocalContext.current
     
-    // List of all keys defined in QuestionVectorArt.kt
     val allVectors = listOf(
         "rbt_mudah_terbakar", "rbt_beracun", "rbt_voltan_tinggi", "rbt_pemadam_api",
         "rbt_jahitan_jelujur", "rbt_jahitan_kia", "rbt_jahitan_insang_pari",
@@ -139,20 +139,38 @@ fun VectorCard(imageKey: String, context: Context) {
                     modifier = Modifier.weight(1f)
                 )
                 
-                IconButton(
-                    onClick = {
-                        if (resId != null) {
-                            copyXmlToClipboard(context, imageKey, resId)
-                        }
-                    },
-                    modifier = Modifier.size(32.dp)
-                ) {
-                    Icon(
-                        imageVector = Icons.Default.ContentCopy,
-                        contentDescription = "Salin XML",
-                        tint = MaterialTheme.colorScheme.primary,
-                        modifier = Modifier.size(16.dp)
-                    )
+                Row(horizontalArrangement = Arrangement.spacedBy(4.dp)) {
+                    IconButton(
+                        onClick = {
+                            if (resId != null) {
+                                copyXmlToClipboard(context, imageKey, resId)
+                            }
+                        },
+                        modifier = Modifier.size(32.dp)
+                    ) {
+                        Icon(
+                            imageVector = Icons.Default.ContentCopy,
+                            contentDescription = "Salin XML",
+                            tint = MaterialTheme.colorScheme.primary,
+                            modifier = Modifier.size(16.dp)
+                        )
+                    }
+                    
+                    IconButton(
+                        onClick = {
+                            if (resId != null) {
+                                downloadXmlFile(context, imageKey, resId)
+                            }
+                        },
+                        modifier = Modifier.size(32.dp)
+                    ) {
+                        Icon(
+                            imageVector = Icons.Default.Download,
+                            contentDescription = "Muat Turun XML",
+                            tint = Color(0xFF0288D1),
+                            modifier = Modifier.size(16.dp)
+                        )
+                    }
                 }
             }
         }
@@ -172,5 +190,21 @@ private fun copyXmlToClipboard(context: Context, key: String, resId: Int) {
         Toast.makeText(context, "Kod XML '$key' disalin ke Clipboard!", Toast.LENGTH_SHORT).show()
     } catch (e: Exception) {
         Toast.makeText(context, "Gagal membaca fail XML: ${e.message}", Toast.LENGTH_LONG).show()
+    }
+}
+
+private fun downloadXmlFile(context: Context, key: String, resId: Int) {
+    try {
+        val inputStream = context.resources.openRawResource(resId)
+        val reader = BufferedReader(InputStreamReader(inputStream))
+        val xmlContent = reader.use { it.readText() }
+        
+        val downloadsDir = android.os.Environment.getExternalStoragePublicDirectory(android.os.Environment.DIRECTORY_DOWNLOADS)
+        val file = java.io.File(downloadsDir, "$key.xml")
+        file.writeText(xmlContent)
+        
+        Toast.makeText(context, "Fail $key.xml disimpan di folder Download!", Toast.LENGTH_LONG).show()
+    } catch (e: Exception) {
+        Toast.makeText(context, "Gagal menyimpan fail: ${e.message}", Toast.LENGTH_LONG).show()
     }
 }
