@@ -34,6 +34,7 @@ import androidx.compose.material.icons.rounded.Download
 import androidx.compose.material.icons.rounded.History
 import androidx.compose.material.icons.rounded.Lock
 import androidx.compose.material.icons.rounded.OpenInNew
+import androidx.compose.material.icons.rounded.PhotoLibrary
 import androidx.compose.material.icons.rounded.Refresh
 import androidx.compose.material.icons.rounded.RestartAlt
 import androidx.compose.material.icons.rounded.Settings
@@ -80,6 +81,7 @@ import com.muz.banksoalan.data.ApkDownloadStatus
 import com.muz.banksoalan.data.ApkUpdateInfo
 import com.muz.banksoalan.data.DevSecurityManager
 import com.muz.banksoalan.data.LastUpdateRecord
+import com.muz.banksoalan.data.QuestionImageRepository
 import com.muz.banksoalan.data.QuestionRepository
 import com.muz.banksoalan.data.UpdateManager
 import com.muz.banksoalan.model.CategoryCatalog
@@ -99,6 +101,7 @@ fun SettingsScreen(
     onToggleSfx: (Boolean) -> Unit,
     updateManager: UpdateManager,
     questionRepository: QuestionRepository,
+    questionImageRepository: QuestionImageRepository,
     devSecurityManager: DevSecurityManager,
     apkDownloadProgress: ApkDownloadProgress,
     onStartApkDownload: (ApkUpdateInfo) -> Unit,
@@ -157,7 +160,7 @@ fun SettingsScreen(
                 .padding(18.dp),
             verticalArrangement = Arrangement.spacedBy(16.dp)
         ) {
-            // 1. Bahagian Kemas Kini Manual (OTA Bank Soalan + Nota Keluaran Terakhir + Bar Kemajuan + Pasang APK)
+            // 1. Bahagian Kemas Kini Manual (OTA Bank Soalan & Gambar + Nota Keluaran + Pasang APK)
             Card(
                 modifier = Modifier.fillMaxWidth(),
                 shape = RoundedCornerShape(22.dp),
@@ -183,7 +186,7 @@ fun SettingsScreen(
                     }
 
                     Text(
-                        text = "Semak versi APK baharu serta segerakkan soalan terkini secara automatik. Muat turun APK berjalan di latar belakang walaupun skrin dimatikan.",
+                        text = "Semak versi APK baharu serta segerakkan soalan dan gambar terkini secara automatik. Muat turun APK berjalan di latar belakang walaupun skrin dimatikan.",
                         style = MaterialTheme.typography.bodyMedium
                     )
 
@@ -641,9 +644,13 @@ fun SettingsScreen(
     if (showDevMenuDialog) {
         DevMenuDialog(
             questionRepository = questionRepository,
+            questionImageRepository = questionImageRepository,
             devSecurityManager = devSecurityManager,
             onDismiss = { showDevMenuDialog = false },
-            onOpenVectorGallery = onOpenVectorGallery
+            onOpenVectorGallery = {
+                showDevMenuDialog = false
+                onOpenVectorGallery()
+            }
         )
     }
 }
@@ -720,7 +727,7 @@ private fun LastUpdateSummaryBox(
         HorizontalDivider(color = Color(0xFFE7DFCF))
 
         Text(
-            text = "Segerakan Bank Soalan (OTA)",
+            text = "Segerakan Bank Soalan & Gambar (OTA)",
             fontSize = 12.sp,
             fontWeight = FontWeight.ExtraBold,
             color = MintGreen
@@ -732,6 +739,10 @@ private fun LastUpdateSummaryBox(
                 if (record.totalManifestQuestions > 0) {
                     append(" (${record.totalManifestQuestions} soalan)")
                 }
+            }
+            if (record.totalManifestImages > 0) {
+                if (isNotEmpty()) append(" • ")
+                append("${record.totalManifestImages} gambar WebP")
             }
             if (record.lastCheckedAt.isNotBlank()) {
                 if (isNotEmpty()) append(" • ")
@@ -871,6 +882,7 @@ private fun DevPinDialog(
 @Composable
 private fun DevMenuDialog(
     questionRepository: QuestionRepository,
+    questionImageRepository: QuestionImageRepository,
     devSecurityManager: DevSecurityManager,
     onDismiss: () -> Unit,
     onOpenVectorGallery: () -> Unit
@@ -889,6 +901,9 @@ private fun DevMenuDialog(
     }
     val hasOverride = remember(selectedSub.jsonRelativePath, refreshTick) {
         questionRepository.hasOverride(selectedSub.jsonRelativePath)
+    }
+    val devDraftCount = remember(refreshTick, questionImageRepository.currentRevision()) {
+        questionImageRepository.getDevDraftCount()
     }
 
     val exportLauncher = rememberLauncherForActivityResult(
@@ -938,7 +953,7 @@ private fun DevMenuDialog(
                 tint = WarmOrange
             )
         },
-        title = { Text("Dev Menu — Pengurus JSON", fontWeight = FontWeight.ExtraBold) },
+        title = { Text("Dev Menu — Pengurus JSON & Gambar", fontWeight = FontWeight.ExtraBold) },
         text = {
             Column(
                 modifier = Modifier.verticalScroll(rememberScrollState()),
@@ -1012,7 +1027,7 @@ private fun DevMenuDialog(
                 ) {
                     Icon(imageVector = Icons.Rounded.Download, contentDescription = null)
                     Spacer(modifier = Modifier.width(8.dp))
-                    Text("Download JSON Semasa", fontWeight = FontWeight.Bold)
+                    Text("Muat Turun JSON Semasa", fontWeight = FontWeight.Bold)
                 }
 
                 Button(
@@ -1023,7 +1038,7 @@ private fun DevMenuDialog(
                 ) {
                     Icon(imageVector = Icons.Rounded.Upload, contentDescription = null)
                     Spacer(modifier = Modifier.width(8.dp))
-                    Text("Upload JSON Baharu", fontWeight = FontWeight.Bold)
+                    Text("Muat Naik JSON Baharu", fontWeight = FontWeight.Bold)
                 }
 
                 OutlinedButton(
@@ -1042,7 +1057,7 @@ private fun DevMenuDialog(
                 ) {
                     Icon(imageVector = Icons.Rounded.RestartAlt, contentDescription = null)
                     Spacer(modifier = Modifier.width(8.dp))
-                    Text("Reset ke Bank Asal", fontWeight = FontWeight.Bold)
+                    Text("Tetap Semula ke Bank Asal", fontWeight = FontWeight.Bold)
                 }
 
                 if (!statusMessage.isNullOrBlank()) {
@@ -1055,15 +1070,29 @@ private fun DevMenuDialog(
                     )
                 }
 
+                HorizontalDivider()
+
+                Text(
+                    text = "Pengurusan Gambar Soalan",
+                    fontWeight = FontWeight.Bold,
+                    fontSize = 13.sp
+                )
                 Button(
                     onClick = onOpenVectorGallery,
                     modifier = Modifier.fillMaxWidth(),
                     shape = RoundedCornerShape(14.dp),
                     colors = ButtonDefaults.buttonColors(containerColor = WarmOrange)
                 ) {
-                    Icon(imageVector = Icons.Rounded.OpenInNew, contentDescription = null)
+                    Icon(imageVector = Icons.Rounded.PhotoLibrary, contentDescription = null)
                     Spacer(modifier = Modifier.width(8.dp))
-                    Text("Buka Galeri Vektor Visi", fontWeight = FontWeight.Bold)
+                    Text(
+                        text = if (devDraftCount > 0) {
+                            "Pengurus Gambar Soalan ($devDraftCount draf)"
+                        } else {
+                            "Pengurus Gambar Soalan"
+                        },
+                        fontWeight = FontWeight.ExtraBold
+                    )
                 }
 
                 HorizontalDivider()
@@ -1091,7 +1120,7 @@ private fun DevMenuDialog(
                         onClick = {
                             if (devSecurityManager.updatePin(newPinInput)) {
                                 newPinInput = ""
-                                statusMessage = "PIN Dev berjaya dikemas kini & disulitkan."
+                                statusMessage = "PIN Dev berjaya dikemas kini dan disulitkan."
                             } else {
                                 statusMessage = "PIN mestilah sekurang-kurangnya 4 aksara."
                             }

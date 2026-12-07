@@ -398,6 +398,9 @@ fun BankSoalanApp(
             } else {
                 if (showVectorGallery) {
                     VectorGalleryScreen(
+                        questionRepository = questionRepository,
+                        questionImageRepository = questionImageRepository,
+                        onPlayClick = { soundEngine.playClick() },
                         onNavigateBack = {
                             soundEngine.playClick()
                             showVectorGallery = false
@@ -418,6 +421,7 @@ fun BankSoalanApp(
                         },
                         updateManager = updateManager,
                         questionRepository = questionRepository,
+                        questionImageRepository = questionImageRepository,
                         devSecurityManager = devSecurityManager,
                         apkDownloadProgress = apkDownloadProgress,
                         onStartApkDownload = onStartApkDownload,
