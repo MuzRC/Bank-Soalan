@@ -103,7 +103,8 @@ fun SettingsScreen(
     apkDownloadProgress: ApkDownloadProgress,
     onStartApkDownload: (ApkUpdateInfo) -> Unit,
     onInstallApk: (File) -> Unit,
-    onPlayClick: () -> Unit
+    onPlayClick: () -> Unit,
+    onOpenVectorGallery: () -> Unit = {}
 ) {
     val context = LocalContext.current
     val scope = rememberCoroutineScope()
@@ -641,7 +642,8 @@ fun SettingsScreen(
         DevMenuDialog(
             questionRepository = questionRepository,
             devSecurityManager = devSecurityManager,
-            onDismiss = { showDevMenuDialog = false }
+            onDismiss = { showDevMenuDialog = false },
+            onOpenVectorGallery = onOpenVectorGallery
         )
     }
 }
@@ -870,7 +872,8 @@ private fun DevPinDialog(
 private fun DevMenuDialog(
     questionRepository: QuestionRepository,
     devSecurityManager: DevSecurityManager,
-    onDismiss: () -> Unit
+    onDismiss: () -> Unit,
+    onOpenVectorGallery: () -> Unit
 ) {
     val context = LocalContext.current
     val allSubs: List<SubCategory> = remember {
@@ -1050,6 +1053,17 @@ private fun DevMenuDialog(
                         color = DeepSkyBlue,
                         textAlign = TextAlign.Start
                     )
+                }
+
+                Button(
+                    onClick = onOpenVectorGallery,
+                    modifier = Modifier.fillMaxWidth(),
+                    shape = RoundedCornerShape(14.dp),
+                    colors = ButtonDefaults.buttonColors(containerColor = WarmOrange)
+                ) {
+                    Icon(imageVector = Icons.Rounded.OpenInNew, contentDescription = null)
+                    Spacer(modifier = Modifier.width(8.dp))
+                    Text("Buka Galeri Vektor Visi", fontWeight = FontWeight.Bold)
                 }
 
                 HorizontalDivider()
