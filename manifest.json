@@ -555,11 +555,23 @@
       "size": 7216,
       "sha256": "38c4a3c20f2964a7de5a2d344e7d9bf860dece12e5379f2f61f0e81177e39041"
     },
+    "sains_sistem_saraf": {
+      "file": "gambar/sains_sistem_saraf.webp",
+      "version": 1,
+      "size": 18596,
+      "sha256": "f62869d5dd19e6d9558b924954b78e8bb53c479ccb5834d57fa356c7e5c1dcfe"
+    },
     "sains_sistem_suria": {
       "file": "gambar/sains_sistem_suria.webp",
       "version": 1,
       "size": 18182,
       "sha256": "2cee0c45155031692e084597c318f4d048b5f95050bfd6a97b4829c611f70955"
+    },
+    "sains_struktur_gigi": {
+      "file": "gambar/sains_struktur_gigi.webp",
+      "version": 1,
+      "size": 14296,
+      "sha256": "88349623a65236953366d89659b35c0ec75896f05e068609742e1172cb2dce2b"
     },
     "sains_urat_daun": {
       "file": "gambar/sains_urat_daun.webp",
