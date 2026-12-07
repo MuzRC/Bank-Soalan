@@ -555,6 +555,12 @@
       "size": 7216,
       "sha256": "38c4a3c20f2964a7de5a2d344e7d9bf860dece12e5379f2f61f0e81177e39041"
     },
+    "sains_sistem_pernafasan": {
+      "file": "gambar/sains_sistem_pernafasan.webp",
+      "version": 1,
+      "size": 9778,
+      "sha256": "45ea664242089065e887cee1cdb2de8527651e6a2d179b5695e46ee6d6446f56"
+    },
     "sains_sistem_saraf": {
       "file": "gambar/sains_sistem_saraf.webp",
       "version": 1,
