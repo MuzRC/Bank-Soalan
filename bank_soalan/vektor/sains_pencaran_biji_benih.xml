@@ -1,0 +1,34 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="360dp"
+    android:height="200dp"
+    android:viewportWidth="360"
+    android:viewportHeight="200">
+    <!-- 1: Angin (Biji bersayap/berbulu) -->
+    <path android:fillColor="#E3F2FD" android:strokeColor="#90CAF9" android:strokeWidth="2" android:pathData="M14,12 H170 Q176,12 176,18 V92 Q176,98 170,98 H14 Q8,98 8,92 V18 Q8,12 14,12 Z"/>
+    <path android:fillColor="#00000000" android:strokeColor="#64B5F6" android:strokeWidth="2" android:strokeLineCap="round" android:pathData="M56,36 H102 M50,48 H94"/>
+    <path android:fillColor="#8D6E63" android:pathData="M122,60 A5,5 0 1,0 122,70 A5,5 0 1,0 122,60 Z"/>
+    <path android:fillColor="#FFF9C4" android:strokeColor="#FBC02D" android:strokeWidth="1.5" android:pathData="M122,60 C104,42 114,28 122,56 C130,28 140,42 122,60 Z"/>
+    <path android:fillColor="#1976D2" android:pathData="M26,18 A12,12 0 1,0 26,42 A12,12 0 1,0 26,18 Z"/>
+    <path android:fillColor="#00000000" android:strokeColor="#FFFFFF" android:strokeWidth="2.4" android:strokeLineCap="round" android:pathData="M24,26 L26,24 L26,35 M23,35 L29,35"/>
+
+    <!-- 2: Air (Buah Kelapa terapung) -->
+    <path android:fillColor="#E0F7FA" android:strokeColor="#80DEEA" android:strokeWidth="2" android:pathData="M190,12 H346 Q352,12 352,18 V92 Q352,98 346,98 H190 Q184,98 184,92 V18 Q184,12 190,12 Z"/>
+    <path android:fillColor="#8D6E63" android:strokeColor="#4E342E" android:strokeWidth="2" android:pathData="M276,34 C298,34 304,68 276,68 C248,68 254,34 276,34 Z"/>
+    <path android:fillColor="#00000000" android:strokeColor="#0288D1" android:strokeWidth="3" android:strokeLineCap="round" android:pathData="M222,68 Q242,60 262,68 T302,68 T338,68"/>
+    <path android:fillColor="#00838F" android:pathData="M202,18 A12,12 0 1,0 202,42 A12,12 0 1,0 202,18 Z"/>
+    <path android:fillColor="#00000000" android:strokeColor="#FFFFFF" android:strokeWidth="2.4" android:strokeLineCap="round" android:pathData="M198,26 C198,23 206,23 206,26 C206,29 198,32 198,35 L206,35"/>
+
+    <!-- 3: Mekanisme Letupan (Lenggai pecah) -->
+    <path android:fillColor="#FFF8E1" android:strokeColor="#FFE082" android:strokeWidth="2" android:pathData="M14,104 H170 Q176,104 176,110 V184 Q176,190 170,190 H14 Q8,190 8,184 V110 Q8,104 14,104 Z"/>
+    <path android:fillColor="#795548" android:pathData="M94,142 C82,124 72,134 86,158 Z M94,142 C106,124 116,134 102,158 Z"/>
+    <path android:fillColor="#D84315" android:pathData="M68,128 A4,4 0 1,0 68,136 A4,4 0 1,0 68,128 Z M120,126 A4,4 0 1,0 120,134 A4,4 0 1,0 120,126 Z M64,152 A4,4 0 1,0 64,160 A4,4 0 1,0 64,152 Z M124,150 A4,4 0 1,0 124,158 A4,4 0 1,0 124,150 Z"/>
+    <path android:fillColor="#EF6C00" android:pathData="M26,110 A12,12 0 1,0 26,134 A12,12 0 1,0 26,110 Z"/>
+    <path android:fillColor="#00000000" android:strokeColor="#FFFFFF" android:strokeWidth="2.4" android:strokeLineCap="round" android:pathData="M22,117 L30,117 L26,121 C30,121 30,127 25,127"/>
+
+    <!-- 4: Haiwan / Manusia (Buah bercangkuk & buah manis) -->
+    <path android:fillColor="#F1F8E9" android:strokeColor="#AED581" android:strokeWidth="2" android:pathData="M190,104 H346 Q352,104 352,110 V184 Q352,190 346,190 H190 Q184,190 184,184 V110 Q184,104 190,104 Z"/>
+    <path android:fillColor="#FF7043" android:pathData="M276,136 A16,16 0 1,0 276,168 A16,16 0 1,0 276,136 Z"/>
+    <path android:fillColor="#3E2723" android:pathData="M270,148 A2.5,2.5 0 1,0 270,153 A2.5,2.5 0 1,0 270,148 Z M282,148 A2.5,2.5 0 1,0 282,153 A2.5,2.5 0 1,0 282,148 Z M276,156 A2.5,2.5 0 1,0 276,161 A2.5,2.5 0 1,0 276,156 Z"/>
+    <path android:fillColor="#2E7D32" android:pathData="M202,110 A12,12 0 1,0 202,134 A12,12 0 1,0 202,110 Z"/>
+    <path android:fillColor="#00000000" android:strokeColor="#FFFFFF" android:strokeWidth="2.4" android:strokeLineCap="round" android:pathData="M204,116 L197,124 L206,124 M204,116 L204,128"/>
+</vector>

@@ -1,0 +1,49 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="360dp"
+    android:height="200dp"
+    android:viewportWidth="360"
+    android:viewportHeight="200">
+    <path android:fillColor="#F3F9FF" android:pathData="M0,0 H360 V200 H0 Z"/>
+
+    <!-- Kotak 1: Telur atas daun -->
+    <path android:fillColor="#FFFFFF" android:strokeColor="#90CAF9" android:strokeWidth="2" android:pathData="M18,16 H142 Q150,16 150,24 V86 Q150,94 142,94 H18 Q10,94 10,86 V24 Q10,16 18,16 Z"/>
+    <path android:fillColor="#66BB6A" android:pathData="M48,62 C72,42 114,44 134,62 C112,80 70,78 48,62 Z"/>
+    <path android:fillColor="#FFF59D" android:strokeColor="#FBC02D" android:strokeWidth="1.5" android:pathData="M82,53 A5,5 0 1,0 82,63 A5,5 0 1,0 82,53 Z M96,51 A5,5 0 1,0 96,61 A5,5 0 1,0 96,51 Z M108,55 A5,5 0 1,0 108,65 A5,5 0 1,0 108,55 Z"/>
+    <path android:fillColor="#1976D2" android:pathData="M30,22 A12,12 0 1,0 30,46 A12,12 0 1,0 30,22 Z"/>
+    <path android:fillColor="#00000000" android:strokeColor="#FFFFFF" android:strokeWidth="2.4" android:strokeLineCap="round" android:pathData="M28,30 L30,28 L30,39 M27,39 L33,39"/>
+
+    <!-- Panah 1 -> 2 -->
+    <path android:fillColor="#00000000" android:strokeColor="#FF9800" android:strokeWidth="3.5" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M158,54 H196 M188,47 L197,54 L188,61"/>
+
+    <!-- Kotak 2: Beluncas -->
+    <path android:fillColor="#FFFFFF" android:strokeColor="#A5D6A7" android:strokeWidth="2" android:pathData="M214,16 H342 Q350,16 350,24 V86 Q350,94 342,94 H214 Q206,94 206,86 V24 Q206,16 214,16 Z"/>
+    <path android:fillColor="#8BC34A" android:strokeColor="#33691E" android:strokeWidth="1.6" android:pathData="M254,60 A10,10 0 1,0 254,80 A10,10 0 1,0 254,60 Z M270,58 A10,10 0 1,0 270,78 A10,10 0 1,0 270,58 Z M286,58 A10,10 0 1,0 286,78 A10,10 0 1,0 286,58 Z M302,60 A10,10 0 1,0 302,80 A10,10 0 1,0 302,60 Z"/>
+    <path android:fillColor="#558B2F" android:pathData="M318,54 A11,11 0 1,0 318,76 A11,11 0 1,0 318,54 Z"/>
+    <path android:fillColor="#00000000" android:strokeColor="#33691E" android:strokeWidth="2" android:strokeLineCap="round" android:pathData="M322,54 L328,44 M314,54 L310,44"/>
+    <path android:fillColor="#388E3C" android:pathData="M226,22 A12,12 0 1,0 226,46 A12,12 0 1,0 226,22 Z"/>
+    <path android:fillColor="#00000000" android:strokeColor="#FFFFFF" android:strokeWidth="2.4" android:strokeLineCap="round" android:pathData="M222,30 C222,27 230,27 230,30 C230,33 222,36 222,39 L230,39"/>
+
+    <!-- Panah 2 -> 3 -->
+    <path android:fillColor="#00000000" android:strokeColor="#FF9800" android:strokeWidth="3.5" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M280,96 V105 M274,100 L280,106 L286,100"/>
+
+    <!-- Kotak 3: Pupa (Kepompong) -->
+    <path android:fillColor="#FFFFFF" android:strokeColor="#CE93D8" android:strokeWidth="2" android:pathData="M214,108 H342 Q350,108 350,116 V178 Q350,186 342,186 H214 Q206,186 206,178 V116 Q206,108 214,108 Z"/>
+    <path android:fillColor="#00000000" android:strokeColor="#795548" android:strokeWidth="4" android:strokeLineCap="round" android:pathData="M256,124 L328,124"/>
+    <path android:fillColor="#A1887F" android:strokeColor="#4E342E" android:strokeWidth="2" android:pathData="M292,124 L292,132 C306,134 308,162 292,176 C276,162 278,134 292,132 Z"/>
+    <path android:fillColor="#7B1FA2" android:pathData="M226,114 A12,12 0 1,0 226,138 A12,12 0 1,0 226,114 Z"/>
+    <path android:fillColor="#00000000" android:strokeColor="#FFFFFF" android:strokeWidth="2.4" android:strokeLineCap="round" android:pathData="M222,121 L230,121 L226,125 C230,125 230,131 225,131"/>
+
+    <!-- Panah 3 -> 4 -->
+    <path android:fillColor="#00000000" android:strokeColor="#FF9800" android:strokeWidth="3.5" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M198,148 H160 M168,141 L159,148 L168,155"/>
+
+    <!-- Kotak 4: Rama-rama Dewasa -->
+    <path android:fillColor="#FFFFFF" android:strokeColor="#FFCC80" android:strokeWidth="2" android:pathData="M18,108 H142 Q150,108 150,116 V178 Q150,186 142,186 H18 Q10,186 10,178 V116 Q10,108 18,108 Z"/>
+    <path android:fillColor="#FFA726" android:strokeColor="#E65100" android:strokeWidth="1.8" android:pathData="M94,146 C72,120 56,134 72,152 C58,164 74,178 94,158 Z M94,146 C116,120 132,134 116,152 C130,164 114,178 94,158 Z"/>
+    <path android:fillColor="#4E342E" android:pathData="M92,134 H96 V170 H92 Z"/>
+    <path android:fillColor="#00000000" android:strokeColor="#4E342E" android:strokeWidth="1.8" android:strokeLineCap="round" android:pathData="M93,134 L86,124 M95,134 L102,124"/>
+    <path android:fillColor="#EF6C00" android:pathData="M30,114 A12,12 0 1,0 30,138 A12,12 0 1,0 30,114 Z"/>
+    <path android:fillColor="#00000000" android:strokeColor="#FFFFFF" android:strokeWidth="2.4" android:strokeLineCap="round" android:pathData="M32,120 L25,128 L34,128 M32,120 L32,132"/>
+
+    <!-- Panah 4 -> 1 -->
+    <path android:fillColor="#00000000" android:strokeColor="#FF9800" android:strokeWidth="3.5" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M80,106 V97 M74,102 L80,96 L86,102"/>
+</vector>

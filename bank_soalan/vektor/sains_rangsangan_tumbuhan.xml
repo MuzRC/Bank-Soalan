@@ -1,0 +1,33 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="360dp"
+    android:height="200dp"
+    android:viewportWidth="360"
+    android:viewportHeight="200">
+    <!-- 1: Pucuk ke arah cahaya -->
+    <path android:fillColor="#FFFDE7" android:strokeColor="#FFF59D" android:strokeWidth="2" android:pathData="M14,14 H114 Q120,14 120,20 V180 Q120,186 114,186 H14 Q8,186 8,180 V20 Q8,14 14,14 Z"/>
+    <path android:fillColor="#FDD835" android:pathData="M96,24 A12,12 0 1,0 96,48 A12,12 0 1,0 96,24 Z"/>
+    <path android:fillColor="#A1887F" android:pathData="M42,146 H74 L68,174 H48 Z"/>
+    <path android:fillColor="#00000000" android:strokeColor="#43A047" android:strokeWidth="4.5" android:strokeLineCap="round" android:pathData="M58,146 C58,112 72,82 90,56"/>
+    <path android:fillColor="#66BB6A" android:pathData="M90,56 C80,46 74,56 84,62 Z M90,56 C102,48 106,58 96,64 Z"/>
+    <path android:fillColor="#F57F17" android:pathData="M26,20 A12,12 0 1,0 26,44 A12,12 0 1,0 26,20 Z"/>
+    <path android:fillColor="#00000000" android:strokeColor="#FFFFFF" android:strokeWidth="2.4" android:strokeLineCap="round" android:pathData="M24,28 L26,26 L26,37 M23,37 L29,37"/>
+
+    <!-- 2: Akar ke arah air -->
+    <path android:fillColor="#E1F5FE" android:strokeColor="#81D4FA" android:strokeWidth="2" android:pathData="M130,14 H230 Q236,14 236,20 V180 Q236,186 230,186 H130 Q124,186 124,180 V20 Q124,14 130,14 Z"/>
+    <path android:fillColor="#8D6E63" android:pathData="M126,104 H234 V180 Q234,184 230,184 H130 Q126,184 126,180 Z"/>
+    <path android:fillColor="#29B6F6" android:pathData="M210,126 C202,140 218,140 210,126 Z M206,144 C198,158 214,158 206,144 Z"/>
+    <path android:fillColor="#43A047" android:pathData="M164,74 H170 V104 H164 Z"/>
+    <path android:fillColor="#00000000" android:strokeColor="#FFF8E1" android:strokeWidth="3.5" android:strokeLineCap="round" android:pathData="M167,104 C167,128 184,142 204,142"/>
+    <path android:fillColor="#0277BD" android:pathData="M142,20 A12,12 0 1,0 142,44 A12,12 0 1,0 142,20 Z"/>
+    <path android:fillColor="#00000000" android:strokeColor="#FFFFFF" android:strokeWidth="2.4" android:strokeLineCap="round" android:pathData="M138,28 C138,25 146,25 146,28 C146,31 138,34 138,37 L146,37"/>
+
+    <!-- 3: Daun Semalu Menguncup Apabila Disentuh -->
+    <path android:fillColor="#F1F8E9" android:strokeColor="#AED581" android:strokeWidth="2" android:pathData="M246,14 H346 Q352,14 352,20 V180 Q352,186 346,186 H246 Q240,186 240,180 V20 Q240,14 246,14 Z"/>
+    <path android:fillColor="#00000000" android:strokeColor="#388E3C" android:strokeWidth="3.5" android:strokeLineCap="round" android:pathData="M296,166 L296,84"/>
+    <!-- Anak daun menguncup rapat -->
+    <path android:fillColor="#81C784" android:pathData="M296,100 L282,90 L296,108 Z M296,100 L310,90 L296,108 Z M296,118 L282,108 L296,126 Z M296,118 L310,108 L296,126 Z M296,136 L282,126 L296,144 Z M296,136 L310,126 L296,144 Z"/>
+    <!-- Jari menyentuh -->
+    <path android:fillColor="#FFCC80" android:strokeColor="#EF6C00" android:strokeWidth="1.6" android:pathData="M342,96 L314,96 C308,96 308,104 314,104 L342,104 Z"/>
+    <path android:fillColor="#2E7D32" android:pathData="M258,20 A12,12 0 1,0 258,44 A12,12 0 1,0 258,20 Z"/>
+    <path android:fillColor="#00000000" android:strokeColor="#FFFFFF" android:strokeWidth="2.4" android:strokeLineCap="round" android:pathData="M254,27 L262,27 L258,31 C262,31 262,37 257,37"/>
+</vector>
