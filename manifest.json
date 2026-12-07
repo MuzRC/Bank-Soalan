@@ -278,14 +278,13 @@
       "version": 1,
       "size": 118998,
       "sha256": "b0ba1925c0597fd3e4897baf68d8f938070cf09d8a2050561a2a613c2e8f04ab"
+    },
+    "sains_arah_bayang": {
+      "file": "gambar/sains_arah_bayang.webp",
+      "version": 1,
+      "size": 52378,
+      "sha256": "26fc9982b22606e5212372c5ec4213a7706aae0a9c97672dc37403627ff32dd4"
     }
   },
-  "vectors": {
-    "sains_arah_bayang": {
-      "file": "vektor/sains_arah_bayang.xml",
-      "version": 1,
-      "size": 4925,
-      "sha256": "daf81e1b287e8c94dad98af57d8744e3259c33a718f7a9b65f96349be335cb8f"
-    }
-  }
+  "vectors": {}
 }
