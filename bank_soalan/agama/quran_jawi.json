@@ -392,6 +392,1578 @@
       ],
       "jawapan_index": 1,
       "nota_ilmu": "Mempelajari teori tajwid hukumnya Fardu Kifayah, tetapi membaca Al-Quran dengan bertajwid hukumnya Fardu Ain (wajib) supaya sebutan dan makna ayat terpelihara."
+    },
+    {
+      "id": "QRJ-031",
+      "tahap": 1,
+      "gambar": "qrj_tanda_baris",
+      "soalan": "Lihat tanda baris ketiga dalam rajah di atas yang berbentuk seperti huruf Wau kecil di atas huruf. Apakah nama baris yang berbunyi 'u' ini?",
+      "pilihan": [
+        "Dammah",
+        "Fathah",
+        "Kasrah",
+        "Sukun"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Dammah ialah baris di hadapan berbentuk seperti huruf Wau kecil di atas huruf hijaiyah dan menghasilkan bunyi vokal 'u'."
+    },
+    {
+      "id": "QRJ-032",
+      "tahap": 1,
+      "gambar": "qrj_tanda_baris",
+      "soalan": "Perhatikan tanda bulat kecil di hujung kanan rajah di atas. Apakah nama tanda mati dalam bacaan Al-Quran itu?",
+      "pilihan": [
+        "Tanwin",
+        "Sukun",
+        "Sabdu",
+        "Mad"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Tanda Sukun (tanda mati) menunjukkan sesuatu huruf hijaiyah itu tidak berbaris vokal dan dibaca mati bersama huruf sebelumnya."
+    },
+    {
+      "id": "QRJ-033",
+      "tahap": 1,
+      "soalan": "Apakah nama tanda baris dua di atas (ـً), baris dua di bawah (ـٍ), dan baris dua di hadapan (ـٌ) yang menghasilkan bunyi 'an', 'in', dan 'un'?",
+      "pilihan": [
+        "Sukun",
+        "Tasydid",
+        "Tanwin",
+        "Waqaf"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Tanwin terdiri daripada Fathatain (bunyi 'an'), Kasratain (bunyi 'in'), dan Dammatain (bunyi 'un')."
+    },
+    {
+      "id": "QRJ-034",
+      "tahap": 1,
+      "soalan": "Apakah nama tanda berbentuk seperti kepala huruf Sin kecil (ـّ) di atas huruf yang bermaksud huruf tersebut dibaca secara berganda atau ditekan?",
+      "pilihan": [
+        "Sukun",
+        "Fathah",
+        "Kasrah",
+        "Sabdu (Syaddah / Tasydid)"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Tanda Sabdu (Tasydid) menggabungkan dua huruf yang sama — huruf pertama bertanda mati dan huruf kedua berbaris — lalu dibaca dengan tekanan."
+    },
+    {
+      "id": "QRJ-035",
+      "tahap": 1,
+      "soalan": "Manakah antara berikut susunan lima huruf hijaiyah pertama yang betul dari kanan ke kiri?",
+      "pilihan": [
+        "ا، ب، ت، ث، ج",
+        "ا، ت، ب، ج، ث",
+        "ب، ا، ج، ت، ح",
+        "ا، ب، ج، د، ه"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Lima huruf hijaiyah pertama mengikut tertib ialah Alif (ا), Ba (ب), Ta (ت), Tha (ث), dan Jim (ج)."
+    },
+    {
+      "id": "QRJ-036",
+      "tahap": 1,
+      "soalan": "Berapakah bilangan titik pada huruf hijaiyah 'Tha' (ث)?",
+      "pilihan": [
+        "Satu titik di bawah",
+        "Tiga titik di atas",
+        "Dua titik di atas",
+        "Tiada titik"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Ba (ب) bertitik satu di bawah, Ta (ت) bertitik dua di atas, dan Tha (ث) bertitik tiga di atas."
+    },
+    {
+      "id": "QRJ-037",
+      "tahap": 1,
+      "soalan": "Huruf hijaiyah manakah yang TIDAK mempunyai sebarang titik?",
+      "pilihan": [
+        "Jim (ج) dan Kha (خ)",
+        "Zal (ذ) dan Zai (ز)",
+        "Ha (ح), Dal (د), dan Ra (ر)",
+        "Syin (ش) dan Dad (ض)"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Ha (ح) tidak bertitik, berbeza dengan pasangannya Jim (ج) yang bertitik di tengah dan Kha (خ) yang bertitik di atas."
+    },
+    {
+      "id": "QRJ-038",
+      "tahap": 1,
+      "soalan": "Apakah bunyi bagi perkataan berbaris 'كَتَبَ'?",
+      "pilihan": [
+        "Kitabu",
+        "Kutiba",
+        "Katibu",
+        "Kataba"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Ketiga-tiga huruf dalam 'كَتَبَ' (Kaf, Ta, Ba) berbaris Fathah di atas, maka bunyinya ialah 'Kataba'."
+    },
+    {
+      "id": "QRJ-039",
+      "tahap": 1,
+      "soalan": "Apakah bunyi bagi huruf 'مُ' yang berbaris Dammah?",
+      "pilihan": [
+        "Mu",
+        "Ma",
+        "Mi",
+        "Mun"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Huruf Mim (م) yang mempunyai baris Dammah di atasnya dibaca 'Mu'."
+    },
+    {
+      "id": "QRJ-040",
+      "tahap": 1,
+      "soalan": "Apakah maksud nama 'Surah Al-Fatihah'?",
+      "pilihan": [
+        "Pertolongan",
+        "Pembukaan",
+        "Manusia",
+        "Waktu Subuh"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Surah Al-Fatihah bermaksud 'Pembukaan' kerana ia membuka susunan kitab suci Al-Quran dan wajib dibaca dalam setiap rakaat solat."
+    },
+    {
+      "id": "QRJ-041",
+      "tahap": 1,
+      "soalan": "Apakah bunyi ayat pertama Surah Al-Ikhlas?",
+      "pilihan": [
+        "Alhamdulillahi rabbil alamin",
+        "Qul a'uzu birabbil falaq",
+        "Qul huwallahu ahad",
+        "Inna a'tainakal kauthar"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Ayat pertama Surah Al-Ikhlas ialah 'Qul huwallahu ahad' yang bermaksud Katakanlah: Dialah Allah Yang Maha Esa."
+    },
+    {
+      "id": "QRJ-042",
+      "tahap": 1,
+      "soalan": "Berapakah bilangan ayat dalam Surah Al-Falaq?",
+      "pilihan": [
+        "3 ayat",
+        "4 ayat",
+        "6 ayat",
+        "5 ayat"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Surah Al-Falaq ialah surah ke-113 yang mempunyai 5 ayat tentang memohon perlindungan Allah daripada segala kejahatan makhluk."
+    },
+    {
+      "id": "QRJ-043",
+      "tahap": 1,
+      "soalan": "Apakah nama tiga surah terakhir Al-Quran (Al-Ikhlas, Al-Falaq, dan An-Nas) yang sunat dibaca sebelum tidur?",
+      "pilihan": [
+        "Surah Tiga Qul (Al-Mu'awwizat)",
+        "Surah Al-Kahfi",
+        "Surah Al-Mulk",
+        "Surah Yasin"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Membaca Surah Al-Ikhlas, Al-Falaq, dan An-Nas (Tiga Qul) pada waktu pagi, petang, dan sebelum tidur memohon perlindungan Allah SWT."
+    },
+    {
+      "id": "QRJ-044",
+      "tahap": 1,
+      "soalan": "Apakah nama surah yang menceritakan kemusnahan tentera bergajah Abrahah oleh burung Ababil?",
+      "pilihan": [
+        "Surah An-Nasr",
+        "Surah Al-Fil",
+        "Surah Al-Asr",
+        "Surah Al-Masad"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Al-Fil bermaksud 'Gajah'. Surah Al-Fil mengandungi 5 ayat tentang Allah SWT memelihara Kaabah daripada serangan tentera bergajah."
+    },
+    {
+      "id": "QRJ-045",
+      "tahap": 1,
+      "soalan": "Surah pendek manakah yang mengingatkan manusia agar menghargai masa supaya tidak berada dalam kerugian?",
+      "pilihan": [
+        "Surah Al-Kauthar",
+        "Surah Al-Kafirun",
+        "Surah Al-Asr",
+        "Surah Quraisy"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Surah Al-Asr (3 ayat) menegaskan bahawa manusia dalam kerugian kecuali mereka yang beriman, beramal soleh, serta berpesan dengan kebenaran dan kesabaran."
+    },
+    {
+      "id": "QRJ-046",
+      "tahap": 1,
+      "soalan": "Apakah nama surah paling panjang di dalam Al-Quran yang mempunyai 286 ayat?",
+      "pilihan": [
+        "Surah Ali Imran",
+        "Surah An-Nisa",
+        "Surah Al-Maidah",
+        "Surah Al-Baqarah"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Surah Al-Baqarah ialah surah kedua dan surah paling panjang dalam Al-Quran dengan 286 ayat, termasuk Ayat Kursi di dalamnya."
+    },
+    {
+      "id": "QRJ-047",
+      "tahap": 1,
+      "soalan": "Apakah nama juzuk terakhir (Juzuk ke-30) dalam Al-Quran yang banyak menghimpunkan surah pendek?",
+      "pilihan": [
+        "Juzuk Amma",
+        "Juzuk Tabarak",
+        "Juzuk Alif Lam Mim",
+        "Juzuk Qad Sami'a"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Juzuk ke-30 digelar Juzuk Amma sempena perkataan pertama Surah An-Naba' ('Amma yatasa'alun') dan mengandungi 37 surah."
+    },
+    {
+      "id": "QRJ-048",
+      "tahap": 1,
+      "soalan": "Apakah surah pertama yang diturunkan oleh Allah SWT kepada Nabi Muhammad SAW di Gua Hira?",
+      "pilihan": [
+        "Surah Al-Fatihah",
+        "Surah Al-Alaq (ayat 1 hingga 5)",
+        "Surah Al-Ikhlas",
+        "Surah An-Nas"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Wahyu pertama bermula dengan perintah 'Iqra' (Bacalah!) dalam Surah Al-Alaq ayat 1 hingga 5, menunjukkan betapa pentingnya ilmu."
+    },
+    {
+      "id": "QRJ-049",
+      "tahap": 1,
+      "soalan": "Apakah maksud lafaz 'Bismillahirrahmanirrahim' yang memulakan hampir setiap surah Al-Quran?",
+      "pilihan": [
+        "Segala puji bagi Allah Tuhan sekalian alam",
+        "Aku memohon perlindungan kepada Allah daripada syaitan",
+        "Dengan nama Allah Yang Maha Pemurah lagi Maha Penyayang",
+        "Tiada Tuhan yang disembah melainkan Allah"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Semua surah dalam Al-Quran dimulakan dengan Basmalah kecuali Surah At-Taubah."
+    },
+    {
+      "id": "QRJ-050",
+      "tahap": 1,
+      "soalan": "Manakah antara surah berikut yang mempunyai 3 ayat sahaja seperti Surah Al-Kauthar dan Surah Al-Asr?",
+      "pilihan": [
+        "Surah Al-Falaq",
+        "Surah An-Nas",
+        "Surah Al-Ikhlas",
+        "Surah An-Nasr"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Terdapat tiga surah paling pendek (3 ayat) dalam Al-Quran, iaitu Surah Al-Kauthar, Surah Al-Asr, dan Surah An-Nasr."
+    },
+    {
+      "id": "QRJ-051",
+      "tahap": 1,
+      "soalan": "Berapakah bilangan ayat dalam Surah Al-Kafirun?",
+      "pilihan": [
+        "6 ayat",
+        "3 ayat",
+        "4 ayat",
+        "8 ayat"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Surah Al-Kafirun (6 ayat) menegaskan ketegasan akidah Islam dan ayat terakhirnya bermaksud: 'Untukmu agamamu, dan untukku agamaku'."
+    },
+    {
+      "id": "QRJ-052",
+      "tahap": 1,
+      "soalan": "Apakah maksud perkataan 'Al-Quran' dari sudut bahasa?",
+      "pilihan": [
+        "Nyanyian",
+        "Bacaan",
+        "Lukisan",
+        "Perjalanan"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Al-Quran berasal daripada kata kerja 'qara'a' yang bermaksud bacaan; ia ialah kitab suci yang paling banyak dibaca dan dihafal di dunia."
+    },
+    {
+      "id": "QRJ-053",
+      "tahap": 1,
+      "soalan": "Apakah yang patut dilakukan sebelum menyentuh mushaf Al-Quran?",
+      "pilihan": [
+        "Makan makanan ringan dahulu",
+        "Terus memegangnya dengan tangan kotor",
+        "Mengambil wuduk supaya berada dalam keadaan suci daripada hadas",
+        "Meletakkannya di atas lantai"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Suci daripada hadas kecil dan hadas besar (berwuduk) ialah adab serta syarat penting ketika menyentuh dan membawa mushaf Al-Quran."
+    },
+    {
+      "id": "QRJ-054",
+      "tahap": 1,
+      "soalan": "Huruf hijaiyah manakah yang TIDAK boleh disambung dengan huruf selepasnya di sebelah kiri?",
+      "pilihan": [
+        "Ba (ب), Ta (ت), dan Sin (س)",
+        "Mim (م), Nun (ن), dan Lam (ل)",
+        "Kaf (ك), Qaf (ق), dan Fa (ف)",
+        "Alif (ا), Dal (د), Zal (ذ), Ra (ر), Zai (ز), dan Wau (و)"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Enam huruf hijaiyah (ا د ذ ر ز و) boleh disambung dengan huruf sebelumnya, tetapi tidak boleh bersambung dengan huruf selepasnya."
+    },
+    {
+      "id": "QRJ-055",
+      "tahap": 1,
+      "soalan": "Apakah nama peristiwa agung turunnya wahyu pertama Al-Quran pada 17 Ramadan yang disambut oleh umat Islam?",
+      "pilihan": [
+        "Nuzul Al-Quran",
+        "Israk dan Mikraj",
+        "Maulidur Rasul",
+        "Awal Muharram"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Nuzul Al-Quran memperingati detik bermulanya penurunan wahyu Al-Quran kepada Nabi Muhammad SAW pada bulan Ramadan yang mulia."
+    },
+    {
+      "id": "QRJ-056",
+      "tahap": 1,
+      "soalan": "Berapakah bilangan ayat dalam Surah Al-Ma'un?",
+      "pilihan": [
+        "4 ayat",
+        "7 ayat",
+        "5 ayat",
+        "10 ayat"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Surah Al-Ma'un mempunyai 7 ayat yang mengingatkan kita supaya menyayangi anak yatim, membantu orang miskin, dan menjaga solat dengan khusyuk."
+    },
+    {
+      "id": "QRJ-057",
+      "tahap": 1,
+      "soalan": "Apakah surah dalam Al-Quran yang bermaksud 'Manusia'?",
+      "pilihan": [
+        "Surah Al-Falaq",
+        "Surah Al-Ikhlas",
+        "Surah An-Nas",
+        "Surah Al-Masad"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Surah An-Nas mengajar kita memohon perlindungan kepada Allah, Tuhan yang memelihara dan menguasai seluruh manusia, daripada bisikan syaitan."
+    },
+    {
+      "id": "QRJ-058",
+      "tahap": 1,
+      "soalan": "Apakah bunyi bagi perkataan berbaris 'قَرَأَ'?",
+      "pilihan": [
+        "Quri'a",
+        "Qari'a",
+        "Quru'a",
+        "Qara'a"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Perkataan 'قَرَأَ' mempunyai tiga huruf berbaris Fathah (Qaf, Ra, Hamzah di atas Alif) dan dibaca 'Qara'a' yang bermaksud telah membaca."
+    },
+    {
+      "id": "QRJ-059",
+      "tahap": 1,
+      "soalan": "Apakah ganjaran pahala bagi setiap satu huruf Al-Quran yang dibaca menurut hadis Nabi Muhammad SAW?",
+      "pilihan": [
+        "Sepuluh kebaikan bagi setiap satu huruf",
+        "Satu kebaikan bagi setiap satu juzuk",
+        "Lima kebaikan bagi setiap satu surah",
+        "Tiada pahala jika membaca perlahan"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Rasulullah SAW bersabda bahawa 'Alif Lam Mim' bukan satu huruf, tetapi Alif satu huruf, Lam satu huruf, dan Mim satu huruf — setiap satunya diganjari sepuluh kebaikan."
+    },
+    {
+      "id": "QRJ-060",
+      "tahap": 1,
+      "soalan": "Apakah bunyi bagi huruf 'بِسْمِ' pada permulaan bacaan Basmalah?",
+      "pilihan": [
+        "Basma",
+        "Bismi",
+        "Busmu",
+        "Bisma"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Ba berbaris Kasrah (Bi), Sin bertanda Sukun (s), dan Mim berbaris Kasrah (mi) dibaca 'Bismi'."
+    },
+    {
+      "id": "QRJ-061",
+      "tahap": 1,
+      "gambar": "qrj_arah_jawi",
+      "soalan": "Berdasarkan arah anak panah pada lembaran buku dalam rajah di atas, dari manakah kita mula menulis perkataan Jawi pada satu baris?",
+      "pilihan": [
+        "Dari sebelah kiri ke kanan",
+        "Dari bahagian tengah ke bawah",
+        "Dari sebelah kanan menuju ke sebelah kiri",
+        "Secara menegak dari bawah ke atas"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Sama seperti bahasa Arab, tulisan Jawi sentiasa ditulis dan dibaca dari sebelah kanan ke sebelah kiri."
+    },
+    {
+      "id": "QRJ-062",
+      "tahap": 1,
+      "gambar": "qrj_arah_jawi",
+      "soalan": "Merujuk rajah buku tulisan Jawi di atas, di bahagian manakah helaian pertama sesebuah buku Jawi bermula?",
+      "pilihan": [
+        "Di kulit sebelah kiri seperti buku Rumi",
+        "Di bahagian tengah buku",
+        "Di kulit belakang bawah",
+        "Di kulit sebelah kanan buku"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Buku bertulisan Jawi dan mushaf Al-Quran dibuka bermula dari sebelah kanan dan helaiannya diselak ke arah kanan."
+    },
+    {
+      "id": "QRJ-063",
+      "tahap": 1,
+      "soalan": "Apakah padanan huruf Rumi bagi huruf Jawi 'چ'?",
+      "pilihan": [
+        "C",
+        "G",
+        "P",
+        "N"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Huruf Ca (چ) ialah huruf tambahan Jawi bertitik tiga di tengah yang mewakili bunyi 'c' seperti dalam perkataan 'چاون' (cawan)."
+    },
+    {
+      "id": "QRJ-064",
+      "tahap": 1,
+      "soalan": "Apakah padanan huruf Rumi bagi huruf Jawi 'ڤ'?",
+      "pilihan": [
+        "F",
+        "P",
+        "K",
+        "B"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Huruf Pa (ڤ) bertitik tiga di atas mewakili bunyi 'p' seperti dalam perkataan 'ڤين' (pen) dan 'ڤوکوق' (pokok)."
+    },
+    {
+      "id": "QRJ-065",
+      "tahap": 1,
+      "soalan": "Apakah padanan huruf Rumi bagi huruf Jawi 'ݢ'?",
+      "pilihan": [
+        "K",
+        "Q",
+        "G",
+        "J"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Huruf Ga (ݢ) mewakili bunyi 'g' dalam Bahasa Melayu seperti 'ݢورو' (guru) dan 'ݢيݢي' (gigi)."
+    },
+    {
+      "id": "QRJ-066",
+      "tahap": 1,
+      "soalan": "Apakah padanan bunyi Rumi bagi huruf Jawi 'ڠ'?",
+      "pilihan": [
+        "Ny",
+        "Sy",
+        "Kh",
+        "Ng"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Huruf Nga (ڠ) bertitik tiga di atas mewakili bunyi 'ng' seperti dalam perkataan 'بوڠا' (bunga) dan 'بوروڠ' (burung)."
+    },
+    {
+      "id": "QRJ-067",
+      "tahap": 1,
+      "soalan": "Apakah padanan bunyi Rumi bagi huruf Jawi 'ڽ'?",
+      "pilihan": [
+        "Ny",
+        "Ng",
+        "Y",
+        "N"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Huruf Nya (ڽ) mewakili bunyi 'ny' seperti dalam perkataan 'ڽاڽي' (nyanyi) dan 'ڤڽو' (penyu)."
+    },
+    {
+      "id": "QRJ-068",
+      "tahap": 1,
+      "soalan": "Apakah bunyi perkataan Jawi 'ݢورو'?",
+      "pilihan": [
+        "Garu",
+        "Guru",
+        "Guli",
+        "Gula"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'ݢورو' terdiri daripada suku kata 'ݢو' (gu) + 'رو' (ru) = Guru."
+    },
+    {
+      "id": "QRJ-069",
+      "tahap": 1,
+      "soalan": "Apakah bunyi perkataan Jawi 'باجو'?",
+      "pilihan": [
+        "Batu",
+        "Buku",
+        "Baju",
+        "Bahu"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "'باجو' terdiri daripada suku kata 'با' (ba) + 'جو' (ju) = Baju."
+    },
+    {
+      "id": "QRJ-070",
+      "tahap": 1,
+      "soalan": "Apakah bunyi perkataan Jawi 'ناسي'?",
+      "pilihan": [
+        "Nuri",
+        "Nabi",
+        "Nadi",
+        "Nasi"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "'ناسي' terdiri daripada suku kata 'نا' (na) + 'سي' (si) = Nasi."
+    },
+    {
+      "id": "QRJ-071",
+      "tahap": 1,
+      "soalan": "Apakah bunyi perkataan Jawi 'روتي'?",
+      "pilihan": [
+        "Roti",
+        "Roda",
+        "Raja",
+        "Rasa"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "'روتي' terdiri daripada suku kata 'رو' (ro) + 'تي' (ti) = Roti."
+    },
+    {
+      "id": "QRJ-072",
+      "tahap": 1,
+      "soalan": "Apakah bunyi perkataan Jawi 'سوسو'?",
+      "pilihan": [
+        "Sapu",
+        "Susu",
+        "Sudu",
+        "Siku"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'سوسو' terdiri daripada suku kata 'سو' (su) + 'سو' (su) = Susu."
+    },
+    {
+      "id": "QRJ-073",
+      "tahap": 1,
+      "soalan": "Bagaimanakah ejaan Jawi bagi perkataan 'meja'?",
+      "pilihan": [
+        "ماجا",
+        "موجا",
+        "ميجا",
+        "ماجي"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Suku kata 'me' dieja 'مي' dan 'ja' dieja 'جا', lalu digabungkan menjadi 'ميجا'."
+    },
+    {
+      "id": "QRJ-074",
+      "tahap": 1,
+      "soalan": "Bagaimanakah ejaan Jawi bagi perkataan 'kaki'?",
+      "pilihan": [
+        "كوكي",
+        "كيكي",
+        "كاكو",
+        "كاكي"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Suku kata 'ka' dieja 'كا' dan 'ki' dieja 'كي', lalu digabungkan menjadi 'كاكي'."
+    },
+    {
+      "id": "QRJ-075",
+      "tahap": 1,
+      "soalan": "Bagaimanakah ejaan Jawi bagi perkataan 'gigi'?",
+      "pilihan": [
+        "ݢيݢي",
+        "ݢاݢي",
+        "ݢوݢو",
+        "كيݢي"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Huruf Ga (ݢ) bersama Ya (ي) menghasilkan bunyi 'gi'; maka 'gigi' dieja 'ݢيݢي'."
+    },
+    {
+      "id": "QRJ-076",
+      "tahap": 1,
+      "soalan": "Apakah bunyi perkataan Jawi 'رومه'?",
+      "pilihan": [
+        "Ramai",
+        "Rumah",
+        "Ramah",
+        "Rimba"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'رومه' terdiri daripada 'رو' (ru) + 'مه' (mah) = Rumah."
+    },
+    {
+      "id": "QRJ-077",
+      "tahap": 1,
+      "soalan": "Apakah bunyi perkataan Jawi 'موريد'?",
+      "pilihan": [
+        "Merah",
+        "Marah",
+        "Murid",
+        "Murni"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "'موريد' terdiri daripada suku kata 'مو' (mu) + 'ريد' (rid) = Murid."
+    },
+    {
+      "id": "QRJ-078",
+      "tahap": 1,
+      "soalan": "Apakah bunyi perkataan Jawi 'كوچيڠ'?",
+      "pilihan": [
+        "Kacang",
+        "Kunci",
+        "Kuning",
+        "Kucing"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "'كوچيڠ' menggabungkan huruf Kaf-Wau (ku) dengan Ca-Ya-Nga (cing) menjadi 'Kucing'."
+    },
+    {
+      "id": "QRJ-079",
+      "tahap": 1,
+      "soalan": "Apakah bunyi perkataan Jawi 'بوروڠ'?",
+      "pilihan": [
+        "Burung",
+        "Barang",
+        "Borang",
+        "Baring"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "'بوروڠ' terdiri daripada 'بو' (bu) + 'روڠ' (rung) = Burung."
+    },
+    {
+      "id": "QRJ-080",
+      "tahap": 1,
+      "soalan": "Apakah bunyi perkataan Jawi 'بوڠا'?",
+      "pilihan": [
+        "Bangau",
+        "Bunga",
+        "Bongsu",
+        "Bangsa"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'بوڠا' menggunakan huruf Nga (ڠ) dan berbunyi 'Bunga'."
+    },
+    {
+      "id": "QRJ-081",
+      "tahap": 1,
+      "soalan": "Bagaimanakah ejaan Jawi bagi perkataan 'ikan'?",
+      "pilihan": [
+        "اكن",
+        "اوكن",
+        "ايكن",
+        "ايكين"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Suku kata vokal 'i' di awal perkataan dieja 'اي' diikuti 'كن' (kan) menjadi 'ايكن' (ikan)."
+    },
+    {
+      "id": "QRJ-082",
+      "tahap": 1,
+      "soalan": "Bagaimanakah ejaan Jawi bagi perkataan 'ayam'?",
+      "pilihan": [
+        "ايام",
+        "ايوم",
+        "ايمو",
+        "ايم"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Dalam ejaan Jawi DBP, suku kata tertutup pola KVK berbunyi 'a' (yam) tidak menggunakan huruf Alif; maka 'ayam' dieja 'ايم'."
+    },
+    {
+      "id": "QRJ-083",
+      "tahap": 1,
+      "soalan": "Apakah bunyi perkataan Jawi 'بولن'?",
+      "pilihan": [
+        "Bulan",
+        "Bola",
+        "Bulu",
+        "Boleh"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "'بولن' terdiri daripada 'بو' (bu) + 'لن' (lan) = Bulan."
+    },
+    {
+      "id": "QRJ-084",
+      "tahap": 1,
+      "soalan": "Apakah bunyi perkataan Jawi 'هوجن'?",
+      "pilihan": [
+        "Hutan",
+        "Hujan",
+        "Hijau",
+        "Hati"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'هوجن' terdiri daripada 'هو' (hu) + 'جن' (jan) = Hujan."
+    },
+    {
+      "id": "QRJ-085",
+      "tahap": 1,
+      "soalan": "Apakah bunyi perkataan Jawi 'كاسوت'?",
+      "pilihan": [
+        "Kertas",
+        "Katil",
+        "Kasut",
+        "Kapas"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "'كاسوت' terdiri daripada 'كا' (ka) + 'سوت' (sut) = Kasut."
+    },
+    {
+      "id": "QRJ-086",
+      "tahap": 1,
+      "soalan": "Apakah bunyi perkataan Jawi 'ڤوكوق'?",
+      "pilihan": [
+        "Pagar",
+        "Pasir",
+        "Pintu",
+        "Pokok"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "'ڤوكوق' bermula dengan huruf Pa (ڤ) dan berakhir dengan Qaf (ق) untuk bunyi hentian glotis 'k' di hujung kata Melayu = Pokok."
+    },
+    {
+      "id": "QRJ-087",
+      "tahap": 1,
+      "soalan": "Apakah bunyi perkataan Jawi 'سوڠاي'?",
+      "pilihan": [
+        "Sungai",
+        "Sangat",
+        "Sungguh",
+        "Sangkar"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "'سوڠاي' terdiri daripada 'سو' (su) + 'ڠاي' (ngai) = Sungai."
+    },
+    {
+      "id": "QRJ-088",
+      "tahap": 1,
+      "soalan": "Apakah bunyi perkataan Jawi 'كروسي'?",
+      "pilihan": [
+        "Kereta",
+        "Kerusi",
+        "Kertas",
+        "Kering"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'كروسي' menggabungkan 'ك' (ke) + 'رو' (ru) + 'سي' (si) = Kerusi."
+    },
+    {
+      "id": "QRJ-089",
+      "tahap": 1,
+      "soalan": "Bagaimanakah ejaan Jawi bagi perkataan 'topi'?",
+      "pilihan": [
+        "تاڤي",
+        "تيڤي",
+        "توڤي",
+        "توڤو"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Suku kata 'to' dieja 'تو' dan 'pi' dieja 'ڤي', lalu digabungkan menjadi 'توڤي'."
+    },
+    {
+      "id": "QRJ-090",
+      "tahap": 1,
+      "soalan": "Apakah bunyi perkataan Jawi 'تاڠن'?",
+      "pilihan": [
+        "Taman",
+        "Tanah",
+        "Tangga",
+        "Tangan"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "'تاڠن' terdiri daripada 'تا' (ta) + 'ڠن' (ngan) = Tangan."
+    },
+    {
+      "id": "QRJ-091",
+      "tahap": 2,
+      "gambar": "qrj_huruf_mad",
+      "soalan": "Berdasarkan rajah tiga simbol huruf Mad dengan gelombang dua ketukan di atas, apakah syarat bagi huruf Alif (ا) menjadi Mad Asli?",
+      "pilihan": [
+        "Huruf sebelumnya berbaris Fathah (di atas)",
+        "Huruf sebelumnya berbaris Kasrah (di bawah)",
+        "Huruf sebelumnya berbaris Dammah (di hadapan)",
+        "Huruf sebelumnya bertanda mati (Sukun)"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Tiga syarat Mad Asli ialah Alif selepas Fathah, Wau mati selepas Dammah, dan Ya mati selepas Kasrah tanpa diikuti huruf Hamzah atau Sukun."
+    },
+    {
+      "id": "QRJ-092",
+      "tahap": 2,
+      "gambar": "qrj_huruf_mad",
+      "soalan": "Merujuk rajah panjang bacaan Mad di atas, apakah nama hukum Mad apabila huruf Mad bertemu dengan huruf Hamzah (ء) dalam SATU kalimah seperti 'جَاءَ'?",
+      "pilihan": [
+        "Mad Asli",
+        "Mad Wajib Muttasil",
+        "Mad Jaiz Munfasil",
+        "Mad Arid Lissukun"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Mad Wajib Muttasil berlaku apabila huruf Mad dan Hamzah berada dalam satu perkataan; kadar panjangnya ialah 4 atau 5 harakat."
+    },
+    {
+      "id": "QRJ-093",
+      "tahap": 2,
+      "soalan": "Apakah nama hukum Mad apabila huruf Mad di akhir satu perkataan bertemu dengan huruf Hamzah (ء) di awal perkataan berikutnya seperti 'إِنَّا أَعْطَيْنَاكَ'?",
+      "pilihan": [
+        "Mad Wajib Muttasil",
+        "Mad Badal",
+        "Mad Jaiz Munfasil",
+        "Mad Lin"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Mad Jaiz Munfasil berlaku antara dua perkataan yang berasingan dan dibaca sepanjang 4 atau 5 harakat mengikut riwayat Hafs 'an Asim (Tariq Syatibi)."
+    },
+    {
+      "id": "QRJ-094",
+      "tahap": 2,
+      "soalan": "Apakah nama hukum Mad yang berlaku ketika berhenti (waqaf) di hujung ayat seperti kalimah 'الْعَالَمِينَ' dan 'الرَّحِيمِ'?",
+      "pilihan": [
+        "Mad Silah Qasirah",
+        "Mad Iwad",
+        "Mad Lazim Kalimi",
+        "Mad Arid Lissukun"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Mad Arid Lissukun berlaku apabila huruf Mad diikuti huruf mati sementara kerana berhenti; ia boleh dibaca 2, 4, atau 6 harakat."
+    },
+    {
+      "id": "QRJ-095",
+      "tahap": 2,
+      "soalan": "Apakah kadar panjang bacaan bagi 'Mad Lazim Kalimi Muthaqqal' seperti kalimah 'وَلَا الضَّالِّينَ' pada akhir Surah Al-Fatihah?",
+      "pilihan": [
+        "6 harakat",
+        "2 harakat",
+        "1 harakat",
+        "3 harakat"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Apabila huruf Mad bertemu huruf bertanda Sabdu dalam satu kalimah, hukumnya ialah Mad Lazim Kalimi Muthaqqal dan wajib dibaca panjang 6 harakat."
+    },
+    {
+      "id": "QRJ-096",
+      "tahap": 2,
+      "gambar": "qrj_makhraj_halkum",
+      "soalan": "Perhatikan kawasan kerongkong (halkum) yang disorot dalam rajah makhraj di atas. Enam huruf halkum (ء ه ع ح غ خ) ialah huruf bagi hukum Nun Mati yang mana?",
+      "pilihan": [
+        "Iqlab",
+        "Izhar Halqi",
+        "Ikhfa Haqiqi",
+        "Idgham Ma'al Ghunnah"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Kerana makhraj enam huruf ini keluar dari halkum (kerongkong), hukum Nun Mati atau Tanwin yang bertemu dengannya dinamakan Izhar Halqi."
+    },
+    {
+      "id": "QRJ-097",
+      "tahap": 2,
+      "gambar": "qrj_makhraj_halkum",
+      "soalan": "Apakah maksud istilah 'Makhraj Huruf' yang diilustrasikan dalam rajah organ pertuturan di atas?",
+      "pilihan": [
+        "Hiasan tepi helaian mushaf",
+        "Bilangan ayat dalam satu juzuk",
+        "Tempat keluar bunyi sesuatu huruf hijaiyah ketika disebut",
+        "Nama surah yang diturunkan di Madinah"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Makhraj huruf utama ada lima bahagian: rongga mulut dan kerongkong (Al-Jauf), kerongkong (Al-Halq), lidah (Al-Lisan), dua bibir (Asy-Syafatan), dan pangkal hidung (Al-Khaisyum)."
+    },
+    {
+      "id": "QRJ-098",
+      "tahap": 2,
+      "soalan": "Apakah empat huruf bagi hukum 'Idgham Ma'al Ghunnah' (memasukkan dengan dengung)?",
+      "pilihan": [
+        "ل، ر، ب، م",
+        "ء، ه، ع، ح",
+        "ق، ط، ب، ج",
+        "ي، ن، م، و (Yanmu)"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Empat huruf Idgham Ma'al Ghunnah mudah diingat dengan perkataan 'Yanmu' (ي ن م و); bacaannya dimasukkan berserta dengung 2 harakat."
+    },
+    {
+      "id": "QRJ-099",
+      "tahap": 2,
+      "soalan": "Berapakah bilangan huruf bagi hukum 'Ikhfa Haqiqi' bagi Nun Mati (نْ) dan Tanwin?",
+      "pilihan": [
+        "15 huruf",
+        "6 huruf",
+        "4 huruf",
+        "2 huruf"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Ikhfa Haqiqi mempunyai 15 huruf (selain huruf Izhar, Idgham, dan Iqlab) dan dibaca samar-samar antara jelas dan masuk berserta dengung 2 harakat."
+    },
+    {
+      "id": "QRJ-100",
+      "tahap": 2,
+      "soalan": "Apakah hukum tajwid apabila huruf Mim Mati (مْ) bertemu dengan huruf Mim berbaris (م)?",
+      "pilihan": [
+        "Izhar Syafawi",
+        "Idgham Mithlain (Idgham Syafawi)",
+        "Ikhfa Haqiqi",
+        "Qalqalah Kubra"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Hukum Mim Mati ada tiga: Ikhfa Syafawi (bertemu ب), Idgham Mithlain/Syafawi (bertemu م), dan Izhar Syafawi (bertemu 26 huruf lain)."
+    },
+    {
+      "id": "QRJ-101",
+      "tahap": 2,
+      "soalan": "Apakah hukum tajwid apabila Mim Mati (مْ) bertemu dengan huruf Ba (ب) seperti 'تَرْمِيهِم بِحِجَارَةٍ'?",
+      "pilihan": [
+        "Izhar Halqi",
+        "Iqlab",
+        "Ikhfa Syafawi",
+        "Idgham Bila Ghunnah"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Ikhfa Syafawi dibaca dengan menyembunyikan bunyi Mim Mati pada dua bibir berserta dengung 2 harakat apabila bertemu huruf Ba."
+    },
+    {
+      "id": "QRJ-102",
+      "tahap": 2,
+      "soalan": "Apakah hukum tajwid bagi huruf Nun bertanda Sabdu (نّ) dan Mim bertanda Sabdu (مّ) seperti dalam 'إِنَّ' dan 'ثُمَّ'?",
+      "pilihan": [
+        "Izhar Syafawi",
+        "Qalqalah Sughra",
+        "Mad Badal",
+        "Wajibul Ghunnah (wajib didengungkan 2 harakat)"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Setiap huruf Nun Musyaddadah (نّ) dan Mim Musyaddadah (مّ) wajib dibaca dengan dengung sempurna sepanjang 2 harakat."
+    },
+    {
+      "id": "QRJ-103",
+      "tahap": 2,
+      "soalan": "Apakah perbezaan antara 'Qalqalah Sughra' (kecil) dengan 'Qalqalah Kubra' (besar)?",
+      "pilihan": [
+        "Qalqalah Sughra berlaku di pertengahan kalimah, manakala Qalqalah Kubra berlaku ketika berhenti (waqaf) di akhir kalimah",
+        "Qalqalah Sughra dibaca 6 harakat, manakala Qalqalah Kubra dibaca 1 harakat",
+        "Qalqalah Sughra khusus untuk huruf Mim, manakala Qalqalah Kubra untuk huruf Nun",
+        "Tiada perbezaan antara kedua-duanya"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Contoh Qalqalah Sughra ialah 'يَدْخُلُونَ' (lantunan sederhana), manakala contoh Qalqalah Kubra ialah 'الْفَلَقِ' ketika waqaf (lantunan lebih kuat)."
+    },
+    {
+      "id": "QRJ-104",
+      "tahap": 2,
+      "soalan": "Apakah perbezaan bacaan 'Alif Lam Qamariyah' dengan 'Alif Lam Syamsiyah'?",
+      "pilihan": [
+        "Alif Lam Qamariyah dibaca dengung, manakala Alif Lam Syamsiyah dibaca lantun",
+        "Alif Lam Qamariyah dibaca jelas bunyi Lam mati (seperti 'الْقَمَرُ'), manakala Alif Lam Syamsiyah dimasukkan ke huruf sabdu selepasnya (seperti 'الشَّمْسُ')",
+        "Alif Lam Qamariyah hanya ada di awal surah, manakala Alif Lam Syamsiyah di akhir surah",
+        "Kedua-duanya tidak boleh dibaca apabila bersambung"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Alif Lam Qamariyah mempunyai 14 huruf dan bertanda sukun di atas Lam, manakala Alif Lam Syamsiyah mempunyai 14 huruf dan bertanda sabdu selepas Lam."
+    },
+    {
+      "id": "QRJ-105",
+      "tahap": 2,
+      "soalan": "Bagaimanakah sebutan huruf Lam pada kalimah Allah (Lam Jalalah) apabila huruf sebelumnya berbaris Fathah atau Dammah seperti 'هُوَ اللَّهُ'?",
+      "pilihan": [
+        "Dibaca nipis (Tarqiq)",
+        "Dibaca melantun (Qalqalah)",
+        "Dibaca tebal (Tafkhim)",
+        "Dibaca senyap tanpa suara"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Lam pada kalimah Allah dibaca tebal (Tafkhim) selepas Fathah atau Dammah, dan dibaca nipis (Tarqiq) selepas Kasrah seperti 'بِسْمِ اللَّهِ'."
+    },
+    {
+      "id": "QRJ-106",
+      "tahap": 2,
+      "gambar": "qrj_waqaf_tanda",
+      "soalan": "Perhatikan simbol berhenti merah dan simbol sambung hijau dalam rajah di atas. Apakah maksud tanda waqaf 'مـ' (Waqaf Lazim) dalam mushaf Al-Quran?",
+      "pilihan": [
+        "Dilarang berhenti di tempat tersebut",
+        "Lebih utama menyambung bacaan terus",
+        "Wajib mengulang bacaan dari ayat pertama",
+        "Mesti berhenti supaya maksud ayat sempurna dan tidak terpesong"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Tanda Waqaf Lazim (مـ) menandakan kita perlu berhenti kerana menyambungnya terus dengan perkataan selepasnya boleh mengubah makna ayat."
+    },
+    {
+      "id": "QRJ-107",
+      "tahap": 2,
+      "gambar": "qrj_waqaf_tanda",
+      "soalan": "Merujuk rajah panduan berhenti dan sambung di atas, apakah maksud tanda waqaf 'صلى' (Al-Waslu Aula)?",
+      "pilihan": [
+        "Menyambung bacaan adalah lebih utama, tetapi dibolehkan berhenti",
+        "Wajib berhenti dan tidak boleh menyambung",
+        "Perlu membaca dengan suara paling perlahan",
+        "Menandakan tamatnya satu juzuk Al-Quran"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Tanda 'صلى' bermaksud lebih utama bersambung (wasal), manakala tanda 'قلى' bermaksud lebih utama berhenti (waqaf), dan 'لا' bermaksud dilarang berhenti."
+    },
+    {
+      "id": "QRJ-108",
+      "tahap": 2,
+      "soalan": "Apakah maksud tanda 'ج' (Waqaf Jaiz) yang sering ditemui di pertengahan ayat Al-Quran?",
+      "pilihan": [
+        "Haram berhenti di tempat itu",
+        "Harus memilih sama ada mahu berhenti atau menyambung bacaan",
+        "Wajib berhenti dan sujud tilawah",
+        "Wajib membaca sepanjang 6 harakat"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Waqaf Jaiz bertanda huruf Jim kecil (ج) memberi kelonggaran sama taraf kepada pembaca untuk berhenti atau meneruskan bacaan."
+    },
+    {
+      "id": "QRJ-109",
+      "tahap": 2,
+      "soalan": "Apakah maksud 'Surah Madaniyyah' dalam pengajian Ulum Al-Quran?",
+      "pilihan": [
+        "Surah yang hanya mengandungi kisah kaum terdahulu",
+        "Surah yang tidak mempunyai ayat hukum",
+        "Surah yang diturunkan selepas peristiwa Hijrah Nabi Muhammad SAW ke Madinah",
+        "Surah yang paling pendek dalam Al-Quran"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Surah Madaniyyah diturunkan selepas Hijrah dan banyak membincangkan hukum ibadah, muamalat, kekeluargaan, dan pembinaan negara Islam."
+    },
+    {
+      "id": "QRJ-110",
+      "tahap": 2,
+      "soalan": "Apakah nama ayat paling agung dalam Al-Quran yang terletak pada ayat ke-255 Surah Al-Baqarah?",
+      "pilihan": [
+        "Ayat Seribu Dinar",
+        "Ayat Sajdah",
+        "Ayat Qisas",
+        "Ayat Al-Kursi"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Ayat Al-Kursi menerangkan keagungan, kekuasaan, dan pemeliharaan Allah SWT serta sangat digalakkan dibaca selepas solat dan sebelum tidur."
+    },
+    {
+      "id": "QRJ-111",
+      "tahap": 2,
+      "soalan": "Apakah nama bacaan sujud sunat apabila pembaca atau pendengar Al-Quran melalui ayat Sajdah yang bertanda simbol kubah kecil?",
+      "pilihan": [
+        "Sujud Tilawah",
+        "Sujud Sahwi",
+        "Sujud Syukur",
+        "Sujud Qunut"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Sujud Tilawah dilakukan sekali sujud apabila membaca atau mendengar mana-mana daripada 15 ayat Sajdah di dalam Al-Quran."
+    },
+    {
+      "id": "QRJ-112",
+      "tahap": 2,
+      "soalan": "Apakah maksud bacaan 'Saktah' (bertanda huruf س kecil) dalam ilmu Tajwid?",
+      "pilihan": [
+        "Berhenti lama untuk menarik nafas panjang",
+        "Berhenti sejenak sekadar dua harakat tanpa mengambil nafas sebelum menyambung bacaan",
+        "Membaca dengan nada yang sangat kuat",
+        "Mengulang perkataan sebanyak tiga kali"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Bacaan Saktah menghentikan suara seketika tanpa bernafas bagi memelihara kejelasan makna ayat, seperti pada Surah Al-Kahfi ayat 1–2 dan Surah Yasin ayat 52."
+    },
+    {
+      "id": "QRJ-113",
+      "tahap": 2,
+      "soalan": "Bagaimanakah cara bacaan huruf Ra (ر) apabila ia berbaris Kasrah (رِ) seperti dalam kalimah 'كَرِيمٌ'?",
+      "pilihan": [
+        "Dibaca tebal (Tafkhim)",
+        "Dibaca dengung (Ghunnah)",
+        "Dibaca nipis (Tarqiq)",
+        "Dibaca panjang 4 harakat"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Huruf Ra berbaris Fathah atau Dammah dibaca tebal (Tafkhim), manakala huruf Ra berbaris Kasrah dibaca nipis (Tarqiq)."
+    },
+    {
+      "id": "QRJ-114",
+      "tahap": 2,
+      "soalan": "Apakah jenis resam penulisan Al-Quran piawai yang digunakan di Malaysia dan seluruh dunia Islam hari ini?",
+      "pilihan": [
+        "Resam Rumi",
+        "Resam Kufi Purba",
+        "Resam Parsi",
+        "Resam Uthmani"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Mushaf Resam Uthmani disusun pada zaman Khalifah Uthman bin Affan RA bagi menyatukan bacaan dan penulisan Al-Quran umat Islam."
+    },
+    {
+      "id": "QRJ-115",
+      "tahap": 2,
+      "soalan": "Berapakah tempoh keseluruhan penurunan kitab suci Al-Quran secara beransur-ansur kepada Nabi Muhammad SAW?",
+      "pilihan": [
+        "Lebih kurang 23 tahun (13 tahun di Mekah dan 10 tahun di Madinah)",
+        "5 tahun di Mekah",
+        "10 tahun di Madinah",
+        "40 tahun di Taif"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Al-Quran diturunkan secara berperingkat selama 23 tahun supaya mudah difahami, dihafal, dan diamalkan oleh para sahabat serta umat Islam."
+    },
+    {
+      "id": "QRJ-116",
+      "tahap": 2,
+      "soalan": "Siapakah sahabat Nabi SAW yang dilantik mengetuai jawatankuasa pengumpulan dan penulisan semula Al-Quran pada zaman Khalifah Abu Bakar dan Uthman?",
+      "pilihan": [
+        "Bilal bin Rabah",
+        "Zaid bin Thabit",
+        "Khalid al-Walid",
+        "Salman al-Farisi"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Zaid bin Thabit RA ialah penulis wahyu utama yang cerdas, amanah, dan menghafal seluruh Al-Quran pada zaman Rasulullah SAW."
+    },
+    {
+      "id": "QRJ-117",
+      "tahap": 2,
+      "soalan": "Apakah nama surah dalam Al-Quran yang TIDAK dimulakan dengan lafaz 'Bismillahirrahmanirrahim'?",
+      "pilihan": [
+        "Surah Al-Fatihah",
+        "Surah Yasin",
+        "Surah At-Taubah",
+        "Surah An-Naml"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Surah At-Taubah tidak dimulakan dengan Basmalah, namun jumlah keseluruhan Basmalah dalam Al-Quran tetap 114 kerana Surah An-Naml mempunyai dua Basmalah."
+    },
+    {
+      "id": "QRJ-118",
+      "tahap": 2,
+      "soalan": "Apakah maksud bacaan 'Tartil' yang diperintahkan oleh Allah SWT dalam Surah Al-Muzzammil ayat 4?",
+      "pilihan": [
+        "Membaca sepantas kilat tanpa henti",
+        "Membaca dalam hati tanpa menggerakkan bibir",
+        "Membaca secara berlagu tanpa menjaga tajwid",
+        "Membaca dengan perlahan, tenang, jelas makhraj, dan menjaga hukum tajwid"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Membaca Al-Quran secara tartil membantu kita menyempurnakan hak setiap huruf dan meresapkan pengajaran ayat ke dalam hati."
+    },
+    {
+      "id": "QRJ-119",
+      "tahap": 2,
+      "soalan": "Apakah maksud 'Huruf Muqatta'ah' seperti 'الم' (Alif Lam Mim) dan 'يس' (Yasin) yang terdapat pada permulaan sebahagian surah?",
+      "pilihan": [
+        "Huruf-huruf tunggal yang dibaca mengikut nama hurufnya dan rahsia maknanya diketahui oleh Allah SWT",
+        "Nama bandar purba di Semenanjung Arab",
+        "Tanda berhenti di pertengahan juzuk",
+        "Singkatan nama penulis mushaf"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Terdapat 29 surah yang bermula dengan Huruf Muqatta'ah; ia menunjukkan mukjizat Al-Quran yang tersusun daripada huruf Arab biasa tetapi mustahil ditandingi manusia."
+    },
+    {
+      "id": "QRJ-120",
+      "tahap": 2,
+      "soalan": "Manakah antara berikut contoh kalimah yang mengandungi hukum 'Idgham Bila Ghunnah' (Nun Mati bertemu Lam atau Ra)?",
+      "pilihan": [
+        "مِن بَعْدِ",
+        "مِن رَّبِّهِمْ",
+        "مِنْ خَوْفٍ",
+        "مَن يَعْمَلْ"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Dalam 'مِن رَّبِّهِمْ', Nun Mati bertemu huruf Ra (ر), maka bunyi Nun dimasukkan terus ke dalam Ra tanpa dengung (Mir-rabbihim)."
+    },
+    {
+      "id": "QRJ-121",
+      "tahap": 2,
+      "soalan": "Apakah hukum tajwid bagi kalimah 'مِن بَعْدِ' (Nun Mati bertemu huruf Ba)?",
+      "pilihan": [
+        "Izhar Halqi",
+        "Idgham Bila Ghunnah",
+        "Iqlab",
+        "Ikhfa Haqiqi"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Tanda huruf Mim kecil (م) di atas Nun pada 'مِن بَعْدِ' menandakan hukum Iqlab, iaitu menukar bunyi Nun kepada Mim berserta dengung."
+    },
+    {
+      "id": "QRJ-122",
+      "tahap": 2,
+      "soalan": "Apakah hukum tajwid bagi kalimah 'مِنْ خَوْفٍ' pada akhir Surah Quraisy (Nun Mati bertemu huruf Kha)?",
+      "pilihan": [
+        "Ikhfa Haqiqi",
+        "Iqlab",
+        "Idgham Ma'al Ghunnah",
+        "Izhar Halqi"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Huruf Kha (خ) ialah salah satu daripada 6 huruf halkum; oleh itu Nun Mati dibaca jelas tanpa dengung (Min khauf)."
+    },
+    {
+      "id": "QRJ-123",
+      "tahap": 2,
+      "soalan": "Apakah gelaran bagi seseorang yang menghafal keseluruhan 30 juzuk Al-Quran dengan lancar?",
+      "pilihan": [
+        "Al-Hafiz (lelaki) atau Al-Hafizah (perempuan)",
+        "Al-Khatib",
+        "Al-Muazin",
+        "Al-Musafir"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Penghafal Al-Quran mendapat kedudukan mulia di sisi Allah SWT dan menjadi penjaga kelangsungan kalam suci Al-Quran."
+    },
+    {
+      "id": "QRJ-124",
+      "tahap": 2,
+      "soalan": "Surah manakah yang digelar oleh Nabi Muhammad SAW sebagai 'Jantung Al-Quran'?",
+      "pilihan": [
+        "Surah Al-Fil",
+        "Surah Yasin",
+        "Surah Al-Asr",
+        "Surah Al-Masad"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Surah Yasin ialah surah ke-36 yang mempunyai 83 ayat dan sarat dengan pengajaran tauhid, kerasulan, serta kebangkitan Hari Akhirat."
+    },
+    {
+      "id": "QRJ-125",
+      "tahap": 2,
+      "soalan": "Surah manakah yang sangat digalakkan dibaca pada setiap hari Jumaat kerana memberi cahaya penerang antara dua Jumaat?",
+      "pilihan": [
+        "Surah Al-Kauthar",
+        "Surah Al-Ma'un",
+        "Surah Al-Kahfi",
+        "Surah Al-Humazah"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Membaca Surah Al-Kahfi pada malam atau hari Jumaat ialah amalan sunah yang mendatangkan cahaya petunjuk dan perlindungan daripada fitnah Dajal."
+    },
+    {
+      "id": "QRJ-126",
+      "tahap": 2,
+      "gambar": "qrj_batu_bersurat_jawi",
+      "soalan": "Perhatikan artifak batu bertulis dalam rajah di atas. Apakah nama batu bersejarah bertarikh 1303 Masihi yang menjadi bukti terawal penggunaan tulisan Jawi di Tanah Melayu?",
+      "pilihan": [
+        "Batu Bersurat Kedah",
+        "Batu Bersurat Melaka",
+        "Batu Bersurat Pahang",
+        "Batu Bersurat Terengganu"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Batu Bersurat Terengganu yang ditemui di Kuala Berang memaparkan tulisan Jawi dan undang-undang Islam awal di rantau Alam Melayu."
+    },
+    {
+      "id": "QRJ-127",
+      "tahap": 2,
+      "gambar": "qrj_batu_bersurat_jawi",
+      "soalan": "Berdasarkan warisan tulisan Jawi pada rajah di atas, mengapakah tulisan Jawi amat penting dipelajari oleh generasi muda hari ini?",
+      "pilihan": [
+        "Memelihara khazanah warisan Melayu Islam serta memudahkan pemahaman huruf Al-Quran",
+        "Kerana tulisan Rumi tidak boleh digunakan lagi",
+        "Untuk menggantikan semua angka matematik",
+        "Supaya dapat membaca bahasa Eropah purba"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Tulisan Jawi merupakan jambatan sejarah, tamadun, dan persuratan Melayu Islam sejak lebih tujuh abad lalu."
+    },
+    {
+      "id": "QRJ-128",
+      "tahap": 2,
+      "soalan": "Berapakah bilangan huruf Jawi tambahan yang dicipta khas untuk bunyi Bahasa Melayu (چ، ڠ، ڤ، ݢ، ۏ، ڽ)?",
+      "pilihan": [
+        "3 huruf",
+        "6 huruf",
+        "10 huruf",
+        "12 huruf"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Enam huruf khas Jawi ialah Ca (چ), Nga (ڠ), Pa (ڤ), Ga (ݢ), Va (ۏ), dan Nya (ڽ) bagi melengkapkan huruf hijaiyah Arab."
+    },
+    {
+      "id": "QRJ-129",
+      "tahap": 2,
+      "soalan": "Apakah padanan huruf Rumi bagi huruf Jawi tambahan 'ۏ' yang digunakan dalam kata pinjaman seperti 'ۏيديو' dan 'ۏيتامين'?",
+      "pilihan": [
+        "W",
+        "P",
+        "V",
+        "F"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Huruf Va (ۏ) berbentuk huruf Wau bertitik satu di atas dan mewakili bunyi 'v' seperti 'ۏيديو' (video) dan 'ۏن' (van)."
+    },
+    {
+      "id": "QRJ-130",
+      "tahap": 2,
+      "soalan": "Dalam Hukum Derlung ejaan Jawi DBP, apakah lima huruf yang mengekalkan huruf Alif (ا) di akhir kata dua suku kata terbuka bervokal 'a + a' (seperti 'دادا' dan 'بارا')?",
+      "pilihan": [
+        "ب، ت، ث، ج، ح",
+        "س، ش، ص، ض، ط",
+        "ك، ݢ، م، ن، ڤ",
+        "د، ر، ل، و، ڠ"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Hukum Derlung (د ر ل و ڠ) mengekalkan Alif di akhir kata terbuka [a]+[a] seperti 'دادا' (dada), 'بارا' (bara), 'جالا' (jala), 'باوا' (bawa), dan 'ڠاڠا' (nganga)."
+    },
+    {
+      "id": "QRJ-131",
+      "tahap": 2,
+      "soalan": "Mengikut ejaan Jawi DBP (selain Hukum Derlung), bagaimanakah ejaan Jawi yang tepat bagi perkataan 'nama' dan 'baca'?",
+      "pilihan": [
+        "نام dan باچ",
+        "ناما dan باچا",
+        "نيم dan بيچ",
+        "نوم dan بوچ"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Kerana huruf Mim (م) dan Ca (چ) bukan dalam kelompok Derlung (د ر ل و ڠ), huruf Alif di hujung 'nama' dan 'baca' digugurkan menjadi 'نام' dan 'باچ'."
+    },
+    {
+      "id": "QRJ-132",
+      "tahap": 2,
+      "soalan": "Apakah bunyi perkataan Jawi 'نݢارا'?",
+      "pilihan": [
+        "Negeri",
+        "Negara",
+        "Neraca",
+        "Nasihat"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Perkataan 'نݢارا' mengekalkan Alif di hujung kerana huruf Ra (ر) termasuk dalam kelompok Hukum Derlung."
+    },
+    {
+      "id": "QRJ-133",
+      "tahap": 2,
+      "soalan": "Apakah bunyi perkataan Jawi 'كلوارݢ'?",
+      "pilihan": [
+        "Kelawar",
+        "Kelebihan",
+        "Keluarga",
+        "Kelakuan"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "'كلوارݢ' dibaca 'Keluarga'; huruf Alif di akhir selepas huruf Ga (ݢ) digugurkan mengikut kaedah ejaan Jawi DBP."
+    },
+    {
+      "id": "QRJ-134",
+      "tahap": 2,
+      "soalan": "Apakah bunyi kata pinjaman Arab yang dikekalkan ejaannya dalam tulisan Jawi: 'صلاة'?",
+      "pilihan": [
+        "Salam",
+        "Sabar",
+        "Syukur",
+        "Solat"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Kata istilah agama daripada bahasa Arab seperti 'صلاة' (solat), 'زكاة' (zakat), dan 'مسجد' (masjid) mengekalkan ejaan asal Arabnya dalam Jawi."
+    },
+    {
+      "id": "QRJ-135",
+      "tahap": 2,
+      "soalan": "Apakah bunyi perkataan Jawi 'علمو'?",
+      "pilihan": [
+        "Ilmu",
+        "Alam",
+        "Amal",
+        "Iman"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "'علمو' ialah kata serapan bahasa Arab yang bermaksud pengetahuan dan dibaca sebagai 'Ilmu'."
+    },
+    {
+      "id": "QRJ-136",
+      "tahap": 2,
+      "soalan": "Bagaimanakah ejaan Jawi yang betul bagi perkataan 'air' dan 'laut' yang menggunakan huruf Hamzah 3/4 (ء)?",
+      "pilihan": [
+        "اير dan لاوت",
+        "اءير dan لاءوت",
+        "عار dan لوت",
+        "اوور dan لايوت"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Dalam ejaan Jawi DBP, huruf Hamzah 3/4 (ء) diletakkan di antara dua vokal berturut (seperti a+i dan a+u): 'اءير' (air), 'لاءوت' (laut), dan 'داءون' (daun)."
+    },
+    {
+      "id": "QRJ-137",
+      "tahap": 2,
+      "soalan": "Apakah bunyi perkataan Jawi 'ڤرڤوستاكاءن'?",
+      "pilihan": [
+        "Perhimpunan",
+        "Persahabatan",
+        "Perpustakaan",
+        "Pertandingan"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Perkataan berimbuhan apitan 'per-...-an' bagi kata dasar 'pustaka' dieja 'ڤرڤوستاكاءن' (Perpustakaan)."
+    },
+    {
+      "id": "QRJ-138",
+      "tahap": 2,
+      "soalan": "Apakah bunyi perkataan Jawi 'كمرديكاءن'?",
+      "pilihan": [
+        "Keselamatan",
+        "Kejayaan",
+        "Kesihatan",
+        "Kemerdekaan"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "'كمرديكاءن' terhasil daripada kata dasar 'مرديك' (merdeka) dengan apitan 'ke-...-an' = Kemerdekaan."
+    },
+    {
+      "id": "QRJ-139",
+      "tahap": 2,
+      "soalan": "Bagaimanakah cara menulis kata ganda penuh seperti 'kanak-kanak' dan 'buku-buku' dalam tulisan Jawi rasmi?",
+      "pilihan": [
+        "Menggunakan angka dua Arab (٢) seperti 'كانق٢' dan 'بوكو٢'",
+        "Menggunakan tanda soal (؟) di tengah perkataan",
+        "Menggunakan huruf Alif dua kali di belakang",
+        "Tidak boleh ditulis dalam tulisan Jawi"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Kata ganda penuh dalam Jawi ditulis ringkas menggunakan angka dua Arab (٢) tanpa sengkang, contohnya 'موريد٢' (murid-murid)."
+    },
+    {
+      "id": "QRJ-140",
+      "tahap": 2,
+      "soalan": "Apakah bunyi perkataan Jawi 'بهاس ملايو'?",
+      "pilihan": [
+        "Bangsa Melayu",
+        "Bahasa Melayu",
+        "Budaya Melayu",
+        "Bumi Melayu"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'بهاس ملايو' dibaca 'Bahasa Melayu', iaitu bahasa kebangsaan negara Malaysia."
+    },
+    {
+      "id": "QRJ-141",
+      "tahap": 2,
+      "soalan": "Apakah bunyi perkataan Jawi 'تانه اءير'?",
+      "pilihan": [
+        "Taman Indah",
+        "Tengah Hari",
+        "Tanah Air",
+        "Tanda Aras"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "'تانه اءير' dibaca 'Tanah Air', bermaksud negara tempat tumpah darah kita."
+    },
+    {
+      "id": "QRJ-142",
+      "tahap": 2,
+      "soalan": "Apakah bunyi perkataan Jawi 'مشاركت'?",
+      "pilihan": [
+        "Mesyuarat",
+        "Masalah",
+        "Makanan",
+        "Masyarakat"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Perkataan 'مشاركت' menggunakan huruf Syin (ش) untuk bunyi 'sy' dan dibaca sebagai 'Masyarakat'."
+    },
+    {
+      "id": "QRJ-143",
+      "tahap": 2,
+      "soalan": "Apakah bunyi perkataan Jawi 'ڤرهيمڤونن'?",
+      "pilihan": [
+        "Perhimpunan",
+        "Perjalanan",
+        "Pelajaran",
+        "Permainan"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "'ڤرهيمڤونن' bermula dengan imbuhan 'ڤر' (per) + kata dasar 'هيمڤون' (himpun) + akhiran 'ن' (an) = Perhimpunan."
+    },
+    {
+      "id": "QRJ-144",
+      "tahap": 2,
+      "soalan": "Apakah bunyi perkataan Jawi 'اخلاق موليا'?",
+      "pilihan": [
+        "Amalan Mulia",
+        "Akhlak Mulia",
+        "Adab Murni",
+        "Agama Mulia"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'اخلاق' ialah kata pinjaman Arab yang dibaca 'Akhlak', manakala 'موليا' dibaca 'Mulia'."
+    },
+    {
+      "id": "QRJ-145",
+      "tahap": 2,
+      "soalan": "Apakah perbezaan penggunaan huruf Qaf (ق) dengan Kaf (ك) di akhir perkataan Melayu jati berbanding kata pinjaman Inggeris dalam Jawi DBP?",
+      "pilihan": [
+        "Kaf digunakan pada semua perkataan tanpa pengecualian",
+        "Qaf hanya digunakan untuk perkataan Inggeris",
+        "Qaf (ق) digunakan bagi bunyi 'k' hentian glotis kata Melayu jati (seperti 'انق'), manakala Kaf (ك) bagi kata pinjaman Inggeris (seperti 'موزيك' dan 'تيكنيك')",
+        "Tiada perbezaan antara Qaf dan Kaf"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Kata Melayu jati yang berakhir bunyi 'k' menggunakan Qaf seperti 'انق' (anak) dan 'ڤوكوق' (pokok), manakala kata serapan Inggeris menggunakan Kaf seperti 'موزيك' (muzik) dan 'بڠك' (bank)."
+    },
+    {
+      "id": "QRJ-146",
+      "tahap": 2,
+      "soalan": "Bagaimanakah ejaan Jawi DBP bagi kata pinjaman bahasa Inggeris 'komputer'?",
+      "pilihan": [
+        "كومڤوتر",
+        "قمڤيوتر",
+        "كمڤتر",
+        "كومڤيوتر"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Kata serapan Inggeris 'komputer' dieja mengikut sebutan Melayu sebagai 'كومڤيوتر' (kom-piu-ter)."
+    },
+    {
+      "id": "QRJ-147",
+      "tahap": 2,
+      "soalan": "Apakah bunyi frasa Jawi 'سلامت داتڠ' yang sering terpapar pada papan tanda?",
+      "pilihan": [
+        "Selamat Datang",
+        "Selamat Jalan",
+        "Selamat Pagi",
+        "Selamat Malam"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "'سلامت' (Selamat) + 'داتڠ' (Datang) = Selamat Datang."
+    },
+    {
+      "id": "QRJ-148",
+      "tahap": 2,
+      "soalan": "Apakah bunyi perkataan Jawi 'كبرسيهن'?",
+      "pilihan": [
+        "Kebahagiaan",
+        "Kebersihan",
+        "Keberkatan",
+        "Kebenaran"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'كبرسيهن' berasal daripada kata dasar 'برسيه' (bersih) dengan apitan 'ke-...-an' = Kebersihan."
+    },
+    {
+      "id": "QRJ-149",
+      "tahap": 2,
+      "soalan": "Apakah bunyi perkataan Jawi 'كسلامتن'?",
+      "pilihan": [
+        "Kesabaran",
+        "Kesopanan",
+        "Keselamatan",
+        "Kesetiaan"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "'كسلامتن' berasal daripada kata dasar 'سلامت' (selamat) dengan apitan 'ke-...-an' = Keselamatan."
+    },
+    {
+      "id": "QRJ-150",
+      "tahap": 2,
+      "soalan": "Apakah seni penulisan indah tulisan Arab dan Jawi yang sering menghiasi masjid serta kitab suci Al-Quran?",
+      "pilihan": [
+        "Seni anyaman",
+        "Seni tenunan",
+        "Seni tembikar",
+        "Seni Khat (Kaligrafi Islam)"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Seni Khat mempunyai pelbagai jenis gaya terkenal seperti Khat Nasakh (digunakan dalam Al-Quran), Khat Thuluth, Khat Riq'ah, dan Khat Kufi."
     }
   ]
 }
