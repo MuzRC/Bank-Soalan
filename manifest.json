@@ -315,6 +315,12 @@
       "size": 44666,
       "sha256": "2b0c3cf881d7172117d2051a3b373169c0700b6dc7dcef46e11898f13f97ae9b"
     },
+    "psv_anyaman_kelarai": {
+      "file": "gambar/psv_anyaman_kelarai.webp",
+      "version": 1,
+      "size": 10290,
+      "sha256": "374c22be7e66835b0b3f11f2efce8fa0213bc9edcb6a21ce72d3384d084d52b3"
+    },
     "rbt_beracun": {
       "file": "gambar/rbt_beracun.webp",
       "version": 1,
@@ -527,15 +533,15 @@
     },
     "sej_alat_batu": {
       "file": "gambar/sej_alat_batu.webp",
-      "version": 1,
-      "size": 18134,
-      "sha256": "db83b74ae7b28b9ad7fac255b422c25ff64b232add4e380ef010c46e7ecc103a"
+      "version": 2,
+      "size": 6568,
+      "sha256": "f67a1f6fc5326182ff88907ad5ce2b9338e430da682ec86fcc0d7782a212ea22"
     },
     "sej_batu_bersurat": {
       "file": "gambar/sej_batu_bersurat.webp",
-      "version": 1,
-      "size": 66030,
-      "sha256": "8a6fdd9d64281c17254eb45d1156b5f12015f01bcde25637bdf4d13fd93add83"
+      "version": 2,
+      "size": 11716,
+      "sha256": "0c0fbe616f782c3d28de83af15d646aa6d86d04c7a45de31ffc5dcc03628625a"
     },
     "sej_bunga_raya": {
       "file": "gambar/sej_bunga_raya.webp",
@@ -549,11 +555,17 @@
       "size": 3774,
       "sha256": "c9940023a5dc78bec5092739dbef5da32fa00fb06bfb09267497e2f2e8ae0480"
     },
+    "sej_kapal_layar": {
+      "file": "gambar/sej_kapal_layar.webp",
+      "version": 1,
+      "size": 15142,
+      "sha256": "9897c7bc080dadc7c11ff54f73d3ddd347d125f961fb4a3387246daadb17c1bb"
+    },
     "sej_keris": {
       "file": "gambar/sej_keris.webp",
-      "version": 1,
-      "size": 9698,
-      "sha256": "77256649c7a40bacc306ccc4dd534364567db644737e93da277455a65df0b5bb"
+      "version": 2,
+      "size": 8474,
+      "sha256": "d71f18ed22f63e9c80b1e2d576921a6f2388be76aca9f532ba72ba23d91070f4"
     },
     "sej_tengkolok_diraja": {
       "file": "gambar/sej_tengkolok_diraja.webp",
