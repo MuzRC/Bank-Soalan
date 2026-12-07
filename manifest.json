@@ -273,11 +273,29 @@
     }
   },
   "images": {
+    "am_bendera_sabah": {
+      "file": "gambar/am_bendera_sabah.webp",
+      "version": 1,
+      "size": 2814,
+      "sha256": "66c13aadd7fb78a230dd92053fb87d0ea7493467fe6ac81018e0eab0eb64ea2f"
+    },
+    "am_bendera_sarawak": {
+      "file": "gambar/am_bendera_sarawak.webp",
+      "version": 1,
+      "size": 8500,
+      "sha256": "ee4a0e7260ecb496d1e24f32cbaaa2e49564100407833ab2d3fe9994f80eed75"
+    },
     "am_bunga_rafflesia": {
       "file": "gambar/am_bunga_rafflesia.webp",
       "version": 1,
       "size": 118998,
       "sha256": "b0ba1925c0597fd3e4897baf68d8f938070cf09d8a2050561a2a613c2e8f04ab"
+    },
+    "am_menara_petronas": {
+      "file": "gambar/am_menara_petronas.webp",
+      "version": 1,
+      "size": 19668,
+      "sha256": "7c8075d34b5e441759d8e43a0fbcac73096ec24b6332d9a2ef9ad965fa21d190"
     },
     "sains_arah_bayang": {
       "file": "gambar/sains_arah_bayang.webp",
