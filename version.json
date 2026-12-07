@@ -1,10 +1,10 @@
 {
-  "versionCode": 62,
-  "versionName": "1.0.62",
-  "latestVersion": "1.0.62",
-  "apkUrl": "https://github.com/MuzRC/Bank-Soalan/releases/download/v1.0.62/BankSoalan-v1.0.62-signed.apk",
-  "downloadUrl": "https://github.com/MuzRC/Bank-Soalan/releases/download/v1.0.62/BankSoalan-v1.0.62-signed.apk",
-  "size": 1516710,
-  "releaseNotes": "- Menambah galeri vektor baharu khusus untuk pembangun menguji reka bentuk grafik dengan lebih mudah.",
+  "versionCode": 65,
+  "versionName": "1.0.65",
+  "latestVersion": "1.0.65",
+  "apkUrl": "https://github.com/MuzRC/Bank-Soalan/releases/download/v1.0.65/BankSoalan-v1.0.65-signed.apk",
+  "downloadUrl": "https://github.com/MuzRC/Bank-Soalan/releases/download/v1.0.65/BankSoalan-v1.0.65-signed.apk",
+  "size": 1533094,
+  "releaseNotes": "- Memperbaiki fungsi pembukaan galeri vektor pada menu tetapan untuk pengalaman yang lebih lancar.\n- Menghubungkan butang Galeri Vektor supaya boleh terus dibuka dan dipaparkan di dalam aplikasi.",
   "updatedAt": "2026-12-07"
 }
