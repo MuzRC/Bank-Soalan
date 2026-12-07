@@ -1,10 +1,10 @@
 {
-  "versionCode": 84,
-  "versionName": "1.0.84",
-  "latestVersion": "1.0.84",
-  "apkUrl": "https://github.com/MuzRC/Bank-Soalan/releases/download/v1.0.84/BankSoalan-v1.0.84-signed.apk",
-  "downloadUrl": "https://github.com/MuzRC/Bank-Soalan/releases/download/v1.0.84/BankSoalan-v1.0.84-signed.apk",
+  "versionCode": 90,
+  "versionName": "1.0.90",
+  "latestVersion": "1.0.90",
+  "apkUrl": "https://github.com/MuzRC/Bank-Soalan/releases/download/v1.0.90/BankSoalan-v1.0.90-signed.apk",
+  "downloadUrl": "https://github.com/MuzRC/Bank-Soalan/releases/download/v1.0.90/BankSoalan-v1.0.90-signed.apk",
   "size": 1717592,
-  "releaseNotes": "- Menambah ilustrasi bayang-bayang tengah hari untuk soalan kuiz topik sains.\n- Mempertingkatkan kualiti paparan imej dan grafik vektor dalam aplikasi supaya lebih jelas dan menarik.",
+  "releaseNotes": "- Menambah fungsi baharu untuk memudahkan anda tampal kod XML terus di dalam aplikasi.\n- Memperbaiki masalah pada butang main dan paparan dialog tampal XML agar berfungsi dengan lebih lancar tanpa ralat.",
   "updatedAt": "2026-12-07"
 }
