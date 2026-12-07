@@ -20,16 +20,16 @@
       "sha256": "10c7d303d8d390916836e94454b0ee20a46d560e22cfb2a65d647141283a87af"
     },
     "agama/quran_jawi.json": {
-      "version": 1,
-      "count": 30,
-      "lastId": "QRJ-030",
-      "sha256": "5959a7755e24a7c0a88927ba1e1a6e411dc247fd759731b0e6a28f1c0dc919a5"
+      "version": 2,
+      "count": 150,
+      "lastId": "QRJ-150",
+      "sha256": "43e9b16f9be93180059342a6ee96eabf7dd6542207ae03e3524506f64b340352"
     },
     "agama/sirah.json": {
-      "version": 1,
-      "count": 30,
-      "lastId": "SRH-030",
-      "sha256": "52528cdcbdb3fac2d69dade231312a7f4699a15411d267ef3552bee3166fdb76"
+      "version": 2,
+      "count": 150,
+      "lastId": "SRH-150",
+      "sha256": "687fe86889ac62a9f7f41ca68d753c2e703ef8ffcc4a9087c64f0d9568ee0ca0"
     },
     "am_iq/dunia.json": {
       "version": 1,
@@ -791,6 +791,42 @@
       "size": 5157,
       "sha256": "88898af09e4af8ea47011106a009b6759458cc614eb92e8713cba870a4f81010"
     },
+    "qrj_arah_jawi": {
+      "file": "vektor/qrj_arah_jawi.xml",
+      "version": 1,
+      "size": 3348,
+      "sha256": "bd1e9b99a1a0aede0a8c24c97f86a7b9b13054aecf4953ffe8e7a9f2c399b54f"
+    },
+    "qrj_batu_bersurat_jawi": {
+      "file": "vektor/qrj_batu_bersurat_jawi.xml",
+      "version": 1,
+      "size": 3485,
+      "sha256": "a4f291fdd9589ebf422478d0aedbdd080d6f5d00a5eaee6555bd99442b4f25b3"
+    },
+    "qrj_huruf_mad": {
+      "file": "vektor/qrj_huruf_mad.xml",
+      "version": 1,
+      "size": 4896,
+      "sha256": "8011722142b88e5ca38ed129da1427cd4af7ba0cff7e08d5dc64416806f51343"
+    },
+    "qrj_makhraj_halkum": {
+      "file": "vektor/qrj_makhraj_halkum.xml",
+      "version": 1,
+      "size": 4772,
+      "sha256": "5cae152880533be23595c10f924f45ff81eeed27e27f739b8d1e2b1f5aa5ea84"
+    },
+    "qrj_tanda_baris": {
+      "file": "vektor/qrj_tanda_baris.xml",
+      "version": 1,
+      "size": 6242,
+      "sha256": "2eeb458e829dc84d1136f5111dcd8bf89c9edf8721cc09a382974b554c2d1036"
+    },
+    "qrj_waqaf_tanda": {
+      "file": "vektor/qrj_waqaf_tanda.xml",
+      "version": 1,
+      "size": 3179,
+      "sha256": "1610307cf07af6b81024365e30d1befc6a4aa03ead5c9be21364bc72748172f7"
+    },
     "sains_kertas_litmus": {
       "file": "vektor/sains_kertas_litmus.xml",
       "version": 1,
@@ -850,6 +886,54 @@
       "version": 1,
       "size": 1462,
       "sha256": "dccc6c4d36c7b8496833806f5f98f8026bb24a55153485ae03c4b6cbee08bbd0"
+    },
+    "srh_bahtera_nuh": {
+      "file": "vektor/srh_bahtera_nuh.xml",
+      "version": 1,
+      "size": 3703,
+      "sha256": "ca7981b4792167ad720382181bde6cc7f8c42767e5ea9886d8c3d45a93d829ed"
+    },
+    "srh_gua_hira": {
+      "file": "vektor/srh_gua_hira.xml",
+      "version": 1,
+      "size": 3059,
+      "sha256": "787c8883f542918770dd70d64263a7e929afb637a19781c39a011232d29149e3"
+    },
+    "srh_hijrah_gua_thur": {
+      "file": "vektor/srh_hijrah_gua_thur.xml",
+      "version": 1,
+      "size": 4403,
+      "sha256": "b7195ebc4a77cc3bd96e9acd5871d5370c1e8f640843e771d6dcfab0ee31fa2c"
+    },
+    "srh_israk_mikraj": {
+      "file": "vektor/srh_israk_mikraj.xml",
+      "version": 1,
+      "size": 4718,
+      "sha256": "1652a6db240c5080627d0be2c0099c7c1b52aafd7afd3201396496c46cb61d8d"
+    },
+    "srh_masjid_quba": {
+      "file": "vektor/srh_masjid_quba.xml",
+      "version": 1,
+      "size": 3913,
+      "sha256": "21997f0fe69864fbd3076a64ef16b97179a58b3d76192874e202668bb5d00a83"
+    },
+    "srh_perang_khandak": {
+      "file": "vektor/srh_perang_khandak.xml",
+      "version": 1,
+      "size": 5421,
+      "sha256": "ffd709146be52285785ecaadaf0fdc60b67f15fbbc2fa75b2395f8932b74721f"
+    },
+    "srh_tahun_gajah": {
+      "file": "vektor/srh_tahun_gajah.xml",
+      "version": 1,
+      "size": 6334,
+      "sha256": "9405772e452c6ceb898f0bc292193032b78ca7254ffd8aa0d0fa7ba6d2d3f785"
+    },
+    "srh_tongkat_musa": {
+      "file": "vektor/srh_tongkat_musa.xml",
+      "version": 1,
+      "size": 2584,
+      "sha256": "2d08b68d600bbcae3e50abad026da1017f01c49b069eb9e0455809f9408773a9"
     }
   }
 }

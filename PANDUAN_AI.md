@@ -168,8 +168,8 @@ Semua skrin (`QuizPlayScreen.kt` dan `VectorGalleryScreen.kt`) memaparkan rajah 
 | `bank_soalan/agama/adab.json` | agama | adab | v3 | 150 | `ADB-150` |
 | `bank_soalan/agama/akidah.json` | agama | akidah | v4 | 150 | `AKD-150` |
 | `bank_soalan/agama/ibadah.json` | agama | ibadah | v3 | 150 | `IBD-150` |
-| `bank_soalan/agama/quran_jawi.json` | agama | quran_jawi | v1 | 30 | `QRJ-030` |
-| `bank_soalan/agama/sirah.json` | agama | sirah | v1 | 30 | `SRH-030` |
+| `bank_soalan/agama/quran_jawi.json` | agama | quran_jawi | v2 | 150 | `QRJ-150` |
+| `bank_soalan/agama/sirah.json` | agama | sirah | v2 | 150 | `SRH-150` |
 | `bank_soalan/am_iq/dunia.json` | am_iq | dunia | v1 | 30 | `PAD-030` |
 | `bank_soalan/am_iq/fakta.json` | am_iq | fakta | v1 | 30 | `PAF-030` |
 | `bank_soalan/am_iq/logik.json` | am_iq | logik | v1 | 30 | `PAL-030` |
