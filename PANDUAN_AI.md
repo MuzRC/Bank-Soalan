@@ -103,7 +103,20 @@ Syarat medan:
 - `tahap`: `1` (Tahun 1–3) atau `2` (Tahun 4–6).
 - `gambar`: Pilihan (boleh digugurkan jika soalan berasaskan teks semata-mata).
 - `pilihan`: Tepat 3 atau 4 pilihan jawapan.
-- `jawapan_index`: Indeks berasaskan 0 (`0` = A, `1` = B, `2` = C, `3` = D).
+- `jawapan_index`: Indeks berasaskan 0 (`0` = A, `1` = B, `2` = C, `3` = D) merujuk susunan asal dalam JSON; susunan paparan akan dirombak secara automatik pada masa jalan oleh enjin **Smart Shuffle**.
+
+### Enjin Smart Shuffle Pilihan Jawapan (Aktif Automatik Setiap Pusingan)
+Aplikasi ini menggunakan `SmartOptionShuffler.kt` (di bawah `com.muz.banksoalan.data`, dilindungi automatik oleh R8 melalui `proguard-rules.pro`) yang dipanggil secara automatik dalam `QuestionRepository.drawQuestionsForSession()` setiap kali sesi kuiz dimulakan (`onStartSession`) dan diulang (`onReplay`):
+- **Ketepatan Jawapan 100% Terjamin:** Setiap pilihan jawapan diikat dengan indeks asalnya sebelum dirombak supaya `jawapanIndex` baharu sentiasa sepadan dengan teks jawapan tepat dan `nota_ilmu`.
+- **Skop Pengaktifan:** Sentiasa aktif pada skrin permainan kuiz (`QuizPlayScreen.kt`), tetapi dikecualikan daripada paparan Pratonton dan editor Mod Pembangun (`VectorGalleryScreen.kt`) supaya susunan A/B/C/D kekal mengikut fail JSON asal semasa semakan.
+- **Penapis Kes Khas Automatik:**
+  - **Langkau Rombak (*Skip*):** Mengekalkan susunan asal JSON jika mana-mana pilihan merujuk huruf kedudukan secara eksplisit (contohnya: `"A dan B"`, `"B dan C sahaja"`, `"Pilihan A dan D"`, `"Both A and B"`). Frasa kandungan biasa seperti `"Not B, A, dan G"` atau `"Kedua-duanya sama berat"` tidak disekat dan tetap dirombak penuh.
+  - **Kunci Pilihan Hujung (*Pin Last*):** Jika pilihan terakhir ialah frasa pengumpul seperti `"Semua di atas"`, `"Semua jawapan di atas"`, `"Tiada di atas"`, `"Tiada jawapan yang betul"`, `"All of the above"`, atau `"None of the above"`, pilihan terakhir dikunci di bawah manakala pilihan lain di atasnya dirombak.
+- **Garis Panduan Wajib Untuk AI Semasa Menjana Soalan Baharu:**
+  - **Manfaatkan Smart Shuffle:** Semua soalan baharu yang mengikut skema JSON standard akan menggunakan fungsi ini secara automatik; tidak perlu mengubah susunan `jawapan_index` fail JSON lama secara manual semata-mata untuk mengimbangi huruf (tetapi digalakkan tetap mempelbagaikan `jawapan_index` 0–3 secara semula jadi bagi soalan baharu).
+  - **Elakkan Pilihan Rujukan Huruf:** Elakkan menulis pilihan seperti `"A dan B sahaja"` atau `"B dan C"` supaya soalan tidak dikecualikan daripada rombakan penuh; gantikan dengan pernyataan fakta yang berdiri sendiri.
+  - **Kedudukan Frasa Pengumpul:** Jika soalan benar-benar memerlukan pilihan `"Semua di atas"` atau `"Tiada di atas"`, **wajib letakkannya sebagai elemen terakhir** dalam tatasusunan `pilihan` agar peraturan *Pin Last* berfungsi dengan tepat.
+  - **Larangan Merujuk Huruf dalam `nota_ilmu`:** Tulis penerangan `nota_ilmu` berdasarkan fakta atau teks jawapan sebenar sahaja — **dilarang menyebut huruf kedudukan** (contohnya: jangan tulis `"Jawapan ialah B kerana..."`) kerana huruf paparan berubah pada setiap pusingan.
 
 ---
 
