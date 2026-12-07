@@ -392,6 +392,1578 @@
       ],
       "jawapan_index": 1,
       "nota_ilmu": "Beriman kepada Qada dan Qadar ialah Rukun Iman keenam, iaitu percaya bahawa segala ketentuan baik dan buruk berlaku dengan ilmu dan kehendak Allah SWT."
+    },
+    {
+      "id": "AKD-031",
+      "tahap": 1,
+      "gambar": "akd_rukun_islam",
+      "soalan": "Berdasarkan rajah binaan masjid yang ditopang lima tiang di atas, apakah yang dilambangkan oleh lima tiang tersebut?",
+      "pilihan": [
+        "Lima Rukun Islam yang menjadi asas agama Islam",
+        "Lima nama kitab suci terdahulu",
+        "Lima nama malaikat penjaga syurga",
+        "Lima hari bekerja dalam seminggu"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Rasulullah SAW mengibaratkan Islam terbina di atas lima tiang utama, iaitu lima Rukun Islam yang wajib ditegakkan oleh setiap Muslim."
+    },
+    {
+      "id": "AKD-032",
+      "tahap": 1,
+      "gambar": "akd_rukun_islam",
+      "soalan": "Lihat lima tiang asas pada rajah di atas. Apakah Rukun Islam yang kedua selepas mengucap dua kalimah syahadah?",
+      "pilihan": [
+        "Menunaikan ibadah haji ke Mekah",
+        "Mendirikan solat fardu lima waktu sehari semalam",
+        "Berpuasa sunat pada hari Isnin",
+        "Menyambut Hari Raya Aidiladha"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Solat lima waktu ialah Rukun Islam yang kedua dan merupakan tiang agama yang membezakan orang beriman dengan orang ingkar."
+    },
+    {
+      "id": "AKD-033",
+      "tahap": 1,
+      "soalan": "Apakah maksud bahagian pertama kalimah syahadah 'Asyhadu an la ilaha illallah'?",
+      "pilihan": [
+        "Aku memohon ampun kepada Allah Yang Maha Agung",
+        "Segala puji bagi Allah Tuhan sekalian alam",
+        "Aku bersaksi bahawa tiada Tuhan yang disembah melainkan Allah",
+        "Dengan nama Allah Yang Maha Pemurah lagi Maha Penyayang"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Kalimah syahadah pertama (Syahadah Tauhid) mengikrarkan pengakuan bahawa Allah SWT ialah satu-satunya Tuhan yang layak disembah."
+    },
+    {
+      "id": "AKD-034",
+      "tahap": 1,
+      "soalan": "Apakah maksud bahagian kedua kalimah syahadah 'Wa asyhadu anna Muhammadar Rasulullah'?",
+      "pilihan": [
+        "Dan aku mengaku bahawa malaikat diciptakan daripada cahaya",
+        "Dan aku bersaksi bahawa kitab Al-Quran ialah kalam Allah",
+        "Dan aku berjanji akan berpuasa pada bulan Ramadan",
+        "Dan aku bersaksi bahawa Nabi Muhammad ialah pesuruh Allah"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Syahadah Rasul mengakui kerasulan Nabi Muhammad SAW serta kesediaan kita mengikut ajaran dan sunah baginda."
+    },
+    {
+      "id": "AKD-035",
+      "tahap": 1,
+      "soalan": "Apakah Rukun Islam yang ketiga?",
+      "pilihan": [
+        "Berpuasa pada bulan Ramadan",
+        "Mengeluarkan zakat",
+        "Menunaikan haji di Mekah",
+        "Mengucap dua kalimah syahadah"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Berpuasa pada bulan Ramadan ialah Rukun Islam yang ketiga, diikuti mengeluarkan zakat (keempat) dan menunaikan haji bagi yang mampu (kelima)."
+    },
+    {
+      "id": "AKD-036",
+      "tahap": 1,
+      "soalan": "Apakah Rukun Islam yang keempat?",
+      "pilihan": [
+        "Solat fardu lima waktu",
+        "Mengeluarkan zakat",
+        "Menunaikan umrah setiap tahun",
+        "Membaca Al-Quran setiap malam"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Mengeluarkan zakat ialah Rukun Islam keempat yang membersihkan harta serta membantu golongan fakir miskin."
+    },
+    {
+      "id": "AKD-037",
+      "tahap": 1,
+      "soalan": "Di kota suci manakah umat Islam yang berkemampuan menunaikan Rukun Islam yang kelima, iaitu ibadah haji?",
+      "pilihan": [
+        "Kaherah",
+        "Damsyik",
+        "Mekah al-Mukarramah",
+        "Baghdad"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Ibadah haji ialah Rukun Islam kelima yang wajib ditunaikan sekali seumur hidup di Mekah bagi Muslim yang mampu dari segi fizikal, kewangan, dan keselamatan."
+    },
+    {
+      "id": "AKD-038",
+      "tahap": 1,
+      "soalan": "Apakah nama agama suci yang dianuti oleh umat Nabi Muhammad SAW dan diredai oleh Allah SWT?",
+      "pilihan": [
+        "Agama Yahudi",
+        "Agama Majusi",
+        "Agama Nasrani",
+        "Agama Islam"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Islam bermaksud selamat, sejahtera, dan menyerah diri sepenuhnya kepada perintah Allah SWT dengan penuh ketaatan."
+    },
+    {
+      "id": "AKD-039",
+      "tahap": 1,
+      "soalan": "Apakah gelaran bagi orang yang menganut agama Islam serta mengamalkan Rukun Islam?",
+      "pilihan": [
+        "Muslim",
+        "Musafir",
+        "Muazin",
+        "Muhajirin"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Muslim merujuk lelaki Islam dan Muslimah merujuk perempuan Islam yang tunduk dan patuh kepada ajaran Allah SWT."
+    },
+    {
+      "id": "AKD-040",
+      "tahap": 1,
+      "soalan": "Apakah kalimah ringkas yang disebut untuk mengesakan Allah SWT sebagai Tuhan Yang Esa?",
+      "pilihan": [
+        "Takziah",
+        "Tahlil ('La ilaha illallah')",
+        "Talbiah",
+        "Tasbih Kaffarah"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Kalimah tahlil 'La ilaha illallah' ialah zikir yang paling utama kerana menegaskan keesaan Allah SWT."
+    },
+    {
+      "id": "AKD-041",
+      "tahap": 1,
+      "gambar": "akd_rukun_iman",
+      "soalan": "Perhatikan enam lingkaran bercahaya mengelilingi simbol hati dalam rajah di atas. Mengapakah iman dikaitkan dengan hati?",
+      "pilihan": [
+        "Kerana iman diukur melalui pakaian mahal",
+        "Kerana iman tidak memerlukan perbuatan",
+        "Kerana asas iman bermula dengan keyakinan teguh di dalam hati",
+        "Kerana iman hanya wujud pada waktu malam"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Iman bermaksud membenarkan dengan hati, mengikrarkan dengan lidah, dan membuktikannya melalui amalan anggota badan."
+    },
+    {
+      "id": "AKD-042",
+      "tahap": 1,
+      "gambar": "akd_rukun_iman",
+      "soalan": "Berdasarkan rajah enam Rukun Iman di atas, apakah Rukun Iman yang kedua selepas beriman kepada Allah?",
+      "pilihan": [
+        "Beriman kepada Hari Kiamat",
+        "Beriman kepada Qada dan Qadar",
+        "Beriman kepada para Rasul",
+        "Beriman kepada para Malaikat"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Turutan enam Rukun Iman ialah beriman kepada Allah, Malaikat, Kitab, Rasul, Hari Kiamat, serta Qada dan Qadar."
+    },
+    {
+      "id": "AKD-043",
+      "tahap": 1,
+      "soalan": "Apakah Rukun Iman yang ketiga?",
+      "pilihan": [
+        "Beriman kepada Kitab-kitab Allah",
+        "Beriman kepada Malaikat",
+        "Beriman kepada Hari Kiamat",
+        "Beriman kepada Allah"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Beriman kepada Kitab ialah Rukun Iman ketiga, iaitu meyakini Allah telah menurunkan kitab suci sebagai panduan hidup manusia."
+    },
+    {
+      "id": "AKD-044",
+      "tahap": 1,
+      "soalan": "Apakah Rukun Iman yang keempat?",
+      "pilihan": [
+        "Beriman kepada Malaikat",
+        "Beriman kepada para Rasul",
+        "Beriman kepada Qada dan Qadar",
+        "Beriman kepada Kitab-kitab Allah"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Kita wajib mempercayai semua rasul yang diutuskan Allah SWT untuk membimbing manusia ke jalan yang benar."
+    },
+    {
+      "id": "AKD-045",
+      "tahap": 1,
+      "soalan": "Apakah Rukun Iman yang kelima?",
+      "pilihan": [
+        "Beriman kepada para Rasul",
+        "Beriman kepada Qada dan Qadar",
+        "Beriman kepada Hari Kiamat",
+        "Beriman kepada Malaikat"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Beriman kepada Hari Kiamat ialah Rukun Iman kelima, iaitu meyakini bahawa dunia ini akan berakhir dan semua amalan akan dihitung."
+    },
+    {
+      "id": "AKD-046",
+      "tahap": 1,
+      "soalan": "Apakah gelaran bagi orang yang beriman dengan sepenuh hati kepada keenam-enam Rukun Iman?",
+      "pilihan": [
+        "Munafik",
+        "Musyrik",
+        "Kafir",
+        "Mukmin"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Mukmin ialah orang yang beriman dengan teguh kepada Allah SWT dan segala Rukun Iman serta mentaati perintah-Nya."
+    },
+    {
+      "id": "AKD-047",
+      "tahap": 1,
+      "soalan": "Apakah hukum mempercayai kesemua enam Rukun Iman bagi setiap orang Islam?",
+      "pilihan": [
+        "Wajib",
+        "Sunat",
+        "Harus",
+        "Makruh"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Hukum beriman kepada semua enam Rukun Iman ialah wajib; menolak walaupun satu daripadanya boleh merosakkan iman."
+    },
+    {
+      "id": "AKD-048",
+      "tahap": 1,
+      "soalan": "Apakah ganjaran yang dijanjikan oleh Allah SWT di akhirat untuk orang yang beriman dan beramal soleh?",
+      "pilihan": [
+        "Neraka yang panas",
+        "Syurga yang penuh nikmat",
+        "Hukuman berat",
+        "Kesedihan yang berpanjangan"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Syurga (Al-Jannah) ialah tempat balasan penuh nikmat kekal yang disediakan oleh Allah SWT untuk hamba-Nya yang bertakwa."
+    },
+    {
+      "id": "AKD-049",
+      "tahap": 1,
+      "soalan": "Apakah tempat pembalasan di akhirat bagi orang yang ingkar kepada Allah SWT dan melakukan kezaliman tanpa bertaubat?",
+      "pilihan": [
+        "Syurga Firdaus",
+        "Taman yang indah",
+        "Neraka",
+        "Istana mutiara"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Neraka ialah tempat azab di akhirat bagi golongan kafir dan pelaku dosa yang tidak mendapat keampunan Allah SWT."
+    },
+    {
+      "id": "AKD-050",
+      "tahap": 1,
+      "soalan": "Apakah maksud 'Ihsan' dalam ajaran agama Islam?",
+      "pilihan": [
+        "Beribadah apabila disuruh oleh kawan",
+        "Bercakap besar tentang amalan sendiri",
+        "Melakukan ibadah secara tergesa-gesa",
+        "Beribadah seolah-olah melihat Allah, dan yakin bahawa Allah sentiasa melihat kita"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Ihsan menjadikan kita sentiasa ikhlas, khusyuk beribadah, dan takut melakukan maksiat walaupun ketika bersendirian."
+    },
+    {
+      "id": "AKD-051",
+      "tahap": 1,
+      "gambar": "akd_malaikat_cahaya",
+      "soalan": "Berdasarkan rajah pancaran cahaya di atas, apakah sifat utama para malaikat terhadap perintah Allah SWT?",
+      "pilihan": [
+        "Sentiasa taat dan tidak pernah menderhakai Allah SWT",
+        "Kadang-kadang malas menjalankan tugas",
+        "Suka membantah perintah yang berat",
+        "Memerlukan makan, minum, dan tidur seperti manusia"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Para malaikat ialah makhluk ghaib daripada cahaya yang tidak makan, tidak tidur, tidak berjantina, dan sentiasa patuh kepada Allah SWT."
+    },
+    {
+      "id": "AKD-052",
+      "tahap": 1,
+      "gambar": "akd_malaikat_cahaya",
+      "soalan": "Lihat simbol titisan hujan dan lembaran wahyu dalam rajah di atas. Malaikat manakah yang masing-masing mengetuai dua tugas tersebut?",
+      "pilihan": [
+        "Malik dan Ridwan",
+        "Mikail dan Jibril",
+        "Munkar dan Nakir",
+        "Raqib dan Atid"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Malaikat Mikail ditugaskan menurunkan hujan dan mengatur rezeki, manakala Malaikat Jibril ditugaskan menyampaikan wahyu."
+    },
+    {
+      "id": "AKD-053",
+      "tahap": 1,
+      "soalan": "Berapakah bilangan malaikat yang wajib kita ketahui nama dan tugasnya?",
+      "pilihan": [
+        "5 malaikat",
+        "7 malaikat",
+        "10 malaikat",
+        "25 malaikat"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Bilangan sebenar malaikat amat banyak dan diketahui oleh Allah sahaja, tetapi 10 malaikat wajib kita ketahui nama serta tugasnya."
+    },
+    {
+      "id": "AKD-054",
+      "tahap": 1,
+      "soalan": "Malaikat manakah yang bertugas mencabut nyawa semua makhluk yang bernyawa apabila tiba ajalnya?",
+      "pilihan": [
+        "Malaikat Israfil",
+        "Malaikat Mikail",
+        "Malaikat Ridwan",
+        "Malaikat Izrail"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Malaikat Izrail (Malakul Maut) menjalankan perintah Allah SWT untuk mencabut nyawa setiap makhluk tepat pada ajalnya."
+    },
+    {
+      "id": "AKD-055",
+      "tahap": 1,
+      "soalan": "Malaikat manakah yang berada di sebelah kanan manusia untuk mencatat setiap amalan kebaikan?",
+      "pilihan": [
+        "Malaikat Raqib",
+        "Malaikat Atid",
+        "Malaikat Malik",
+        "Malaikat Munkar"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Malaikat Raqib mencatat setiap kebaikan dan pahala manusia, manakala Malaikat Atid mencatat amalan keburukan."
+    },
+    {
+      "id": "AKD-056",
+      "tahap": 1,
+      "soalan": "Malaikat manakah yang mencatat setiap amalan buruk yang dilakukan oleh manusia?",
+      "pilihan": [
+        "Malaikat Raqib",
+        "Malaikat Atid",
+        "Malaikat Jibril",
+        "Malaikat Ridwan"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Menyedari adanya Malaikat Raqib dan Atid mendorong kita supaya sentiasa berbuat baik serta menjauhi dosa."
+    },
+    {
+      "id": "AKD-057",
+      "tahap": 1,
+      "soalan": "Daripada unsur apakah Allah SWT menciptakan manusia pertama, iaitu Nabi Adam AS?",
+      "pilihan": [
+        "Cahaya yang terang",
+        "Api yang menyala",
+        "Tanah",
+        "Angin kencang"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Nabi Adam AS diciptakan oleh Allah SWT daripada tanah, malaikat daripada cahaya, manakala jin dan iblis daripada api."
+    },
+    {
+      "id": "AKD-058",
+      "tahap": 1,
+      "soalan": "Daripada apakah Allah SWT menciptakan jin dan syaitan?",
+      "pilihan": [
+        "Cahaya",
+        "Tanah liat",
+        "Air embun",
+        "Api"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Allah SWT menciptakan jin daripada nyalaan api; sebahagian jin beriman kepada Allah manakala syaitan dan iblis sentiasa ingkar."
+    },
+    {
+      "id": "AKD-059",
+      "tahap": 1,
+      "soalan": "Mengapakah Iblis dilaknat dan dihalau oleh Allah SWT dari syurga?",
+      "pilihan": [
+        "Kerana bersikap sombong dan enggan sujud menghormati Nabi Adam AS",
+        "Kerana terlupa membaca doa",
+        "Kerana tidak tahu berbahasa Arab",
+        "Kerana tinggal terlalu jauh dari syurga"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Iblis berasa dirinya lebih mulia kerana diciptakan daripada api lalu membantah perintah Allah; sifat sombong ialah dosa pertama di langit."
+    },
+    {
+      "id": "AKD-060",
+      "tahap": 1,
+      "soalan": "Apakah gelaran lain bagi Malaikat Jibril AS yang sering disebut dalam Al-Quran?",
+      "pilihan": [
+        "Malakul Maut",
+        "Ruhul Qudus dan Ruhul Amin",
+        "Khalilullah",
+        "Khatamul Anbiya"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Malaikat Jibril digelar Ruhul Qudus (roh yang suci) dan Ruhul Amin (roh yang amanah) kerana kemuliaannya membawa wahyu."
+    },
+    {
+      "id": "AKD-061",
+      "tahap": 1,
+      "gambar": "akd_kitab_suci",
+      "soalan": "Lihat empat buah kitab suci yang digambarkan dalam rajah di atas. Berapakah bilangan kitab suci utama yang wajib kita ketahui?",
+      "pilihan": [
+        "2 buah kitab",
+        "3 buah kitab",
+        "4 buah kitab",
+        "6 buah kitab"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Empat kitab suci utama yang wajib diimani ialah Taurat (Nabi Musa AS), Zabur (Nabi Daud AS), Injil (Nabi Isa AS), dan Al-Quran (Nabi Muhammad SAW)."
+    },
+    {
+      "id": "AKD-062",
+      "tahap": 1,
+      "soalan": "Dalam bahasa apakah kitab suci Al-Quran diturunkan kepada Nabi Muhammad SAW?",
+      "pilihan": [
+        "Bahasa Melayu",
+        "Bahasa Inggeris",
+        "Bahasa Parsi",
+        "Bahasa Arab"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Al-Quran diturunkan dalam Bahasa Arab yang indah serta terpelihara keasliannya hingga Hari Kiamat."
+    },
+    {
+      "id": "AKD-063",
+      "tahap": 1,
+      "soalan": "Siapakah nabi dan manusia pertama yang diciptakan oleh Allah SWT?",
+      "pilihan": [
+        "Nabi Adam AS",
+        "Nabi Idris AS",
+        "Nabi Nuh AS",
+        "Nabi Ibrahim AS"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Nabi Adam AS ialah manusia pertama dan nabi pertama yang diutuskan oleh Allah SWT ke muka bumi."
+    },
+    {
+      "id": "AKD-064",
+      "tahap": 1,
+      "soalan": "Siapakah nabi yang membina sebuah bahtera (kapal) yang sangat besar atas perintah Allah SWT untuk menyelamatkan orang beriman daripada banjir besar?",
+      "pilihan": [
+        "Nabi Hud AS",
+        "Nabi Nuh AS",
+        "Nabi Yunus AS",
+        "Nabi Zakaria AS"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Nabi Nuh AS berdakwah selama 950 tahun dengan penuh kesabaran dan diselamatkan bersama pengikut beriman menaiki bahtera."
+    },
+    {
+      "id": "AKD-065",
+      "tahap": 1,
+      "soalan": "Siapakah nabi yang diselamatkan oleh Allah SWT sehingga api yang marak menjadi sejuk ketika baginda dibakar oleh Raja Namrud?",
+      "pilihan": [
+        "Nabi Daud AS",
+        "Nabi Sulaiman AS",
+        "Nabi Ibrahim AS",
+        "Nabi Lut AS"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Mukjizat api menjadi sejuk kepada Nabi Ibrahim AS membuktikan kekuasaan mutlak Allah SWT melindungi rasul-Nya."
+    },
+    {
+      "id": "AKD-066",
+      "tahap": 1,
+      "soalan": "Siapakah nabi yang diuji berada di dalam perut ikan nun lalu banyak bertasbih memohon keampunan Allah SWT?",
+      "pilihan": [
+        "Nabi Yusuf AS",
+        "Nabi Ayub AS",
+        "Nabi Harun AS",
+        "Nabi Yunus AS"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Nabi Yunus AS membaca tasbih 'La ilaha illa anta subhanaka inni kuntu minaz zalimin' sehingga Allah SWT menyelamatkan baginda."
+    },
+    {
+      "id": "AKD-067",
+      "tahap": 1,
+      "soalan": "Siapakah nabi yang dikurniakan mukjizat tongkat bertukar menjadi ular besar dan dapat membelah Laut Merah dengan izin Allah SWT?",
+      "pilihan": [
+        "Nabi Musa AS",
+        "Nabi Isa AS",
+        "Nabi Ismail AS",
+        "Nabi Syuaib AS"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Allah SWT mengurniakan mukjizat kepada Nabi Musa AS untuk menentang kezaliman Firaun dan menyelamatkan kaum Bani Israil."
+    },
+    {
+      "id": "AKD-068",
+      "tahap": 1,
+      "soalan": "Siapakah nabi yang dikurniakan keistimewaan dapat memahami bahasa haiwan seperti semut dan burung?",
+      "pilihan": [
+        "Nabi Yahya AS",
+        "Nabi Sulaiman AS",
+        "Nabi Ilyas AS",
+        "Nabi Zulkifli AS"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Nabi Sulaiman AS ialah putera Nabi Daud AS yang dikurniakan kerajaan besar serta mukjizat memahami pertuturan haiwan."
+    },
+    {
+      "id": "AKD-069",
+      "tahap": 1,
+      "soalan": "Siapakah nabi yang sangat terkenal dengan kesabarannya menghadapi ujian penyakit kulit yang berat dan kehilangan harta?",
+      "pilihan": [
+        "Nabi Saleh AS",
+        "Nabi Yaakub AS",
+        "Nabi Ayub AS",
+        "Nabi Ishak AS"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Nabi Ayub AS sentiasa bersyukur dan sabar menghadapi ujian berat sehingga Allah SWT menyembuhkan baginda semula."
+    },
+    {
+      "id": "AKD-070",
+      "tahap": 1,
+      "soalan": "Siapakah ibu kepada Nabi Isa AS yang sangat solehah dan terpelihara kehormatannya?",
+      "pilihan": [
+        "Siti Hawa",
+        "Siti Hajar",
+        "Siti Khadijah",
+        "Siti Maryam"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Nabi Isa AS dilahirkan oleh Siti Maryam tanpa bapa sebagai tanda kekuasaan Allah SWT yang mampu melakukan apa-apa sahaja."
+    },
+    {
+      "id": "AKD-071",
+      "tahap": 1,
+      "gambar": "akd_alam_ciptaan",
+      "soalan": "Perhatikan matahari, bulan, gunung, dan lautan dalam rajah di atas. Apakah nama Allah yang bermaksud 'Maha Pencipta'?",
+      "pilihan": [
+        "Al-Khaliq",
+        "Al-Basir",
+        "As-Sami",
+        "Al-Ghafur"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Al-Khaliq ialah salah satu daripada 99 Asmaul Husna yang bermaksud Allah Maha Pencipta sekalian makhluk."
+    },
+    {
+      "id": "AKD-072",
+      "tahap": 1,
+      "soalan": "Berapakah bilangan nama Allah yang indah (Asmaul Husna) yang disebut dalam hadis sahih?",
+      "pilihan": [
+        "25 nama",
+        "99 nama",
+        "50 nama",
+        "40 nama"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Allah SWT memiliki 99 nama yang indah (Asmaul Husna); sesiapa yang menghafal, memahami, dan beramal dengannya dijanjikan syurga."
+    },
+    {
+      "id": "AKD-073",
+      "tahap": 1,
+      "soalan": "Apakah maksud nama Allah 'As-Sami'?",
+      "pilihan": [
+        "Maha Melihat",
+        "Maha Pengampun",
+        "Maha Mendengar",
+        "Maha Memberi Rezeki"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Allah As-Sami Maha Mendengar segala bunyi, ucapan, dan bisikan doa hamba-Nya walaupun diucapkan perlahan."
+    },
+    {
+      "id": "AKD-074",
+      "tahap": 1,
+      "soalan": "Apakah maksud nama Allah 'Al-Basir'?",
+      "pilihan": [
+        "Maha Pemurah",
+        "Maha Kaya",
+        "Maha Adil",
+        "Maha Melihat"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Allah Al-Basir Maha Melihat segala perbuatan manusia sama ada secara terang-terangan mahupun tersembunyi."
+    },
+    {
+      "id": "AKD-075",
+      "tahap": 1,
+      "soalan": "Apakah maksud nama Allah 'Al-Alim'?",
+      "pilihan": [
+        "Maha Mengetahui",
+        "Maha Berkuasa",
+        "Maha Pengasih",
+        "Maha Kekal"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Allah Al-Alim Maha Mengetahui segala sesuatu yang telah berlaku, sedang berlaku, dan akan berlaku termasuk isi hati manusia."
+    },
+    {
+      "id": "AKD-076",
+      "tahap": 1,
+      "soalan": "Apakah maksud nama Allah 'Ar-Razzaq'?",
+      "pilihan": [
+        "Maha Mengampuni",
+        "Maha Pemberi Rezeki",
+        "Maha Menjaga",
+        "Maha Bijaksana"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Allah Ar-Razzaq sentiasa melimpahkan rezeki berupa makanan, kesihatan, udara, dan ilmu kepada semua makhluk-Nya."
+    },
+    {
+      "id": "AKD-077",
+      "tahap": 1,
+      "soalan": "Apakah maksud nama Allah 'Al-Ghafur'?",
+      "pilihan": [
+        "Maha Perkasa",
+        "Maha Pencipta",
+        "Maha Pengampun",
+        "Maha Menghidupkan"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Allah Al-Ghafur Maha Pengampun bagi setiap hamba yang menyesal dan bertaubat dengan ikhlas atas kesilapannya."
+    },
+    {
+      "id": "AKD-078",
+      "tahap": 1,
+      "soalan": "Apakah maksud nama Allah 'Al-Ahad' yang terdapat dalam Surah Al-Ikhlas?",
+      "pilihan": [
+        "Maha Mendengar",
+        "Maha Penyabar",
+        "Maha Pemurah",
+        "Maha Esa (Tunggal)"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Surah Al-Ikhlas ayat 1 menegaskan 'Qul huwallahu ahad', iaitu Katakanlah bahawa Allah itu Tuhan Yang Maha Esa."
+    },
+    {
+      "id": "AKD-079",
+      "tahap": 1,
+      "soalan": "Apakah maksud nama Allah 'Al-Malik'?",
+      "pilihan": [
+        "Maha Menguasai (Raja Sekalian Alam)",
+        "Maha Melindungi",
+        "Maha Melihat",
+        "Maha Mengetahui"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Allah Al-Malik ialah pemilik dan penguasa mutlak seluruh kerajaan langit dan bumi."
+    },
+    {
+      "id": "AKD-080",
+      "tahap": 1,
+      "soalan": "Apakah maksud nama Allah 'Al-Hakim'?",
+      "pilihan": [
+        "Maha Lembut",
+        "Maha Bijaksana",
+        "Maha Kaya",
+        "Maha Tinggi"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Segala penciptaan dan peraturan yang ditetapkan oleh Allah Al-Hakim penuh dengan hikmah dan kebijaksanaan."
+    },
+    {
+      "id": "AKD-081",
+      "tahap": 1,
+      "soalan": "Apakah maksud nama Allah 'Al-Adl'?",
+      "pilihan": [
+        "Maha Cepat",
+        "Maha Kuat",
+        "Maha Adil",
+        "Maha Besar"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Allah Al-Adl Maha Adil dalam setiap ketetapan dan pembalasan-Nya serta tidak pernah menzalimi mana-mana makhluk."
+    },
+    {
+      "id": "AKD-082",
+      "tahap": 1,
+      "soalan": "Apakah maksud nama Allah 'Al-Hafiz'?",
+      "pilihan": [
+        "Maha Mematikan",
+        "Maha Membuka",
+        "Maha Mendengar",
+        "Maha Memelihara"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Allah Al-Hafiz memelihara seluruh alam semesta serta menjaga hamba-hamba-Nya yang sentiasa memohon perlindungan-Nya."
+    },
+    {
+      "id": "AKD-083",
+      "tahap": 1,
+      "soalan": "Apakah maksud nama Allah 'As-Salam'?",
+      "pilihan": [
+        "Maha Sejahtera",
+        "Maha Perkasa",
+        "Maha Pengampun",
+        "Maha Pencipta"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "As-Salam bermaksud Allah Maha Sejahtera daripada segala kekurangan dan Dialah punca segala keamanan."
+    },
+    {
+      "id": "AKD-084",
+      "tahap": 1,
+      "soalan": "Apakah maksud nama Allah 'Al-Quddus'?",
+      "pilihan": [
+        "Maha Pemurah",
+        "Maha Suci",
+        "Maha Pemberi Rezeki",
+        "Maha Melihat"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Al-Quddus bermaksud Allah Maha Suci daripada sebarang sifat kekurangan, kelemahan, atau menyerupai makhluk."
+    },
+    {
+      "id": "AKD-085",
+      "tahap": 1,
+      "soalan": "Apakah maksud nama Allah 'Al-Qadir'?",
+      "pilihan": [
+        "Maha Penyayang",
+        "Maha Mengetahui",
+        "Maha Berkuasa",
+        "Maha Mendengar"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Allah Al-Qadir Maha Berkuasa melakukan segala sesuatu mengikut kehendak-Nya tanpa ada sesiapa yang dapat menghalang."
+    },
+    {
+      "id": "AKD-086",
+      "tahap": 1,
+      "soalan": "Apakah maksud nama Allah 'Al-Latif'?",
+      "pilihan": [
+        "Maha Besar",
+        "Maha Kekal",
+        "Maha Adil",
+        "Maha Lembut lagi Halus Pengetahuan-Nya"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Allah Al-Latif sangat lembut belas kasihan-Nya kepada hamba dan mengetahui perkara yang paling halus serta tersembunyi."
+    },
+    {
+      "id": "AKD-087",
+      "tahap": 1,
+      "soalan": "Apakah perbuatan yang wajib dilakukan apabila seseorang menyedari dirinya telah melakukan dosa?",
+      "pilihan": [
+        "Segera beristighfar dan bertaubat kepada Allah SWT",
+        "Menyembunyikannya dan terus mengulangi kesalahan",
+        "Menyalahkan rakan lain atas kesilapan sendiri",
+        "Berputus asa daripada rahmat Allah SWT"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Pintu taubat sentiasa terbuka; orang yang bertaubat bersungguh-sungguh (taubat nasuha) akan diampuni oleh Allah Al-Ghafur."
+    },
+    {
+      "id": "AKD-088",
+      "tahap": 1,
+      "soalan": "Kepada siapakah semata-mata umat Islam wajib memohon pertolongan dan berdoa dalam urusan ghaib?",
+      "pilihan": [
+        "Kepada pokok besar di hutan",
+        "Kepada Allah SWT Yang Maha Esa",
+        "Kepada tangkal dan azimat",
+        "Kepada patung buatan manusia"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Dalam Surah Al-Fatihah kita berikrar setiap hari: 'Hanya kepada Engkau kami menyembah dan hanya kepada Engkau kami memohon pertolongan'."
+    },
+    {
+      "id": "AKD-089",
+      "tahap": 1,
+      "soalan": "Apakah maksud kalimah 'Subhanallah'?",
+      "pilihan": [
+        "Segala puji bagi Allah",
+        "Allah Maha Besar",
+        "Maha Suci Allah",
+        "Dengan nama Allah"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Tasbih 'Subhanallah' menyucikan Allah SWT daripada segala kekurangan dan sering dibaca selepas solat serta ketika melihat keajaiban alam."
+    },
+    {
+      "id": "AKD-090",
+      "tahap": 1,
+      "soalan": "Apakah maksud kalimah takbir 'Allahu Akbar'?",
+      "pilihan": [
+        "Maha Suci Allah",
+        "Segala puji bagi Allah",
+        "Aku memohon keampunan Allah",
+        "Allah Maha Besar"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Mengucapkan 'Allahu Akbar' mengingatkan kita bahawa kekuasaan Allah SWT mengatasi segala sesuatu di dunia ini."
+    },
+    {
+      "id": "AKD-091",
+      "tahap": 2,
+      "gambar": "akd_kitab_suci",
+      "soalan": "Merujuk rajah empat kitab suci di atas, apakah kelebihan utama Al-Quran berbanding kitab-kitab terdahulu?",
+      "pilihan": [
+        "Dijamin terpelihara keasliannya oleh Allah SWT dan menjadi panduan hingga Hari Kiamat",
+        "Ditujukan khusus untuk penduduk Mekah pada zaman dahulu sahaja",
+        "Ditulis selepas kewafatan semua sahabat",
+        "Hanya boleh dibaca pada bulan Ramadan"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Al-Quran memansuhkan hukum kitab terdahulu, sesuai untuk seluruh umat manusia sepanjang zaman, dan dijaga keasliannya oleh Allah SWT."
+    },
+    {
+      "id": "AKD-092",
+      "tahap": 2,
+      "soalan": "Apakah maksud 'Suhuf' yang diturunkan kepada sebahagian nabi seperti Nabi Ibrahim AS dan Nabi Musa AS?",
+      "pilihan": [
+        "Catatan sejarah para raja purba",
+        "Lembaran wahyu ringkas yang mengandungi ajaran asas dan nasihat daripada Allah SWT",
+        "Kitab fekah karangan para ulama",
+        "Himpunan syair Arab klasik"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Suhuf ialah lembaran wahyu yang lebih ringkas daripada kitab; antaranya diturunkan kepada Nabi Syis AS, Nabi Idris AS, Nabi Ibrahim AS, dan Nabi Musa AS."
+    },
+    {
+      "id": "AKD-093",
+      "tahap": 2,
+      "soalan": "Berapakah bilangan sifat wajib bagi Allah SWT yang wajib diketahui secara terperinci dalam pengajian sifat 20?",
+      "pilihan": [
+        "10 sifat",
+        "15 sifat",
+        "20 sifat",
+        "25 sifat"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Umat Islam diajar mengenal 20 sifat wajib bagi Allah SWT berserta 20 sifat mustahil lawannya dan 1 sifat harus bagi Allah SWT."
+    },
+    {
+      "id": "AKD-094",
+      "tahap": 2,
+      "soalan": "Apakah maksud sifat wajib bagi Allah SWT iaitu 'Qidam'?",
+      "pilihan": [
+        "Kekal selamanya",
+        "Berdiri dengan sendiri",
+        "Maha Berkuasa",
+        "Sedia ada tanpa permulaan"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Qidam bermaksud Allah SWT sedia ada sebelum segala makhluk diciptakan; lawannya yang mustahil ialah Hudus (baharu)."
+    },
+    {
+      "id": "AKD-095",
+      "tahap": 2,
+      "soalan": "Apakah maksud sifat wajib Allah 'Mukhalafatuhu lil Hawadis'?",
+      "pilihan": [
+        "Berlainan Allah dengan segala makhluk yang baharu",
+        "Allah bergantung kepada makhluk",
+        "Allah mempunyai permulaan",
+        "Allah boleh binasa pada suatu masa"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Allah SWT tidak menyerupai makhluk pada zat, sifat, dan perbuatan-Nya; lawannya ialah Mumasalatuhu lil Hawadis (menyerupai makhluk)."
+    },
+    {
+      "id": "AKD-096",
+      "tahap": 2,
+      "soalan": "Apakah maksud sifat wajib Allah 'Qiyamuhu binafsih'?",
+      "pilihan": [
+        "Allah memerlukan tempat tinggal",
+        "Allah berdiri dengan sendiri tanpa memerlukan bantuan sesiapa",
+        "Allah Maha Mendengar segala suara",
+        "Allah Maha Hidup selama-lamanya"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Qiyamuhu binafsih menegaskan bahawa Allah SWT tidak bergantung kepada makhluk, sebaliknya semua makhluk bergantung kepada-Nya."
+    },
+    {
+      "id": "AKD-097",
+      "tahap": 2,
+      "soalan": "Apakah sifat mustahil bagi Allah yang berlawanan dengan sifat wajib 'Baqa' (kekal)?",
+      "pilihan": [
+        "Adam (Tiada)",
+        "Hudus (Baharu)",
+        "Fana (Binasa)",
+        "Ta'addud (Berbilang)"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Setiap makhluk akan binasa (Fana), manakala Allah SWT wajib bersifat Baqa (kekal selama-lamanya)."
+    },
+    {
+      "id": "AKD-098",
+      "tahap": 2,
+      "soalan": "Apakah sifat mustahil bagi Allah yang berlawanan dengan sifat wajib 'Wahdaniyah' (Esa)?",
+      "pilihan": [
+        "Ajzun (Lemah)",
+        "Jahlun (Bodoh)",
+        "Mautun (Mati)",
+        "Ta'addud (Berbilang-bilang)"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Mustahil Tuhan berbilang-bilang (Ta'addud) kerana jika terdapat lebih daripada satu tuhan, tentu rosaklah aturan langit dan bumi."
+    },
+    {
+      "id": "AKD-099",
+      "tahap": 2,
+      "soalan": "Apakah maksud sifat wajib bagi Allah SWT iaitu 'Qudrat'?",
+      "pilihan": [
+        "Berkuasa",
+        "Berkehendak",
+        "Mengetahui",
+        "Hidup"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Qudrat bermaksud Allah Maha Berkuasa melakukan segala sesuatu; sifat mustahil lawannya ialah Ajzun (lemah)."
+    },
+    {
+      "id": "AKD-100",
+      "tahap": 2,
+      "soalan": "Apakah maksud sifat wajib bagi Allah SWT iaitu 'Iradat'?",
+      "pilihan": [
+        "Berkata-kata",
+        "Berkehendak",
+        "Mendengar",
+        "Melihat"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Iradat bermaksud Allah Maha Berkehendak menentukan segala sesuatu tanpa paksaan; sifat mustahil lawannya ialah Karahah (terpaksa)."
+    },
+    {
+      "id": "AKD-101",
+      "tahap": 2,
+      "gambar": "akd_alam_ciptaan",
+      "soalan": "Keteraturan peredaran matahari, bulan, dan alam dalam rajah di atas menjadi bukti akal (dalil aqli) bagi sifat wajib Allah yang mana?",
+      "pilihan": [
+        "Fana dan Ajzun",
+        "Jahlun dan Mautun",
+        "Wujud, Ilmu, dan Qudrat Allah SWT",
+        "Ta'addud dan Karahah"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Kejadian alam yang tersusun rapi mustahil berlaku secara kebetulan; ia membuktikan wujudnya Pencipta Yang Maha Mengetahui dan Maha Berkuasa."
+    },
+    {
+      "id": "AKD-102",
+      "tahap": 2,
+      "soalan": "Apakah maksud sifat wajib Allah 'Ilmu' dan apakah sifat mustahil lawannya?",
+      "pilihan": [
+        "Hidup; lawannya Mautun (Mati)",
+        "Mendengar; lawannya Summun (Pekak)",
+        "Melihat; lawannya Umyun (Buta)",
+        "Mengetahui; lawannya Jahlun (Bodoh)"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Allah SWT Maha Mengetahui segala perkara zahir dan batin; mustahil Allah bersifat bodoh atau lalai."
+    },
+    {
+      "id": "AKD-103",
+      "tahap": 2,
+      "soalan": "Apakah maksud sifat wajib Allah 'Hayat'?",
+      "pilihan": [
+        "Hidup selama-lamanya tanpa roh atau jasad seperti makhluk",
+        "Hidup dengan memerlukan makanan",
+        "Hidup sementara waktu sahaja",
+        "Hidup selepas diciptakan"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Hayat bermaksud Allah Maha Hidup selama-lamanya dan mustahil bagi-Nya sifat Mautun (mati)."
+    },
+    {
+      "id": "AKD-104",
+      "tahap": 2,
+      "soalan": "Apakah maksud sifat wajib Allah 'Sama'' dan 'Basar'?",
+      "pilihan": [
+        "Berkuasa dan Berkehendak",
+        "Mendengar dan Melihat",
+        "Ada dan Kekal",
+        "Esa dan Berdiri Sendiri"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Sama' bermaksud Mendengar (lawannya Summun/pekak) dan Basar bermaksud Melihat (lawannya Umyun/buta)."
+    },
+    {
+      "id": "AKD-105",
+      "tahap": 2,
+      "soalan": "Apakah maksud sifat wajib Allah 'Kalam'?",
+      "pilihan": [
+        "Menulis dengan pena",
+        "Berjalan di bumi",
+        "Berkata-kata (tidak berhuruf dan tidak bersuara seperti makhluk)",
+        "Berdiam diri selama-lamanya"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Kalam bermaksud Allah berkata-kata sesuai dengan keagungan-Nya; sifat mustahil lawannya ialah Bukmun (bisu)."
+    },
+    {
+      "id": "AKD-106",
+      "tahap": 2,
+      "soalan": "Berapakah bilangan sifat harus bagi Allah SWT?",
+      "pilihan": [
+        "20 sifat",
+        "10 sifat",
+        "4 sifat",
+        "1 sifat sahaja, iaitu berkuasa melakukan atau meninggalkan sesuatu yang mungkin"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Sifat harus bagi Allah ada satu, iaitu Allah bebas melakukan atau tidak melakukan sesuatu perkara yang mungkin mengikut kehendak-Nya."
+    },
+    {
+      "id": "AKD-107",
+      "tahap": 2,
+      "soalan": "Apakah perbezaan antara Dalil Naqli dengan Dalil Aqli dalam ilmu akidah?",
+      "pilihan": [
+        "Dalil Naqli bersumberkan Al-Quran dan Hadis, manakala Dalil Aqli ialah bukti berasaskan fikiran akal yang waras",
+        "Dalil Naqli berasal daripada buku cerita, manakala Dalil Aqli daripada puisi",
+        "Dalil Naqli tidak perlu dipercayai, manakala Dalil Aqli wajib dihafal",
+        "Kedua-duanya ialah nama bagi dua orang rasul terdahulu"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Dalam pengajian akidah, Dalil Naqli (wahyu Al-Quran dan Hadis) sentiasa selari dengan Dalil Aqli (pertimbangan akal yang sihat)."
+    },
+    {
+      "id": "AKD-108",
+      "tahap": 2,
+      "soalan": "Apakah maksud sifat wajib Allah 'Kaunuhu Qadiran'?",
+      "pilihan": [
+        "Keadaan Allah Yang Maha Mendengar",
+        "Keadaan Allah Yang Maha Berkuasa",
+        "Keadaan Allah Yang Maha Melihat",
+        "Keadaan Allah Yang Maha Berkata-kata"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Kaunuhu Qadiran termasuk dalam tujuh sifat Maknawiyah yang mengukuhkan lagi sifat Qudrat (berkuasa) bagi Allah SWT."
+    },
+    {
+      "id": "AKD-109",
+      "tahap": 2,
+      "soalan": "Apakah maksud istilah 'Tauhid' dalam ajaran Islam?",
+      "pilihan": [
+        "Mengumpul harta sebanyak mungkin",
+        "Mempelajari pelbagai bahasa asing",
+        "Mengesakan Allah SWT dalam ibadat, penciptaan, dan sifat-sifat kesempurnaan-Nya",
+        "Menghormati adat resam nenek moyang"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Tauhid ialah teras akidah Islam yang menjadikan kita hanya menyembah dan mengagungkan Allah Yang Maha Esa."
+    },
+    {
+      "id": "AKD-110",
+      "tahap": 2,
+      "soalan": "Apakah maksud sifat mustahil bagi Allah 'Summun', 'Umyun', dan 'Bukmun'?",
+      "pilihan": [
+        "Tiada, Baharu, dan Binasa",
+        "Lemah, Terpaksa, dan Bodoh",
+        "Berbilang, Menyerupai, dan Bergantung",
+        "Pekak, Buta, dan Bisu"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Allah SWT mustahil bersifat pekak (Summun), buta (Umyun), dan bisu (Bukmun) kerana semua itu ialah sifat kekurangan."
+    },
+    {
+      "id": "AKD-111",
+      "tahap": 2,
+      "soalan": "Apakah perbezaan utama antara Nabi dengan Rasul?",
+      "pilihan": [
+        "Nabi menerima wahyu untuk diamalkan sendiri, manakala Rasul menerima wahyu dan wajib menyampaikannya kepada umat",
+        "Nabi menerima kitab suci, manakala Rasul tidak menerima wahyu",
+        "Nabi tinggal di Mekah, manakala Rasul tinggal di Madinah",
+        "Tiada sebarang perbezaan antara Nabi dengan Rasul"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Setiap Rasul ialah Nabi, tetapi tidak semua Nabi itu Rasul kerana Rasul memikul amanah menyampaikan syariat kepada umatnya."
+    },
+    {
+      "id": "AKD-112",
+      "tahap": 2,
+      "soalan": "Apakah maksud sifat wajib bagi Rasul iaitu 'Amanah' dan apakah sifat mustahil lawannya?",
+      "pilihan": [
+        "Benar; lawannya Kizib (Berdusta)",
+        "Jujur dan boleh dipercayai; lawannya Khianat (Pecah amanah)",
+        "Menyampaikan; lawannya Kitman (Menyembunyikan)",
+        "Bijaksana; lawannya Baladah (Bodoh)"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Para rasul bersifat Amanah dalam memelihara wahyu dan tidak pernah mengkhianati perintah Allah SWT."
+    },
+    {
+      "id": "AKD-113",
+      "tahap": 2,
+      "soalan": "Apakah maksud sifat harus bagi para Rasul?",
+      "pilihan": [
+        "Boleh menyembunyikan wahyu apabila takut",
+        "Boleh berbohong dalam perniagaan",
+        "Memiliki sifat semula jadi manusia yang tidak menjatuhkan martabat kerasulan seperti makan, minum, dan tidur",
+        "Tidak perlu menunaikan ibadah solat"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Sifat harus bagi Rasul (Al-A'rad al-Basyariyah) seperti makan, berkahwin, dan berasa letih membuktikan mereka ialah manusia teladan yang boleh dicontohi."
+    },
+    {
+      "id": "AKD-114",
+      "tahap": 2,
+      "soalan": "Apakah maksud 'Maksum' yang dikurniakan oleh Allah SWT kepada para nabi dan rasul?",
+      "pilihan": [
+        "Hidup selama seribu tahun",
+        "Mempunyai kekayaan emas yang melimpah",
+        "Tidak pernah berasa lapar atau haus",
+        "Terpelihara daripada melakukan dosa besar dan dosa kecil"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Allah SWT memelihara para nabi dan rasul daripada melakukan dosa (maksum) supaya ajaran dan teladan mereka kekal suci."
+    },
+    {
+      "id": "AKD-115",
+      "tahap": 2,
+      "soalan": "Apakah maksud 'Mukjizat' yang dikurniakan kepada para nabi dan rasul?",
+      "pilihan": [
+        "Perkara luar biasa yang dikurniakan Allah kepada nabi dan rasul sebagai bukti kebenaran kerasulan mereka",
+        "Silap mata yang dipelajari melalui latihan pantas",
+        "Ilmu sihir untuk menakutkan musuh",
+        "Kejayaan biasa dalam pertandingan sukan"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Mukjizat berlaku semata-mata dengan izin Allah SWT bagi membuktikan kebenaran rasul dan melemahkan hujah golongan yang menentang."
+    },
+    {
+      "id": "AKD-116",
+      "tahap": 2,
+      "soalan": "Apakah mukjizat teragung Nabi Muhammad SAW yang kekal dapat dilihat dan dibaca hingga hari ini?",
+      "pilihan": [
+        "Tongkat menjadi ular",
+        "Kitab suci Al-Quran",
+        "Bahtera besar di atas gunung",
+        "Unta betina keluar dari batu"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Al-Quran ialah mukjizat maknawi teragung Nabi Muhammad SAW yang kekal abadi sehingga Hari Kiamat."
+    },
+    {
+      "id": "AKD-117",
+      "tahap": 2,
+      "soalan": "Manakah antara senarai berikut merupakan kelima-lima Rasul Ulul Azmi yang tepat?",
+      "pilihan": [
+        "Adam, Idris, Nuh, Hud, dan Saleh",
+        "Yusuf, Ayub, Daud, Sulaiman, dan Yunus",
+        "Nuh, Ibrahim, Musa, Isa, dan Muhammad",
+        "Ismail, Ishak, Yaakub, Harun, dan Yahya"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Lima Rasul Ulul Azmi ialah Nabi Nuh AS, Nabi Ibrahim AS, Nabi Musa AS, Nabi Isa AS, dan Nabi Muhammad SAW kerana ketabahan luar biasa mereka."
+    },
+    {
+      "id": "AKD-118",
+      "tahap": 2,
+      "soalan": "Nabi manakah yang dikurniakan mukjizat unta betina keluar daripada celah batu besar bagi kaum Thamud?",
+      "pilihan": [
+        "Nabi Hud AS",
+        "Nabi Syuaib AS",
+        "Nabi Lut AS",
+        "Nabi Saleh AS"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Kaum Thamud meminta mukjizat daripada Nabi Saleh AS lalu Allah mengeluarkan unta betina daripada batu, namun mereka tetap ingkar lalu diazab."
+    },
+    {
+      "id": "AKD-119",
+      "tahap": 2,
+      "soalan": "Nabi manakah yang dikurniakan mukjizat dapat melembutkan besi dengan tangan kosong serta suara yang sangat merdu?",
+      "pilihan": [
+        "Nabi Daud AS",
+        "Nabi Musa AS",
+        "Nabi Ismail AS",
+        "Nabi Zakaria AS"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Allah SWT melembutkan besi bagi Nabi Daud AS untuk membuat baju besi, dan gunung-ganang serta burung turut bertasbih bersama baginda."
+    },
+    {
+      "id": "AKD-120",
+      "tahap": 2,
+      "soalan": "Apakah mukjizat yang dikurniakan oleh Allah SWT kepada Nabi Isa AS?",
+      "pilihan": [
+        "Membelah bulan kepada dua bahagian",
+        "Bercakap ketika masih bayi, menyembuhkan orang buta, dan menghidupkan orang mati dengan izin Allah",
+        "Memerintah angin dan bangsa jin",
+        "Membina bahtera menyelamatkan haiwan"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Segala mukjizat Nabi Isa AS berlaku dengan izin Allah SWT untuk membuktikan kebenaran kerasulan baginda kepada Bani Israil."
+    },
+    {
+      "id": "AKD-121",
+      "tahap": 2,
+      "soalan": "Apakah gelaran mulia bagi Nabi Ibrahim AS yang bermaksud 'Kekasih Allah'?",
+      "pilihan": [
+        "Kalimullah",
+        "Ruhullah",
+        "Khalilullah",
+        "Habibullah"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Nabi Ibrahim AS digelar Khalilullah, Nabi Musa AS digelar Kalimullah, Nabi Isa AS digelar Ruhullah, dan Nabi Muhammad SAW digelar Habibullah."
+    },
+    {
+      "id": "AKD-122",
+      "tahap": 2,
+      "soalan": "Apakah maksud perkara luar biasa 'Karamah' yang berlaku kepada wali Allah yang soleh?",
+      "pilihan": [
+        "Ilmu sihir yang dipelajari daripada syaitan",
+        "Kelebihan yang diberikan kepada orang kafir supaya mereka terus lalai",
+        "Bukti kerasulan seorang nabi",
+        "Kemuliaan luar biasa yang dikurniakan Allah kepada hamba-Nya yang sangat bertakwa"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Karamah dikurniakan kepada wali Allah yang soleh, berbeza dengan Mukjizat (khusus untuk nabi/rasul) dan Sihir (haram serta dibantu syaitan)."
+    },
+    {
+      "id": "AKD-123",
+      "tahap": 2,
+      "soalan": "Apakah maksud 'Istidraj' dalam ilmu akidah Islam?",
+      "pilihan": [
+        "Kesenangan atau kekayaan yang Allah biarkan kepada pelaku maksiat agar mereka semakin leka sebelum diazab",
+        "Hadiah pahala kepada orang yang rajin bersedekah",
+        "Mukjizat yang diberikan kepada para rasul",
+        "Ujian kesakitan untuk menghapuskan dosa orang beriman"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Istidraj ialah bentuk kemurkaan Allah yang tersembunyi; apabila seseorang terus bermaksiat tetapi hidupnya nampak mewah, itu tanda amaran bukan keredaan."
+    },
+    {
+      "id": "AKD-124",
+      "tahap": 2,
+      "soalan": "Siapakah dua orang nabi yang bersama-sama membina semula Kaabah di Mekah atas perintah Allah SWT?",
+      "pilihan": [
+        "Nabi Musa AS dan Nabi Harun AS",
+        "Nabi Ibrahim AS dan Nabi Ismail AS",
+        "Nabi Daud AS dan Nabi Sulaiman AS",
+        "Nabi Zakaria AS dan Nabi Yahya AS"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Nabi Ibrahim AS bersama puteranya Nabi Ismail AS meninggikan asas Baitullah (Kaabah) sambil berdoa agar amalan mereka diterima Allah."
+    },
+    {
+      "id": "AKD-125",
+      "tahap": 2,
+      "soalan": "Apakah sifat mustahil bagi para Rasul yang berlawanan dengan sifat wajib 'Fatanah' (bijaksana)?",
+      "pilihan": [
+        "Kizib (Berdusta)",
+        "Khianat (Pecah amanah)",
+        "Baladah (Bodoh)",
+        "Kitman (Menyembunyikan)"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Mustahil seorang rasul bersifat bodoh (Baladah) kerana mereka memikul tugas besar memimpin manusia dan mematahkan hujah musuh Islam."
+    },
+    {
+      "id": "AKD-126",
+      "tahap": 2,
+      "soalan": "Apakah nama alam sementara yang dilalui oleh roh manusia selepas mati sehingga dibangkitkan pada Hari Kiamat?",
+      "pilihan": [
+        "Alam Rahim",
+        "Alam Dunia",
+        "Alam Syahadah",
+        "Alam Barzakh"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Alam Barzakh (alam kubur) ialah alam pemisah antara alam dunia dengan alam akhirat; di situlah manusia disoal oleh Malaikat Munkar dan Nakir."
+    },
+    {
+      "id": "AKD-127",
+      "tahap": 2,
+      "soalan": "Apakah nama padang luas tempat seluruh umat manusia dihimpunkan selepas dibangkitkan daripada kubur pada Hari Kiamat?",
+      "pilihan": [
+        "Padang Mahsyar",
+        "Padang Arafah",
+        "Padang Uhud",
+        "Padang Badar"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Di Padang Mahsyar, semua manusia dari zaman Nabi Adam AS hingga akhir zaman akan dihimpunkan untuk menanti pengadilan Allah SWT."
+    },
+    {
+      "id": "AKD-128",
+      "tahap": 2,
+      "soalan": "Apakah nama titian yang terbentang di atas neraka menuju ke syurga dan wajib dilalui oleh setiap manusia di akhirat?",
+      "pilihan": [
+        "Mizan",
+        "Titian Sirat",
+        "Telaga Kauthar",
+        "Lauh Mahfuz"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Kelajuan seseorang melintasi Titian Sirat bergantung kepada kekuatan iman dan amalan solehnya ketika hidup di dunia."
+    },
+    {
+      "id": "AKD-129",
+      "tahap": 2,
+      "soalan": "Apakah maksud 'Yaumul Ba'th' yang merupakan salah satu nama Hari Kiamat?",
+      "pilihan": [
+        "Hari Penyesalan",
+        "Hari Kegoncangan",
+        "Hari Kebangkitan semula manusia daripada kubur",
+        "Hari Permulaan Dunia"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Yaumul Ba'th berlaku selepas tiupan sangkakala kedua oleh Malaikat Israfil apabila semua manusia dihidupkan semula."
+    },
+    {
+      "id": "AKD-130",
+      "tahap": 2,
+      "soalan": "Apakah maksud 'Yaumul Hisab' pada Hari Akhirat?",
+      "pilihan": [
+        "Hari manusia dilahirkan",
+        "Hari semua binatang diciptakan",
+        "Hari berehat tanpa soalan",
+        "Hari perhitungan segala amalan baik dan buruk manusia"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Pada Yaumul Hisab, setiap amalan walaupun sebesar zarah akan dihitung dengan penuh keadilan oleh Allah SWT."
+    },
+    {
+      "id": "AKD-131",
+      "tahap": 2,
+      "gambar": "akd_mizan_akhirat",
+      "soalan": "Perhatikan neraca emas dalam rajah di atas. Apakah nama neraca timbangan amalan manusia pada Hari Akhirat?",
+      "pilihan": [
+        "Al-Mizan",
+        "As-Sirat",
+        "Al-Barzakh",
+        "Al-Kauthar"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Al-Mizan ialah neraca keadilan Allah yang menimbang berat pahala dan dosa manusia; sesiapa yang berat timbangan kebaikannya akan berjaya ke syurga."
+    },
+    {
+      "id": "AKD-132",
+      "tahap": 2,
+      "gambar": "akd_mizan_akhirat",
+      "soalan": "Berdasarkan rajah penimbangan amalan menuju ke syurga di atas, apakah kesan beriman kepada Hari Akhirat dalam kehidupan kita hari ini?",
+      "pilihan": [
+        "Berasa bebas melakukan dosa sesuka hati",
+        "Bersungguh-sungguh memperbanyak amal soleh dan takut melakukan maksiat",
+        "Malas menuntut ilmu kerana dunia akan berakhir",
+        "Suka menindas orang yang lebih lemah"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Keyakinan terhadap pembalasan Hari Akhirat mendidik jiwa supaya sentiasa jujur, berdisiplin, dan berlumba-lumba melakukan kebaikan."
+    },
+    {
+      "id": "AKD-133",
+      "tahap": 2,
+      "soalan": "Manakah antara berikut merupakan tanda-tanda besar (Kiamat Kubra) sebelum berlakunya Hari Kiamat?",
+      "pilihan": [
+        "Berlakunya hujan lebat pada musim tengkujuh",
+        "Ramai murid belajar menggunakan komputer",
+        "Terbit matahari dari sebelah barat dan kemunculan Dajal",
+        "Pembinaan jambatan merentasi sungai"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Antara tanda besar Kiamat ialah munculnya Dajal, turunnya Nabi Isa AS, keluarnya Yakjuj dan Makjuj, serta terbit matahari dari barat."
+    },
+    {
+      "id": "AKD-134",
+      "tahap": 2,
+      "soalan": "Apakah nama telaga milik Nabi Muhammad SAW di Padang Mahsyar yang airnya lebih putih daripada susu dan lebih manis daripada madu?",
+      "pilihan": [
+        "Telaga Zamzam",
+        "Sungai Nil",
+        "Telaga Madinah",
+        "Telaga Al-Kauthar"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Umat Nabi Muhammad SAW yang berpegang teguh pada sunah baginda akan diberi minum dari Telaga Al-Kauthar sehingga tidak dahaga lagi selama-lamanya."
+    },
+    {
+      "id": "AKD-135",
+      "tahap": 2,
+      "soalan": "Apakah nama syurga yang paling tinggi kedudukannya di sisi Allah SWT?",
+      "pilihan": [
+        "Syurga Firdaus",
+        "Syurga Naim",
+        "Syurga Ma'wa",
+        "Syurga Darussalam"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Rasulullah SAW menggalakkan kita berdoa memohon Syurga Firdaus kerana ia ialah bahagian syurga yang paling tinggi dan paling utama."
+    },
+    {
+      "id": "AKD-136",
+      "tahap": 2,
+      "soalan": "Apakah perbezaan antara 'Qada' dengan 'Qadar' dalam Rukun Iman keenam?",
+      "pilihan": [
+        "Qada ialah doa manusia, manakala Qadar ialah usaha manusia",
+        "Qada ialah ketentuan Allah sejak azali, manakala Qadar ialah pelaksanaan ketentuan tersebut pada makhluk",
+        "Qada berlaku pada waktu siang, manakala Qadar pada waktu malam",
+        "Qada ialah balasan syurga, manakala Qadar ialah balasan neraka"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Beriman kepada Qada dan Qadar melahirkan hati yang tenang, tidak sombong apabila berjaya, dan sabar serta reda apabila ditimpa ujian."
+    },
+    {
+      "id": "AKD-137",
+      "tahap": 2,
+      "soalan": "Apakah maksud 'Qada Mubram'?",
+      "pilihan": [
+        "Ketentuan yang boleh berubah melalui usaha dan doa",
+        "Perancangan tahunan sesebuah sekolah",
+        "Ketentuan tetap daripada Allah SWT yang tidak berubah seperti ajal dan kelahiran",
+        "Cita-cita seseorang murid pada masa depan"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Qada Mubram ialah ketetapan mutlak Allah yang tidak berubah, manakala Qada Mu'allaq bergantung kepada sebab seperti usaha dan doa dengan izin Allah."
+    },
+    {
+      "id": "AKD-138",
+      "tahap": 2,
+      "soalan": "Contoh manakah yang menggambarkan sikap betul terhadap Qada dan Qadar bagi seorang murid yang bakal menduduki peperiksaan?",
+      "pilihan": [
+        "Tidak mahu mengulang kaji kerana menganggap keputusan sudah tertulis",
+        "Menyalahkan takdir tanpa membuat latihan",
+        "Meniru jawapan rakan supaya mendapat markah tinggi",
+        "Berusaha tekun mengulang kaji, berdoa, dan bertawakal menerima keputusan dengan reda"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Beriman kepada takdir bukan alasan untuk bermalas-malasan; Islam menyuruh kita berikhtiar bersungguh-sungguh lalu bertawakal."
+    },
+    {
+      "id": "AKD-139",
+      "tahap": 2,
+      "soalan": "Apakah dosa paling besar dalam Islam yang tidak diampunkan oleh Allah SWT jika pelakunya mati tanpa bertaubat?",
+      "pilihan": [
+        "Syirik (menyekutukan Allah SWT dengan sesuatu yang lain)",
+        "Terlupa membaca doa makan",
+        "Tidur lewat pada hujung minggu",
+        "Bercakap terlalu laju"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Syirik ialah dosa paling besar kerana menyamakan makhluk dengan Allah SWT; Allah berfirman Dia tidak mengampuni dosa syirik jika tidak bertaubat sebelum mati."
+    },
+    {
+      "id": "AKD-140",
+      "tahap": 2,
+      "soalan": "Manakah antara perbuatan berikut merupakan contoh 'Syirik Jali' (syirik nyata)?",
+      "pilihan": [
+        "Berasa bangga apabila dipuji oleh guru",
+        "Menyembah berhala atau memohon hajat kepada kubur dan pokok keramat",
+        "Terlewat hadir ke perhimpunan sekolah",
+        "Lupa membawa buku latihan"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Syirik Jali ialah menyekutukan Allah secara terang-terangan dalam ibadat atau kepercayaan dan boleh membatalkan iman."
+    },
+    {
+      "id": "AKD-141",
+      "tahap": 2,
+      "soalan": "Apakah contoh 'Syirik Khafi' (syirik tersembunyi) yang wajib dijauhi oleh setiap Muslim?",
+      "pilihan": [
+        "Bersedekah secara rahsia kerana Allah",
+        "Solat berjemaah dengan khusyuk",
+        "Sifat riak, iaitu beribadah semata-mata ingin menunjuk-nunjuk dan dipuji manusia",
+        "Membaca Al-Quran pada waktu pagi"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Rasulullah SAW menamakan sifat riak sebagai syirik kecil (Syirik Khafi) kerana hati mengharapkan pujian manusia selain Allah."
+    },
+    {
+      "id": "AKD-142",
+      "tahap": 2,
+      "soalan": "Apakah maksud 'Khurafat' yang wajib dijauhi untuk memelihara kesucian akidah?",
+      "pilihan": [
+        "Amalan membaca doa sebelum tidur",
+        "Kajian sains tentang planet dan bintang",
+        "Tradisi gotong-royong membersihkan kampung",
+        "Kepercayaan karut dan amalan rekaan yang bertentangan dengan ajaran Islam"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Contoh khurafat ialah mempercayai tangkal mempunyai kuasa sakti, memuja kubur, atau menganggap burung tertentu membawa sial."
+    },
+    {
+      "id": "AKD-143",
+      "tahap": 2,
+      "soalan": "Apakah hukum mempercayai ramalan nasib tukang tilik atau memakai tangkal untuk menolak bala?",
+      "pilihan": [
+        "Haram dan boleh merosakkan akidah",
+        "Harus selagi tidak mahal",
+        "Sunat dilakukan sebelum bermusafir",
+        "Makruh ringan"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Hanya Allah SWT yang mengetahui perkara ghaib dan berkuasa memberi manfaat atau menolak mudarat; mempercayai tukang tilik atau tangkal ialah dosa besar."
+    },
+    {
+      "id": "AKD-144",
+      "tahap": 2,
+      "soalan": "Apakah maksud perbuatan 'Sihir' yang diharamkan keras dalam Islam?",
+      "pilihan": [
+        "Rawatan perubatan moden di hospital",
+        "Ilmu tersembunyi dengan bantuan jin atau syaitan untuk memudaratkan atau menipu manusia",
+        "Eksperimen kimia di makmal sains sekolah",
+        "Bacaan ayat Al-Quran untuk merawat penyakit"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Sihir termasuk dalam tujuh dosa besar yang membinasakan dan melibatkan kerjasama dengan syaitan yang merosakkan iman."
+    },
+    {
+      "id": "AKD-145",
+      "tahap": 2,
+      "soalan": "Apakah maksud golongan 'Munafik' dari sudut akidah?",
+      "pilihan": [
+        "Orang yang menzahirkan keislaman dan ikhlas di dalam hati",
+        "Orang yang terlupa bilangan rakaat solat",
+        "Orang yang berpura-pura mengaku Islam pada zahirnya tetapi kufur di dalam hatinya",
+        "Orang yang baru memeluk agama Islam"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Nifak iktikadi (munafik akidah) amat berbahaya kerana menyembunyikan kekufuran di sebalik penampilan Islam; Al-Quran mengancam mereka dengan neraka paling bawah."
+    },
+    {
+      "id": "AKD-146",
+      "tahap": 2,
+      "soalan": "Apakah maksud 'Murtad' (Riddah) yang membatalkan keislaman seseorang?",
+      "pilihan": [
+        "Seseorang yang berpindah ke negara lain",
+        "Seseorang yang memeluk agama Islam",
+        "Seseorang yang terlupa membayar zakat",
+        "Seseorang Muslim yang keluar daripada agama Islam melalui niat, perkataan, atau perbuatan"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Kita wajib memelihara iman dengan menuntut ilmu agama dan menjauhi perkara yang merosakkan akidah supaya kekal dalam Islam hingga akhir hayat."
+    },
+    {
+      "id": "AKD-147",
+      "tahap": 2,
+      "soalan": "Bagaimanakah cara seorang Muslim mengekalkan dan menguatkan akidah pada setiap hari?",
+      "pilihan": [
+        "Menjaga solat lima waktu, membaca Al-Quran, menuntut ilmu agama, dan bersahabat dengan orang soleh",
+        "Menonton rancangan khurafat setiap malam",
+        "Meninggalkan kelas Pendidikan Islam",
+        "Mengikuti semua ajaran tular di internet tanpa semakan"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Iman boleh bertambah dengan ketaatan dan berkurang dengan maksiat; mendalami ilmu agama serta beramal soleh mengukuhkan benteng akidah."
+    },
+    {
+      "id": "AKD-148",
+      "tahap": 2,
+      "soalan": "Apakah maksud 'Ajaran Sesat' yang mesti dijauhi oleh umat Islam?",
+      "pilihan": [
+        "Kaedah baharu menghafal sifir matematik",
+        "Fahaman atau amalan yang didakwa sebagai ajaran Islam tetapi sebenarnya bercanggah dengan Al-Quran dan Sunah",
+        "Cara belajar berkumpulan di perpustakaan",
+        "Perbezaan gaya tulisan khat Arab"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Antara ciri ajaran sesat ialah mendakwa ada nabi selepas Nabi Muhammad SAW, mengaku solat cukup dengan niat sahaja, atau menghalalkan perkara haram."
+    },
+    {
+      "id": "AKD-149",
+      "tahap": 2,
+      "soalan": "Apakah maksud istilah 'Sami'iyat' dalam pengajian akidah Islam?",
+      "pilihan": [
+        "Perkara yang boleh dilihat dengan mikroskop di makmal",
+        "Undang-undang lalu lintas jalan raya",
+        "Perkara ghaib yang wajib diyakini berdasarkan khabar sahih Al-Quran dan Hadis seperti syurga, neraka, dan malaikat",
+        "Kisah dongeng yang direka untuk kanak-kanak"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Perkara Sami'iyat tidak dapat dicapai oleh pancaindera biasa, namun wajib kita imani dengan yakin kerana diberitahu sendiri oleh Allah dan Rasul-Nya."
+    },
+    {
+      "id": "AKD-150",
+      "tahap": 2,
+      "soalan": "Apakah pegangan aliran akidah yang benar dan dipegang oleh majoriti umat Islam di Malaysia serta seluruh dunia?",
+      "pilihan": [
+        "Golongan yang menolak Hadis sahih",
+        "Golongan yang mendakwa wujud nabi baharu",
+        "Golongan yang meninggalkan solat fardu",
+        "Ahli Sunah Waljamaah"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Ahli Sunah Waljamaah berpegang teguh kepada Al-Quran, Sunah Nabi Muhammad SAW, dan kefahaman para sahabat yang dijamin keselamatannya."
     }
   ]
 }
