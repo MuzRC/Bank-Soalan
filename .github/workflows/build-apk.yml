@@ -201,7 +201,7 @@ jobs:
             exit 1
           fi
 
-      - name: 6a. Salin Gambar WebP OTA ke Assets APK
+      - name: 6a. Salin Gambar WebP & Vektor XML OTA ke Assets APK
         run: |
           if [ -d "bank_soalan/gambar" ]; then
             mkdir -p app/src/main/assets/gambar_soalan
@@ -210,6 +210,14 @@ jobs:
             echo "Disalin $IMG_COUNT gambar WebP ke app/src/main/assets/gambar_soalan."
           else
             echo "Folder bank_soalan/gambar belum wujud, langkau salinan gambar WebP."
+          fi
+          if [ -d "bank_soalan/vektor" ]; then
+            mkdir -p app/src/main/assets/vektor_soalan
+            find bank_soalan/vektor -maxdepth 1 -type f -name "*.xml" -exec cp -f {} app/src/main/assets/vektor_soalan/ \;
+            VEC_COUNT=$(find app/src/main/assets/vektor_soalan -maxdepth 1 -type f -name "*.xml" | wc -l)
+            echo "Disalin $VEC_COUNT fail vektor XML ke app/src/main/assets/vektor_soalan."
+          else
+            echo "Folder bank_soalan/vektor belum wujud, langkau salinan vektor XML."
           fi
 
       - name: 7. Compile Release APK

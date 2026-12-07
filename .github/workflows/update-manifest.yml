@@ -6,6 +6,7 @@ on:
     paths:
       - 'bank_soalan/**/*.json'
       - 'bank_soalan/gambar/*.webp'
+      - 'bank_soalan/vektor/*.xml'
   workflow_dispatch:
 
 permissions:
@@ -17,7 +18,7 @@ concurrency:
 
 jobs:
   sync-manifest:
-    name: Kira Versi Bank Soalan, Gambar OTA & Kemaskini PANDUAN_AI.md
+    name: Kira Versi Bank Soalan, Gambar & Vektor OTA serta Kemaskini PANDUAN_AI.md
     runs-on: ubuntu-latest
 
     steps:
@@ -34,18 +35,20 @@ jobs:
           from datetime import datetime, timezone
 
           manifest_path = "manifest.json"
-          old_manifest = {"files": {}, "images": {}}
+          old_manifest = {"files": {}, "images": {}, "vectors": {}}
           if os.path.exists(manifest_path):
               try:
                   with open(manifest_path, "r", encoding="utf-8") as f:
                       old_manifest = json.load(f)
               except Exception:
-                  old_manifest = {"files": {}, "images": {}}
+                  old_manifest = {"files": {}, "images": {}, "vectors": {}}
 
           old_files = old_manifest.get("files", {})
           old_images = old_manifest.get("images", {})
+          old_vectors = old_manifest.get("vectors", {})
           new_files = {}
           new_images = {}
+          new_vectors = {}
           table_rows = []
 
           json_paths = sorted(glob.glob("bank_soalan/**/*.json", recursive=True))
@@ -111,11 +114,40 @@ jobs:
                   "sha256": sha
               }
 
+          # Imbas vektor XML OTA dalam bank_soalan/vektor/
+          vec_paths = sorted(glob.glob("bank_soalan/vektor/*.xml"))
+          for full_path in vec_paths:
+              rel_path = os.path.relpath(full_path, "bank_soalan").replace("\\", "/")
+              key = os.path.splitext(os.path.basename(full_path))[0]
+              with open(full_path, "rb") as f:
+                  raw_bytes = f.read()
+              sha = hashlib.sha256(raw_bytes).hexdigest()
+              size = len(raw_bytes)
+
+              prev = old_vectors.get(key, {})
+              prev_sha = prev.get("sha256", "")
+              prev_ver = int(prev.get("version", 0))
+
+              if prev_ver == 0:
+                  new_ver = 1
+              elif prev_sha and prev_sha != sha:
+                  new_ver = prev_ver + 1
+              else:
+                  new_ver = prev_ver
+
+              new_vectors[key] = {
+                  "file": rel_path,
+                  "version": new_ver,
+                  "size": size,
+                  "sha256": sha
+              }
+
           today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
           new_manifest = {
               "updatedAt": today,
               "files": new_files,
-              "images": new_images
+              "images": new_images,
+              "vectors": new_vectors
           }
           with open(manifest_path, "w", encoding="utf-8") as f:
               json.dump(new_manifest, f, indent=2, ensure_ascii=False)
@@ -137,7 +169,10 @@ jobs:
               )
               with open(panduan_path, "w", encoding="utf-8") as f:
                   f.write(updated)
-          print(f"Manifest & PANDUAN_AI.md dikemas kini ({len(new_files)} fail JSON, {len(new_images)} gambar WebP).")
+          print(
+              f"Manifest & PANDUAN_AI.md dikemas kini "
+              f"({len(new_files)} fail JSON, {len(new_images)} gambar WebP, {len(new_vectors)} vektor XML)."
+          )
           PYEOF
 
       - name: 3. Commit & Push [skip ci]

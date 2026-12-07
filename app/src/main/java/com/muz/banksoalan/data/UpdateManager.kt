@@ -39,6 +39,7 @@ data class LastUpdateRecord(
     val totalManifestFiles: Int = 0,
     val totalManifestQuestions: Int = 0,
     val totalManifestImages: Int = 0,
+    val totalManifestVectors: Int = 0,
     val manifestUpdatedAt: String = "",
     val lastSyncedAt: String = "",
     val lastSyncedSubTopics: List<String> = emptyList()
@@ -55,6 +56,8 @@ data class UpdateCheckResult(
     val totalManifestFiles: Int,
     val syncedImageFiles: Int = 0,
     val totalManifestImages: Int = 0,
+    val syncedVectorFiles: Int = 0,
+    val totalManifestVectors: Int = 0,
     val summaryMessage: String,
     val lastUpdateRecord: LastUpdateRecord
 )
@@ -107,6 +110,7 @@ class UpdateManager(
             totalManifestFiles = prefs.getInt(KEY_LAST_TOTAL_MANIFEST_FILES, 0),
             totalManifestQuestions = prefs.getInt(KEY_LAST_TOTAL_MANIFEST_QUESTIONS, 0),
             totalManifestImages = prefs.getInt(KEY_LAST_TOTAL_MANIFEST_IMAGES, 0),
+            totalManifestVectors = prefs.getInt(KEY_LAST_TOTAL_MANIFEST_VECTORS, 0),
             manifestUpdatedAt = prefs.getString(KEY_LAST_MANIFEST_UPDATED_AT, "") ?: "",
             lastSyncedAt = prefs.getString(KEY_LAST_SYNCED_AT, "") ?: "",
             lastSyncedSubTopics = syncedList
@@ -125,6 +129,7 @@ class UpdateManager(
             .putInt(KEY_LAST_TOTAL_MANIFEST_FILES, record.totalManifestFiles)
             .putInt(KEY_LAST_TOTAL_MANIFEST_QUESTIONS, record.totalManifestQuestions)
             .putInt(KEY_LAST_TOTAL_MANIFEST_IMAGES, record.totalManifestImages)
+            .putInt(KEY_LAST_TOTAL_MANIFEST_VECTORS, record.totalManifestVectors)
             .putString(KEY_LAST_MANIFEST_UPDATED_AT, record.manifestUpdatedAt)
             .putString(KEY_LAST_SYNCED_AT, record.lastSyncedAt)
             .putString(KEY_LAST_SYNCED_TOPICS_JSON, arr.toString())
@@ -148,12 +153,14 @@ class UpdateManager(
             val previousRecord = loadLastUpdateRecord()
             val nowFormatted = formatCurrentLocalTimestamp()
 
-            // 1. Semak OTA Bank Soalan & Gambar (manifest.json)
+            // 1. Semak OTA Bank Soalan, Gambar WebP & Vektor XML (manifest.json)
             var syncedCount = 0
             var syncedImagesCount = 0
+            var syncedVectorsCount = 0
             var totalManifestFiles = 0
             var totalManifestQuestions = 0
             var totalManifestImages = 0
+            var totalManifestVectors = 0
             var manifestUpdatedAt = previousRecord.manifestUpdatedAt
             val newlySyncedTopics = mutableListOf<String>()
 
@@ -271,6 +278,78 @@ class UpdateManager(
                         }
                     }
                 }
+
+                // 1c. Segerak vektor XML OTA daripada bahagian "vectors"
+                val vectorsObj = manifestObj.optJSONObject("vectors")
+                if (vectorsObj != null) {
+                    val remoteVectorKeys = mutableSetOf<String>()
+                    val vecKeys = vectorsObj.keys()
+                    while (vecKeys.hasNext()) {
+                        val vecKey = vecKeys.next().trim()
+                        if (vecKey.isEmpty()) continue
+                        remoteVectorKeys.add(vecKey)
+                        totalManifestVectors += 1
+
+                        val entry = vectorsObj.getJSONObject(vecKey)
+                        val relFile = entry.optString("file", "vektor/$vecKey.xml").trim().removePrefix("/")
+                        val remoteVersion = entry.optInt("version", 1)
+                        val remoteSha = entry.optString("sha256", "").trim().lowercase(Locale.US)
+
+                        val localVersion = prefs.getInt("vecver_$vecKey", 0)
+                        val localSha = (prefs.getString("vecsha_$vecKey", "") ?: "").lowercase(Locale.US)
+                        val effectiveSha = questionImageRepository.getEffectiveOfficialVectorSha256(vecKey)
+
+                        val alreadyMatchesOfficial = remoteSha.isNotEmpty() &&
+                            effectiveSha != null &&
+                            effectiveSha == remoteSha
+
+                        val needsVectorDownload = if (alreadyMatchesOfficial) {
+                            if (localVersion != remoteVersion || localSha != remoteSha) {
+                                prefs.edit()
+                                    .putInt("vecver_$vecKey", remoteVersion)
+                                    .putString("vecsha_$vecKey", remoteSha)
+                                    .apply()
+                            }
+                            false
+                        } else {
+                            remoteVersion > localVersion ||
+                                (remoteSha.isNotEmpty() && remoteSha != localSha) ||
+                                !questionImageRepository.hasOtaVector(vecKey)
+                        }
+
+                        if (needsVectorDownload) {
+                            try {
+                                val vectorBytes = fetchUrlBytes("$BANK_SOALAN_RAW_BASE/$relFile")
+                                val downloadedSha = questionImageRepository.computeSha256Hex(vectorBytes)
+                                val shaMatches = remoteSha.isEmpty() || downloadedSha == remoteSha
+                                if (shaMatches) {
+                                    val savedVec = questionImageRepository.saveOtaVectorBytes(vecKey, vectorBytes)
+                                    if (savedVec.isSuccess) {
+                                        prefs.edit()
+                                            .putInt("vecver_$vecKey", remoteVersion)
+                                            .putString("vecsha_$vecKey", remoteSha.ifEmpty { downloadedSha })
+                                            .apply()
+                                        syncedVectorsCount += 1
+                                    }
+                                }
+                            } catch (_: Exception) {
+                                // Teruskan vektor lain walaupun satu vektor gagal dimuat turun sementara
+                            }
+                        }
+                    }
+
+                    // Bersihkan vektor OTA lama yang sudah dikeluarkan daripada manifest rasmi
+                    val existingOtaVecKeys = questionImageRepository.getOtaVectorKeys()
+                    for (oldKey in existingOtaVecKeys) {
+                        if (oldKey !in remoteVectorKeys) {
+                            questionImageRepository.deleteOtaVector(oldKey)
+                            prefs.edit()
+                                .remove("vecver_$oldKey")
+                                .remove("vecsha_$oldKey")
+                                .apply()
+                        }
+                    }
+                }
             } catch (_: Exception) {
                 // Teruskan semakan APK walaupun manifest gagal sementara
             }
@@ -309,7 +388,7 @@ class UpdateManager(
             } else {
                 previousRecord.lastSyncedSubTopics
             }
-            val finalSyncedAt = if (newlySyncedTopics.isNotEmpty() || syncedImagesCount > 0) {
+            val finalSyncedAt = if (newlySyncedTopics.isNotEmpty() || syncedImagesCount > 0 || syncedVectorsCount > 0) {
                 nowFormatted
             } else {
                 previousRecord.lastSyncedAt
@@ -324,11 +403,17 @@ class UpdateManager(
                 totalManifestFiles = if (totalManifestFiles > 0) totalManifestFiles else previousRecord.totalManifestFiles,
                 totalManifestQuestions = if (totalManifestQuestions > 0) totalManifestQuestions else previousRecord.totalManifestQuestions,
                 totalManifestImages = totalManifestImages,
+                totalManifestVectors = totalManifestVectors,
                 manifestUpdatedAt = manifestUpdatedAt,
                 lastSyncedAt = finalSyncedAt,
                 lastSyncedSubTopics = finalSyncedTopics
             )
             saveLastUpdateRecord(updatedRecord)
+
+            val syncedParts = mutableListOf<String>()
+            if (syncedCount > 0) syncedParts.add("$syncedCount fail bank soalan")
+            if (syncedImagesCount > 0) syncedParts.add("$syncedImagesCount gambar WebP")
+            if (syncedVectorsCount > 0) syncedParts.add("$syncedVectorsCount vektor baharu")
 
             val summary = buildString {
                 if (apkInfo != null) {
@@ -336,15 +421,10 @@ class UpdateManager(
                 } else {
                     append("Aplikasi sudah versi terkini (v${BuildConfig.VERSION_NAME}). ")
                 }
-                when {
-                    syncedCount > 0 && syncedImagesCount > 0 ->
-                        append("$syncedCount fail bank soalan dan $syncedImagesCount gambar baharu berjaya disegerakkan.")
-                    syncedCount > 0 ->
-                        append("$syncedCount fail bank soalan baharu berjaya disegerakkan.")
-                    syncedImagesCount > 0 ->
-                        append("$syncedImagesCount gambar soalan baharu berjaya disegerakkan.")
-                    else ->
-                        append("Semua bank soalan dan gambar juga sudah terkini.")
+                if (syncedParts.isNotEmpty()) {
+                    append("${syncedParts.joinToString(", ")} berjaya disegerakkan.")
+                } else {
+                    append("Semua bank soalan, gambar, dan vektor juga sudah terkini.")
                 }
             }
 
@@ -357,6 +437,8 @@ class UpdateManager(
                     totalManifestFiles = totalManifestFiles,
                     syncedImageFiles = syncedImagesCount,
                     totalManifestImages = totalManifestImages,
+                    syncedVectorFiles = syncedVectorsCount,
+                    totalManifestVectors = totalManifestVectors,
                     summaryMessage = summary,
                     lastUpdateRecord = updatedRecord
                 )
@@ -492,7 +574,6 @@ class UpdateManager(
             }
         }
 
-        // Semak jika sudah ada fail APK yang selesai dimuat turun dan belum dipasang
         val readyFileName = prefs.getString(KEY_READY_APK_FILENAME, null)
         val readyVersionName = prefs.getString(KEY_READY_APK_VERSION_NAME, "") ?: ""
         val readyVersionCode = prefs.getInt(KEY_READY_APK_VERSION_CODE, 0)
@@ -675,6 +756,7 @@ class UpdateManager(
         private const val KEY_LAST_TOTAL_MANIFEST_FILES = "last_total_manifest_files"
         private const val KEY_LAST_TOTAL_MANIFEST_QUESTIONS = "last_total_manifest_questions"
         private const val KEY_LAST_TOTAL_MANIFEST_IMAGES = "last_total_manifest_images"
+        private const val KEY_LAST_TOTAL_MANIFEST_VECTORS = "last_total_manifest_vectors"
         private const val KEY_LAST_MANIFEST_UPDATED_AT = "last_manifest_updated_at"
         private const val KEY_LAST_SYNCED_AT = "last_synced_at"
         private const val KEY_LAST_SYNCED_TOPICS_JSON = "last_synced_topics_json"

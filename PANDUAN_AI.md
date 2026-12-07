@@ -102,10 +102,20 @@ Syarat medan:
 
 ---
 
-### Sistem Gambar WebP OTA (`bank_soalan/gambar/`)
-- Untuk menggantikan mana-mana gambar vektor soalan dengan gambar WebP beresolusi tinggi tanpa membina semula APK, muat naik fail melalui **Dev Menu -> Pengurus Gambar Soalan** dalam aplikasi (atau letakkan fail terus di `bank_soalan/gambar/<kunci>.webp`).
-- Aplikasi memuatkan gambar mengikut 4 lapisan keutamaan: **Draf Tempatan** (`filesDir/dev_images/`) -> **WebP OTA** (`filesDir/ota_images/`) -> **Aset WebP Terbenam** (`assets/gambar_soalan/`) -> **Vektor XML Asal** (`R.drawable.q_<kunci>`).
-- Setiap kali fail dalam `bank_soalan/gambar/*.webp` dikemas kini (sama ada melalui butang **Hantar ke GitHub (OTA)** dalam aplikasi atau melalui Termux), workflow `update-manifest.yml` akan mengemas kini bahagian `"images"` dalam `manifest.json` secara automatik tanpa mencetuskan bina semula APK.
+### Sistem Gambar WebP & Vektor XML OTA (`bank_soalan/gambar/` & `bank_soalan/vektor/`)
+- **Keutamaan baiki vektor dahulu:** Apabila menaik taraf rajah soalan, cuba baiki fail Android Vector Drawable XML terlebih dahulu supaya saiz fail kekal kecil (beberapa KB). Jika subjek terlalu kompleks atau realistik, gantikan dengan gambar WebP.
+- **4 Lapisan Keutamaan Pemuatan Media:**
+  1. **Draf Tempatan Dev Mode:** `filesDir/dev_images/<kunci>.webp` atau `filesDir/dev_vectors/<kunci>.xml` (saling eksklusif per kunci).
+  2. **Kemas Kini OTA Rasmi:** `filesDir/ota_images/<kunci>.webp` atau `filesDir/ota_vectors/<kunci>.xml` (disegerakkan melalui `manifest.json` di Tab 2 tanpa membina semula APK).
+  3. **Aset Terbenam dalam APK:** `app/src/main/assets/gambar_soalan/` dan `app/src/main/assets/vektor_soalan/` (disalin secara automatik oleh `build-apk.yml` daripada `bank_soalan/gambar/` dan `bank_soalan/vektor/`).
+  4. **Vektor Asal Drawable:** `app/src/main/res/drawable/q_<kunci>.xml` melalui pemetaan statik `QuestionVectorArt.kt`.
+- **Piawaian Vektor XML Masa Nyata (`VectorXmlRenderer.kt`):**
+  - Mesti menggunakan tag akar `<vector>` dengan `android:viewportWidth` dan `android:viewportHeight` melebihi 0.
+  - Menyokong `<group>` (putaran, skala, anjakan), `<clip-path>`, `<path>`, `fillType`, serta gradien `linear`, `radial`, dan `sweep` melalui `<aapt:attr>`.
+  - Panjang `pathData` wajib di bawah 32,766 aksara (had AAPT2) dan kod warna wajib menggunakan format heksadesimal (`#RGB`, `#ARGB`, `#RRGGBB`, `#AARRGGBB`) tanpa rujukan `@color/`.
+- **Automasi Manifest & Skrip Termux:**
+  - Setiap kemas kini fail dalam `bank_soalan/gambar/*.webp` atau `bank_soalan/vektor/*.xml` akan mencetuskan `update-manifest.yml` untuk mengemas kini bahagian `"images"` dan `"vectors"` dalam `manifest.json` secara automatik tanpa mencetuskan `build-apk.yml`.
+  - Semua skrip `.sh` penghantaran untuk Termux **wajib menggunakan `bash` dan `base64` tulen** (dilarang bergantung kepada `python3` di dalam skrip Termux).
 
 ---
 
