@@ -37,7 +37,9 @@ import androidx.compose.material.icons.rounded.ChevronLeft
 import androidx.compose.material.icons.rounded.ChevronRight
 import androidx.compose.material.icons.rounded.Close
 import androidx.compose.material.icons.rounded.CloudUpload
+import androidx.compose.material.icons.rounded.Code
 import androidx.compose.material.icons.rounded.ContentCopy
+import androidx.compose.material.icons.rounded.Download
 import androidx.compose.material.icons.rounded.ExpandLess
 import androidx.compose.material.icons.rounded.ExpandMore
 import androidx.compose.material.icons.rounded.FolderZip
@@ -88,11 +90,12 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.muz.banksoalan.data.DevSecurityManager
+import com.muz.banksoalan.data.ExportZipSummary
 import com.muz.banksoalan.data.GitHubImagePublisher
-import com.muz.banksoalan.data.ImageSourceType
 import com.muz.banksoalan.data.PublishProgressState
 import com.muz.banksoalan.data.PublishResultSummary
 import com.muz.banksoalan.data.QuestionImageRepository
+import com.muz.banksoalan.data.QuestionMediaStatus
 import com.muz.banksoalan.data.QuestionRepository
 import com.muz.banksoalan.data.UpdateManager
 import com.muz.banksoalan.model.CategoryCatalog
@@ -126,7 +129,7 @@ private data class ManagedImageGroup(
 private enum class ImageStatusFilter(val label: String) {
     ALL("Semua"),
     DRAFT("Ada Draf"),
-    WEBP_OFFICIAL("WebP Rasmi"),
+    OTA_OFFICIAL("OTA / Rasmi"),
     VECTOR_ONLY("Vektor Asal")
 }
 
@@ -169,7 +172,10 @@ fun VectorGalleryScreen(
     var selectedStatusFilter by remember { mutableStateOf(ImageStatusFilter.ALL) }
     var imageRefreshTick by remember { mutableIntStateOf(0) }
 
-    var pendingUploadKey by remember { mutableStateOf<String?>(null) }
+    var pendingImageUploadKey by remember { mutableStateOf<String?>(null) }
+    var pendingVectorUploadKey by remember { mutableStateOf<String?>(null) }
+    var pendingXmlDownloadKey by remember { mutableStateOf<String?>(null) }
+    var pendingXmlDownloadText by remember { mutableStateOf<String?>(null) }
     var busyImageKey by remember { mutableStateOf<String?>(null) }
     var previewGroup by remember { mutableStateOf<ManagedImageGroup?>(null) }
     var resetConfirmKey by remember { mutableStateOf<String?>(null) }
@@ -180,7 +186,7 @@ fun VectorGalleryScreen(
     var showPublishConfirmDialog by remember { mutableStateOf(false) }
     var showMissingTokenDialog by remember { mutableStateOf(false) }
     var publishResultSummary by remember { mutableStateOf<PublishResultSummary?>(null) }
-    var exportedZipCount by remember { mutableStateOf<Int?>(null) }
+    var exportedZipSummary by remember { mutableStateOf<ExportZipSummary?>(null) }
     var isExportingZip by remember { mutableStateOf(false) }
 
     BackHandler(enabled = !isPublishing, onBack = onNavigateBack)
@@ -195,11 +201,12 @@ fun VectorGalleryScreen(
         isLoading = false
     }
 
+    // Pemilih Fail Gambar (WebP / PNG / JPG)
     val imagePickerLauncher = rememberLauncherForActivityResult(
         contract = ActivityResultContracts.OpenDocument()
     ) { uri ->
-        val targetKey = pendingUploadKey
-        pendingUploadKey = null
+        val targetKey = pendingImageUploadKey
+        pendingImageUploadKey = null
         if (uri != null && !targetKey.isNullOrBlank()) {
             busyImageKey = targetKey
             scope.launch {
@@ -226,21 +233,77 @@ fun VectorGalleryScreen(
         }
     }
 
+    // Pemilih Fail Vektor XML (.xml)
+    val vectorPickerLauncher = rememberLauncherForActivityResult(
+        contract = ActivityResultContracts.OpenDocument()
+    ) { uri ->
+        val targetKey = pendingVectorUploadKey
+        pendingVectorUploadKey = null
+        if (uri != null && !targetKey.isNullOrBlank()) {
+            busyImageKey = targetKey
+            scope.launch {
+                val result = withContext(Dispatchers.IO) {
+                    questionImageRepository.saveDevVectorDraftFromUri(uri, targetKey)
+                }
+                busyImageKey = null
+                result.onSuccess { savedFile ->
+                    imageRefreshTick += 1
+                    val sizeText = UpdateManager.formatBytes(savedFile.length())
+                    Toast.makeText(
+                        context,
+                        "Vektor '$targetKey.xml' disahkan dan disimpan sebagai draf ($sizeText).",
+                        Toast.LENGTH_LONG
+                    ).show()
+                }.onFailure { err ->
+                    Toast.makeText(
+                        context,
+                        err.message ?: "Gagal memuat naik fail vektor XML.",
+                        Toast.LENGTH_LONG
+                    ).show()
+                }
+            }
+        }
+    }
+
+    // Simpan Fail XML Vektor Bersih ke Storan Telefon
+    val saveXmlLauncher = rememberLauncherForActivityResult(
+        contract = ActivityResultContracts.CreateDocument("application/xml")
+    ) { uri ->
+        val key = pendingXmlDownloadKey
+        val xmlContent = pendingXmlDownloadText
+        pendingXmlDownloadKey = null
+        pendingXmlDownloadText = null
+        if (uri != null && !xmlContent.isNullOrBlank()) {
+            scope.launch {
+                val saved = gitHubImagePublisher.saveTextToUri(uri, xmlContent)
+                saved.onSuccess {
+                    Toast.makeText(
+                        context,
+                        "Fail XML bersih '${key ?: "vektor"}.xml' berjaya disimpan!",
+                        Toast.LENGTH_LONG
+                    ).show()
+                }.onFailure { err ->
+                    Toast.makeText(
+                        context,
+                        err.message ?: "Gagal menyimpan fail XML.",
+                        Toast.LENGTH_LONG
+                    ).show()
+                }
+            }
+        }
+    }
+
+    // Eksport ZIP Gabungan (bank_soalan/gambar/ & bank_soalan/vektor/)
     val exportZipLauncher = rememberLauncherForActivityResult(
         contract = ActivityResultContracts.CreateDocument("application/zip")
     ) { uri ->
         if (uri != null) {
-            val keysToExport = questionImageRepository.getDevDraftKeys()
-            if (keysToExport.isEmpty()) {
-                Toast.makeText(context, "Tiada draf gambar untuk dieksport.", Toast.LENGTH_SHORT).show()
-                return@rememberLauncherForActivityResult
-            }
             isExportingZip = true
             scope.launch {
-                val res = gitHubImagePublisher.exportDraftsToZip(uri, keysToExport)
+                val res = gitHubImagePublisher.exportAllDraftsToZip(uri)
                 isExportingZip = false
-                res.onSuccess { count ->
-                    exportedZipCount = count
+                res.onSuccess { summary ->
+                    exportedZipSummary = summary
                 }.onFailure { err ->
                     Toast.makeText(
                         context,
@@ -256,15 +319,26 @@ fun VectorGalleryScreen(
         allGroups.sumOf { it.questions.size }
     }
 
-    val draftKeys = remember(allGroups, imageRefreshTick) {
-        questionImageRepository.getDevDraftKeys()
+    val draftWebpKeys = remember(allGroups, imageRefreshTick) {
+        questionImageRepository.getDevWebpDraftKeys()
     }
-    val draftCount = draftKeys.size
+    val draftVectorKeys = remember(allGroups, imageRefreshTick) {
+        questionImageRepository.getDevVectorDraftKeys()
+    }
+    val allDraftKeys = remember(allGroups, imageRefreshTick) {
+        questionImageRepository.getAllDevDraftKeys()
+    }
+    val draftCount = allDraftKeys.size
 
-    val officialWebpCount = remember(allGroups, imageRefreshTick) {
+    val officialOtaCount = remember(allGroups, imageRefreshTick) {
         allGroups.count {
-            val st = questionImageRepository.getImageSourceType(it.imageKey)
-            st == ImageSourceType.OTA_WEBP || st == ImageSourceType.BUNDLED_WEBP
+            when (questionImageRepository.getMediaStatus(it.imageKey)) {
+                QuestionMediaStatus.OTA_WEBP,
+                QuestionMediaStatus.OTA_VECTOR,
+                QuestionMediaStatus.BUNDLED_WEBP,
+                QuestionMediaStatus.BUNDLED_VECTOR -> true
+                else -> false
+            }
         }
     }
 
@@ -284,13 +358,17 @@ fun VectorGalleryScreen(
         val q = searchQuery.trim().lowercase()
         allGroups.filter { group ->
             val matchCat = selectedCategoryId == "all" || group.categoryId == selectedCategoryId
-            val srcType = questionImageRepository.getImageSourceType(group.imageKey)
+            val status = questionImageRepository.getMediaStatus(group.imageKey)
             val matchStatus = when (selectedStatusFilter) {
                 ImageStatusFilter.ALL -> true
-                ImageStatusFilter.DRAFT -> srcType == ImageSourceType.DEV_DRAFT
-                ImageStatusFilter.WEBP_OFFICIAL ->
-                    srcType == ImageSourceType.OTA_WEBP || srcType == ImageSourceType.BUNDLED_WEBP
-                ImageStatusFilter.VECTOR_ONLY -> srcType == ImageSourceType.VECTOR_ORIGINAL
+                ImageStatusFilter.DRAFT ->
+                    status == QuestionMediaStatus.DEV_DRAFT_WEBP || status == QuestionMediaStatus.DEV_DRAFT_VECTOR
+                ImageStatusFilter.OTA_OFFICIAL ->
+                    status == QuestionMediaStatus.OTA_WEBP ||
+                        status == QuestionMediaStatus.OTA_VECTOR ||
+                        status == QuestionMediaStatus.BUNDLED_WEBP ||
+                        status == QuestionMediaStatus.BUNDLED_VECTOR
+                ImageStatusFilter.VECTOR_ONLY -> status == QuestionMediaStatus.VECTOR_ORIGINAL
             }
             val matchSearch = if (q.isEmpty()) {
                 true
@@ -318,7 +396,7 @@ fun VectorGalleryScreen(
                             fontSize = 18.sp
                         )
                         Text(
-                            text = "${allGroups.size} kunci gambar • $totalQuestionsWithImages soalan bergambar",
+                            text = "${allGroups.size} kunci rajah • $totalQuestionsWithImages soalan bergambar",
                             fontSize = 12.sp,
                             color = Color.White.copy(alpha = 0.9f)
                         )
@@ -421,7 +499,7 @@ fun VectorGalleryScreen(
                             }
 
                             Text(
-                                text = "Muat naik gambar WebP, PNG, atau JPG untuk menggantikan gambar soalan serta-merta. Gambar akan dimampatkan secara automatik ke format WebP (lebar maksimum 720 piksel).",
+                                text = "Muat turun fail XML asal untuk dibaiki, kemudian muat naik Vektor (.xml) baharu supaya saiz kekal ringan — atau tukar kepada Gambar (WebP/PNG/JPG) jika perlukan visual realistik.",
                                 fontSize = 12.sp,
                                 lineHeight = 17.sp,
                                 color = Color(0xFF455A64)
@@ -429,6 +507,11 @@ fun VectorGalleryScreen(
 
                             // Panel Hantar Kemas Kini (Muncul apabila ada draf tempatan atau sedang menghantar)
                             if (draftCount > 0 || isPublishing) {
+                                val draftBreakdown = buildList {
+                                    if (draftVectorKeys.isNotEmpty()) add("${draftVectorKeys.size} vektor XML")
+                                    if (draftWebpKeys.isNotEmpty()) add("${draftWebpKeys.size} gambar WebP")
+                                }.joinToString(" dan ")
+
                                 Column(
                                     modifier = Modifier
                                         .fillMaxWidth()
@@ -445,7 +528,7 @@ fun VectorGalleryScreen(
                                             0f
                                         }
                                         Text(
-                                            text = "Menghantar gambar ke GitHub (${publishProgress.current} / ${publishProgress.total})...",
+                                            text = "Menghantar kemas kini ke GitHub (${publishProgress.current} / ${publishProgress.total})...",
                                             fontSize = 12.sp,
                                             fontWeight = FontWeight.ExtraBold,
                                             color = Color(0xFFBF360C)
@@ -459,9 +542,10 @@ fun VectorGalleryScreen(
                                             color = WarmOrange,
                                             trackColor = Color.White
                                         )
-                                        if (publishProgress.currentKey.isNotBlank()) {
+                                        val activeLabel = publishProgress.fileLabel.ifBlank { publishProgress.currentKey }
+                                        if (activeLabel.isNotBlank()) {
                                             Text(
-                                                text = "Fail semasa: ${publishProgress.currentKey}.webp",
+                                                text = "Fail semasa: $activeLabel",
                                                 fontSize = 11.sp,
                                                 fontFamily = FontFamily.Monospace,
                                                 color = Color(0xFF5D4037)
@@ -469,7 +553,7 @@ fun VectorGalleryScreen(
                                         }
                                     } else {
                                         Text(
-                                            text = "$draftCount draf gambar sedia diterbitkan ke pengguna melalui OTA tanpa perlu membina semula APK.",
+                                            text = "Sedia diterbitkan melalui OTA ($draftBreakdown) tanpa perlu membina semula APK.",
                                             fontSize = 12.sp,
                                             lineHeight = 17.sp,
                                             color = Color(0xFFBF360C),
@@ -553,7 +637,7 @@ fun VectorGalleryScreen(
                         OutlinedTextField(
                             value = searchQuery,
                             onValueChange = { searchQuery = it },
-                            placeholder = { Text("Cari kunci gambar, ID (contohnya PAM-005), atau teks soalan...", fontSize = 13.sp) },
+                            placeholder = { Text("Cari kunci rajah, ID (contohnya PAM-005), atau teks soalan...", fontSize = 13.sp) },
                             leadingIcon = {
                                 Icon(imageVector = Icons.Rounded.Search, contentDescription = "Cari")
                             },
@@ -576,7 +660,7 @@ fun VectorGalleryScreen(
                                 val chipText = when (filter) {
                                     ImageStatusFilter.ALL -> "${filter.label} (${allGroups.size})"
                                     ImageStatusFilter.DRAFT -> "${filter.label} ($draftCount)"
-                                    ImageStatusFilter.WEBP_OFFICIAL -> "${filter.label} ($officialWebpCount)"
+                                    ImageStatusFilter.OTA_OFFICIAL -> "${filter.label} ($officialOtaCount)"
                                     ImageStatusFilter.VECTOR_ONLY -> filter.label
                                 }
                                 FilterChipPill(
@@ -641,7 +725,7 @@ fun VectorGalleryScreen(
                                     modifier = Modifier.size(40.dp)
                                 )
                                 Text(
-                                    text = "Tiada gambar sepadan dengan penapis semasa.",
+                                    text = "Tiada gambar atau vektor sepadan dengan penapis semasa.",
                                     fontWeight = FontWeight.Bold,
                                     color = Color(0xFF546E7A)
                                 )
@@ -655,12 +739,38 @@ fun VectorGalleryScreen(
                             imageRepository = questionImageRepository,
                             refreshToken = imageRefreshTick,
                             isBusy = busyImageKey == group.imageKey || isPublishing,
-                            onUploadClick = {
+                            onUploadVectorClick = {
                                 onPlayClick()
-                                pendingUploadKey = group.imageKey
+                                pendingVectorUploadKey = group.imageKey
+                                vectorPickerLauncher.launch(
+                                    arrayOf("text/xml", "application/xml", "text/plain", "*/*")
+                                )
+                            },
+                            onUploadImageClick = {
+                                onPlayClick()
+                                pendingImageUploadKey = group.imageKey
                                 imagePickerLauncher.launch(
                                     arrayOf("image/webp", "image/png", "image/jpeg", "image/*")
                                 )
+                            },
+                            onDownloadXmlClick = {
+                                onPlayClick()
+                                busyImageKey = group.imageKey
+                                scope.launch {
+                                    val res = gitHubImagePublisher.fetchSourceVectorXml(group.imageKey)
+                                    busyImageKey = null
+                                    res.onSuccess { xmlText ->
+                                        pendingXmlDownloadKey = group.imageKey
+                                        pendingXmlDownloadText = xmlText
+                                        saveXmlLauncher.launch("${group.imageKey}.xml")
+                                    }.onFailure { err ->
+                                        Toast.makeText(
+                                            context,
+                                            err.message ?: "Gagal mendapatkan fail XML vektor.",
+                                            Toast.LENGTH_LONG
+                                        ).show()
+                                    }
+                                }
                             },
                             onPreviewClick = {
                                 onPlayClick()
@@ -694,7 +804,7 @@ fun VectorGalleryScreen(
 
     // Dialog Pengesahan Hantar ke GitHub (OTA)
     if (showPublishConfirmDialog) {
-        val keysNow = questionImageRepository.getDevDraftKeys()
+        val keysNow = questionImageRepository.getAllDevDraftKeys()
         AlertDialog(
             onDismissRequest = { showPublishConfirmDialog = false },
             icon = {
@@ -704,11 +814,11 @@ fun VectorGalleryScreen(
                     tint = DeepSkyBlue
                 )
             },
-            title = { Text("Hantar Kemas Kini Gambar?", fontWeight = FontWeight.ExtraBold) },
+            title = { Text("Hantar Kemas Kini Media?", fontWeight = FontWeight.ExtraBold) },
             text = {
                 Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
                     Text(
-                        text = "${keysNow.size} fail gambar WebP akan dimuat naik ke repositori MuzRC/Bank-Soalan (folder bank_soalan/gambar/). GitHub Actions akan mengemas kini manifest.json secara automatik supaya semua pengguna menerima gambar baharu melalui OTA."
+                        text = "${keysNow.size} fail draf akan dimuat naik ke repositori MuzRC/Bank-Soalan. Fail jenis lama bagi kunci yang sama (jika ada) akan dibersihkan secara automatik dan manifest.json akan dikemas kini untuk semua pengguna melalui OTA."
                     )
                     Column(
                         modifier = Modifier
@@ -719,8 +829,10 @@ fun VectorGalleryScreen(
                         verticalArrangement = Arrangement.spacedBy(3.dp)
                     ) {
                         keysNow.take(8).forEach { key ->
+                            val isVec = questionImageRepository.getMediaStatus(key) == QuestionMediaStatus.DEV_DRAFT_VECTOR
+                            val label = if (isVec) "vektor/$key.xml" else "gambar/$key.webp"
                             Text(
-                                text = "• $key.webp",
+                                text = "• $label",
                                 fontSize = 12.sp,
                                 fontFamily = FontFamily.Monospace,
                                 color = Color(0xFF263238)
@@ -749,9 +861,8 @@ fun VectorGalleryScreen(
                         isPublishing = true
                         publishProgress = PublishProgressState(current = 0, total = keysNow.size)
                         scope.launch {
-                            val summary = gitHubImagePublisher.publishDraftImages(
+                            val summary = gitHubImagePublisher.publishAllDraftMedia(
                                 token = token,
-                                imageKeys = keysNow,
                                 onProgress = { st -> publishProgress = st }
                             )
                             isPublishing = false
@@ -787,7 +898,7 @@ fun VectorGalleryScreen(
             title = { Text("Token GitHub Belum Ditetapkan", fontWeight = FontWeight.ExtraBold) },
             text = {
                 Text(
-                    text = "Untuk menghantar gambar terus ke GitHub dari dalam aplikasi, kembali ke Dev Menu di tab Tetapan dan simpan Fine-grained PAT bagi repositori MuzRC/Bank-Soalan (kebenaran Contents: Read and write).\n\nSebagai alternatif tanpa token, anda boleh menekan butang Eksport ZIP dan memuat naik secara manual melalui Termux."
+                    text = "Untuk menghantar vektor atau gambar terus ke GitHub dari dalam aplikasi, kembali ke Dev Menu di tab Tetapan dan simpan Fine-grained PAT bagi repositori MuzRC/Bank-Soalan (kebenaran Contents: Read and write).\n\nSebagai alternatif tanpa token, anda boleh menekan butang Eksport ZIP dan memuat naik secara manual melalui Termux."
                 )
             },
             confirmButton = {
@@ -833,13 +944,17 @@ fun VectorGalleryScreen(
                     verticalArrangement = Arrangement.spacedBy(8.dp)
                 ) {
                     if (summary.succeededKeys.isNotEmpty()) {
+                        val detailParts = buildList {
+                            if (summary.succeededVectorCount > 0) add("${summary.succeededVectorCount} vektor XML")
+                            if (summary.succeededWebpCount > 0) add("${summary.succeededWebpCount} gambar WebP")
+                        }.joinToString(" dan ")
                         Text(
-                            text = "${summary.succeededKeys.size} daripada ${summary.totalAttempted} gambar WebP berjaya dimuat naik ke GitHub dan dipindahkan ke storan OTA rasmi.",
+                            text = "${summary.succeededKeys.size} daripada ${summary.totalAttempted} fail ($detailParts) berjaya dimuat naik ke GitHub dan dipindahkan ke storan OTA rasmi.",
                             fontWeight = FontWeight.Bold,
                             color = Color(0xFF2E7D32)
                         )
                         Text(
-                            text = "Tunggu kira-kira 30 saat untuk GitHub Actions mengemas kini manifest.json. Selepas itu, pengguna hanya perlu menekan butang Semak Kemas Kini Manual di tab Tetapan untuk menerima gambar baharu tanpa memasang APK baharu.",
+                            text = "Tunggu kira-kira 30 saat untuk GitHub Actions mengemas kini manifest.json. Selepas itu, pengguna hanya perlu menekan butang Semak Kemas Kini Manual di tab Tetapan untuk menerima paparan baharu tanpa memasang APK baharu.",
                             fontSize = 12.sp,
                             lineHeight = 18.sp
                         )
@@ -883,9 +998,14 @@ fun VectorGalleryScreen(
     }
 
     // Dialog Kejayaan Eksport ZIP + Arahan Termux Sedia Disalin
-    exportedZipCount?.let { count ->
+    exportedZipSummary?.let { zipInfo ->
+        val zipBreakdown = buildList {
+            if (zipInfo.vectorCount > 0) add("${zipInfo.vectorCount} vektor XML")
+            if (zipInfo.webpCount > 0) add("${zipInfo.webpCount} gambar WebP")
+        }.joinToString(" dan ")
+
         AlertDialog(
-            onDismissRequest = { exportedZipCount = null },
+            onDismissRequest = { exportedZipSummary = null },
             icon = {
                 Icon(
                     imageVector = Icons.Rounded.FolderZip,
@@ -897,7 +1017,7 @@ fun VectorGalleryScreen(
             text = {
                 Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
                     Text(
-                        text = "$count fail gambar WebP telah dibungkus dengan struktur folder bank_soalan/gambar/. Jalankan arahan berikut di Termux untuk menerbitkannya ke GitHub:"
+                        text = "${zipInfo.totalCount} fail ($zipBreakdown) telah dibungkus dengan struktur folder rasmi bank_soalan/. Jalankan arahan berikut di Termux untuk menerbitkannya ke GitHub:"
                     )
                     Box(
                         modifier = Modifier
@@ -921,12 +1041,12 @@ fun VectorGalleryScreen(
                         val clipboard = context.getSystemService(Context.CLIPBOARD_SERVICE) as ClipboardManager
                         clipboard.setPrimaryClip(
                             ClipData.newPlainText(
-                                "Arahan Termux Gambar",
+                                "Arahan Termux Media OTA",
                                 GitHubImagePublisher.TERMUX_MANUAL_PUSH_CMD
                             )
                         )
                         Toast.makeText(context, "Arahan Termux disalin ke papan keratan.", Toast.LENGTH_SHORT).show()
-                        exportedZipCount = null
+                        exportedZipSummary = null
                     },
                     shape = RoundedCornerShape(12.dp),
                     colors = ButtonDefaults.buttonColors(containerColor = DeepSkyBlue)
@@ -941,7 +1061,7 @@ fun VectorGalleryScreen(
                 }
             },
             dismissButton = {
-                TextButton(onClick = { exportedZipCount = null }) {
+                TextButton(onClick = { exportedZipSummary = null }) {
                     Text("Tutup")
                 }
             }
@@ -952,10 +1072,10 @@ fun VectorGalleryScreen(
     resetConfirmKey?.let { keyToReset ->
         AlertDialog(
             onDismissRequest = { resetConfirmKey = null },
-            title = { Text("Tetap Semula Gambar?", fontWeight = FontWeight.ExtraBold) },
+            title = { Text("Tetap Semula Draf?", fontWeight = FontWeight.ExtraBold) },
             text = {
                 Text(
-                    text = "Draf WebP tempatan bagi kunci '$keyToReset' akan dipadam dan paparan akan kembali kepada versi OTA atau vektor asal."
+                    text = "Draf tempatan (Vektor XML atau WebP) bagi kunci '$keyToReset' akan dipadam dan paparan akan kembali kepada versi OTA atau vektor asal."
                 )
             },
             confirmButton = {
@@ -1021,29 +1141,35 @@ private fun ManagedImageCard(
     imageRepository: QuestionImageRepository,
     refreshToken: Int,
     isBusy: Boolean,
-    onUploadClick: () -> Unit,
+    onUploadVectorClick: () -> Unit,
+    onUploadImageClick: () -> Unit,
+    onDownloadXmlClick: () -> Unit,
     onPreviewClick: () -> Unit,
     onResetClick: () -> Unit
 ) {
     var expandedQuestions by remember(group.imageKey) { mutableStateOf(false) }
 
-    val sourceType = remember(group.imageKey, refreshToken) {
-        imageRepository.getImageSourceType(group.imageKey)
+    val mediaStatus = remember(group.imageKey, refreshToken) {
+        imageRepository.getMediaStatus(group.imageKey)
     }
     val fileSizeBytes = remember(group.imageKey, refreshToken) {
         imageRepository.getImageFileSizeBytes(group.imageKey)
     }
-    val hasDraft = sourceType == ImageSourceType.DEV_DRAFT
-    val isRaster = sourceType == ImageSourceType.DEV_DRAFT ||
-        sourceType == ImageSourceType.OTA_WEBP ||
-        sourceType == ImageSourceType.BUNDLED_WEBP
+    val hasDraft = mediaStatus == QuestionMediaStatus.DEV_DRAFT_WEBP ||
+        mediaStatus == QuestionMediaStatus.DEV_DRAFT_VECTOR
+    val isRaster = mediaStatus == QuestionMediaStatus.DEV_DRAFT_WEBP ||
+        mediaStatus == QuestionMediaStatus.OTA_WEBP ||
+        mediaStatus == QuestionMediaStatus.BUNDLED_WEBP
 
-    val (badgeLabel, badgeBg, badgeFg) = when (sourceType) {
-        ImageSourceType.DEV_DRAFT -> Triple("Draf Tempatan", Color(0xFFFFF3E0), Color(0xFFE65100))
-        ImageSourceType.OTA_WEBP -> Triple("WebP OTA", Color(0xFFE8F5E9), Color(0xFF2E7D32))
-        ImageSourceType.BUNDLED_WEBP -> Triple("WebP Terbenam", Color(0xFFE3F2FD), DeepSkyBlue)
-        ImageSourceType.VECTOR_ORIGINAL -> Triple("Vektor Asal", Color(0xFFF3E5F5), SoftPurple)
-        ImageSourceType.MISSING -> Triple("Tiada Gambar", Color(0xFFFFEBEE), Color(0xFFC62828))
+    val (badgeLabel, badgeBg, badgeFg) = when (mediaStatus) {
+        QuestionMediaStatus.DEV_DRAFT_WEBP -> Triple("Draf WebP", Color(0xFFFFF3E0), Color(0xFFE65100))
+        QuestionMediaStatus.DEV_DRAFT_VECTOR -> Triple("Draf Vektor", Color(0xFFFFF8E1), Color(0xFFEF6C00))
+        QuestionMediaStatus.OTA_WEBP -> Triple("WebP OTA", Color(0xFFE8F5E9), Color(0xFF2E7D32))
+        QuestionMediaStatus.OTA_VECTOR -> Triple("Vektor OTA", Color(0xFFE0F2F1), Color(0xFF00695C))
+        QuestionMediaStatus.BUNDLED_WEBP -> Triple("WebP Terbenam", Color(0xFFE3F2FD), DeepSkyBlue)
+        QuestionMediaStatus.BUNDLED_VECTOR -> Triple("Vektor Terbenam", Color(0xFFE3F2FD), DeepSkyBlue)
+        QuestionMediaStatus.VECTOR_ORIGINAL -> Triple("Vektor Asal", Color(0xFFF3E5F5), SoftPurple)
+        QuestionMediaStatus.MISSING -> Triple("Tiada Gambar", Color(0xFFFFEBEE), Color(0xFFC62828))
     }
 
     Card(
@@ -1091,7 +1217,7 @@ private fun ManagedImageCard(
                 }
             }
 
-            // Pratonton Gambar Nisbah 3:2
+            // Pratonton Gambar / Vektor Nisbah 3:2
             Box(
                 modifier = Modifier
                     .fillMaxWidth()
@@ -1106,7 +1232,7 @@ private fun ManagedImageCard(
                     .padding(if (isRaster) 4.dp else 12.dp),
                 contentAlignment = Alignment.Center
             ) {
-                if (sourceType != ImageSourceType.MISSING) {
+                if (mediaStatus != QuestionMediaStatus.MISSING) {
                     QuestionImageView(
                         imageKey = group.imageKey,
                         imageRepository = imageRepository,
@@ -1227,35 +1353,85 @@ private fun ManagedImageCard(
                 }
             } else {
                 Text(
-                    text = "Belum ada soalan JSON yang memautkan kunci gambar ini.",
+                    text = "Belum ada soalan JSON yang memautkan kunci rajah ini.",
                     fontSize = 12.sp,
                     color = Color(0xFF78909C)
                 )
             }
 
-            // 3 Butang Tindakan: Muat Naik, Pratonton, Tetap Semula
+            // Baris Butang 1: Muat Naik Vektor (.xml) | Muat Naik Gambar (WebP/JPG)
             Row(
                 modifier = Modifier.fillMaxWidth(),
                 horizontalArrangement = Arrangement.spacedBy(8.dp)
             ) {
                 Button(
-                    onClick = onUploadClick,
+                    onClick = onUploadVectorClick,
                     enabled = !isBusy,
-                    modifier = Modifier.weight(1.2f),
+                    modifier = Modifier.weight(1f),
                     shape = RoundedCornerShape(12.dp),
-                    contentPadding = PaddingValues(horizontal = 10.dp, vertical = 10.dp),
+                    contentPadding = PaddingValues(horizontal = 8.dp, vertical = 10.dp),
+                    colors = ButtonDefaults.buttonColors(containerColor = SoftPurple)
+                ) {
+                    Icon(
+                        imageVector = Icons.Rounded.Code,
+                        contentDescription = null,
+                        modifier = Modifier.size(16.dp)
+                    )
+                    Spacer(modifier = Modifier.width(5.dp))
+                    Text(
+                        text = "Vektor (.xml)",
+                        fontSize = 12.sp,
+                        fontWeight = FontWeight.ExtraBold,
+                        maxLines = 1
+                    )
+                }
+
+                Button(
+                    onClick = onUploadImageClick,
+                    enabled = !isBusy,
+                    modifier = Modifier.weight(1f),
+                    shape = RoundedCornerShape(12.dp),
+                    contentPadding = PaddingValues(horizontal = 8.dp, vertical = 10.dp),
                     colors = ButtonDefaults.buttonColors(containerColor = MintGreen)
                 ) {
                     Icon(
                         imageVector = Icons.Rounded.Upload,
                         contentDescription = null,
-                        modifier = Modifier.size(17.dp)
+                        modifier = Modifier.size(16.dp)
                     )
-                    Spacer(modifier = Modifier.width(6.dp))
+                    Spacer(modifier = Modifier.width(5.dp))
                     Text(
-                        text = "Muat Naik",
+                        text = "Gambar (WebP)",
                         fontSize = 12.sp,
                         fontWeight = FontWeight.ExtraBold,
+                        maxLines = 1
+                    )
+                }
+            }
+
+            // Baris Butang 2: Muat Turun XML | Pratonton | Tetap Semula
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                horizontalArrangement = Arrangement.spacedBy(8.dp)
+            ) {
+                OutlinedButton(
+                    onClick = onDownloadXmlClick,
+                    enabled = !isBusy,
+                    modifier = Modifier.weight(1.15f),
+                    shape = RoundedCornerShape(12.dp),
+                    contentPadding = PaddingValues(horizontal = 8.dp, vertical = 10.dp)
+                ) {
+                    Icon(
+                        imageVector = Icons.Rounded.Download,
+                        contentDescription = null,
+                        tint = DeepSkyBlue,
+                        modifier = Modifier.size(16.dp)
+                    )
+                    Spacer(modifier = Modifier.width(5.dp))
+                    Text(
+                        text = "Muat Turun XML",
+                        fontSize = 11.sp,
+                        fontWeight = FontWeight.Bold,
                         maxLines = 1
                     )
                 }
@@ -1263,19 +1439,19 @@ private fun ManagedImageCard(
                 OutlinedButton(
                     onClick = onPreviewClick,
                     enabled = !isBusy && group.questions.isNotEmpty(),
-                    modifier = Modifier.weight(1f),
+                    modifier = Modifier.weight(0.95f),
                     shape = RoundedCornerShape(12.dp),
                     contentPadding = PaddingValues(horizontal = 8.dp, vertical = 10.dp)
                 ) {
                     Icon(
                         imageVector = Icons.Rounded.Visibility,
                         contentDescription = null,
-                        modifier = Modifier.size(17.dp)
+                        modifier = Modifier.size(16.dp)
                     )
-                    Spacer(modifier = Modifier.width(5.dp))
+                    Spacer(modifier = Modifier.width(4.dp))
                     Text(
                         text = "Pratonton",
-                        fontSize = 12.sp,
+                        fontSize = 11.sp,
                         fontWeight = FontWeight.Bold,
                         maxLines = 1
                     )
@@ -1559,12 +1735,13 @@ private fun scanPicturedQuestions(
         }
     }
 
-    // Pastikan semua kunci vektor rasmi dan fail WebP tempatan/OTA turut tersenarai
+    // Pastikan semua kunci vektor rasmi serta fail WebP & Vektor tempatan/OTA turut tersenarai
     val orderedKeys = linkedSetOf<String>()
     orderedKeys.addAll(groupedRefs.keys)
     orderedKeys.addAll(KNOWN_VECTOR_KEYS)
-    orderedKeys.addAll(questionImageRepository.getDevDraftKeys())
+    orderedKeys.addAll(questionImageRepository.getAllDevDraftKeys())
     orderedKeys.addAll(questionImageRepository.getOtaImageKeys())
+    orderedKeys.addAll(questionImageRepository.getOtaVectorKeys())
 
     val mainById = CategoryCatalog.mainCategories.associateBy { it.id }
 

@@ -167,7 +167,7 @@ fun SettingsScreen(
                 .padding(18.dp),
             verticalArrangement = Arrangement.spacedBy(16.dp)
         ) {
-            // 1. Bahagian Kemas Kini Manual (OTA Bank Soalan & Gambar + Nota Keluaran + Pasang APK)
+            // 1. Bahagian Kemas Kini Manual (OTA Bank Soalan, Gambar & Vektor + Nota Keluaran + Pasang APK)
             Card(
                 modifier = Modifier.fillMaxWidth(),
                 shape = RoundedCornerShape(22.dp),
@@ -193,7 +193,7 @@ fun SettingsScreen(
                     }
 
                     Text(
-                        text = "Semak versi APK baharu serta segerakkan soalan dan gambar terkini secara automatik. Muat turun APK berjalan di latar belakang walaupun skrin dimatikan.",
+                        text = "Semak versi APK baharu serta segerakkan soalan, gambar, dan vektor terkini secara automatik. Muat turun APK berjalan di latar belakang walaupun skrin dimatikan.",
                         style = MaterialTheme.typography.bodyMedium
                     )
 
@@ -735,7 +735,7 @@ private fun LastUpdateSummaryBox(
         HorizontalDivider(color = Color(0xFFE7DFCF))
 
         Text(
-            text = "Segerakan Bank Soalan & Gambar (OTA)",
+            text = "Segerakan Bank Soalan, Gambar & Vektor (OTA)",
             fontSize = 12.sp,
             fontWeight = FontWeight.ExtraBold,
             color = MintGreen
@@ -751,6 +751,10 @@ private fun LastUpdateSummaryBox(
             if (record.totalManifestImages > 0) {
                 if (isNotEmpty()) append(" • ")
                 append("${record.totalManifestImages} gambar WebP")
+            }
+            if (record.totalManifestVectors > 0) {
+                if (isNotEmpty()) append(" • ")
+                append("${record.totalManifestVectors} vektor OTA")
             }
             if (record.lastCheckedAt.isNotBlank()) {
                 if (isNotEmpty()) append(" • ")
@@ -1094,9 +1098,9 @@ private fun DevMenuDialog(
 
                 HorizontalDivider()
 
-                // Bahagian Pengurusan Gambar Soalan
+                // Bahagian Pengurusan Gambar & Vektor Soalan
                 Text(
-                    text = "Pengurusan Gambar Soalan",
+                    text = "Pengurusan Gambar & Vektor Soalan",
                     fontWeight = FontWeight.Bold,
                     fontSize = 13.sp
                 )
@@ -1120,7 +1124,7 @@ private fun DevMenuDialog(
 
                 HorizontalDivider()
 
-                // Bahagian Token GitHub (PAT) Tersulit untuk Push OTA Gambar
+                // Bahagian Token GitHub (PAT) Tersulit untuk Push OTA Gambar & Vektor
                 Row(
                     modifier = Modifier.fillMaxWidth(),
                     horizontalArrangement = Arrangement.SpaceBetween,
