@@ -1,43 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
-    android:width="160dp"
-    android:height="140dp"
-    android:viewportWidth="160"
-    android:viewportHeight="140">
-    <!-- Langit lembut -->
-    <path
-        android:fillColor="#E3F2FD"
-        android:pathData="M10,8 L150,8 Q154,8 154,12 L154,128 Q154,132 150,132 L10,132 Q6,132 6,128 L6,12 Q6,8 10,8 Z" />
-    <!-- Tapak taman hijau -->
-    <path
-        android:fillColor="#66BB6A"
-        android:pathData="M6,118 L154,118 L154,128 Q154,132 150,132 L10,132 Q6,132 6,128 Z" />
-    <!-- Menara Kiri -->
-    <path
-        android:fillColor="#90A4AE"
-        android:strokeColor="#37474F"
-        android:strokeWidth="2"
-        android:pathData="M42,120 L42,56 L46,56 L46,42 L50,42 L50,30 L56,14 L62,30 L62,42 L66,42 L66,56 L70,56 L70,120 Z" />
-    <!-- Menara Kanan -->
-    <path
-        android:fillColor="#90A4AE"
-        android:strokeColor="#37474F"
-        android:strokeWidth="2"
-        android:pathData="M90,120 L90,56 L94,56 L94,42 L98,42 L98,30 L104,14 L110,30 L110,42 L114,42 L114,56 L118,56 L118,120 Z" />
-    <!-- Jejantas Langit (Skybridge) -->
-    <path
-        android:fillColor="#CFD8DC"
-        android:strokeColor="#37474F"
-        android:strokeWidth="2"
-        android:pathData="M70,68 L90,68 L90,76 L70,76 Z" />
-    <!-- Tiang sokongan jejantas -->
-    <path
-        android:strokeColor="#37474F"
-        android:strokeWidth="2"
-        android:pathData="M70,88 L80,76 L90,88" />
-    <!-- Garisan tingkap berkilau -->
-    <path
-        android:strokeColor="#ECEFF1"
-        android:strokeWidth="1.5"
-        android:pathData="M46,66 L66,66 M46,80 L66,80 M46,94 L66,94 M46,108 L66,108 M94,66 L114,66 M94,80 L114,80 M94,94 L114,94 M94,108 L114,108" />
+    android:width="240dp"
+    android:height="160dp"
+    android:viewportWidth="240"
+    android:viewportHeight="160">
+    <path android:fillColor="#E0F2FE" android:pathData="M0,0 L240,0 L240,160 L0,160 Z"/>
+    <path android:fillColor="#10B981" android:pathData="M0,130 L240,130 L240,160 L0,160 Z"/>
+    <path android:fillColor="#94A3B8" android:pathData="M104,80 L136,80 L136,88 L104,88 Z"/>
+    <path android:strokeColor="#64748B" android:strokeWidth="2" android:fillColor="#00000000" android:pathData="M104,88 L120,100 L136,88"/>
+    <path android:fillColor="#94A3B8" android:pathData="M80,130 L104,130 L104,90 L80,90 Z"/>
+    <path android:fillColor="#CBD5E1" android:pathData="M84,90 L100,90 L100,50 L84,50 Z"/>
+    <path android:fillColor="#E2E8F0" android:pathData="M88,50 L96,50 L96,30 L88,30 Z"/>
+    <path android:fillColor="#94A3B8" android:pathData="M91,30 L93,30 L92,10 Z"/>
+    <path android:strokeColor="#38BDF8" android:strokeWidth="1.5" android:fillColor="#00000000" android:pathData="M84,130 L84,90 M88,130 L88,90 M92,130 L92,90 M96,130 L96,90 M100,130 L100,90 M88,90 L88,50 M92,90 L92,50 M96,90 L96,50 M90,50 L90,30 M94,50 L94,30"/>
+    <path android:fillColor="#94A3B8" android:pathData="M136,130 L160,130 L160,90 L136,90 Z"/>
+    <path android:fillColor="#CBD5E1" android:pathData="M140,90 L156,90 L156,50 L140,50 Z"/>
+    <path android:fillColor="#E2E8F0" android:pathData="M144,50 L152,50 L152,30 L144,30 Z"/>
+    <path android:fillColor="#94A3B8" android:pathData="M147,30 L149,30 L148,10 Z"/>
+    <path android:strokeColor="#38BDF8" android:strokeWidth="1.5" android:fillColor="#00000000" android:pathData="M140,130 L140,90 M144,130 L144,90 M148,130 L148,90 M152,130 L152,90 M156,130 L156,90 M144,90 L144,50 M148,90 L148,50 M152,90 L152,50 M146,50 L146,30 M150,50 L150,30"/>
 </vector>

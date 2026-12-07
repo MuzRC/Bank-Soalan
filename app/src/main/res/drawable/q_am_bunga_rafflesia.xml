@@ -1,46 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
-    android:width="150dp"
-    android:height="140dp"
-    android:viewportWidth="150"
-    android:viewportHeight="140">
-    <!-- 5 Kelopak Besar Merah Bata Rafflesia -->
-    <path
-        android:fillColor="#C62828"
-        android:strokeColor="#7F0000"
-        android:strokeWidth="2"
-        android:pathData="M75,68 C54,48 50,14 75,12 C100,14 96,48 75,68 Z" />
-    <path
-        android:fillColor="#C62828"
-        android:strokeColor="#7F0000"
-        android:strokeWidth="2"
-        android:pathData="M75,68 C90,42 126,38 132,62 C136,84 98,88 75,68 Z" />
-    <path
-        android:fillColor="#C62828"
-        android:strokeColor="#7F0000"
-        android:strokeWidth="2"
-        android:pathData="M75,68 C100,76 122,108 106,124 C88,134 72,100 75,68 Z" />
-    <path
-        android:fillColor="#C62828"
-        android:strokeColor="#7F0000"
-        android:strokeWidth="2"
-        android:pathData="M75,68 C78,100 62,134 44,124 C28,108 50,76 75,68 Z" />
-    <path
-        android:fillColor="#C62828"
-        android:strokeColor="#7F0000"
-        android:strokeWidth="2"
-        android:pathData="M75,68 C52,88 14,84 18,62 C24,38 60,42 75,68 Z" />
-    <!-- Bintik-bintik putih/kuning air ciri khas Rafflesia -->
-    <path
-        android:fillColor="#FFE0B2"
-        android:pathData="M75,28m-4,0a4,4 0,1 1,8 0a4,4 0,1 1,-8 0 M68,40m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0 M83,38m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0 M112,60m-4,0a4,4 0,1 1,8 0a4,4 0,1 1,-8 0 M102,72m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0 M96,104m-4,0a4,4 0,1 1,8 0a4,4 0,1 1,-8 0 M54,104m-4,0a4,4 0,1 1,8 0a4,4 0,1 1,-8 0 M36,60m-4,0a4,4 0,1 1,8 0a4,4 0,1 1,-8 0 M48,72m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" />
-    <!-- Rongga tengah besar Rafflesia -->
-    <path
-        android:fillColor="#4E0D0D"
-        android:strokeColor="#FFAB91"
-        android:strokeWidth="4"
-        android:pathData="M75,70m-20,0a20,20 0,1 1,40 0a20,20 0,1 1,-40 0" />
-    <path
-        android:fillColor="#8E0000"
-        android:pathData="M75,70m-11,0a11,11 0,1 1,22 0a11,11 0,1 1,-22 0" />
+    android:width="240dp"
+    android:height="160dp"
+    android:viewportWidth="240"
+    android:viewportHeight="160">
+    <path android:fillColor="#F0FDF4" android:pathData="M0,0 L240,0 L240,160 L0,160 Z" />
+    <path android:fillColor="#22C55E" android:fillAlpha="0.3" android:pathData="M40,140 Q10,100 50,60 Q80,80 70,130 Z M190,130 Q150,50 210,30 Q240,80 210,140 Z"/>
+    <path android:fillColor="#DC2626" android:strokeColor="#991B1B" android:strokeWidth="2" android:pathData="M120,70 C80,10 160,10 120,70 Z" />
+    <path android:fillColor="#DC2626" android:strokeColor="#991B1B" android:strokeWidth="2" android:pathData="M130,80 C190,40 190,120 130,80 Z" />
+    <path android:fillColor="#DC2626" android:strokeColor="#991B1B" android:strokeWidth="2" android:pathData="M125,90 C160,150 110,150 125,90 Z" />
+    <path android:fillColor="#DC2626" android:strokeColor="#991B1B" android:strokeWidth="2" android:pathData="M115,90 C80,150 130,150 115,90 Z" />
+    <path android:fillColor="#DC2626" android:strokeColor="#991B1B" android:strokeWidth="2" android:pathData="M110,80 C50,120 50,40 110,80 Z" />
+    <path android:fillColor="#FCA5A5" android:pathData="M120,55 A25,25 0 1,1 120,105 A25,25 0 1,1 120,55 Z"/>
+    <path android:fillColor="#450A0A" android:pathData="M120,65 A15,15 0 1,1 120,95 A15,15 0 1,1 120,65 Z"/>
+    <path android:fillColor="#FFFFFF" android:pathData="M120,30 A4,4 0 1,1 120,38 A4,4 0 1,1 120,30 Z M150,60 A4,4 0 1,1 150,68 A4,4 0 1,1 150,60 Z M140,110 A4,4 0 1,1 140,118 A4,4 0 1,1 140,110 Z M90,100 A4,4 0 1,1 90,108 A4,4 0 1,1 90,100 Z M80,60 A4,4 0 1,1 80,68 A4,4 0 1,1 80,60 Z"/>
 </vector>

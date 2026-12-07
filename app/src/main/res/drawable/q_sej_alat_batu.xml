@@ -1,26 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
-    android:width="160dp"
-    android:height="120dp"
-    android:viewportWidth="160"
-    android:viewportHeight="120">
-    <!-- Pemegang kayu kapak batu -->
-    <path
-        android:fillColor="#8D6E63"
-        android:strokeColor="#4E342E"
-        android:strokeWidth="3"
-        android:pathData="M36,96 L112,26 L122,36 L46,106 Z" />
-    <!-- Mata Kapak Batu (Zaman Prasejarah) -->
-    <path
-        android:fillColor="#90A4AE"
-        android:strokeColor="#37474F"
-        android:strokeWidth="3"
-        android:strokeLineJoin="round"
-        android:pathData="M78,24 L126,64 L108,82 L68,42 Z" />
-    <!-- Tali pengikat akar/rotan -->
-    <path
-        android:strokeColor="#D84315"
-        android:strokeWidth="4.5"
-        android:strokeLineCap="round"
-        android:pathData="M88,36 L108,56 M108,36 L88,56" />
+    android:width="240dp"
+    android:height="160dp"
+    android:viewportWidth="240"
+    android:viewportHeight="160">
+    <path android:fillColor="#F8FAFC" android:pathData="M0,0 L240,0 L240,160 L0,160 Z"/>
+    <path android:fillColor="#E2E8F0" android:pathData="M0,120 L240,120 L240,160 L0,160 Z"/>
+    <path android:fillColor="#CBD5E1" android:pathData="M70,125 Q120,135 180,125 Q150,115 70,125 Z"/>
+    <path android:fillColor="#78716C" android:strokeColor="#44403C" android:strokeWidth="2" android:pathData="M120,20 C160,20 180,80 150,130 C120,150 70,130 90,80 C100,40 80,20 120,20 Z"/>
+    <path android:strokeColor="#A8A29E" android:strokeWidth="2" android:fillColor="#00000000" android:pathData="M100,30 L120,50 M140,70 L120,90 M100,110 L130,130 M80,60 L100,75 M115,100 L95,120"/>
+    <path android:strokeColor="#57534E" android:strokeWidth="2" android:fillColor="#00000000" android:pathData="M110,40 L90,60 M150,90 L130,110 M160,70 L130,80"/>
 </vector>

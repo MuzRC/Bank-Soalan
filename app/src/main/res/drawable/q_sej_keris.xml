@@ -1,32 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
-    android:width="180dp"
-    android:height="110dp"
-    android:viewportWidth="180"
-    android:viewportHeight="110">
-    <!-- Mata Keris Berlok (Kelabu Perak) -->
-    <path
-        android:fillColor="#B0BEC5"
-        android:strokeColor="#37474F"
-        android:strokeWidth="2.5"
-        android:strokeLineJoin="round"
-        android:pathData="M52,55 Q66,40 80,55 Q94,70 108,55 Q122,40 136,55 Q150,65 166,55 Q150,48 136,43 Q122,30 108,45 Q94,58 80,45 Q66,30 52,45 Z" />
-    <!-- Sampir / Ganja Keris (Emas/Kayu) -->
-    <path
-        android:fillColor="#8D6E63"
-        android:strokeColor="#4E342E"
-        android:strokeWidth="2.5"
-        android:pathData="M44,30 L56,36 L56,74 L44,80 Q38,55 44,30 Z" />
-    <!-- Pendokok Emas -->
-    <path
-        android:fillColor="#FFD54F"
-        android:strokeColor="#F57F17"
-        android:strokeWidth="2"
-        android:pathData="M34,47 L44,47 L44,63 L34,63 Z" />
-    <!-- Hulu Keris Melengkung -->
-    <path
-        android:fillColor="#6D4C41"
-        android:strokeColor="#3E2723"
-        android:strokeWidth="2.5"
-        android:pathData="M34,48 C24,48 16,54 14,66 C12,74 22,78 26,70 C28,64 30,62 34,62 Z" />
+    android:width="240dp"
+    android:height="160dp"
+    android:viewportWidth="240"
+    android:viewportHeight="160">
+    <path android:fillColor="#FFFBEB" android:pathData="M0,0 L240,0 L240,160 L0,160 Z"/>
+    <group android:pivotX="120" android:pivotY="80" android:rotation="-25">
+        <path android:fillColor="#94A3B8" android:strokeColor="#475569" android:strokeWidth="1.5" android:pathData="M90,75 Q110,65 130,75 T170,75 T210,75 Q220,75 225,80 Q220,85 210,85 T170,85 T130,85 T90,85 Z"/>
+        <path android:strokeColor="#E2E8F0" android:strokeWidth="1.5" android:fillColor="#00000000" android:pathData="M90,80 L220,80"/>
+        <path android:fillColor="#92400E" android:strokeColor="#451A03" android:strokeWidth="2" android:pathData="M70,60 C50,55 90,45 100,60 C100,75 75,105 60,95 C50,85 80,70 70,60 Z"/>
+        <path android:fillColor="#78350F" android:strokeColor="#451A03" android:strokeWidth="2" android:pathData="M45,105 C35,115 15,105 30,85 C35,75 60,75 55,90 L60,95 Z"/>
+        <path android:fillColor="#FBBF24" android:pathData="M51,83 A4,4 0 1,1 51,91 A4,4 0 1,1 51,83 Z"/>
+    </group>
 </vector>
