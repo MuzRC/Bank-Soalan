@@ -392,6 +392,1593 @@
       ],
       "jawapan_index": 1,
       "nota_ilmu": "Orang yang bersyukur akan ditambah nikmatnya oleh Allah SWT, manakala sifat rendah diri (tawaduk) disukai oleh semua orang."
+    },
+    {
+      "id": "ADB-031",
+      "tahap": 1,
+      "gambar": "adab_makan_berjemaah",
+      "soalan": "Berdasarkan rajah di atas, apakah langkah kebersihan yang sunah dilakukan sebelum mula menjamah makanan?",
+      "pilihan": [
+        "Membasuh kedua-dua belah tangan hingga bersih",
+        "Melap tangan pada baju sendiri",
+        "Terus menyuap makanan tanpa membasuh tangan",
+        "Mengibas-ngibas dulang makanan"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Membasuh tangan sebelum dan selepas makan menanggalkan kotoran serta kuman di samping mengikut sunah Rasulullah SAW."
+    },
+    {
+      "id": "ADB-032",
+      "tahap": 1,
+      "gambar": "adab_makan_berjemaah",
+      "soalan": "Lihat anak panah pada dulang makanan dalam rajah di atas. Dari bahagian manakah kita disunatkan mengambil makanan?",
+      "pilihan": [
+        "Dari bahagian tengah dulang dahulu",
+        "Dari bahagian paling jauh di hadapan orang lain",
+        "Dari bahagian tepi yang paling hampir dengan kita",
+        "Mengambil semua lauk di dalam dulang sekali gus"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Rasulullah SAW menasihati kita agar makan dari bahagian tepi yang paling hampir kerana keberkatan turun di tengah hidangan."
+    },
+    {
+      "id": "ADB-033",
+      "tahap": 1,
+      "gambar": "adab_larang_tiup",
+      "soalan": "Apakah perbuatan yang dilarang ketika makan atau minum seperti yang ditunjukkan dalam rajah di atas?",
+      "pilihan": [
+        "Meniup makanan atau minuman yang masih panas",
+        "Menggunakan gelas untuk minum air",
+        "Menutup makanan dengan tudung saji",
+        "Menjamah makanan ketika masih suam"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Kita dilarang meniup makanan atau minuman yang panas kerana hembusan nafas boleh mencemarkan makanan dan bertentangan dengan sunah."
+    },
+    {
+      "id": "ADB-034",
+      "tahap": 1,
+      "gambar": "adab_larang_tiup",
+      "soalan": "Jika minuman di dalam cawan masih terlalu panas seperti dalam rajah, apakah cara terbaik mengikut adab Islam?",
+      "pilihan": [
+        "Meniup kuat-kuat sehingga air terpercik",
+        "Menunggu sebentar sehingga minuman sejuk sedikit lalu minum sambil duduk",
+        "Terus meneguknya dengan gelojoh",
+        "Membuang minuman itu ke dalam singki"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Bersabar menunggu makanan atau minuman menjadi suam sebelum menjamahnya menjaga kesihatan dan mematuhi adab sunah."
+    },
+    {
+      "id": "ADB-035",
+      "tahap": 1,
+      "soalan": "Bagaimanakah cara minum air yang betul mengikut sunah Nabi Muhammad SAW?",
+      "pilihan": [
+        "Minum sambil berjalan laju",
+        "Minum dengan sekali teguk tanpa berhenti",
+        "Minum sambil duduk dan meneguk air dengan tenang dalam tiga tegukan",
+        "Minum sambil berbaring di atas lantai"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Minum sambil duduk dengan tenang dan berhenti bernafas di luar gelas sebanyak tiga kali ialah adab mulia yang baik untuk kesihatan."
+    },
+    {
+      "id": "ADB-036",
+      "tahap": 1,
+      "soalan": "Apakah yang patut kita lakukan jika kita tidak menyukai sesuatu lauk yang terhidang di atas meja?",
+      "pilihan": [
+        "Mengejek dan mengatakan makanan itu tidak sedap",
+        "Menolak pinggan sehingga lauk tumpah",
+        "Merungut di hadapan orang yang memasak",
+        "Mendiamkan diri dan tidak mencela makanan tersebut"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Rasulullah SAW tidak pernah mencela makanan; jika baginda menyukainya baginda makan, dan jika tidak, baginda meninggalkannya dengan sopan."
+    },
+    {
+      "id": "ADB-037",
+      "tahap": 1,
+      "soalan": "Apakah yang patut kita lakukan jika terlupa membaca 'Bismillah' sebelum mula makan?",
+      "pilihan": [
+        "Membaca 'Bismillahi awwalahu wa akhirahu'",
+        "Berhenti makan serta-merta dan membuang nasi",
+        "Tidak perlu membaca apa-apa lagi",
+        "Menjerit memanggil ibu"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Apabila terlupa membaca Bismillah di awal makan, sunat menyebut 'Bismillahi awwalahu wa akhirahu' yang bermaksud dengan nama Allah pada awal dan akhirnya."
+    },
+    {
+      "id": "ADB-038",
+      "tahap": 1,
+      "soalan": "Mengapakah kita digalakkan mengambil makanan mengikut kadar yang mampu dihabiskan?",
+      "pilihan": [
+        "Supaya cepat kenyang dan tidur",
+        "Supaya tidak berlaku pembaziran rezeki",
+        "Supaya pinggan sentiasa kosong",
+        "Supaya orang lain tidak dapat makan"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Mengambil makanan secara bersederhana dan menghabiskannya mengelakkan pembaziran serta menunjukkan rasa syukur atas rezeki Allah SWT."
+    },
+    {
+      "id": "ADB-039",
+      "tahap": 1,
+      "soalan": "Bagaimanakah adab mengunyah makanan yang sopan ketika makan bersama keluarga?",
+      "pilihan": [
+        "Mengunyah sambil bercakap dengan mulut penuh",
+        "Mengunyah dengan mulut terbuka luas",
+        "Mengunyah dengan perlahan, menutup mulut, dan tidak berbunyi kuat",
+        "Menelan makanan tanpa mengunyahnya"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Mengunyah makanan dengan sopan dan menutup mulut menjaga keselesaan orang di sekeliling serta membantu penghadaman yang baik."
+    },
+    {
+      "id": "ADB-040",
+      "tahap": 1,
+      "soalan": "Apakah yang patut kita lakukan pada pinggan dan cawan setelah selesai makan di rumah?",
+      "pilihan": [
+        "Meninggalkannya bersepah di atas meja",
+        "Menyorokkannya di bawah kerusi",
+        "Menyuruh adik kecil mengemasnya",
+        "Mengangkat dan meletakkannya di singki atau membantu membasuhnya"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Mengemas pinggan selepas makan melatih sikap berdikari, menjaga kebersihan rumah, dan meringankan beban ibu bapa."
+    },
+    {
+      "id": "ADB-041",
+      "tahap": 1,
+      "gambar": "adab_tidur_kanan",
+      "soalan": "Sebelum berbaring di atas katil seperti dalam rajah di atas, apakah amalan sunah yang dilakukan pada tempat tidur?",
+      "pilihan": [
+        "Mengibas tempat tidur sambil membaca Bismillah",
+        "Melompat-lompat di atas tilam",
+        "Membiarkan bantal berselerak di lantai",
+        "Menyimpan makanan di bawah bantal"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Mengibas tempat tidur sebanyak tiga kali sebelum berbaring memastikan tilam bersih dan bebas daripada serangga atau benda berbahaya."
+    },
+    {
+      "id": "ADB-042",
+      "tahap": 1,
+      "gambar": "adab_tidur_kanan",
+      "soalan": "Lihat posisi badan yang ditunjukkan dalam rajah di atas. Bagaimanakah cara berbaring yang sunah ketika hendak tidur?",
+      "pilihan": [
+        "Tidur meniarap sepanjang malam",
+        "Mengiring ke sebelah kanan dengan tapak tangan kanan di bawah pipi",
+        "Mengiring ke sebelah kiri sambil menongkat dagu",
+        "Duduk bersandar di tepi pintu"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Tidur mengiring ke sebelah kanan ialah sunah Nabi Muhammad SAW yang baik untuk kesihatan jantung dan sistem penghadaman."
+    },
+    {
+      "id": "ADB-043",
+      "tahap": 1,
+      "soalan": "Apakah perkara pertama yang sunah kita lakukan sebaik sahaja terjaga daripada tidur pada waktu pagi?",
+      "pilihan": [
+        "Terus menonton televisyen",
+        "Mengeluh kerana malas bangun",
+        "Menggosok muka, bersyukur, dan membaca doa bangun tidur",
+        "Berlari keluar rumah tanpa membasuh muka"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Doa bangun tidur ('Alhamdulillahillazi ahyana...') ialah tanda kesyukuran kerana Allah SWT masih menghidupkan kita pada hari baharu."
+    },
+    {
+      "id": "ADB-044",
+      "tahap": 1,
+      "soalan": "Apakah amalan baik yang patut kita lakukan pada katil selepas bangun daripada tidur?",
+      "pilihan": [
+        "Membiarkan selimut bersepah di lantai",
+        "Menunggu ibu mengemaskannya setiap hari",
+        "Melempar bantal ke sudut bilik",
+        "Melipat selimut dan menyusun bantal dengan kemas"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Mengemas tempat tidur sendiri setiap pagi melatih disiplin diri dan mewujudkan suasana bilik yang kemas serta selesa."
+    },
+    {
+      "id": "ADB-045",
+      "tahap": 1,
+      "soalan": "Apakah yang patut kita baca sebelum menyarungkan pakaian pada badan?",
+      "pilihan": [
+        "Bismillah dan doa memakai pakaian",
+        "Doa masuk tandas",
+        "Doa menaiki kenderaan",
+        "Lafaz takziah"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Membaca 'Bismillah' dan doa memakai pakaian memohon keberkatan daripada Allah SWT atas nikmat pakaian yang menutup aurat kita."
+    },
+    {
+      "id": "ADB-046",
+      "tahap": 1,
+      "gambar": "adab_berpakaian",
+      "soalan": "Berdasarkan rajah pakaian di atas, manakah antara berikut ciri pakaian yang menepati adab Islam?",
+      "pilihan": [
+        "Sempit, nipis, dan kotor",
+        "Bersih, kemas, longgar, dan menutup aurat",
+        "Koyak-rabak dan berbau hapak",
+        "Terlalu mahal untuk menunjuk-nunjuk"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Islam menuntut umatnya memakai pakaian yang bersih, sopan, longgar, dan menutup aurat tanpa bertujuan bermegah-megah."
+    },
+    {
+      "id": "ADB-047",
+      "tahap": 1,
+      "gambar": "adab_berpakaian",
+      "soalan": "Lihat anak panah pada rajah baju di atas. Anggota sebelah manakah yang sunah didahulukan ketika memakai baju atau kasut?",
+      "pilihan": [
+        "Sebelah kiri dahulu",
+        "Mana-mana bahagian secara tergesa-gesa",
+        "Sebelah kanan dahulu",
+        "Memakai kedua-duanya serentak sambil berlari"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Rasulullah SAW gemar mendahulukan bahagian kanan dalam perkara yang baik seperti memakai pakaian, berkasut, dan menyikat rambut."
+    },
+    {
+      "id": "ADB-048",
+      "tahap": 1,
+      "soalan": "Apabila hendak menanggalkan baju atau kasut, bahagian sebelah manakah yang sunah didahulukan?",
+      "pilihan": [
+        "Sebelah kanan dahulu",
+        "Bahagian kolar sahaja",
+        "Menarik kuat sehingga koyak",
+        "Sebelah kiri dahulu"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Sunah memakai pakaian dan kasut dimulakan dengan sebelah kanan, manakala ketika menanggalkannya dimulakan dengan sebelah kiri."
+    },
+    {
+      "id": "ADB-049",
+      "tahap": 1,
+      "soalan": "Apakah yang patut kita ucapkan ketika melihat wajah sendiri di hadapan cermin?",
+      "pilihan": [
+        "Berdoa agar Allah memperelokkan akhlak sebagaimana Dia memperelokkan rupa paras kita",
+        "Memuji diri sendiri sebagai orang paling hebat",
+        "Mengejek kekurangan diri sendiri",
+        "Menyanyi kuat-kuat di hadapan cermin"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Doa melihat cermin mengajar kita agar sentiasa bersyukur atas ciptaan Allah SWT dan berusaha mencantikkan akhlak."
+    },
+    {
+      "id": "ADB-050",
+      "tahap": 1,
+      "soalan": "Apakah adab yang betul apabila kita baru menerima pakaian baharu daripada ibu bapa?",
+      "pilihan": [
+        "Mengejek rakan yang memakai baju lama",
+        "Mengucapkan Alhamdulillah, berdoa, dan berterima kasih kepada ibu bapa",
+        "Memarahi ibu bapa kerana warna tidak disukai",
+        "Membuang pakaian lama yang masih elok ke dalam tong sampah"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Bersyukur kepada Allah SWT dan berterima kasih kepada ibu bapa ialah akhlak terpuji apabila menerima nikmat pakaian baharu."
+    },
+    {
+      "id": "ADB-051",
+      "tahap": 1,
+      "gambar": "adab_keluar_tandas",
+      "soalan": "Lihat anak panah keluar dalam rajah di atas. Kaki manakah yang sunah didahulukan ketika melangkah keluar dari tandas?",
+      "pilihan": [
+        "Kaki kiri",
+        "Melompat dengan kedua-dua kaki",
+        "Kaki kanan",
+        "Berjalan mengundur"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Kita sunat melangkah masuk ke tandas dengan kaki kiri, dan keluar dari tandas dengan kaki kanan sambil membaca doa keluar tandas."
+    },
+    {
+      "id": "ADB-052",
+      "tahap": 1,
+      "soalan": "Apakah ucapan ringkas yang sunah dibaca sebaik sahaja melangkah keluar dari tandas?",
+      "pilihan": [
+        "Bismillah",
+        "Assalamualaikum",
+        "Insya-Allah",
+        "Ghufranaka (Aku memohon keampunan-Mu)"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Lafaz 'Ghufranaka' diikuti doa keluar tandas memuji Allah SWT yang telah menghilangkan kotoran dan memberi kelegaan kepada kita."
+    },
+    {
+      "id": "ADB-053",
+      "tahap": 1,
+      "gambar": "adab_keluar_tandas",
+      "soalan": "Perhatikan simbol pili air bertanda semak hijau dalam rajah di atas. Apakah adab yang wajib diamalkan selepas menggunakan tandas?",
+      "pilihan": [
+        "Menyiram tandas hingga bersih dan menutup pili air dengan rapat",
+        "Membiarkan air terus mengalir di lantai",
+        "Keluar segera tanpa mengepam tandas",
+        "Bermain percikan air di dalam tandas"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Menjaga kebersihan tandas dan menutup pili air selepas digunakan mengelakkan pembaziran air serta menyenangkan pengguna seterusnya."
+    },
+    {
+      "id": "ADB-054",
+      "tahap": 1,
+      "soalan": "Manakah antara perbuatan berikut yang dilarang ketika berada di dalam tandas?",
+      "pilihan": [
+        "Menutup pintu tandas dengan rapat",
+        "Membawa buku ayat Al-Quran atau berbual-bual kuat di dalam tandas",
+        "Memakai alas kaki yang bersih",
+        "Mencuci tangan dengan sabun selepas keluar"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Kita dilarang membawa tulisan ayat Al-Quran, menyebut nama Allah dengan kuat, atau berbual-bual ketika membuang air di dalam tandas."
+    },
+    {
+      "id": "ADB-055",
+      "tahap": 1,
+      "soalan": "Apakah amalan sunah apabila kita melangkah masuk ke dalam rumah sendiri?",
+      "pilihan": [
+        "Menendang pintu supaya terbuka",
+        "Terus berlari ke dapur tanpa berkata apa-apa",
+        "Memberi salam, melangkah dengan kaki kanan, dan membaca doa masuk rumah",
+        "Menjerit memanggil rakan dari luar"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Memberi salam ketika masuk ke rumah membawa keberkatan dan ketenangan kepada seluruh ahli keluarga di dalamnya."
+    },
+    {
+      "id": "ADB-056",
+      "tahap": 1,
+      "gambar": "adab_masuk_masjid",
+      "soalan": "Perhatikan kedudukan selipar di bahagian bawah kanan rajah di atas. Bagaimanakah adab meletakkan selipar sebelum masuk ke masjid?",
+      "pilihan": [
+        "Membiarkannya bertaburan di tengah laluan pintu",
+        "Melemparnya di atas tangga masjid",
+        "Memakainya terus masuk ke ruang solat",
+        "Menyusunnya dengan kemas di rak atau tepi laluan"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Menyusun selipar dengan kemas memudahkan pergerakan jemaah lain dan mencerminkan sifat berdisiplin seorang Muslim."
+    },
+    {
+      "id": "ADB-057",
+      "tahap": 1,
+      "gambar": "adab_masuk_masjid",
+      "soalan": "Berdasarkan rajah pintu masjid di atas, apakah ibadah sunat yang digalakkan sebaik sahaja masuk ke dalam masjid sebelum duduk?",
+      "pilihan": [
+        "Solat sunat Tahiyatul Masjid dua rakaat",
+        "Tidur baring di ruang solat utama",
+        "Berbual kuat tentang permainan video",
+        "Makan makanan ringan di atas sejadah"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Solat sunat Tahiyatul Masjid dilakukan sebanyak dua rakaat sebelum duduk sebagai tanda memuliakan rumah Allah SWT."
+    },
+    {
+      "id": "ADB-058",
+      "tahap": 1,
+      "soalan": "Kaki manakah yang sunah didahulukan apabila kita melangkah keluar dari masjid?",
+      "pilihan": [
+        "Kaki kanan",
+        "Kaki kiri sambil membaca doa keluar masjid",
+        "Berlari keluar tanpa melihat arah",
+        "Melompat dari anak tangga"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Masuk ke masjid didahulukan kaki kanan, manakala keluar dari masjid didahulukan kaki kiri sambil memohon limpah kurnia Allah SWT."
+    },
+    {
+      "id": "ADB-059",
+      "tahap": 1,
+      "soalan": "Apakah yang patut kita baca sebelum melangkah keluar dari rumah untuk pergi ke sekolah?",
+      "pilihan": [
+        "Doa selepas makan",
+        "Doa bangun tidur",
+        "Doa keluar rumah ('Bismillahi tawakkaltu alallah...')",
+        "Doa berbuka puasa"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Membaca doa keluar rumah menyerahkan keselamatan diri kepada Allah SWT dan memohon perlindungan sepanjang perjalanan."
+    },
+    {
+      "id": "ADB-060",
+      "tahap": 1,
+      "soalan": "Bagaimanakah adab yang betul ketika mengambil wuduk di tempat wuduk surau sekolah?",
+      "pilihan": [
+        "Menyimbah air ke arah kawan untuk bergurau",
+        "Membuka pili air terlalu kuat sehingga membasahi baju rakan",
+        "Memotong barisan rakan yang tiba dahulu",
+        "Beratur dengan tertib dan menggunakan air secara berjimat"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Rasulullah SAW melarang pembaziran air walaupun ketika mengambil wuduk, dan beratur dengan tertib menghormati hak rakan lain."
+    },
+    {
+      "id": "ADB-061",
+      "tahap": 1,
+      "gambar": "adab_beri_salam",
+      "soalan": "Lihat adab mulia yang ditunjukkan dalam rajah di atas. Apakah yang patut kita lakukan sebelum bertolak ke sekolah pada setiap pagi?",
+      "pilihan": [
+        "Memberi salam, bersalaman, dan mencium tangan ibu bapa",
+        "Keluar rumah secara senyap tanpa memberitahu ibu bapa",
+        "Menjerit dari pintu pagar rumah",
+        "Terus masuk ke kereta tanpa menegur sesiapa"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Bersalaman dan memohon restu ibu bapa sebelum ke sekolah mendatangkan keberkatan ilmu serta mengukuhkan kasih sayang keluarga."
+    },
+    {
+      "id": "ADB-062",
+      "tahap": 1,
+      "soalan": "Bagaimanakah cara kita membalas jasa dan kasih sayang ibu bapa pada setiap hari?",
+      "pilihan": [
+        "Meminta hadiah mahal setiap minggu",
+        "Mentaati nasihat mereka, membantu kerja rumah, dan mendoakan mereka selepas solat",
+        "Membantah apabila disuruh belajar",
+        "Merajuk apabila permintaan tidak ditunaikan"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Mendoakan keampunan dan kesejahteraan ibu bapa selepas setiap solat ialah amalan anak soleh yang sangat dituntut dalam Islam."
+    },
+    {
+      "id": "ADB-063",
+      "tahap": 1,
+      "soalan": "Apakah yang patut kita lakukan apabila ibu bapa sedang berbual dengan tetamu di ruang tamu?",
+      "pilihan": [
+        "Menyampuk perbualan mereka dengan suara lantang",
+        "Berlari-lari mengelilingi meja tetamu",
+        "Tidak menyampuk perbualan dan menunggu giliran dengan sopan",
+        "Memasang televisyen dengan bunyi paling kuat"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Tidak menyampuk percakapan orang dewasa menunjukkan budi pekerti mulia dan menghormati ibu bapa serta tetamu."
+    },
+    {
+      "id": "ADB-064",
+      "tahap": 1,
+      "soalan": "Bagaimanakah adab kita terhadap adik-beradik di rumah?",
+      "pilihan": [
+        "Merampas mainan adik yang lebih kecil",
+        "Bergaduh setiap kali menonton televisyen",
+        "Menyembunyikan buku sekolah abang",
+        "Menghormati yang lebih tua dan menyayangi yang lebih muda"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Hubungan adik-beradik yang harmoni lahir daripada sikap saling menghormati, bertolak ansur, dan berkongsi dengan kasih sayang."
+    },
+    {
+      "id": "ADB-065",
+      "tahap": 1,
+      "soalan": "Apakah yang wajib kita lakukan sebelum keluar bermain di taman permainan bersama rakan?",
+      "pilihan": [
+        "Meminta izin daripada ibu bapa dan memberitahu tempat tujuan",
+        "Keluar melalui pintu belakang secara rahsia",
+        "Pergi dahulu dan memberitahu pada waktu malam",
+        "Menyuruh jiran memberitahu ibu"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Meminta izin sebelum keluar rumah menjaga keselamatan diri serta mengelakkan ibu bapa berasa bimbang."
+    },
+    {
+      "id": "ADB-066",
+      "tahap": 1,
+      "gambar": "adab_beri_salam",
+      "soalan": "Berdasarkan suasana mesra dalam rajah di atas, bagaimanakah adab kita apabila tetamu datang berkunjung ke rumah?",
+      "pilihan": [
+        "Bermasam muka dan bersembunyi di dalam bilik",
+        "Menyambut dengan wajah manis, memberi salam, dan menjemput masuk",
+        "Menutup pintu supaya tetamu pulang",
+        "Mengintai tetamu dari celah langsir"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Memuliakan tetamu dengan senyuman dan layanan baik ialah tanda orang yang beriman kepada Allah SWT dan Hari Akhirat."
+    },
+    {
+      "id": "ADB-067",
+      "tahap": 1,
+      "soalan": "Berapakah kali kita disunatkan memberi salam atau mengetuk pintu apabila berkunjung ke rumah orang lain?",
+      "pilihan": [
+        "Sekali sahaja lalu terus masuk",
+        "Sepuluh kali tanpa berhenti",
+        "Sehingga tiga kali, dan pulang dengan baik jika tiada jawapan",
+        "Mengetuk tingkap sekuat hati"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Sunah meminta izin berkunjung ialah memberi salam hingga tiga kali; jika tuan rumah tidak menjawab, hendaklah pulang dengan lapang dada."
+    },
+    {
+      "id": "ADB-068",
+      "tahap": 1,
+      "soalan": "Apakah adab yang betul apabila tuan rumah menghidangkan minuman dan kuih kepada kita?",
+      "pilihan": [
+        "Mengambil semua kuih dan memasukkannya ke dalam beg",
+        "Mengkritik rasa kuih di hadapan tuan rumah",
+        "Menumpahkan minuman dengan sengaja",
+        "Mengucapkan terima kasih dan makan dengan sopan"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Menghargai hidangan tuan rumah dengan ucapan terima kasih dan makan secara beradab menggembirakan hati tuan rumah."
+    },
+    {
+      "id": "ADB-069",
+      "tahap": 1,
+      "soalan": "Apakah yang patut kita lakukan apabila melihat ibu sedang kepenatan mengemas rumah?",
+      "pilihan": [
+        "Menawarkan diri untuk membantu mengemas mainan dan menyapu lantai",
+        "Terus bermain telefon pintar tanpa menghiraukannya",
+        "Menambah sepah di ruang tamu",
+        "Keluar ke rumah kawan hingga petang"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Membantu ibu bapa melakukan kerja rumah mengikut kemampuan ialah bukti kasih sayang dan mendatangkan pahala yang besar."
+    },
+    {
+      "id": "ADB-070",
+      "tahap": 1,
+      "soalan": "Apakah maksud doa ibu bapa 'Rabbighfirli waliwalidayya warhamhuma kama rabbayani saghira'?",
+      "pilihan": [
+        "Ya Allah, tambahkanlah wang sakuku setiap hari",
+        "Ya Allah, ampunilah dosaku dan dosa kedua-dua ibu bapaku serta kasihanilah mereka sebagaimana mereka mendidikku sejak kecil",
+        "Ya Allah, jadikanlah aku murid paling tinggi di kelas",
+        "Ya Allah, jauhkanlah aku daripada kerja sekolah"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Doa ini dipetik daripada pengajaran Al-Quran (Surah Al-Isra' ayat 24) agar anak sentiasa memohon rahmat buat kedua-dua ibu bapanya."
+    },
+    {
+      "id": "ADB-071",
+      "tahap": 1,
+      "gambar": "adab_menuntut_ilmu",
+      "soalan": "Lihat tindakan murid dalam rajah di atas. Apakah adab yang betul apabila hendak bertanya soalan kepada guru di dalam kelas?",
+      "pilihan": [
+        "Menjerit dari tempat duduk belakang",
+        "Memotong percakapan guru dengan segera",
+        "Mengangkat tangan dengan sopan dan menunggu izin guru",
+        "Mengetuk meja dengan pembaris"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Mengangkat tangan sebelum bercakap menjaga ketertiban kelas dan menunjukkan rasa hormat terhadap guru serta rakan sekelas."
+    },
+    {
+      "id": "ADB-072",
+      "tahap": 1,
+      "soalan": "Apakah yang patut kita ucapkan sebelum memulakan sesi pembelajaran di sekolah?",
+      "pilihan": [
+        "Doa tidur",
+        "Doa masuk tandas",
+        "Lafaz istirja",
+        "Doa penerang hati dan doa menuntut ilmu"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Membaca doa menuntut ilmu memohon kepada Allah SWT agar dikurniakan kefahaman yang mudah dan ilmu yang bermanfaat."
+    },
+    {
+      "id": "ADB-073",
+      "tahap": 1,
+      "gambar": "adab_menuntut_ilmu",
+      "soalan": "Perhatikan buku dan alat tulis di atas meja dalam rajah di atas. Bagaimanakah cara kita menghormati buku pelajaran?",
+      "pilihan": [
+        "Menjaganya dengan bersih, menyusunnya kemas, dan tidak menconteng atau mengoyakkannya",
+        "Meletakkannya di atas lantai dan memijaknya",
+        "Melipat helaian buku menjadi kapal terbang kertas",
+        "Meninggalkannya di luar kelas ketika hujan"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Menjaga buku pelajaran dengan baik ialah tanda kita memuliakan ilmu pengetahuan serta menghargai jasa penulis dan guru."
+    },
+    {
+      "id": "ADB-074",
+      "tahap": 1,
+      "soalan": "Apakah yang patut kita lakukan apabila terserempak dengan guru yang membawa banyak buku di koridor sekolah?",
+      "pilihan": [
+        "Berpura-pura tidak nampak lalu berjalan laju",
+        "Memberi salam dan menawarkan diri untuk membantu mengangkat buku",
+        "Ketawa melihat guru membawa barang berat",
+        "Menghalang laluan guru bersama rakan"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Membantu guru dan menghormati mereka menjadi sebab turunnya keberkatan dalam ilmu yang kita pelajari."
+    },
+    {
+      "id": "ADB-075",
+      "tahap": 1,
+      "soalan": "Bagaimanakah adab yang betul apabila kita hendak meminjam pensel warna milik rakan sekelas?",
+      "pilihan": [
+        "Mengambilnya diam-diam ketika rakan pergi ke tandas",
+        "Merampasnya daripada tangan rakan",
+        "Meminta izin terlebih dahulu dan memulangkannya dalam keadaan baik selepas digunakan",
+        "Membawanya pulang ke rumah tanpa memberitahu rakan"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Meminta izin sebelum menggunakan barang orang lain dan memulangkannya dengan selamat membina sifat amanah serta kepercayaan."
+    },
+    {
+      "id": "ADB-076",
+      "tahap": 1,
+      "soalan": "Apakah larangan penting dalam pergaulan bersama rakan di sekolah?",
+      "pilihan": [
+        "Belajar bersama di perpustakaan",
+        "Berkongsi makanan ketika waktu rehat",
+        "Mendoakan kejayaan rakan",
+        "Mengejek rakan atau memanggilnya dengan gelaran yang buruk"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Allah SWT melarang kita mengejek atau memberi gelaran buruk kepada orang lain kerana perbuatan itu menyakiti hati dan memutuskan persahabatan."
+    },
+    {
+      "id": "ADB-077",
+      "tahap": 1,
+      "soalan": "Apakah ucapan doa terima kasih dalam Islam yang sangat baik diucapkan kepada rakan yang menolong kita?",
+      "pilihan": [
+        "Jazakallahu khairan (Semoga Allah membalasmu dengan kebaikan)",
+        "Innalillahi wa inna ilaihi raji'un",
+        "Astaghfirullahal azim",
+        "Ghufranaka"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Mengucapkan 'Jazakallahu khairan' kepada orang yang berbuat baik ialah doa yang amat mulia dan digalakkan oleh Rasulullah SAW."
+    },
+    {
+      "id": "ADB-078",
+      "tahap": 1,
+      "soalan": "Apakah yang patut kita lakukan apabila rakan terlupa membawa pemadam atau pensel ke sekolah?",
+      "pilihan": [
+        "Mengejeknya di hadapan seluruh kelas",
+        "Meminjamkan pensel atau pemadam lebihan kepadanya dengan ikhlas",
+        "Menyorokkan semua alat tulis kita",
+        "Menyuruhnya pulang ke rumah"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Membantu rakan yang berada dalam kesulitan dapat meringankan bebannya dan menumbuhkan kasih sayang sesama insan."
+    },
+    {
+      "id": "ADB-079",
+      "tahap": 1,
+      "soalan": "Apakah sikap murid yang beradab terhadap kerja sekolah yang diberikan oleh guru?",
+      "pilihan": [
+        "Meniru jawapan rakan pada waktu pagi di sekolah",
+        "Memberi alasan palsu bahawa buku tertinggal di rumah",
+        "Menyiapkannya sendiri dengan bersungguh-sungguh dan menghantar tepat pada masanya",
+        "Meminta kakak membuat semua latihan"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Menyiapkan tugasan dengan jujur dan bersungguh-sungguh membentuk sifat bertanggungjawab serta mengukuhkan kefahaman pelajaran."
+    },
+    {
+      "id": "ADB-080",
+      "tahap": 1,
+      "soalan": "Bagaimanakah adab kita apabila guru selesai mengajar dan hendak keluar dari kelas?",
+      "pilihan": [
+        "Terus berlari keluar sebelum guru melangkah keluar",
+        "Membuat bising sambil membaling kertas",
+        "Tidur di atas meja tanpa bangun",
+        "Bangun mengucapkan terima kasih dan memberi salam dengan sopan"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Mengucapkan terima kasih dan salam selepas tamat kelas menunjukkan penghargaan atas ilmu serta penat lelah guru."
+    },
+    {
+      "id": "ADB-081",
+      "tahap": 1,
+      "soalan": "Apakah ucapan yang sunah kita sebut apabila melihat sesuatu yang indah atau mengagumkan ciptaan Allah SWT?",
+      "pilihan": [
+        "Subhanallah atau Masya-Allah",
+        "Innalillah",
+        "Ghufranaka",
+        "Astaghfirullah"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Mengucapkan 'Subhanallah' (Maha Suci Allah) atau 'Masya-Allah' (Dengan kehendak Allah) mengingatkan kita akan kebesaran Pencipta."
+    },
+    {
+      "id": "ADB-082",
+      "tahap": 1,
+      "soalan": "Apakah ucapan istighfar yang perlu kita sebut apabila tersedar telah melakukan kesilapan?",
+      "pilihan": [
+        "Alhamdulillah",
+        "Astaghfirullahal azim",
+        "Assalamualaikum",
+        "Insya-Allah"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "'Astaghfirullahal azim' bermaksud aku memohon keampunan daripada Allah Yang Maha Agung. Beristighfar membersihkan hati daripada dosa."
+    },
+    {
+      "id": "ADB-083",
+      "tahap": 1,
+      "soalan": "Apakah adab yang betul apabila kita berasa hendak menguap?",
+      "pilihan": [
+        "Membuka mulut luas-luas sambil bersuara kuat",
+        "Menghadap ke muka kawan ketika menguap",
+        "Menahan menguap sedaya upaya dan menutup mulut dengan tangan",
+        "Ketawa selepas menguap"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Rasulullah SAW mengajar kita agar menahan menguap dan menutup mulut dengan tangan supaya menjaga kesopanan di hadapan orang lain."
+    },
+    {
+      "id": "ADB-084",
+      "tahap": 1,
+      "soalan": "Apakah ucapan yang patut dibalas apabila kita mendengar rakan bersin lalu mengucapkan 'Alhamdulillah'?",
+      "pilihan": [
+        "Bismillah",
+        "Insya-Allah",
+        "Subhanallah",
+        "Yarhamukallah (Semoga Allah merahmatimu)"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Menjawab 'Yarhamukallah' kepada orang yang bersin dan mengucap 'Alhamdulillah' ialah hak sesama Muslim yang mengeratkan ukhuwah."
+    },
+    {
+      "id": "ADB-085",
+      "tahap": 1,
+      "soalan": "Bagaimanakah adab bercakap yang digalakkan dalam Islam?",
+      "pilihan": [
+        "Bercakap perkara yang benar, baik, dan dengan nada yang lembut",
+        "Bercakap dengan menjerit supaya semua orang takut",
+        "Bercakap bohong untuk membuat rakan ketawa",
+        "Menggunakan perkataan kasar apabila bergurau"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Nabi Muhammad SAW berpesan agar sesiapa yang beriman kepada Allah dan Hari Akhirat hendaklah berkata yang baik atau diam."
+    },
+    {
+      "id": "ADB-086",
+      "tahap": 1,
+      "gambar": "adab_jaga_alam",
+      "soalan": "Berdasarkan tindakan dalam rajah di atas, di manakah tempat yang betul untuk membuang bungkusan makanan selepas makan di taman?",
+      "pilihan": [
+        "Di dalam sungai yang mengalir",
+        "Di dalam tong sampah yang disediakan",
+        "Di celah pokok bunga",
+        "Di atas bangku taman"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Membuang sampah ke dalam tong sampah menjaga kebersihan alam sekitar dan mengelakkan pencemaran sungai serta penyakit."
+    },
+    {
+      "id": "ADB-087",
+      "tahap": 1,
+      "gambar": "adab_jaga_alam",
+      "soalan": "Lihat keindahan pokok dan sungai dalam rajah di atas. Bagaimanakah cara murid menjaga kelestarian alam sekitar?",
+      "pilihan": [
+        "Mematahkan dahan pokok sesuka hati",
+        "Membuang botol plastik ke dalam sungai",
+        "Menjaga kebersihan sungai dan tidak merosakkan tumbuh-tumbuhan",
+        "Memijak tanaman bunga di taman sekolah"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Tumbuh-tumbuhan dan air sungai ialah nikmat Allah SWT kepada semua makhluk; memeliharanya ialah tanda kesyukuran kita."
+    },
+    {
+      "id": "ADB-088",
+      "tahap": 1,
+      "soalan": "Apakah perbuatan yang mulia apabila kita melihat anak pokok yang ditanam di halaman rumah kelihatan layu?",
+      "pilihan": [
+        "Mencabut dan membuangnya",
+        "Membiarkannya mati kekeringan",
+        "Memijak batang pokok itu",
+        "Menyiramnya dengan air secukupnya"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Berbuat baik kepada tumbuhan dengan menyiram dan menjaganya mendatangkan pahala kerana tumbuhan turut memberi manfaat kepada makhluk lain."
+    },
+    {
+      "id": "ADB-089",
+      "tahap": 1,
+      "gambar": "adab_zakat_sedekah",
+      "soalan": "Perhatikan rajah tangan yang memberi dan menerima di atas. Apakah maksud ungkapan 'tangan yang di atas lebih baik daripada tangan yang di bawah'?",
+      "pilihan": [
+        "Orang yang suka memberi sedekah lebih mulia daripada orang yang meminta-minta",
+        "Orang yang tinggi lebih baik daripada orang yang rendah",
+        "Tangan kanan lebih panjang daripada tangan kiri",
+        "Kita perlu mengangkat tangan ketika makan"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Hadis Rasulullah SAW ini menggalakkan kita bersifat pemurah dan suka menghulurkan bantuan kepada orang yang memerlukan."
+    },
+    {
+      "id": "ADB-090",
+      "tahap": 1,
+      "soalan": "Manakah antara amalan berikut yang turut dikira sebagai sedekah walaupun kita tidak mempunyai wang?",
+      "pilihan": [
+        "Bermasam muka kepada jiran",
+        "Memberikan senyuman yang manis dan menyingkirkan duri atau halangan di jalan",
+        "Menyembunyikan kasut rakan",
+        "Mengambil makanan rakan tanpa izin"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Dalam Islam, sedekah bukan sekadar wang ringgit; senyuman ikhlas, kata-kata baik, dan mengalihkan benda berbahaya di jalan juga ialah sedekah."
+    },
+    {
+      "id": "ADB-091",
+      "tahap": 2,
+      "gambar": "adab_baca_quran",
+      "soalan": "Berdasarkan rajah di atas, mengapakah mushaf Al-Quran diletakkan di atas rehal dan bukan di atas lantai?",
+      "pilihan": [
+        "Supaya kelihatan mahal",
+        "Supaya mudah ditiup angin",
+        "Sebagai tanda memuliakan dan menghormati kalam suci Allah SWT",
+        "Supaya tidak perlu memegangnya dengan tangan"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Meletakkan Al-Quran di atas rehal atau tempat yang tinggi dan bersih ialah adab memuliakan kitab suci Allah SWT."
+    },
+    {
+      "id": "ADB-092",
+      "tahap": 2,
+      "gambar": "adab_baca_quran",
+      "soalan": "Sebelum memulakan bacaan Al-Quran seperti suasana dalam rajah di atas, apakah lafaz yang sunat dibaca terlebih dahulu?",
+      "pilihan": [
+        "Doa menaiki kenderaan",
+        "Lafaz istirja dan takziah",
+        "Doa masuk tandas",
+        "Isti'azah (Ta'awwuz) dan Basmalah"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Membaca 'A'uzubillahi minasy syaitanir rajim' (Isti'azah) memohon perlindungan daripada gangguan syaitan sebelum membaca Al-Quran."
+    },
+    {
+      "id": "ADB-093",
+      "tahap": 2,
+      "soalan": "Apakah adab yang dituntut apabila kita mendengar ayat suci Al-Quran sedang dibacakan?",
+      "pilihan": [
+        "Berdiam diri dan mendengarnya dengan penuh perhatian agar mendapat rahmat",
+        "Berbual-bual kosong dengan rakan di sebelah",
+        "Memasang lagu daripada telefon pintar",
+        "Bergelak ketawa sambil berjalan melintas"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Firman Allah SWT dalam Surah Al-A'raf ayat 204 memerintahkan kita diam dan mendengar dengan teliti apabila Al-Quran dibacakan."
+    },
+    {
+      "id": "ADB-094",
+      "tahap": 2,
+      "soalan": "Bagaimanakah cara membaca Al-Quran yang paling utama mengikut adab Islam?",
+      "pilihan": [
+        "Membaca sepantas mungkin tanpa mempedulikan tajwid",
+        "Membaca secara tartil, menjaga hukum tajwid, dan menghayati maknanya",
+        "Membaca sambil makan makanan ringan",
+        "Membaca sambil berbaring melunjurkan kaki ke arah mushaf"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Membaca Al-Quran secara tartil (perlahan, jelas, dan bertajwid) memelihara ketepatan makna ayat serta melembutkan hati pembaca."
+    },
+    {
+      "id": "ADB-095",
+      "tahap": 2,
+      "soalan": "Apakah yang patut kita lakukan terhadap helaian mushaf Al-Quran lama yang telah koyak atau rosak?",
+      "pilihan": [
+        "Membuangnya ke dalam tong sampah biasa",
+        "Menjadikannya pembalut barang",
+        "Menyerahkannya kepada pihak masjid atau pusat pelupusan Al-Quran yang bertauliah",
+        "Meletakkannya di tepi jalan raya"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Mushaf Al-Quran yang rosak wajib dilupuskan mengikut kaedah syarak yang mulia melalui pihak berkuasa agama atau masjid."
+    },
+    {
+      "id": "ADB-096",
+      "tahap": 2,
+      "soalan": "Apakah yang sunat kita lakukan apabila terdengar laungan azan dari masjid atau surau?",
+      "pilihan": [
+        "Meneruskan perbualan dengan lebih kuat",
+        "Menguatkan bunyi televisyen di rumah",
+        "Berlari-lari di halaman rumah",
+        "Berhenti bercakap, menjawab seruan azan, dan membaca doa selepas azan"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Menjawab seruan azan dan membaca doa selepasnya ialah sunah yang dijanjikan syafaat Rasulullah SAW pada Hari Kiamat."
+    },
+    {
+      "id": "ADB-097",
+      "tahap": 2,
+      "soalan": "Apakah jawapan yang betul apabila muazin melaungkan 'Hayya alas solah' atau 'Hayya alal falah'?",
+      "pilihan": [
+        "La haula wa la quwwata illa billah",
+        "Subhanallah walhamdulillah",
+        "Allahu Akbar",
+        "Assalamualaikum"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Apabila muazin menyebut seruan menuju solat dan kejayaan, kita menjawab 'La haula wa la quwwata illa billah' (Tiada daya dan kekuatan melainkan dengan pertolongan Allah)."
+    },
+    {
+      "id": "ADB-098",
+      "tahap": 2,
+      "soalan": "Apakah adab yang sopan apabila kita tiba lewat dalam sesuatu majlis ilmu atau ceramah?",
+      "pilihan": [
+        "Melangkah bahu orang yang sedang duduk untuk ke barisan paling hadapan",
+        "Duduk dengan tenang di tempat kosong yang paling hampir dengan pintu masuk",
+        "Meminta orang di barisan hadapan bangun memberi tempat",
+        "Bercakap kuat menyapa semua kawan di dalam dewan"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Duduk di ruang kosong yang tersedia tanpa melangkah bahu jemaah menjaga keselesaan dan ketenangan majlis ilmu."
+    },
+    {
+      "id": "ADB-099",
+      "tahap": 2,
+      "soalan": "Apakah bacaan penutup yang disunatkan sebelum bersurai daripada sesuatu majlis ilmu atau perbincangan?",
+      "pilihan": [
+        "Doa memakai pakaian",
+        "Doa masuk tandas",
+        "Tasbih Kaffarah dan Surah Al-Asr",
+        "Lafaz niat puasa"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Membaca Tasbih Kaffarah ('Subhanakallahumma wabihamdika...') di penghujung majlis menjadi penebus kesilapan tutur kata sepanjang majlis berlangsung."
+    },
+    {
+      "id": "ADB-100",
+      "tahap": 2,
+      "soalan": "Bagaimanakah adab berdoa kepada Allah SWT agar doa lebih mustajab?",
+      "pilihan": [
+        "Berdoa dengan tergesa-gesa sambil bermain permainan video",
+        "Berdoa dengan suara menjerit dan sombong",
+        "Berdoa perkara yang memudaratkan orang lain",
+        "Memulakan dengan pujian kepada Allah dan selawat, menadah tangan, serta bersungguh-sungguh"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Adab berdoa merangkumi merendah diri, menghadap kiblat jika mampu, memuji Allah SWT, berselawat ke atas Nabi SAW, dan yakin doa diperkenankan."
+    },
+    {
+      "id": "ADB-101",
+      "tahap": 2,
+      "soalan": "Apakah amalan sunah yang wajib diingati sebelum memulakan perjalanan dengan kereta, bas, atau kapal terbang?",
+      "pilihan": [
+        "Membaca doa menaiki kenderaan dan doa bermusafir",
+        "Membunyikan hon berkali-kali",
+        "Membuang sampah keluar dari tingkap",
+        "Tidur sebelum memakai tali pinggang keledar"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Doa menaiki kenderaan ('Subhanallazi sakhkhara lana haza...') mengingati nikmat Allah yang menundukkan kenderaan dan memohon keselamatan perjalanan."
+    },
+    {
+      "id": "ADB-102",
+      "tahap": 2,
+      "soalan": "Apakah sunah Rasulullah SAW apabila tiga orang atau lebih bermusafir bersama-sama?",
+      "pilihan": [
+        "Berjalan secara berasingan tanpa berhubung",
+        "Melantik salah seorang daripada mereka sebagai ketua perjalanan",
+        "Berebut-rebut menentukan arah sesuka hati",
+        "Membiarkan perjalanan tanpa sebarang perancangan"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Melantik ketua ketika bermusafir beramai-ramai memudahkan penyelarasan keputusan, menjaga keselamatan, dan mengelakkan perselisihan."
+    },
+    {
+      "id": "ADB-103",
+      "tahap": 2,
+      "soalan": "Apakah kemudahan (rukhsah) ibadah solat yang dikurniakan Allah SWT kepada orang yang bermusafir melebihi dua marhalah?",
+      "pilihan": [
+        "Boleh meninggalkan solat fardu sepanjang perjalanan",
+        "Wajib menambah bilangan rakaat solat",
+        "Dibenarkan melakukan solat secara jamak dan qasar mengikut syaratnya",
+        "Hanya solat apabila sampai di rumah selepas pulang"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Solat jamak (menghimpunkan dua solat) dan qasar (memendekkan solat empat rakaat menjadi dua) ialah rahmat Allah SWT agar musafir tetap menjaga solat."
+    },
+    {
+      "id": "ADB-104",
+      "tahap": 2,
+      "soalan": "Apakah adab yang terpuji apabila kita menaiki bas atau tren awam yang penuh sesak lalu melihat warga emas berdiri?",
+      "pilihan": [
+        "Pura-pura tidur di tempat duduk",
+        "Menundukkan wajah memandang skrin telefon",
+        "Menyuruh warga emas itu berdiri di pintu",
+        "Bangun dan mempelawa tempat duduk kepada warga emas tersebut dengan sopan"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Mengutamakan warga emas, wanita hamil, dan orang kurang upaya (OKU) di tempat awam mencerminkan nilai rahmah serta budi bahasa tinggi."
+    },
+    {
+      "id": "ADB-105",
+      "tahap": 2,
+      "soalan": "Apakah maksud perbuatan vandalisme yang sangat dilarang di tempat awam seperti taman dan perhentian bas?",
+      "pilihan": [
+        "Merosakkan, menconteng, atau memusnahkan harta benda awam",
+        "Membantu membersihkan taman permainan bersama jiran",
+        "Mematuhi papan tanda keselamatan jalan raya",
+        "Melaporkan kerosakan paip air kepada pihak berkuasa"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Vandalisme ialah perbuatan zalim yang menyusahkan orang ramai dan membazirkan dana awam; Islam mewajibkan kita menjaga amanah harta bersama."
+    },
+    {
+      "id": "ADB-106",
+      "tahap": 2,
+      "soalan": "Bagaimanakah adab kita ketika beratur membeli makanan di kantin sekolah atau di kedai?",
+      "pilihan": [
+        "Memotong barisan kerana terlalu lapar",
+        "Beratur dengan sabar mengikut giliran dan tidak menolak rakan",
+        "Menjerit meminta penjual melayan kita dahulu",
+        "Menyuruh rakan di hadapan memberi laluan secara paksa"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Beratur mengikut giliran melatih sifat sabar, adil, dan menghormati hak orang lain yang tiba lebih awal."
+    },
+    {
+      "id": "ADB-107",
+      "tahap": 2,
+      "gambar": "adab_keluar_tandas",
+      "soalan": "Berdasarkan simbol kebersihan dan penjimatan air dalam rajah di atas, apakah tanggungjawab kita ketika menggunakan tandas awam di kawasan rehat?",
+      "pilihan": [
+        "Membiarkan tisu bertaburan di lantai",
+        "Menconteng pintu tandas dengan pen",
+        "Mengepam tandas, menutup pili air rapat, dan membuang sampah ke dalam tong",
+        "Membiarkan pili air terbuka untuk orang seterusnya"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Menjaga kebersihan tandas awam sama seperti menjaga kebersihan di rumah sendiri ialah cerminan keimanan dan tamadun umat Islam."
+    },
+    {
+      "id": "ADB-108",
+      "tahap": 2,
+      "soalan": "Antara hak jalan raya yang diajarkan oleh Rasulullah SAW ialah...",
+      "pilihan": [
+        "Duduk berkumpul sehingga menghalang pejalan kaki",
+        "Membuang kulit buah di laluan pejalan kaki",
+        "Mengejek orang yang lalu-lalang",
+        "Menundukkan pandangan, tidak menyakiti pengguna jalan, dan menjawab salam"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Hadis sahih menyatakan hak jalan termasuk menjaga pandangan, tidak mengganggu pengguna lain, menjawab salam, dan menyuruh kepada kebaikan."
+    },
+    {
+      "id": "ADB-109",
+      "tahap": 2,
+      "soalan": "Apakah sikap yang patut diamalkan ketika melancong atau mengunjungi tempat bersejarah bersama keluarga?",
+      "pilihan": [
+        "Mematuhi peraturan tempat tersebut dan menghormati budaya penduduk setempat",
+        "Memanjat monumen bersejarah untuk bergambar",
+        "Memetik bunga larangan sebagai cenderamata",
+        "Membuat bising di kawasan yang meminta ketenangan"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Musafir yang beradab sentiasa menghormati undang-undang, kebersihan, dan sensitiviti masyarakat di tempat yang dikunjunginya."
+    },
+    {
+      "id": "ADB-110",
+      "tahap": 2,
+      "soalan": "Apakah yang patut dilakukan apabila seorang pelancong atau orang awam bertanyakan arah jalan kepada kita?",
+      "pilihan": [
+        "Memberikan arah yang salah untuk bergurau",
+        "Menunjukkan arah yang tepat dengan sopan jika mengetahui, atau berkata jujur jika tidak pasti",
+        "Berlalu pergi tanpa menjawab",
+        "Meminta bayaran sebelum menjawab"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Menunjukkan jalan kepada orang yang tersesat ialah satu bentuk sedekah dan akhlak mulia yang amat disukai Allah SWT."
+    },
+    {
+      "id": "ADB-111",
+      "tahap": 2,
+      "soalan": "Apakah antara hak utama jiran tetangga dalam ajaran Islam?",
+      "pilihan": [
+        "Menyebarkan rahsia keluarga jiran kepada orang lain",
+        "Meletakkan kenderaan menghalang pintu pagar jiran",
+        "Menjaga keselamatan, memelihara aib, dan tidak menyakiti hati jiran",
+        "Mengambil buah dari pokok jiran tanpa kebenaran"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Rasulullah SAW menegaskan bahawa tidak sempurna iman seseorang sekiranya jirannya tidak berasa aman daripada gangguannya."
+    },
+    {
+      "id": "ADB-112",
+      "tahap": 2,
+      "soalan": "Apakah amalan yang sangat digalakkan apabila ibu memasak juadah istimewa dalam kuantiti yang banyak di rumah?",
+      "pilihan": [
+        "Membuang baki makanan ke dalam longkang",
+        "Mempamerkan bau masakan tanpa mahu berkongsi",
+        "Menyimpannya sehingga basi",
+        "Berkongsi sebahagian juadah tersebut dengan jiran terdekat"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Nabi Muhammad SAW menganjurkan agar kita memperbanyak kuah apabila memasak dan mengagihkannya kepada jiran untuk menyemai kasih sayang."
+    },
+    {
+      "id": "ADB-113",
+      "tahap": 2,
+      "soalan": "Bagaimanakah adab kita terhadap jiran yang berlainan agama dan bangsa di Malaysia?",
+      "pilihan": [
+        "Menghormati mereka, berbuat baik, bertolak ansur, dan menjaga keharmonian bersama",
+        "Tidak mahu menegur mereka langsung",
+        "Mengejek adat resam mereka",
+        "Membuang sampah berhampiran pagar mereka"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Islam mewajibkan kita berbuat baik dan berlaku adil kepada semua jiran tanpa mengira agama atau kaum bagi membina masyarakat yang harmoni."
+    },
+    {
+      "id": "ADB-114",
+      "tahap": 2,
+      "soalan": "Apakah maksud amalan 'silaturahim' dalam Islam?",
+      "pilihan": [
+        "Menyertai pertandingan sukan tahunan",
+        "Menghubungkan dan mengeratkan kasih sayang sesama ahli keluarga serta kaum kerabat",
+        "Mengumpul barang permainan sebanyak mungkin",
+        "Melancong ke luar negara setiap tahun"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Menyambung silaturahim ialah amalan mulia yang menjadi sebab diluaskan rezeki dan diberkati umur seseorang."
+    },
+    {
+      "id": "ADB-115",
+      "tahap": 2,
+      "soalan": "Apakah adab yang betul apabila menziarahi keluarga jiran yang baru ditimpa musibah kematian?",
+      "pilihan": [
+        "Bercerita hal lucu dan ketawa terbahak-bahak",
+        "Meminta keluarga si mati memasak jamuan mewah",
+        "Mengucapkan takziah, mendoakan keampunan si mati, dan membantu meringankan urusan keluarga",
+        "Merakam gambar kesedihan keluarga untuk dimuat naik ke media sosial"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Menziarahi keluarga yang bersedih, menenangkan hati mereka, dan membantu menyediakan makanan untuk keluarga si mati ialah sunah yang mulia."
+    },
+    {
+      "id": "ADB-116",
+      "tahap": 2,
+      "soalan": "Apakah adab yang perlu dijaga tentang tempoh masa ketika menziarahi rumah saudara atau orang sakit?",
+      "pilihan": [
+        "Duduk dari pagi hingga tengah malam",
+        "Datang pada waktu lewat malam tanpa memberitahu",
+        "Masuk ke semua bilik tidur tuan rumah",
+        "Memilih masa yang sesuai dan tidak duduk terlalu lama sehingga menyusahkan tuan rumah"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Memilih waktu ziarah yang sesuai dan memendekkan tempoh kunjungan memberi ruang kepada tuan rumah atau pesakit untuk berehat."
+    },
+    {
+      "id": "ADB-117",
+      "tahap": 2,
+      "soalan": "Apakah kebaikan menyertai aktiviti gotong-royong membersihkan kawasan taman perumahan atau surau?",
+      "pilihan": [
+        "Mengeratkan perpaduan penduduk dan mewujudkan persekitaran yang bersih serta selamat",
+        "Menunjukkan siapa yang paling kuat bekerja",
+        "Menambahkan sampah di kawasan perumahan",
+        "Menghabiskan masa tanpa sebarang faedah"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Semangat kerjasama dalam aktiviti gotong-royong mencerminkan tuntutan tolong-menolong dalam perkara kebaikan dan ketakwaan."
+    },
+    {
+      "id": "ADB-118",
+      "tahap": 2,
+      "soalan": "Apakah tindakan yang wajar jika kita mengetahui jiran sebelah rumah mengalami demam panas dan memerlukan bantuan?",
+      "pilihan": [
+        "Membiarkannya kerana itu bukan urusan kita",
+        "Menziarahi secara ringkas, bertanya khabar, dan menghulurkan bantuan yang termampu",
+        "Memasang muzik kuat di halaman rumah",
+        "Menyebarkan khabar angin tentang penyakitnya"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Jiran yang terdekat ialah orang pertama yang dapat membantu ketika kecemasan; mengambil berat keadaan mereka mengukuhkan semangat kejiranan."
+    },
+    {
+      "id": "ADB-119",
+      "tahap": 2,
+      "soalan": "Apakah adab yang dituntut apabila kita menerima jemputan kenduri kahwin daripada jiran yang tiada unsur maksiat?",
+      "pilihan": [
+        "Mengabaikan jemputan walaupun tiada halangan",
+        "Datang makan lalu mengkritik lauk kenduri",
+        "Memenuhi jemputan jika tiada keuzuran dan mendoakan keberkatan pengantin",
+        "Membawa pulang pinggan kenduri tanpa izin"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Memenuhi undangan walimatulurus tanpa keuzuran ialah salah satu hak sesama Muslim dan menggembirakan tuan rumah."
+    },
+    {
+      "id": "ADB-120",
+      "tahap": 2,
+      "soalan": "Jika berlaku perselisihan faham antara dua orang rakan, apakah peranan kita sebagai pendamai?",
+      "pilihan": [
+        "Menyokong rakan yang paling rapat walaupun dia bersalah",
+        "Menambah cerita supaya mereka terus bermusuhan",
+        "Merakam pergaduhan mereka dengan telefon",
+        "Mendamaikan kedua-duanya dengan adil dan menasihati agar saling memaafkan"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Mendamaikan dua pihak yang bertelagah ialah amalan yang sangat besar pahalanya kerana menjaga perpaduan umat Islam."
+    },
+    {
+      "id": "ADB-121",
+      "tahap": 2,
+      "soalan": "Apakah maksud sifat 'Ikhlas' dalam melakukan sesuatu ibadah atau kebaikan?",
+      "pilihan": [
+        "Melakukan amalan semata-mata kerana Allah SWT tanpa mengharapkan pujian manusia",
+        "Melakukan kebaikan hanya apabila guru sedang memerhati",
+        "Menolong rakan supaya nama disebut di perhimpunan",
+        "Bersedekah sambil menunjuk-nunjuk jumlah wang"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Ikhlas ialah syarat utama diterimanya amalan di sisi Allah SWT; amalan kecil yang ikhlas jauh lebih bernilai daripada amalan besar yang riak."
+    },
+    {
+      "id": "ADB-122",
+      "tahap": 2,
+      "soalan": "Bagaimanakah cara kita menunjukkan sifat 'Sabar' dalam kehidupan seorang murid?",
+      "pilihan": [
+        "Mudah berputus asa apabila gagal menjawab satu soalan",
+        "Tekun mengulang kaji, menahan marah, dan tabah apabila menghadapi ujian",
+        "Membalas ejekan rakan dengan kata-kata lebih kasar",
+        "Merungut setiap kali cuaca panas"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Sabar terbahagi kepada tiga: sabar dalam melaksanakan ketaatan, sabar menjauhi maksiat, dan sabar menghadapi musibah."
+    },
+    {
+      "id": "ADB-123",
+      "tahap": 2,
+      "soalan": "Apakah yang dimaksudkan dengan sifat 'Tawaduk'?",
+      "pilihan": [
+        "Berasa diri lebih hebat daripada orang lain",
+        "Enggan berkawan dengan murid yang kurang berada",
+        "Sikap merendah diri, menghormati orang lain, dan tidak sombong walaupun berjaya",
+        "Takut untuk menyertai sebarang pertandingan"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Orang yang tawaduk sedar bahawa segala kepandaian dan kelebihan ialah kurniaan Allah SWT, lalu Allah mengangkat darjatnya."
+    },
+    {
+      "id": "ADB-124",
+      "tahap": 2,
+      "soalan": "Bagaimanakah cara mensyukuri nikmat Allah SWT dengan anggota badan?",
+      "pilihan": [
+        "Menggunakan mata untuk menonton perkara yang dilarang",
+        "Menggunakan mulut untuk mengumpat orang lain",
+        "Menggunakan tangan untuk merosakkan harta sekolah",
+        "Menggunakan nikmat pancaindera dan tenaga untuk beribadah serta berbuat kebaikan"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Syukur merangkumi tiga cara: mengakui nikmat dalam hati, memuji Allah dengan lisan, dan memanfaatkan nikmat ke jalan yang diredai."
+    },
+    {
+      "id": "ADB-125",
+      "tahap": 2,
+      "soalan": "Aiman dilantik sebagai ketua kelas. Bagaimanakah cara dia melaksanakan sifat 'Amanah'?",
+      "pilihan": [
+        "Menjalankan tugas dengan jujur, adil, dan menjaga barang kelas yang dipertanggungjawabkan",
+        "Menggunakan kuasanya untuk membuli murid lain",
+        "Melaporkan kesalahan rakan yang tidak disukai sahaja",
+        "Mengabaikan tanggungjawab apabila guru tiada di kelas"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Amanah ialah sifat wajib para rasul; orang yang amanah menjaga tanggungjawab dan rahsia yang diserahkan kepadanya dengan jujur."
+    },
+    {
+      "id": "ADB-126",
+      "tahap": 2,
+      "soalan": "Apakah maksud sifat 'Istiqamah' dalam melakukan amalan kebaikan?",
+      "pilihan": [
+        "Rajin membaca Al-Quran hanya pada hari peperiksaan",
+        "Berterusan dan tetap melakukan amalan baik secara konsisten walaupun sedikit",
+        "Berbuat baik hanya apabila diberi hadiah",
+        "Sering bertangguh untuk menunaikan solat"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Amalan yang paling disukai Allah SWT ialah amalan yang dilakukan secara berterusan (istiqamah) walaupun sedikit."
+    },
+    {
+      "id": "ADB-127",
+      "tahap": 2,
+      "soalan": "Apakah kelebihan mempunyai sifat pemaaf apabila rakan tanpa sengaja melakukan kesalahan kepada kita?",
+      "pilihan": [
+        "Menjadikan hati sentiasa berdendam",
+        "Menunjukkan kita seorang yang lemah",
+        "Menenangkan jiwa, meleraikan permusuhan, dan meraih keampunan Allah SWT",
+        "Membuatkan rakan semakin takut kepada kita"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Memaafkan kesalahan orang lain ialah ciri orang bertakwa yang melapangkan dada serta menyuburkan persaudaraan."
+    },
+    {
+      "id": "ADB-128",
+      "tahap": 2,
+      "gambar": "adab_zakat_sedekah",
+      "soalan": "Berdasarkan rajah amalan bersedekah di atas, apakah sikap yang mesti dijaga selepas kita menghulurkan bantuan kepada orang yang susah?",
+      "pilihan": [
+        "Mengungkit-ungkit pemberian di hadapan orang ramai",
+        "Menyuruh penerima memuji kita setiap hari",
+        "Merasa diri lebih mulia daripada penerima bantuan",
+        "Menyembunyikan pemberian dengan ikhlas dan tidak menyakiti hati penerima"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Mengungkit sedekah dan menyakiti hati penerima boleh menghapuskan pahala sedekah tersebut sebagaimana ditegaskan dalam Al-Quran."
+    },
+    {
+      "id": "ADB-129",
+      "tahap": 2,
+      "soalan": "Apakah maksud konsep 'Tawakal' yang sebenar menurut ajaran Islam?",
+      "pilihan": [
+        "Berusaha bersungguh-sungguh terlebih dahulu, berdoa, kemudian berserah diri kepada Allah SWT",
+        "Tidak mengulang kaji pelajaran lalu mengharapkan markah penuh",
+        "Menunggu rezeki datang tanpa mahu bekerja",
+        "Membiarkan basikal tidak dikunci tanpa berhati-hati"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Tawakal yang benar wajib disertai ikhtiar dan usaha yang terbaik sebelum menyerahkan keputusannya kepada Allah SWT."
+    },
+    {
+      "id": "ADB-130",
+      "tahap": 2,
+      "soalan": "Apakah maksud sikap 'Husnuzon' yang dituntut dalam pergaulan seharian?",
+      "pilihan": [
+        "Sentiasa mencari kesalahan orang lain",
+        "Bersangka baik terhadap Allah SWT dan sesama manusia",
+        "Mempercayai semua khabar angin tanpa bukti",
+        "Suka menilai orang lain daripada rupa paras"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Bersangka baik (husnuzon) memelihara kebersihan hati, mengelakkan salah faham, dan mengeratkan hubungan dalam masyarakat."
+    },
+    {
+      "id": "ADB-131",
+      "tahap": 2,
+      "soalan": "Apakah maksud sifat mazmumah 'Riak'?",
+      "pilihan": [
+        "Suka membantu orang dalam kesusahan secara senyap",
+        "Takut untuk melakukan dosa",
+        "Melakukan ibadah atau kebaikan semata-mata untuk menunjuk-nunjuk dan dipuji manusia",
+        "Berasa cukup dengan rezeki yang ada"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Riak ialah syirik kecil yang boleh merosakkan pahala amalan; kita perlu sentiasa memperbaharui niat agar ikhlas kerana Allah SWT."
+    },
+    {
+      "id": "ADB-132",
+      "tahap": 2,
+      "soalan": "Bagaimanakah Rasulullah SAW mentakrifkan sifat 'Takbur' (sombong)?",
+      "pilihan": [
+        "Memakai baju baharu pada hari raya",
+        "Menjadi murid paling cemerlang di sekolah",
+        "Bercakap dengan jelas ketika pembentangan",
+        "Menolak kebenaran dan memandang rendah kepada orang lain"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Takbur bukan pada pakaian yang kemas, tetapi pada hati yang menolak kebenaran dan menganggap orang lain hina."
+    },
+    {
+      "id": "ADB-133",
+      "tahap": 2,
+      "soalan": "Apakah bahaya sifat 'Hasad dengki' terhadap diri seseorang Muslim?",
+      "pilihan": [
+        "Menghapuskan pahala kebaikan dan menjadikan hati sentiasa gelisah melihat kejayaan orang lain",
+        "Menambahkan rakan karib di sekolah",
+        "Menjadikan hati sentiasa tenang dan gembira",
+        "Menguatkan semangat kerjasama dalam kelas"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Hasad dengki ialah perasaan tidak senang melihat nikmat orang lain serta berharap nikmat itu hilang; ia ibarat api yang memakan kayu kering."
+    },
+    {
+      "id": "ADB-134",
+      "tahap": 2,
+      "soalan": "Apakah maksud perbuatan 'Namimah' (mengadu domba) yang diharamkan dalam Islam?",
+      "pilihan": [
+        "Menyampaikan pesanan baik daripada guru",
+        "Memindahkan cerita atau perkataan seseorang kepada pihak lain untuk melaga-lagakan mereka",
+        "Memberikan teguran secara berhemah",
+        "Menceritakan kisah para nabi kepada adik"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Namimah (batu api) ialah dosa besar yang memecahbelahkan persahabatan dan menimbulkan permusuhan dalam masyarakat."
+    },
+    {
+      "id": "ADB-135",
+      "tahap": 2,
+      "soalan": "Apakah perbezaan antara mengumpat (ghibah) dengan memfitnah?",
+      "pilihan": [
+        "Kedua-duanya dibolehkan jika sekadar bergurau",
+        "Mengumpat ialah pujian manakala fitnah ialah nasihat",
+        "Mengumpat menyebut keburukan yang benar di belakang seseorang, manakala fitnah menuduh perkara palsu yang tidak dilakukan",
+        "Fitnah berlaku ketika peperiksaan sahaja"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Kedua-dua mengumpat dan memfitnah ialah dosa besar yang menzalimi maruah orang lain, dan dosa fitnah lebih berat kerana mengandungi pendustaan."
+    },
+    {
+      "id": "ADB-136",
+      "tahap": 2,
+      "soalan": "Manakah antara berikut cara mengawal perasaan marah mengikut ajaran sunah Nabi Muhammad SAW?",
+      "pilihan": [
+        "Membaling barang di sekeliling supaya lega",
+        "Menjerit memarahi semua orang di dalam bilik",
+        "Membalas dengan kata-kata kesat",
+        "Membaca Ta'awwuz, berdiam diri, menukar posisi kepada duduk, dan mengambil wuduk"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Kemarahan datang daripada syaitan yang diciptakan daripada api; mengambil wuduk dengan air dapat menyejukkan emosi dan mengawal tindakan."
+    },
+    {
+      "id": "ADB-137",
+      "tahap": 2,
+      "soalan": "Berdasarkan hadis Rasulullah SAW, manakah antara berikut tanda-tanda orang munafik yang wajib dijauhi?",
+      "pilihan": [
+        "Apabila bercakap dia berdusta, apabila berjanji dia memungkiri, dan apabila diberi amanah dia khianat",
+        "Apabila bercakap dia lemah lembut, apabila berjanji dia menepati, dan apabila diuji dia bersabar",
+        "Apabila belajar dia bertanya, apabila makan dia berdoa, dan apabila bertemu dia memberi salam",
+        "Apabila bersalah dia meminta maaf dan memperbaiki kesilapan"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Menjauhi dusta, mungkir janji, dan pecah amanah membina keperibadian Mukmin yang dipercayai oleh Allah SWT dan manusia."
+    },
+    {
+      "id": "ADB-138",
+      "tahap": 2,
+      "soalan": "Mengapakah Al-Quran menyifatkan orang yang suka membazir sebagai saudara syaitan?",
+      "pilihan": [
+        "Kerana mereka suka berkongsi rezeki dengan fakir miskin",
+        "Kerana mereka menggunakan nikmat Allah secara melampau dan tidak mensyukuri rezeki",
+        "Kerana mereka berjimat cermat dalam perbelanjaan",
+        "Kerana mereka menabung wang saku di bank"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Surah Al-Isra' ayat 27 menegaskan bahawa golongan pemboros ialah saudara syaitan; Islam menggalakkan kesederhanaan dalam makanan, air, dan harta."
+    },
+    {
+      "id": "ADB-139",
+      "tahap": 2,
+      "soalan": "Apakah maksud sifat 'Bakhil' yang perlu dielakkan oleh setiap Muslim?",
+      "pilihan": [
+        "Berjimat daripada membeli barang yang membazir",
+        "Menyimpan wang untuk membantu keluarga",
+        "Kedekut dan enggan menunaikan hak atau membantu orang susah walaupun berkemampuan",
+        "Memilih makanan yang halal dan berkhasiat"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Berjimat cermat ialah sifat terpuji, tetapi bakhil (kedekut) ialah sifat tercela kerana enggan bersedekah atau berkongsi rezeki dengan mereka yang memerlukan."
+    },
+    {
+      "id": "ADB-140",
+      "tahap": 2,
+      "soalan": "Apakah akibat jika seseorang gemar bersangka buruk (su'uzon) terhadap rakan-rakannya?",
+      "pilihan": [
+        "Persahabatan menjadi semakin kukuh dan mesra",
+        "Hati menjadi semakin tenang dan ceria",
+        "Disukai oleh semua guru dan murid",
+        "Menimbulkan prasangka, permusuhan, dan merosakkan ikatan persaudaraan"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Allah SWT dalam Surah Al-Hujurat ayat 12 memerintahkan kita menjauhi kebanyakan sangkaan buruk kerana sebahagian sangkaan itu ialah dosa."
+    },
+    {
+      "id": "ADB-141",
+      "tahap": 2,
+      "soalan": "Apakah adab yang wajib diamalkan oleh seorang peniaga ketika menimbang atau menyukat barangan jualan?",
+      "pilihan": [
+        "Menyempurnakan sukatan dan timbangan dengan jujur serta tepat",
+        "Mengurangkan sedikit timbangan apabila pembeli leka",
+        "Meletakkan barang berat tersembunyi di bawah alat penimbang",
+        "Menukar harga secara tiba-tiba tanpa memberitahu pembeli"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Menipu dalam sukatan dan timbangan diharamkan dalam Islam serta menghilangkan keberkatan rezeki perniagaan."
+    },
+    {
+      "id": "ADB-142",
+      "tahap": 2,
+      "soalan": "Apakah yang patut dilakukan oleh seorang penjual jika terdapat sedikit kerosakan pada barang yang hendak dijual?",
+      "pilihan": [
+        "Menyorokkan kerosakan itu supaya pembeli tidak sedar",
+        "Berterus terang memberitahu pembeli tentang keadaan sebenar barang tersebut",
+        "Menjualnya dengan harga lebih mahal daripada barang baharu",
+        "Menyalahkan pembeli selepas urusan selesai"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Peniaga yang jujur dan berterus terang dijanjikan keberkatan dalam jual beli serta kedudukan mulia di sisi Allah SWT."
+    },
+    {
+      "id": "ADB-143",
+      "tahap": 2,
+      "soalan": "Bagaimanakah adab pembeli yang baik ketika berurusan di kedai atau pasar?",
+      "pilihan": [
+        "Menyelerakkan barang di rak dan tidak menyusunnya semula",
+        "Memarahi penjual dengan perkataan kasar",
+        "Berlemah lembut ketika bertanya, beratur membayar, dan menjaga barangan yang dilihat",
+        "Mengambil makanan di kedai tanpa membayar"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Rasulullah SAW mendoakan rahmat Allah kepada orang yang bertolak ansur serta berlemah lembut ketika menjual dan membeli."
+    },
+    {
+      "id": "ADB-144",
+      "tahap": 2,
+      "gambar": "adab_jaga_alam",
+      "soalan": "Berdasarkan rajah kelestarian alam di atas, apakah peranan manusia yang diamanahkan oleh Allah SWT terhadap bumi?",
+      "pilihan": [
+        "Meneroka hutan sesuka hati tanpa menanam semula",
+        "Membuang sisa toksik ke dalam sungai",
+        "Memburu haiwan yang hampir pupus untuk hiburan",
+        "Menjadi khalifah yang memakmurkan dan memelihara keseimbangan alam sekitar"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Sebagai khalifah di muka bumi, manusia bertanggungjawab memelihara sungai, hutan, udara, dan hidupan daripada sebarang kerosakan."
+    },
+    {
+      "id": "ADB-145",
+      "tahap": 2,
+      "soalan": "Apakah amalan harian di sekolah dan di rumah yang menunjukkan sikap menjimatkan sumber tenaga?",
+      "pilihan": [
+        "Mematikan suis lampu dan kipas setiap kali meninggalkan bilik yang kosong",
+        "Membiarkan pendingin hawa terpasang walaupun tingkap terbuka luas",
+        "Menyalakan semua lampu rumah pada waktu tengah hari",
+        "Membiarkan televisyen terpasang tanpa penonton"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Menjimatkan elektrik dan air mengelakkan pembaziran, mengurangkan kos keluarga, serta membantu memelihara sumber alam."
+    },
+    {
+      "id": "ADB-146",
+      "tahap": 2,
+      "gambar": "adab_digital_siber",
+      "soalan": "Perhatikan simbol kanta pembesar bertanda semak pada rajah di atas. Apakah maksud konsep 'Tabayyun' ketika menerima berita melalui telefon?",
+      "pilihan": [
+        "Terus menyebarkan berita kepada semua kumpulan sembang supaya menjadi orang pertama",
+        "Menyelidik dan memastikan kesahihan sesuatu maklumat terlebih dahulu sebelum berkongsi",
+        "Menambah cerita sendiri supaya berita kelihatan lebih menarik",
+        "Mempercayai setiap mesej tular tanpa memeriksa sumbernya"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Prinsip Tabayyun (Surah Al-Hujurat ayat 6) mewajibkan kita menyemak kebenaran berita supaya tidak terjebak menyebarkan fitnah atau berita palsu."
+    },
+    {
+      "id": "ADB-147",
+      "tahap": 2,
+      "gambar": "adab_digital_siber",
+      "soalan": "Lihat simbol perisai keselamatan pada rajah komunikasi digital di atas. Bagaimanakah cara kita mengamalkan adab sopan di ruangan komen media sosial?",
+      "pilihan": [
+        "Mengejek rupa paras orang lain menggunakan akaun palsu",
+        "Menulis kata-kata kesat apabila tidak bersetuju dengan pandangan orang",
+        "Menggunakan bahasa yang sopan, berhemah, dan menjauhi perbuatan buli siber",
+        "Menyebarkan gambar memalukan rakan untuk hiburan"
+      ],
+      "jawapan_index": 2,
+      "nota_ilmu": "Setiap tulisan yang ditaip di media sosial dicatat oleh malaikat dan dipertanggungjawabkan; jauhilah buli siber serta kata-kata menyakitkan."
+    },
+    {
+      "id": "ADB-148",
+      "tahap": 2,
+      "gambar": "adab_digital_siber",
+      "soalan": "Bagaimanakah adab mengurus masa penggunaan telefon pintar atau tablet seperti dalam rajah di atas bagi seorang murid?",
+      "pilihan": [
+        "Bermain permainan video hingga lewat malam sehingga terlepas solat Subuh",
+        "Menggunakan telefon ketika guru sedang mengajar tanpa kebenaran",
+        "Mengabaikan panggilan ibu bapa kerana leka menonton video",
+        "Menggunakannya untuk tujuan bermanfaat mengikut had masa tanpa melalaikan solat dan pelajaran"
+      ],
+      "jawapan_index": 3,
+      "nota_ilmu": "Teknologi ialah alat yang bermanfaat jika digunakan dengan berdisiplin serta tidak melalaikan kewajipan terhadap Allah SWT dan pelajaran."
+    },
+    {
+      "id": "ADB-149",
+      "tahap": 2,
+      "soalan": "Apakah adab menjaga privasi apabila ingin memuat naik gambar yang melibatkan rakan atau ahli keluarga di internet?",
+      "pilihan": [
+        "Meminta izin mereka terlebih dahulu dan memastikan gambar itu sopan serta menutup aurat",
+        "Memuat naik gambar tanpa pengetahuan mereka supaya menjadi kejutan",
+        "Memilih gambar yang mengaibkan rakan untuk bahan ketawa",
+        "Mendedahkan alamat rumah dan maklumat peribadi keluarga kepada orang asing"
+      ],
+      "jawapan_index": 0,
+      "nota_ilmu": "Menjaga aib, aurat, dan keselamatan maklumat peribadi di alam maya ialah sebahagian daripada amanah serta adab Islam."
+    },
+    {
+      "id": "ADB-150",
+      "tahap": 2,
+      "soalan": "Apakah tindakan yang betul apabila kita terjumpa kandungan atau pautan yang tidak sopan secara tidak sengaja ketika melayari internet?",
+      "pilihan": [
+        "Menyimpannya dan berkongsi dengan rakan sekelas",
+        "Segera menutup paparan tersebut, beristighfar, dan memaklumkan kepada ibu bapa atau guru",
+        "Terus menontonnya secara sembunyi",
+        "Mengklik lebih banyak pautan mencurigakan"
+      ],
+      "jawapan_index": 1,
+      "nota_ilmu": "Menjaga pandangan dan kebersihan hati daripada kandungan buruk di internet melatih sifat muraqabah, iaitu sedar bahawa Allah SWT sentiasa melihat kita."
     }
   ]
 }
