@@ -178,8 +178,9 @@ class QuestionImageRepository(context: Context) {
     }
 
     /**
-     * Memuat naik gambar daripada URI telefon (WebP/JPG/PNG), mengecilkan lebar maksimum ke 720px,
-     * membetulkan orientasi EXIF, dan menyimpan sebagai fail WebP termampat di dev_images/.
+     * Memuat naik gambar daripada URI telefon (WebP/JPG/PNG), menyalin sekali ke cache sementara,
+     * mengecilkan lebar maksimum ke 720px, membetulkan orientasi EXIF, dan menyimpan sebagai fail
+     * WebP termampat di dev_images/.
      */
     fun saveDevDraftFromUri(
         uri: Uri,
@@ -191,12 +192,30 @@ class QuestionImageRepository(context: Context) {
         if (safeKey.isEmpty()) {
             return Result.failure(IllegalArgumentException("Kunci gambar tidak sah."))
         }
-        return try {
-            val bounds = BitmapFactory.Options().apply { inJustDecodeBounds = true }
-            appContext.contentResolver.openInputStream(uri)?.use { input ->
-                BitmapFactory.decodeStream(input, null, bounds)
-            } ?: return Result.failure(IllegalArgumentException("Gagal membuka fail gambar yang dipilih."))
 
+        val tempSrc = File(
+            appContext.cacheDir,
+            "upload_src_${safeKey}_${System.currentTimeMillis()}.tmp"
+        )
+
+        return try {
+            // Salin URI sekali sahaja ke fail sementara supaya serasi dengan semua penyedia fail Android
+            val inputStream = appContext.contentResolver.openInputStream(uri)
+                ?: return Result.failure(IllegalArgumentException("Gagal membuka fail gambar yang dipilih."))
+
+            inputStream.use { input ->
+                FileOutputStream(tempSrc).use { output ->
+                    input.copyTo(output)
+                }
+            }
+
+            if (!tempSrc.exists() || tempSrc.length() == 0L) {
+                return Result.failure(IllegalArgumentException("Fail gambar yang dipilih kosong atau tidak dapat dibaca."))
+            }
+
+            // Baca dimensi imej tanpa memuatkan piksel penuh ke RAM (decodeFile memang memulangkan null di sini)
+            val bounds = BitmapFactory.Options().apply { inJustDecodeBounds = true }
+            BitmapFactory.decodeFile(tempSrc.absolutePath, bounds)
             if (bounds.outWidth <= 0 || bounds.outHeight <= 0) {
                 return Result.failure(IllegalArgumentException("Fail yang dipilih bukan gambar yang sah."))
             }
@@ -207,11 +226,10 @@ class QuestionImageRepository(context: Context) {
                 inPreferredConfig = Bitmap.Config.ARGB_8888
             }
 
-            val rawBitmap = appContext.contentResolver.openInputStream(uri)?.use { input ->
-                BitmapFactory.decodeStream(input, null, decodeOpts)
-            } ?: return Result.failure(IllegalArgumentException("Gagal menyahkod fail gambar."))
+            val rawBitmap = BitmapFactory.decodeFile(tempSrc.absolutePath, decodeOpts)
+                ?: return Result.failure(IllegalArgumentException("Gagal menyahkod fail gambar."))
 
-            val rotationDegrees = readExifRotationDegrees(uri)
+            val rotationDegrees = readExifRotationDegrees(tempSrc)
             val orientedBitmap = if (rotationDegrees != 0f) {
                 val matrix = Matrix().apply { postRotate(rotationDegrees) }
                 val rotated = Bitmap.createBitmap(
@@ -242,10 +260,10 @@ class QuestionImageRepository(context: Context) {
 
             devImagesDir.mkdirs()
             val target = File(devImagesDir, "$safeKey.webp")
-            val tempFile = File(devImagesDir, "$safeKey.webp.tmp")
+            val tempOut = File(devImagesDir, "$safeKey.webp.tmp")
 
             val compressed = try {
-                FileOutputStream(tempFile).use { out ->
+                FileOutputStream(tempOut).use { out ->
                     val format = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.R) {
                         Bitmap.CompressFormat.WEBP_LOSSY
                     } else {
@@ -258,16 +276,20 @@ class QuestionImageRepository(context: Context) {
                 finalBitmap.recycle()
             }
 
-            if (!compressed || !tempFile.exists() || tempFile.length() == 0L) {
-                tempFile.delete()
+            if (!compressed || !tempOut.exists() || tempOut.length() == 0L) {
+                tempOut.delete()
                 return Result.failure(IllegalStateException("Gagal menukar gambar ke format WebP."))
             }
 
-            replaceFileAtomically(tempFile, target)
+            replaceFileAtomically(tempOut, target)
             bumpRevision()
             Result.success(target)
         } catch (e: Exception) {
             Result.failure(Exception("Gagal memproses gambar: ${e.message ?: "Ralat tidak diketahui"}"))
+        } finally {
+            if (tempSrc.exists()) {
+                tempSrc.delete()
+            }
         }
     }
 
@@ -353,17 +375,15 @@ class QuestionImageRepository(context: Context) {
         return digest.joinToString("") { "%02x".format(it) }
     }
 
-    private fun readExifRotationDegrees(uri: Uri): Float {
+    private fun readExifRotationDegrees(sourceFile: File): Float {
         return try {
-            appContext.contentResolver.openInputStream(uri)?.use { input ->
-                val exif = ExifInterface(input)
-                when (exif.getAttributeInt(ExifInterface.TAG_ORIENTATION, ExifInterface.ORIENTATION_NORMAL)) {
-                    ExifInterface.ORIENTATION_ROTATE_90 -> 90f
-                    ExifInterface.ORIENTATION_ROTATE_180 -> 180f
-                    ExifInterface.ORIENTATION_ROTATE_270 -> 270f
-                    else -> 0f
-                }
-            } ?: 0f
+            val exif = ExifInterface(sourceFile.absolutePath)
+            when (exif.getAttributeInt(ExifInterface.TAG_ORIENTATION, ExifInterface.ORIENTATION_NORMAL)) {
+                ExifInterface.ORIENTATION_ROTATE_90 -> 90f
+                ExifInterface.ORIENTATION_ROTATE_180 -> 180f
+                ExifInterface.ORIENTATION_ROTATE_270 -> 270f
+                else -> 0f
+            }
         } catch (_: Exception) {
             0f
         }
