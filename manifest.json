@@ -284,6 +284,12 @@
       "version": 1,
       "size": 52378,
       "sha256": "26fc9982b22606e5212372c5ec4213a7706aae0a9c97672dc37403627ff32dd4"
+    },
+    "sains_bentuk_muka_bumi": {
+      "file": "gambar/sains_bentuk_muka_bumi.webp",
+      "version": 1,
+      "size": 73830,
+      "sha256": "a6ad69ee436df6d1016e362b7b71dbf7875750c3cad8a646957f3fb1f36f070d"
     }
   },
   "vectors": {}
