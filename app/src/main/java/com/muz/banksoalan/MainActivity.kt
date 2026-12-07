@@ -36,6 +36,7 @@ import com.muz.banksoalan.data.ApkDownloadStatus
 import com.muz.banksoalan.data.ApkUpdateInfo
 import com.muz.banksoalan.data.DevSecurityManager
 import com.muz.banksoalan.data.ProfileRepository
+import com.muz.banksoalan.data.QuestionImageRepository
 import com.muz.banksoalan.data.QuestionRepository
 import com.muz.banksoalan.data.UpdateManager
 import com.muz.banksoalan.model.CategoryCatalog
@@ -49,15 +50,16 @@ import com.muz.banksoalan.ui.screens.QuizPlayScreen
 import com.muz.banksoalan.ui.screens.QuizSetupScreen
 import com.muz.banksoalan.ui.screens.SettingsScreen
 import com.muz.banksoalan.ui.screens.SubCategoryScreen
+import com.muz.banksoalan.ui.screens.VectorGalleryScreen
 import com.muz.banksoalan.ui.theme.BankSoalanTheme
 import kotlinx.coroutines.delay
 import java.io.File
-import com.muz.banksoalan.ui.screens.VectorGalleryScreen
 
 class MainActivity : ComponentActivity() {
     private lateinit var soundEngine: SoundEngine
     private lateinit var profileRepository: ProfileRepository
     private lateinit var questionRepository: QuestionRepository
+    private lateinit var questionImageRepository: QuestionImageRepository
     private lateinit var updateManager: UpdateManager
     private lateinit var devSecurityManager: DevSecurityManager
 
@@ -90,7 +92,8 @@ class MainActivity : ComponentActivity() {
         soundEngine = SoundEngine(this)
         profileRepository = ProfileRepository(this)
         questionRepository = QuestionRepository(this)
-        updateManager = UpdateManager(this, questionRepository)
+        questionImageRepository = QuestionImageRepository(this)
+        updateManager = UpdateManager(this, questionRepository, questionImageRepository)
         devSecurityManager = DevSecurityManager(this)
 
         apkDownloadProgressState.value = updateManager.syncCurrentDownloadState()
@@ -108,6 +111,7 @@ class MainActivity : ComponentActivity() {
                     soundEngine = soundEngine,
                     profileRepository = profileRepository,
                     questionRepository = questionRepository,
+                    questionImageRepository = questionImageRepository,
                     updateManager = updateManager,
                     devSecurityManager = devSecurityManager,
                     apkDownloadProgress = apkDownloadProgressState.value,
@@ -172,6 +176,7 @@ fun BankSoalanApp(
     soundEngine: SoundEngine,
     profileRepository: ProfileRepository,
     questionRepository: QuestionRepository,
+    questionImageRepository: QuestionImageRepository,
     updateManager: UpdateManager,
     devSecurityManager: DevSecurityManager,
     apkDownloadProgress: ApkDownloadProgress,
@@ -261,6 +266,7 @@ fun BankSoalanApp(
                                 activeProfile = activeProfile,
                                 questions = activeSessionQuestions,
                                 config = cfg,
+                                questionImageRepository = questionImageRepository,
                                 onQuestionAnswered = { qId ->
                                     questionRepository.markQuestionAnswered(activeProfile.id, sub.id, qId)
                                 },
@@ -390,40 +396,40 @@ fun BankSoalanApp(
                     }
                 }
             } else {
-                    if (showVectorGallery) {
-                        VectorGalleryScreen(
-                            onNavigateBack = { 
-                                soundEngine.playClick()
-                                showVectorGallery = false 
-                            }
-                        )
-                    } else {
-                        SettingsScreen(
-                            bgmEnabled = bgmEnabled,
-                            sfxEnabled = sfxEnabled,
-                            onToggleBgm = { enabled ->
-                                bgmEnabled = enabled
-                                soundEngine.bgmEnabled = enabled
-                            },
-                            onToggleSfx = { enabled ->
-                                sfxEnabled = enabled
-                                soundEngine.sfxEnabled = enabled
-                                if (enabled) soundEngine.playClick()
-                            },
-                            updateManager = updateManager,
-                            questionRepository = questionRepository,
-                            devSecurityManager = devSecurityManager,
-                            apkDownloadProgress = apkDownloadProgress,
-                            onStartApkDownload = onStartApkDownload,
-                            onInstallApk = onInstallApk,
-                            onPlayClick = { soundEngine.playClick() },
-                            onOpenVectorGallery = { 
-                                soundEngine.playClick()
-                                showVectorGallery = true 
-                            }
-                        )
-                    }
+                if (showVectorGallery) {
+                    VectorGalleryScreen(
+                        onNavigateBack = {
+                            soundEngine.playClick()
+                            showVectorGallery = false
+                        }
+                    )
+                } else {
+                    SettingsScreen(
+                        bgmEnabled = bgmEnabled,
+                        sfxEnabled = sfxEnabled,
+                        onToggleBgm = { enabled ->
+                            bgmEnabled = enabled
+                            soundEngine.bgmEnabled = enabled
+                        },
+                        onToggleSfx = { enabled ->
+                            sfxEnabled = enabled
+                            soundEngine.sfxEnabled = enabled
+                            if (enabled) soundEngine.playClick()
+                        },
+                        updateManager = updateManager,
+                        questionRepository = questionRepository,
+                        devSecurityManager = devSecurityManager,
+                        apkDownloadProgress = apkDownloadProgress,
+                        onStartApkDownload = onStartApkDownload,
+                        onInstallApk = onInstallApk,
+                        onPlayClick = { soundEngine.playClick() },
+                        onOpenVectorGallery = {
+                            soundEngine.playClick()
+                            showVectorGallery = true
+                        }
+                    )
                 }
+            }
         }
     }
 }

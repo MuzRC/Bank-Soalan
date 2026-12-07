@@ -8,7 +8,6 @@ import androidx.compose.animation.core.tween
 import androidx.compose.animation.fadeIn
 import androidx.compose.animation.slideInVertically
 import androidx.compose.foundation.Canvas
-import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
@@ -60,18 +59,18 @@ import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.layout.ContentScale
-import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.IntOffset
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import com.muz.banksoalan.data.QuestionImageRepository
 import com.muz.banksoalan.model.PlayerProfile
 import com.muz.banksoalan.model.QuizQuestion
 import com.muz.banksoalan.model.QuizSessionConfig
 import com.muz.banksoalan.model.QuizSessionSummary
 import com.muz.banksoalan.model.SubCategory
-import com.muz.banksoalan.ui.components.QuestionVectorArt
+import com.muz.banksoalan.ui.components.QuestionImageView
 import com.muz.banksoalan.ui.theme.MintGreen
 import com.muz.banksoalan.ui.theme.SkyBlue
 import com.muz.banksoalan.ui.theme.SoftPurple
@@ -97,6 +96,7 @@ fun QuizPlayScreen(
     activeProfile: PlayerProfile,
     questions: List<QuizQuestion>,
     config: QuizSessionConfig,
+    questionImageRepository: QuestionImageRepository,
     onQuestionAnswered: (questionId: String) -> Unit,
     onSessionFinished: (QuizSessionSummary) -> Unit,
     onPlayCorrect: () -> Unit,
@@ -165,8 +165,12 @@ fun QuizPlayScreen(
     }
 
     val currentQuestion = questions[currentIndex]
-    val vectorResId = remember(currentQuestion.gambar) {
-        QuestionVectorArt.resolve(currentQuestion.gambar)
+    val imageRevision = questionImageRepository.currentRevision()
+    val hasQuestionImage = remember(currentQuestion.gambar, imageRevision) {
+        questionImageRepository.hasAnyImage(currentQuestion.gambar)
+    }
+    val isRasterImage = remember(currentQuestion.gambar, imageRevision) {
+        questionImageRepository.hasRasterImage(currentQuestion.gambar)
     }
 
     LaunchedEffect(currentIndex, isAnswered, config.timerEnabled) {
@@ -327,7 +331,7 @@ fun QuizPlayScreen(
                     .padding(18.dp),
                 verticalArrangement = Arrangement.spacedBy(14.dp)
             ) {
-                // Kad Soalan (Kini menyokong gambar vektor pilihan)
+                // Kad Soalan (Menyokong gambar WebP OTA/Tempatan dan vektor asal)
                 Card(
                     modifier = Modifier.fillMaxWidth(),
                     shape = RoundedCornerShape(24.dp),
@@ -352,7 +356,7 @@ fun QuizPlayScreen(
                             )
                         }
 
-                        if (vectorResId != null) {
+                        if (hasQuestionImage) {
                             Spacer(modifier = Modifier.height(14.dp))
                             Box(
                                 modifier = Modifier
@@ -360,16 +364,22 @@ fun QuizPlayScreen(
                                     .clip(RoundedCornerShape(18.dp))
                                     .background(Color(0xFFF9F7F1))
                                     .border(1.5.dp, Color(0xFFE8E2D5), RoundedCornerShape(18.dp))
-                                    .padding(vertical = 14.dp, horizontal = 12.dp),
+                                    .padding(
+                                        vertical = if (isRasterImage) 6.dp else 14.dp,
+                                        horizontal = if (isRasterImage) 6.dp else 12.dp
+                                    ),
                                 contentAlignment = Alignment.Center
                             ) {
-                                Image(
-                                    painter = painterResource(id = vectorResId),
+                                QuestionImageView(
+                                    imageKey = currentQuestion.gambar,
+                                    imageRepository = questionImageRepository,
                                     contentDescription = "Rajah Soalan",
                                     modifier = Modifier
                                         .fillMaxWidth()
-                                        .height(126.dp),
-                                    contentScale = ContentScale.Fit
+                                        .height(if (isRasterImage) 172.dp else 126.dp)
+                                        .clip(RoundedCornerShape(12.dp)),
+                                    contentScale = ContentScale.Fit,
+                                    refreshToken = imageRevision
                                 )
                             }
                         }

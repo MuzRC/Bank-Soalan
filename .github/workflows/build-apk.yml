@@ -201,6 +201,17 @@ jobs:
             exit 1
           fi
 
+      - name: 6a. Salin Gambar WebP OTA ke Assets APK
+        run: |
+          if [ -d "bank_soalan/gambar" ]; then
+            mkdir -p app/src/main/assets/gambar_soalan
+            find bank_soalan/gambar -maxdepth 1 -type f -name "*.webp" -exec cp -f {} app/src/main/assets/gambar_soalan/ \;
+            IMG_COUNT=$(find app/src/main/assets/gambar_soalan -maxdepth 1 -type f -name "*.webp" | wc -l)
+            echo "Disalin $IMG_COUNT gambar WebP ke app/src/main/assets/gambar_soalan."
+          else
+            echo "Folder bank_soalan/gambar belum wujud, langkau salinan gambar WebP."
+          fi
+
       - name: 7. Compile Release APK
         run: ./gradlew assembleRelease --no-daemon --stacktrace
 

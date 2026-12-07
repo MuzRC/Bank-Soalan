@@ -38,6 +38,7 @@ data class LastUpdateRecord(
     val lastCheckedAt: String = "",
     val totalManifestFiles: Int = 0,
     val totalManifestQuestions: Int = 0,
+    val totalManifestImages: Int = 0,
     val manifestUpdatedAt: String = "",
     val lastSyncedAt: String = "",
     val lastSyncedSubTopics: List<String> = emptyList()
@@ -52,6 +53,8 @@ data class UpdateCheckResult(
     val syncedQuestionFiles: Int,
     val syncedSubTopics: List<String>,
     val totalManifestFiles: Int,
+    val syncedImageFiles: Int = 0,
+    val totalManifestImages: Int = 0,
     val summaryMessage: String,
     val lastUpdateRecord: LastUpdateRecord
 )
@@ -76,7 +79,8 @@ data class ApkDownloadProgress(
 
 class UpdateManager(
     context: Context,
-    private val questionRepository: QuestionRepository
+    private val questionRepository: QuestionRepository,
+    private val questionImageRepository: QuestionImageRepository
 ) {
     private val appContext = context.applicationContext
     private val prefs = appContext.getSharedPreferences(PREFS_UPDATE, Context.MODE_PRIVATE)
@@ -102,6 +106,7 @@ class UpdateManager(
             lastCheckedAt = prefs.getString(KEY_LAST_CHECKED_AT, "") ?: "",
             totalManifestFiles = prefs.getInt(KEY_LAST_TOTAL_MANIFEST_FILES, 0),
             totalManifestQuestions = prefs.getInt(KEY_LAST_TOTAL_MANIFEST_QUESTIONS, 0),
+            totalManifestImages = prefs.getInt(KEY_LAST_TOTAL_MANIFEST_IMAGES, 0),
             manifestUpdatedAt = prefs.getString(KEY_LAST_MANIFEST_UPDATED_AT, "") ?: "",
             lastSyncedAt = prefs.getString(KEY_LAST_SYNCED_AT, "") ?: "",
             lastSyncedSubTopics = syncedList
@@ -119,6 +124,7 @@ class UpdateManager(
             .putString(KEY_LAST_CHECKED_AT, record.lastCheckedAt)
             .putInt(KEY_LAST_TOTAL_MANIFEST_FILES, record.totalManifestFiles)
             .putInt(KEY_LAST_TOTAL_MANIFEST_QUESTIONS, record.totalManifestQuestions)
+            .putInt(KEY_LAST_TOTAL_MANIFEST_IMAGES, record.totalManifestImages)
             .putString(KEY_LAST_MANIFEST_UPDATED_AT, record.manifestUpdatedAt)
             .putString(KEY_LAST_SYNCED_AT, record.lastSyncedAt)
             .putString(KEY_LAST_SYNCED_TOPICS_JSON, arr.toString())
@@ -142,10 +148,12 @@ class UpdateManager(
             val previousRecord = loadLastUpdateRecord()
             val nowFormatted = formatCurrentLocalTimestamp()
 
-            // 1. Semak OTA Bank Soalan (manifest.json)
+            // 1. Semak OTA Bank Soalan & Gambar (manifest.json)
             var syncedCount = 0
+            var syncedImagesCount = 0
             var totalManifestFiles = 0
             var totalManifestQuestions = 0
+            var totalManifestImages = 0
             var manifestUpdatedAt = previousRecord.manifestUpdatedAt
             val newlySyncedTopics = mutableListOf<String>()
 
@@ -156,6 +164,8 @@ class UpdateManager(
                 if (rawManifestDate.isNotBlank()) {
                     manifestUpdatedAt = formatRemoteTimestamp(rawManifestDate)
                 }
+
+                // 1a. Segerak fail JSON bank soalan
                 val filesObj = manifestObj.optJSONObject("files")
                 if (filesObj != null) {
                     val keys = filesObj.keys()
@@ -186,6 +196,78 @@ class UpdateManager(
                                 syncedCount += 1
                                 newlySyncedTopics.add(resolveSubTopicDisplayName(relPath))
                             }
+                        }
+                    }
+                }
+
+                // 1b. Segerak gambar WebP OTA daripada bahagian "images"
+                val imagesObj = manifestObj.optJSONObject("images")
+                if (imagesObj != null) {
+                    val remoteImageKeys = mutableSetOf<String>()
+                    val imgKeys = imagesObj.keys()
+                    while (imgKeys.hasNext()) {
+                        val imageKey = imgKeys.next().trim()
+                        if (imageKey.isEmpty()) continue
+                        remoteImageKeys.add(imageKey)
+                        totalManifestImages += 1
+
+                        val entry = imagesObj.getJSONObject(imageKey)
+                        val relFile = entry.optString("file", "gambar/$imageKey.webp").trim().removePrefix("/")
+                        val remoteVersion = entry.optInt("version", 1)
+                        val remoteSha = entry.optString("sha256", "").trim().lowercase(Locale.US)
+
+                        val localVersion = prefs.getInt("imgver_$imageKey", 0)
+                        val localSha = (prefs.getString("imgsha_$imageKey", "") ?: "").lowercase(Locale.US)
+                        val effectiveSha = questionImageRepository.getEffectiveOfficialSha256(imageKey)
+
+                        val alreadyMatchesOfficial = remoteSha.isNotEmpty() &&
+                            effectiveSha != null &&
+                            effectiveSha == remoteSha
+
+                        val needsImageDownload = if (alreadyMatchesOfficial) {
+                            if (localVersion != remoteVersion || localSha != remoteSha) {
+                                prefs.edit()
+                                    .putInt("imgver_$imageKey", remoteVersion)
+                                    .putString("imgsha_$imageKey", remoteSha)
+                                    .apply()
+                            }
+                            false
+                        } else {
+                            remoteVersion > localVersion ||
+                                (remoteSha.isNotEmpty() && remoteSha != localSha) ||
+                                !questionImageRepository.hasOtaImage(imageKey)
+                        }
+
+                        if (needsImageDownload) {
+                            try {
+                                val imageBytes = fetchUrlBytes("$BANK_SOALAN_RAW_BASE/$relFile")
+                                val downloadedSha = questionImageRepository.computeSha256Hex(imageBytes)
+                                val shaMatches = remoteSha.isEmpty() || downloadedSha == remoteSha
+                                if (shaMatches) {
+                                    val savedImg = questionImageRepository.saveOtaImageBytes(imageKey, imageBytes)
+                                    if (savedImg.isSuccess) {
+                                        prefs.edit()
+                                            .putInt("imgver_$imageKey", remoteVersion)
+                                            .putString("imgsha_$imageKey", remoteSha.ifEmpty { downloadedSha })
+                                            .apply()
+                                        syncedImagesCount += 1
+                                    }
+                                }
+                            } catch (_: Exception) {
+                                // Teruskan gambar lain walaupun satu gambar gagal dimuat turun sementara
+                            }
+                        }
+                    }
+
+                    // Bersihkan gambar OTA lama yang sudah dikeluarkan daripada manifest rasmi
+                    val existingOtaKeys = questionImageRepository.getOtaImageKeys()
+                    for (oldKey in existingOtaKeys) {
+                        if (oldKey !in remoteImageKeys) {
+                            questionImageRepository.deleteOtaImage(oldKey)
+                            prefs.edit()
+                                .remove("imgver_$oldKey")
+                                .remove("imgsha_$oldKey")
+                                .apply()
                         }
                     }
                 }
@@ -227,7 +309,7 @@ class UpdateManager(
             } else {
                 previousRecord.lastSyncedSubTopics
             }
-            val finalSyncedAt = if (newlySyncedTopics.isNotEmpty()) {
+            val finalSyncedAt = if (newlySyncedTopics.isNotEmpty() || syncedImagesCount > 0) {
                 nowFormatted
             } else {
                 previousRecord.lastSyncedAt
@@ -241,6 +323,7 @@ class UpdateManager(
                 lastCheckedAt = nowFormatted,
                 totalManifestFiles = if (totalManifestFiles > 0) totalManifestFiles else previousRecord.totalManifestFiles,
                 totalManifestQuestions = if (totalManifestQuestions > 0) totalManifestQuestions else previousRecord.totalManifestQuestions,
+                totalManifestImages = totalManifestImages,
                 manifestUpdatedAt = manifestUpdatedAt,
                 lastSyncedAt = finalSyncedAt,
                 lastSyncedSubTopics = finalSyncedTopics
@@ -253,10 +336,15 @@ class UpdateManager(
                 } else {
                     append("Aplikasi sudah versi terkini (v${BuildConfig.VERSION_NAME}). ")
                 }
-                if (syncedCount > 0) {
-                    append("$syncedCount fail bank soalan baharu berjaya disegerakkan.")
-                } else {
-                    append("Semua bank soalan juga sudah terkini.")
+                when {
+                    syncedCount > 0 && syncedImagesCount > 0 ->
+                        append("$syncedCount fail bank soalan dan $syncedImagesCount gambar baharu berjaya disegerakkan.")
+                    syncedCount > 0 ->
+                        append("$syncedCount fail bank soalan baharu berjaya disegerakkan.")
+                    syncedImagesCount > 0 ->
+                        append("$syncedImagesCount gambar soalan baharu berjaya disegerakkan.")
+                    else ->
+                        append("Semua bank soalan dan gambar juga sudah terkini.")
                 }
             }
 
@@ -267,6 +355,8 @@ class UpdateManager(
                     syncedQuestionFiles = syncedCount,
                     syncedSubTopics = newlySyncedTopics.sorted(),
                     totalManifestFiles = totalManifestFiles,
+                    syncedImageFiles = syncedImagesCount,
+                    totalManifestImages = totalManifestImages,
                     summaryMessage = summary,
                     lastUpdateRecord = updatedRecord
                 )
@@ -517,6 +607,25 @@ class UpdateManager(
         }
     }
 
+    private fun fetchUrlBytes(urlStr: String): ByteArray {
+        val conn = (URL(urlStr).openConnection() as HttpURLConnection).apply {
+            connectTimeout = 15000
+            readTimeout = 20000
+            requestMethod = "GET"
+            setRequestProperty("Cache-Control", "no-cache")
+            setRequestProperty("User-Agent", "BankSoalan-Android/${BuildConfig.VERSION_NAME}")
+        }
+        try {
+            val code = conn.responseCode
+            if (code !in 200..299) {
+                throw IllegalStateException("HTTP $code")
+            }
+            return conn.inputStream.use { it.readBytes() }
+        } finally {
+            conn.disconnect()
+        }
+    }
+
     private fun formatCurrentLocalTimestamp(): String {
         val fmt = SimpleDateFormat("dd/MM/yyyy, HH:mm", Locale.US)
         return fmt.format(Date())
@@ -565,6 +674,7 @@ class UpdateManager(
         private const val KEY_LAST_CHECKED_AT = "last_checked_at"
         private const val KEY_LAST_TOTAL_MANIFEST_FILES = "last_total_manifest_files"
         private const val KEY_LAST_TOTAL_MANIFEST_QUESTIONS = "last_total_manifest_questions"
+        private const val KEY_LAST_TOTAL_MANIFEST_IMAGES = "last_total_manifest_images"
         private const val KEY_LAST_MANIFEST_UPDATED_AT = "last_manifest_updated_at"
         private const val KEY_LAST_SYNCED_AT = "last_synced_at"
         private const val KEY_LAST_SYNCED_TOPICS_JSON = "last_synced_topics_json"
