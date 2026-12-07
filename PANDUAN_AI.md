@@ -102,6 +102,13 @@ Syarat medan:
 
 ---
 
+### Sistem Gambar WebP OTA (`bank_soalan/gambar/`)
+- Untuk menggantikan mana-mana gambar vektor soalan dengan gambar WebP beresolusi tinggi tanpa membina semula APK, muat naik fail melalui **Dev Menu -> Pengurus Gambar Soalan** dalam aplikasi (atau letakkan fail terus di `bank_soalan/gambar/<kunci>.webp`).
+- Aplikasi memuatkan gambar mengikut 4 lapisan keutamaan: **Draf Tempatan** (`filesDir/dev_images/`) -> **WebP OTA** (`filesDir/ota_images/`) -> **Aset WebP Terbenam** (`assets/gambar_soalan/`) -> **Vektor XML Asal** (`R.drawable.q_<kunci>`).
+- Setiap kali fail dalam `bank_soalan/gambar/*.webp` dikemas kini (sama ada melalui butang **Hantar ke GitHub (OTA)** dalam aplikasi atau melalui Termux), workflow `update-manifest.yml` akan mengemas kini bahagian `"images"` dalam `manifest.json` secara automatik tanpa mencetuskan bina semula APK.
+
+---
+
 ## 5. Peta Folder & Status Bank Soalan (Dikemas Kini Automatik oleh GitHub Actions)
 
 <!-- AUTO_FOLDER_MAP_START -->

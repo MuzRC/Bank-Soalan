@@ -35,6 +35,7 @@ import com.muz.banksoalan.data.ApkDownloadProgress
 import com.muz.banksoalan.data.ApkDownloadStatus
 import com.muz.banksoalan.data.ApkUpdateInfo
 import com.muz.banksoalan.data.DevSecurityManager
+import com.muz.banksoalan.data.GitHubImagePublisher
 import com.muz.banksoalan.data.ProfileRepository
 import com.muz.banksoalan.data.QuestionImageRepository
 import com.muz.banksoalan.data.QuestionRepository
@@ -62,6 +63,7 @@ class MainActivity : ComponentActivity() {
     private lateinit var questionImageRepository: QuestionImageRepository
     private lateinit var updateManager: UpdateManager
     private lateinit var devSecurityManager: DevSecurityManager
+    private lateinit var gitHubImagePublisher: GitHubImagePublisher
 
     private val apkDownloadProgressState = mutableStateOf(ApkDownloadProgress())
 
@@ -95,6 +97,7 @@ class MainActivity : ComponentActivity() {
         questionImageRepository = QuestionImageRepository(this)
         updateManager = UpdateManager(this, questionRepository, questionImageRepository)
         devSecurityManager = DevSecurityManager(this)
+        gitHubImagePublisher = GitHubImagePublisher(this, questionImageRepository)
 
         apkDownloadProgressState.value = updateManager.syncCurrentDownloadState()
 
@@ -114,6 +117,7 @@ class MainActivity : ComponentActivity() {
                     questionImageRepository = questionImageRepository,
                     updateManager = updateManager,
                     devSecurityManager = devSecurityManager,
+                    gitHubImagePublisher = gitHubImagePublisher,
                     apkDownloadProgress = apkDownloadProgressState.value,
                     onRefreshDownloadProgress = {
                         apkDownloadProgressState.value = updateManager.syncCurrentDownloadState()
@@ -179,6 +183,7 @@ fun BankSoalanApp(
     questionImageRepository: QuestionImageRepository,
     updateManager: UpdateManager,
     devSecurityManager: DevSecurityManager,
+    gitHubImagePublisher: GitHubImagePublisher,
     apkDownloadProgress: ApkDownloadProgress,
     onRefreshDownloadProgress: () -> Unit,
     onStartApkDownload: (ApkUpdateInfo) -> Unit,
@@ -400,6 +405,8 @@ fun BankSoalanApp(
                     VectorGalleryScreen(
                         questionRepository = questionRepository,
                         questionImageRepository = questionImageRepository,
+                        devSecurityManager = devSecurityManager,
+                        gitHubImagePublisher = gitHubImagePublisher,
                         onPlayClick = { soundEngine.playClick() },
                         onNavigateBack = {
                             soundEngine.playClick()
@@ -423,6 +430,7 @@ fun BankSoalanApp(
                         questionRepository = questionRepository,
                         questionImageRepository = questionImageRepository,
                         devSecurityManager = devSecurityManager,
+                        gitHubImagePublisher = gitHubImagePublisher,
                         apkDownloadProgress = apkDownloadProgress,
                         onStartApkDownload = onStartApkDownload,
                         onInstallApk = onInstallApk,

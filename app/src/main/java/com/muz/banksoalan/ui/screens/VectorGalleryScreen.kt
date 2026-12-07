@@ -1,5 +1,8 @@
 package com.muz.banksoalan.ui.screens
 
+import android.content.ClipData
+import android.content.ClipboardManager
+import android.content.Context
 import android.widget.Toast
 import androidx.activity.compose.BackHandler
 import androidx.activity.compose.rememberLauncherForActivityResult
@@ -33,8 +36,11 @@ import androidx.compose.material.icons.rounded.CheckCircle
 import androidx.compose.material.icons.rounded.ChevronLeft
 import androidx.compose.material.icons.rounded.ChevronRight
 import androidx.compose.material.icons.rounded.Close
+import androidx.compose.material.icons.rounded.CloudUpload
+import androidx.compose.material.icons.rounded.ContentCopy
 import androidx.compose.material.icons.rounded.ExpandLess
 import androidx.compose.material.icons.rounded.ExpandMore
+import androidx.compose.material.icons.rounded.FolderZip
 import androidx.compose.material.icons.rounded.Image
 import androidx.compose.material.icons.rounded.Lightbulb
 import androidx.compose.material.icons.rounded.PhotoLibrary
@@ -42,6 +48,7 @@ import androidx.compose.material.icons.rounded.RestartAlt
 import androidx.compose.material.icons.rounded.Search
 import androidx.compose.material.icons.rounded.Upload
 import androidx.compose.material.icons.rounded.Visibility
+import androidx.compose.material.icons.rounded.Warning
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Button
 import androidx.compose.material3.ButtonDefaults
@@ -52,6 +59,7 @@ import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
+import androidx.compose.material3.LinearProgressIndicator
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.OutlinedTextField
@@ -79,7 +87,11 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import com.muz.banksoalan.data.DevSecurityManager
+import com.muz.banksoalan.data.GitHubImagePublisher
 import com.muz.banksoalan.data.ImageSourceType
+import com.muz.banksoalan.data.PublishProgressState
+import com.muz.banksoalan.data.PublishResultSummary
 import com.muz.banksoalan.data.QuestionImageRepository
 import com.muz.banksoalan.data.QuestionRepository
 import com.muz.banksoalan.data.UpdateManager
@@ -142,11 +154,11 @@ private val KNOWN_VECTOR_KEYS = listOf(
 fun VectorGalleryScreen(
     questionRepository: QuestionRepository,
     questionImageRepository: QuestionImageRepository,
+    devSecurityManager: DevSecurityManager,
+    gitHubImagePublisher: GitHubImagePublisher,
     onPlayClick: () -> Unit = {},
     onNavigateBack: () -> Unit
 ) {
-    BackHandler(onBack = onNavigateBack)
-
     val context = LocalContext.current
     val scope = rememberCoroutineScope()
 
@@ -161,6 +173,17 @@ fun VectorGalleryScreen(
     var busyImageKey by remember { mutableStateOf<String?>(null) }
     var previewGroup by remember { mutableStateOf<ManagedImageGroup?>(null) }
     var resetConfirmKey by remember { mutableStateOf<String?>(null) }
+
+    // Keadaan Hantar ke GitHub (OTA) & Eksport ZIP
+    var isPublishing by remember { mutableStateOf(false) }
+    var publishProgress by remember { mutableStateOf(PublishProgressState()) }
+    var showPublishConfirmDialog by remember { mutableStateOf(false) }
+    var showMissingTokenDialog by remember { mutableStateOf(false) }
+    var publishResultSummary by remember { mutableStateOf<PublishResultSummary?>(null) }
+    var exportedZipCount by remember { mutableStateOf<Int?>(null) }
+    var isExportingZip by remember { mutableStateOf(false) }
+
+    BackHandler(enabled = !isPublishing, onBack = onNavigateBack)
 
     // Imbas semua bank soalan JSON secara latar belakang untuk mendapatkan soalan bergambar
     LaunchedEffect(Unit) {
@@ -203,13 +226,40 @@ fun VectorGalleryScreen(
         }
     }
 
+    val exportZipLauncher = rememberLauncherForActivityResult(
+        contract = ActivityResultContracts.CreateDocument("application/zip")
+    ) { uri ->
+        if (uri != null) {
+            val keysToExport = questionImageRepository.getDevDraftKeys()
+            if (keysToExport.isEmpty()) {
+                Toast.makeText(context, "Tiada draf gambar untuk dieksport.", Toast.LENGTH_SHORT).show()
+                return@rememberLauncherForActivityResult
+            }
+            isExportingZip = true
+            scope.launch {
+                val res = gitHubImagePublisher.exportDraftsToZip(uri, keysToExport)
+                isExportingZip = false
+                res.onSuccess { count ->
+                    exportedZipCount = count
+                }.onFailure { err ->
+                    Toast.makeText(
+                        context,
+                        err.message ?: "Gagal mengeksport ZIP.",
+                        Toast.LENGTH_LONG
+                    ).show()
+                }
+            }
+        }
+    }
+
     val totalQuestionsWithImages = remember(allGroups) {
         allGroups.sumOf { it.questions.size }
     }
 
-    val draftCount = remember(allGroups, imageRefreshTick) {
-        allGroups.count { questionImageRepository.hasDevDraft(it.imageKey) }
+    val draftKeys = remember(allGroups, imageRefreshTick) {
+        questionImageRepository.getDevDraftKeys()
     }
+    val draftCount = draftKeys.size
 
     val officialWebpCount = remember(allGroups, imageRefreshTick) {
         allGroups.count {
@@ -275,7 +325,10 @@ fun VectorGalleryScreen(
                     }
                 },
                 navigationIcon = {
-                    IconButton(onClick = onNavigateBack) {
+                    IconButton(
+                        onClick = { if (!isPublishing) onNavigateBack() },
+                        enabled = !isPublishing
+                    ) {
                         Icon(
                             imageVector = Icons.AutoMirrored.Rounded.ArrowBack,
                             contentDescription = "Kembali",
@@ -318,7 +371,7 @@ fun VectorGalleryScreen(
                 contentPadding = PaddingValues(14.dp),
                 verticalArrangement = Arrangement.spacedBy(12.dp)
             ) {
-                // 1. Kad Ringkasan Status Gambar & Draf Tempatan
+                // 1. Kad Ringkasan & Panel Hantar Kemas Kini Akhir ke Pengguna
                 item(key = "summary_card") {
                     Card(
                         modifier = Modifier.fillMaxWidth(),
@@ -359,7 +412,7 @@ fun VectorGalleryScreen(
                                         .padding(horizontal = 10.dp, vertical = 4.dp)
                                 ) {
                                     Text(
-                                        text = if (draftCount > 0) "$draftCount Draf Tempatan" else "Tiada Draf",
+                                        text = if (draftCount > 0) "$draftCount Draf Belum Dihantar" else "Tiada Draf",
                                         fontSize = 11.sp,
                                         fontWeight = FontWeight.ExtraBold,
                                         color = if (draftCount > 0) Color(0xFFE65100) else Color(0xFF2E7D32)
@@ -374,22 +427,120 @@ fun VectorGalleryScreen(
                                 color = Color(0xFF455A64)
                             )
 
-                            if (draftCount > 0) {
-                                Box(
+                            // Panel Hantar Kemas Kini (Muncul apabila ada draf tempatan atau sedang menghantar)
+                            if (draftCount > 0 || isPublishing) {
+                                Column(
                                     modifier = Modifier
                                         .fillMaxWidth()
-                                        .clip(RoundedCornerShape(12.dp))
+                                        .clip(RoundedCornerShape(14.dp))
                                         .background(Color(0xFFFFF8E1))
-                                        .border(1.dp, Color(0xFFFFCC80), RoundedCornerShape(12.dp))
-                                        .padding(10.dp)
+                                        .border(1.dp, Color(0xFFFFCC80), RoundedCornerShape(14.dp))
+                                        .padding(12.dp),
+                                    verticalArrangement = Arrangement.spacedBy(10.dp)
                                 ) {
-                                    Text(
-                                        text = "$draftCount gambar draf aktif di peranti ini dan terus terpapar dalam kuiz. Fungsi hantar terus ke GitHub (OTA) dan eksport ZIP akan tersedia pada Fasa 3.",
-                                        fontSize = 12.sp,
-                                        lineHeight = 17.sp,
-                                        color = Color(0xFFBF360C),
-                                        fontWeight = FontWeight.Medium
-                                    )
+                                    if (isPublishing) {
+                                        val progressFrac = if (publishProgress.total > 0) {
+                                            (publishProgress.current.toFloat() / publishProgress.total.toFloat()).coerceIn(0f, 1f)
+                                        } else {
+                                            0f
+                                        }
+                                        Text(
+                                            text = "Menghantar gambar ke GitHub (${publishProgress.current} / ${publishProgress.total})...",
+                                            fontSize = 12.sp,
+                                            fontWeight = FontWeight.ExtraBold,
+                                            color = Color(0xFFBF360C)
+                                        )
+                                        LinearProgressIndicator(
+                                            progress = { progressFrac },
+                                            modifier = Modifier
+                                                .fillMaxWidth()
+                                                .height(8.dp)
+                                                .clip(RoundedCornerShape(6.dp)),
+                                            color = WarmOrange,
+                                            trackColor = Color.White
+                                        )
+                                        if (publishProgress.currentKey.isNotBlank()) {
+                                            Text(
+                                                text = "Fail semasa: ${publishProgress.currentKey}.webp",
+                                                fontSize = 11.sp,
+                                                fontFamily = FontFamily.Monospace,
+                                                color = Color(0xFF5D4037)
+                                            )
+                                        }
+                                    } else {
+                                        Text(
+                                            text = "$draftCount draf gambar sedia diterbitkan ke pengguna melalui OTA tanpa perlu membina semula APK.",
+                                            fontSize = 12.sp,
+                                            lineHeight = 17.sp,
+                                            color = Color(0xFFBF360C),
+                                            fontWeight = FontWeight.Bold
+                                        )
+
+                                        Row(
+                                            modifier = Modifier.fillMaxWidth(),
+                                            horizontalArrangement = Arrangement.spacedBy(8.dp)
+                                        ) {
+                                            Button(
+                                                onClick = {
+                                                    onPlayClick()
+                                                    if (devSecurityManager.hasGitHubToken()) {
+                                                        showPublishConfirmDialog = true
+                                                    } else {
+                                                        showMissingTokenDialog = true
+                                                    }
+                                                },
+                                                enabled = !isExportingZip,
+                                                modifier = Modifier.weight(1.3f),
+                                                shape = RoundedCornerShape(12.dp),
+                                                contentPadding = PaddingValues(horizontal = 10.dp, vertical = 10.dp),
+                                                colors = ButtonDefaults.buttonColors(containerColor = DeepSkyBlue)
+                                            ) {
+                                                Icon(
+                                                    imageVector = Icons.Rounded.CloudUpload,
+                                                    contentDescription = null,
+                                                    modifier = Modifier.size(17.dp)
+                                                )
+                                                Spacer(modifier = Modifier.width(6.dp))
+                                                Text(
+                                                    text = "Hantar ke GitHub (OTA)",
+                                                    fontSize = 12.sp,
+                                                    fontWeight = FontWeight.ExtraBold,
+                                                    maxLines = 1
+                                                )
+                                            }
+
+                                            OutlinedButton(
+                                                onClick = {
+                                                    onPlayClick()
+                                                    exportZipLauncher.launch(GitHubImagePublisher.DEFAULT_EXPORT_ZIP_NAME)
+                                                },
+                                                enabled = !isExportingZip,
+                                                modifier = Modifier.weight(0.95f),
+                                                shape = RoundedCornerShape(12.dp),
+                                                contentPadding = PaddingValues(horizontal = 8.dp, vertical = 10.dp)
+                                            ) {
+                                                if (isExportingZip) {
+                                                    CircularProgressIndicator(
+                                                        modifier = Modifier.size(16.dp),
+                                                        strokeWidth = 2.dp
+                                                    )
+                                                } else {
+                                                    Icon(
+                                                        imageVector = Icons.Rounded.FolderZip,
+                                                        contentDescription = null,
+                                                        modifier = Modifier.size(17.dp)
+                                                    )
+                                                    Spacer(modifier = Modifier.width(5.dp))
+                                                    Text(
+                                                        text = "Eksport ZIP",
+                                                        fontSize = 12.sp,
+                                                        fontWeight = FontWeight.Bold,
+                                                        maxLines = 1
+                                                    )
+                                                }
+                                            }
+                                        }
+                                    }
                                 }
                             }
                         }
@@ -503,7 +654,7 @@ fun VectorGalleryScreen(
                             group = group,
                             imageRepository = questionImageRepository,
                             refreshToken = imageRefreshTick,
-                            isBusy = busyImageKey == group.imageKey,
+                            isBusy = busyImageKey == group.imageKey || isPublishing,
                             onUploadClick = {
                                 onPlayClick()
                                 pendingUploadKey = group.imageKey
@@ -538,6 +689,262 @@ fun VectorGalleryScreen(
             refreshToken = imageRefreshTick,
             onPlayClick = onPlayClick,
             onDismiss = { previewGroup = null }
+        )
+    }
+
+    // Dialog Pengesahan Hantar ke GitHub (OTA)
+    if (showPublishConfirmDialog) {
+        val keysNow = questionImageRepository.getDevDraftKeys()
+        AlertDialog(
+            onDismissRequest = { showPublishConfirmDialog = false },
+            icon = {
+                Icon(
+                    imageVector = Icons.Rounded.CloudUpload,
+                    contentDescription = null,
+                    tint = DeepSkyBlue
+                )
+            },
+            title = { Text("Hantar Kemas Kini Gambar?", fontWeight = FontWeight.ExtraBold) },
+            text = {
+                Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                    Text(
+                        text = "${keysNow.size} fail gambar WebP akan dimuat naik ke repositori MuzRC/Bank-Soalan (folder bank_soalan/gambar/). GitHub Actions akan mengemas kini manifest.json secara automatik supaya semua pengguna menerima gambar baharu melalui OTA."
+                    )
+                    Column(
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .clip(RoundedCornerShape(10.dp))
+                            .background(Color(0xFFF3F8FC))
+                            .padding(10.dp),
+                        verticalArrangement = Arrangement.spacedBy(3.dp)
+                    ) {
+                        keysNow.take(8).forEach { key ->
+                            Text(
+                                text = "• $key.webp",
+                                fontSize = 12.sp,
+                                fontFamily = FontFamily.Monospace,
+                                color = Color(0xFF263238)
+                            )
+                        }
+                        if (keysNow.size > 8) {
+                            Text(
+                                text = "... dan ${keysNow.size - 8} fail lagi",
+                                fontSize = 12.sp,
+                                fontWeight = FontWeight.Bold,
+                                color = DeepSkyBlue
+                            )
+                        }
+                    }
+                }
+            },
+            confirmButton = {
+                Button(
+                    onClick = {
+                        showPublishConfirmDialog = false
+                        val token = devSecurityManager.getGitHubToken()
+                        if (token.isNullOrBlank()) {
+                            showMissingTokenDialog = true
+                            return@Button
+                        }
+                        isPublishing = true
+                        publishProgress = PublishProgressState(current = 0, total = keysNow.size)
+                        scope.launch {
+                            val summary = gitHubImagePublisher.publishDraftImages(
+                                token = token,
+                                imageKeys = keysNow,
+                                onProgress = { st -> publishProgress = st }
+                            )
+                            isPublishing = false
+                            imageRefreshTick += 1
+                            publishResultSummary = summary
+                        }
+                    },
+                    shape = RoundedCornerShape(12.dp),
+                    colors = ButtonDefaults.buttonColors(containerColor = DeepSkyBlue)
+                ) {
+                    Text("Hantar Sekarang")
+                }
+            },
+            dismissButton = {
+                TextButton(onClick = { showPublishConfirmDialog = false }) {
+                    Text("Batal")
+                }
+            }
+        )
+    }
+
+    // Dialog Peringatan Jika PAT Belum Ditetapkan
+    if (showMissingTokenDialog) {
+        AlertDialog(
+            onDismissRequest = { showMissingTokenDialog = false },
+            icon = {
+                Icon(
+                    imageVector = Icons.Rounded.Warning,
+                    contentDescription = null,
+                    tint = WarmOrange
+                )
+            },
+            title = { Text("Token GitHub Belum Ditetapkan", fontWeight = FontWeight.ExtraBold) },
+            text = {
+                Text(
+                    text = "Untuk menghantar gambar terus ke GitHub dari dalam aplikasi, kembali ke Dev Menu di tab Tetapan dan simpan Fine-grained PAT bagi repositori MuzRC/Bank-Soalan (kebenaran Contents: Read and write).\n\nSebagai alternatif tanpa token, anda boleh menekan butang Eksport ZIP dan memuat naik secara manual melalui Termux."
+                )
+            },
+            confirmButton = {
+                Button(
+                    onClick = {
+                        showMissingTokenDialog = false
+                        exportZipLauncher.launch(GitHubImagePublisher.DEFAULT_EXPORT_ZIP_NAME)
+                    },
+                    shape = RoundedCornerShape(12.dp),
+                    colors = ButtonDefaults.buttonColors(containerColor = WarmOrange)
+                ) {
+                    Text("Eksport ZIP Sahaja")
+                }
+            },
+            dismissButton = {
+                TextButton(onClick = { showMissingTokenDialog = false }) {
+                    Text("Tutup")
+                }
+            }
+        )
+    }
+
+    // Dialog Keputusan Hantar ke GitHub
+    publishResultSummary?.let { summary ->
+        AlertDialog(
+            onDismissRequest = { publishResultSummary = null },
+            icon = {
+                Icon(
+                    imageVector = if (summary.isAllSuccess) Icons.Rounded.CheckCircle else Icons.Rounded.Warning,
+                    contentDescription = null,
+                    tint = if (summary.isAllSuccess) MintGreen else WarmOrange
+                )
+            },
+            title = {
+                Text(
+                    text = if (summary.isAllSuccess) "Kemas Kini Berjaya Dihantar!" else "Keputusan Penghantaran",
+                    fontWeight = FontWeight.ExtraBold
+                )
+            },
+            text = {
+                Column(
+                    modifier = Modifier.verticalScroll(rememberScrollState()),
+                    verticalArrangement = Arrangement.spacedBy(8.dp)
+                ) {
+                    if (summary.succeededKeys.isNotEmpty()) {
+                        Text(
+                            text = "${summary.succeededKeys.size} daripada ${summary.totalAttempted} gambar WebP berjaya dimuat naik ke GitHub dan dipindahkan ke storan OTA rasmi.",
+                            fontWeight = FontWeight.Bold,
+                            color = Color(0xFF2E7D32)
+                        )
+                        Text(
+                            text = "Tunggu kira-kira 30 saat untuk GitHub Actions mengemas kini manifest.json. Selepas itu, pengguna hanya perlu menekan butang Semak Kemas Kini Manual di tab Tetapan untuk menerima gambar baharu tanpa memasang APK baharu.",
+                            fontSize = 12.sp,
+                            lineHeight = 18.sp
+                        )
+                    }
+                    if (summary.failedDetails.isNotEmpty()) {
+                        Column(
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .clip(RoundedCornerShape(10.dp))
+                                .background(Color(0xFFFFEBEE))
+                                .padding(10.dp),
+                            verticalArrangement = Arrangement.spacedBy(4.dp)
+                        ) {
+                            Text(
+                                text = "Ralat (${summary.failedDetails.size}):",
+                                fontSize = 12.sp,
+                                fontWeight = FontWeight.ExtraBold,
+                                color = Color(0xFFC62828)
+                            )
+                            summary.failedDetails.forEach { err ->
+                                Text(
+                                    text = "• $err",
+                                    fontSize = 11.sp,
+                                    color = Color(0xFFB71C1C)
+                                )
+                            }
+                        }
+                    }
+                }
+            },
+            confirmButton = {
+                Button(
+                    onClick = { publishResultSummary = null },
+                    shape = RoundedCornerShape(12.dp),
+                    colors = ButtonDefaults.buttonColors(containerColor = DeepSkyBlue)
+                ) {
+                    Text("Faham")
+                }
+            }
+        )
+    }
+
+    // Dialog Kejayaan Eksport ZIP + Arahan Termux Sedia Disalin
+    exportedZipCount?.let { count ->
+        AlertDialog(
+            onDismissRequest = { exportedZipCount = null },
+            icon = {
+                Icon(
+                    imageVector = Icons.Rounded.FolderZip,
+                    contentDescription = null,
+                    tint = MintGreen
+                )
+            },
+            title = { Text("ZIP Berjaya Dieksport", fontWeight = FontWeight.ExtraBold) },
+            text = {
+                Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                    Text(
+                        text = "$count fail gambar WebP telah dibungkus dengan struktur folder bank_soalan/gambar/. Jalankan arahan berikut di Termux untuk menerbitkannya ke GitHub:"
+                    )
+                    Box(
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .clip(RoundedCornerShape(10.dp))
+                            .background(Color(0xFF1E293B))
+                            .padding(10.dp)
+                    ) {
+                        Text(
+                            text = GitHubImagePublisher.TERMUX_MANUAL_PUSH_CMD,
+                            fontSize = 11.sp,
+                            fontFamily = FontFamily.Monospace,
+                            color = Color(0xFFE2E8F0)
+                        )
+                    }
+                }
+            },
+            confirmButton = {
+                Button(
+                    onClick = {
+                        val clipboard = context.getSystemService(Context.CLIPBOARD_SERVICE) as ClipboardManager
+                        clipboard.setPrimaryClip(
+                            ClipData.newPlainText(
+                                "Arahan Termux Gambar",
+                                GitHubImagePublisher.TERMUX_MANUAL_PUSH_CMD
+                            )
+                        )
+                        Toast.makeText(context, "Arahan Termux disalin ke papan keratan.", Toast.LENGTH_SHORT).show()
+                        exportedZipCount = null
+                    },
+                    shape = RoundedCornerShape(12.dp),
+                    colors = ButtonDefaults.buttonColors(containerColor = DeepSkyBlue)
+                ) {
+                    Icon(
+                        imageVector = Icons.Rounded.ContentCopy,
+                        contentDescription = null,
+                        modifier = Modifier.size(16.dp)
+                    )
+                    Spacer(modifier = Modifier.width(6.dp))
+                    Text("Salin Arahan")
+                }
+            },
+            dismissButton = {
+                TextButton(onClick = { exportedZipCount = null }) {
+                    Text("Tutup")
+                }
+            }
         )
     }
 

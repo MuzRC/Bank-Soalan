@@ -11,6 +11,7 @@ import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
@@ -30,8 +31,10 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.rounded.CheckCircle
 import androidx.compose.material.icons.rounded.CloudDownload
 import androidx.compose.material.icons.rounded.Code
+import androidx.compose.material.icons.rounded.Delete
 import androidx.compose.material.icons.rounded.Download
 import androidx.compose.material.icons.rounded.History
+import androidx.compose.material.icons.rounded.Key
 import androidx.compose.material.icons.rounded.Lock
 import androidx.compose.material.icons.rounded.OpenInNew
 import androidx.compose.material.icons.rounded.PhotoLibrary
@@ -39,6 +42,7 @@ import androidx.compose.material.icons.rounded.Refresh
 import androidx.compose.material.icons.rounded.RestartAlt
 import androidx.compose.material.icons.rounded.Settings
 import androidx.compose.material.icons.rounded.Upload
+import androidx.compose.material.icons.rounded.VerifiedUser
 import androidx.compose.material.icons.rounded.VolumeUp
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Button
@@ -69,6 +73,7 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.text.input.PasswordVisualTransformation
@@ -80,6 +85,7 @@ import com.muz.banksoalan.data.ApkDownloadProgress
 import com.muz.banksoalan.data.ApkDownloadStatus
 import com.muz.banksoalan.data.ApkUpdateInfo
 import com.muz.banksoalan.data.DevSecurityManager
+import com.muz.banksoalan.data.GitHubImagePublisher
 import com.muz.banksoalan.data.LastUpdateRecord
 import com.muz.banksoalan.data.QuestionImageRepository
 import com.muz.banksoalan.data.QuestionRepository
@@ -103,6 +109,7 @@ fun SettingsScreen(
     questionRepository: QuestionRepository,
     questionImageRepository: QuestionImageRepository,
     devSecurityManager: DevSecurityManager,
+    gitHubImagePublisher: GitHubImagePublisher,
     apkDownloadProgress: ApkDownloadProgress,
     onStartApkDownload: (ApkUpdateInfo) -> Unit,
     onInstallApk: (File) -> Unit,
@@ -646,6 +653,7 @@ fun SettingsScreen(
             questionRepository = questionRepository,
             questionImageRepository = questionImageRepository,
             devSecurityManager = devSecurityManager,
+            gitHubImagePublisher = gitHubImagePublisher,
             onDismiss = { showDevMenuDialog = false },
             onOpenVectorGallery = {
                 showDevMenuDialog = false
@@ -884,10 +892,12 @@ private fun DevMenuDialog(
     questionRepository: QuestionRepository,
     questionImageRepository: QuestionImageRepository,
     devSecurityManager: DevSecurityManager,
+    gitHubImagePublisher: GitHubImagePublisher,
     onDismiss: () -> Unit,
     onOpenVectorGallery: () -> Unit
 ) {
     val context = LocalContext.current
+    val scope = rememberCoroutineScope()
     val allSubs: List<SubCategory> = remember {
         CategoryCatalog.mainCategories.flatMap { it.subCategories }
     }
@@ -895,6 +905,18 @@ private fun DevMenuDialog(
     var refreshTick by remember { mutableIntStateOf(0) }
     var statusMessage by remember { mutableStateOf<String?>(null) }
     var newPinInput by remember { mutableStateOf("") }
+
+    // Keadaan Token GitHub (PAT)
+    var tokenInput by remember { mutableStateOf("") }
+    var tokenRefreshTick by remember { mutableIntStateOf(0) }
+    var isTestingToken by remember { mutableStateOf(false) }
+    var tokenStatusMsg by remember { mutableStateOf<String?>(null) }
+    var tokenStatusIsError by remember { mutableStateOf(false) }
+
+    val maskedToken = remember(tokenRefreshTick) {
+        devSecurityManager.getMaskedGitHubToken()
+    }
+    val hasSavedToken = maskedToken != null
 
     val currentBank = remember(selectedSub.jsonRelativePath, refreshTick) {
         questionRepository.loadQuestionBank(selectedSub.jsonRelativePath)
@@ -1072,6 +1094,7 @@ private fun DevMenuDialog(
 
                 HorizontalDivider()
 
+                // Bahagian Pengurusan Gambar Soalan
                 Text(
                     text = "Pengurusan Gambar Soalan",
                     fontWeight = FontWeight.Bold,
@@ -1092,6 +1115,171 @@ private fun DevMenuDialog(
                             "Pengurus Gambar Soalan"
                         },
                         fontWeight = FontWeight.ExtraBold
+                    )
+                }
+
+                HorizontalDivider()
+
+                // Bahagian Token GitHub (PAT) Tersulit untuk Push OTA Gambar
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    horizontalArrangement = Arrangement.SpaceBetween,
+                    verticalAlignment = Alignment.CenterVertically
+                ) {
+                    Row(verticalAlignment = Alignment.CenterVertically) {
+                        Icon(
+                            imageVector = Icons.Rounded.Key,
+                            contentDescription = null,
+                            tint = DeepSkyBlue,
+                            modifier = Modifier.size(16.dp)
+                        )
+                        Spacer(modifier = Modifier.width(6.dp))
+                        Text(
+                            text = "Token GitHub (PAT)",
+                            fontWeight = FontWeight.Bold,
+                            fontSize = 13.sp
+                        )
+                    }
+                    Box(
+                        modifier = Modifier
+                            .clip(RoundedCornerShape(8.dp))
+                            .background(if (hasSavedToken) Color(0xFFE8F5E9) else Color(0xFFECEFF1))
+                            .padding(horizontal = 8.dp, vertical = 3.dp)
+                    ) {
+                        Text(
+                            text = if (hasSavedToken) "Tersulit AES-GCM" else "Belum Ditetapkan",
+                            fontSize = 10.sp,
+                            fontWeight = FontWeight.ExtraBold,
+                            color = if (hasSavedToken) Color(0xFF2E7D32) else Color(0xFF607D8B)
+                        )
+                    }
+                }
+
+                Text(
+                    text = "Gunakan Fine-grained PAT khas untuk repositori MuzRC/Bank-Soalan dengan kebenaran Contents (Read and write). Token disimpan secara tersulit pada peranti ini sahaja.",
+                    fontSize = 11.sp,
+                    lineHeight = 16.sp,
+                    color = Color(0xFF546E7A)
+                )
+
+                if (maskedToken != null) {
+                    Text(
+                        text = "Token aktif: $maskedToken",
+                        fontSize = 11.sp,
+                        fontFamily = FontFamily.Monospace,
+                        fontWeight = FontWeight.Bold,
+                        color = Color(0xFF2E7D32)
+                    )
+                }
+
+                OutlinedTextField(
+                    value = tokenInput,
+                    onValueChange = {
+                        tokenInput = it
+                        tokenStatusMsg = null
+                    },
+                    label = { Text("Tampal Token (github_pat_...)") },
+                    singleLine = true,
+                    visualTransformation = PasswordVisualTransformation(),
+                    modifier = Modifier.fillMaxWidth()
+                )
+
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    horizontalArrangement = Arrangement.spacedBy(8.dp)
+                ) {
+                    Button(
+                        onClick = {
+                            val ok = devSecurityManager.saveGitHubToken(tokenInput)
+                            if (ok) {
+                                tokenInput = ""
+                                tokenRefreshTick += 1
+                                tokenStatusIsError = false
+                                tokenStatusMsg = "Token GitHub berjaya disulitkan dan disimpan."
+                            } else {
+                                tokenStatusIsError = true
+                                tokenStatusMsg = "Token terlalu pendek atau tidak sah."
+                            }
+                        },
+                        enabled = tokenInput.trim().length >= 16 && !isTestingToken,
+                        modifier = Modifier.weight(1f),
+                        shape = RoundedCornerShape(12.dp),
+                        contentPadding = PaddingValues(horizontal = 8.dp, vertical = 8.dp),
+                        colors = ButtonDefaults.buttonColors(containerColor = MintGreen)
+                    ) {
+                        Text("Simpan", fontSize = 12.sp, fontWeight = FontWeight.Bold)
+                    }
+
+                    OutlinedButton(
+                        onClick = {
+                            val candidate = tokenInput.trim().ifEmpty {
+                                devSecurityManager.getGitHubToken().orEmpty()
+                            }
+                            if (candidate.isEmpty()) {
+                                tokenStatusIsError = true
+                                tokenStatusMsg = "Tiada token untuk diuji."
+                                return@OutlinedButton
+                            }
+                            isTestingToken = true
+                            tokenStatusIsError = false
+                            tokenStatusMsg = "Menguji sambungan GitHub..."
+                            scope.launch {
+                                val res = gitHubImagePublisher.testConnection(candidate)
+                                isTestingToken = false
+                                res.onSuccess { msg ->
+                                    tokenStatusIsError = false
+                                    tokenStatusMsg = msg
+                                }.onFailure { err ->
+                                    tokenStatusIsError = true
+                                    tokenStatusMsg = err.message ?: "Gagal mengesahkan token."
+                                }
+                            }
+                        },
+                        enabled = !isTestingToken && (hasSavedToken || tokenInput.trim().isNotEmpty()),
+                        modifier = Modifier.weight(1f),
+                        shape = RoundedCornerShape(12.dp),
+                        contentPadding = PaddingValues(horizontal = 8.dp, vertical = 8.dp)
+                    ) {
+                        if (isTestingToken) {
+                            CircularProgressIndicator(modifier = Modifier.size(14.dp), strokeWidth = 2.dp)
+                        } else {
+                            Icon(
+                                imageVector = Icons.Rounded.VerifiedUser,
+                                contentDescription = null,
+                                modifier = Modifier.size(15.dp)
+                            )
+                            Spacer(modifier = Modifier.width(4.dp))
+                            Text("Uji", fontSize = 12.sp, fontWeight = FontWeight.Bold)
+                        }
+                    }
+
+                    OutlinedButton(
+                        onClick = {
+                            devSecurityManager.clearGitHubToken()
+                            tokenInput = ""
+                            tokenRefreshTick += 1
+                            tokenStatusIsError = false
+                            tokenStatusMsg = "Token GitHub telah dipadam daripada peranti."
+                        },
+                        enabled = hasSavedToken && !isTestingToken,
+                        shape = RoundedCornerShape(12.dp),
+                        contentPadding = PaddingValues(horizontal = 10.dp, vertical = 8.dp)
+                    ) {
+                        Icon(
+                            imageVector = Icons.Rounded.Delete,
+                            contentDescription = "Padam Token",
+                            tint = if (hasSavedToken) Color(0xFFD32F2F) else Color(0xFFB0BEC5),
+                            modifier = Modifier.size(16.dp)
+                        )
+                    }
+                }
+
+                if (!tokenStatusMsg.isNullOrBlank()) {
+                    Text(
+                        text = tokenStatusMsg!!,
+                        fontSize = 12.sp,
+                        fontWeight = FontWeight.Bold,
+                        color = if (tokenStatusIsError) Color(0xFFC62828) else Color(0xFF2E7D32)
                     )
                 }
 

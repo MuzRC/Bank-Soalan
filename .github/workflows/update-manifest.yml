@@ -11,6 +11,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: update-manifest-sync
+  cancel-in-progress: false
+
 jobs:
   sync-manifest:
     name: Kira Versi Bank Soalan, Gambar OTA & Kemaskini PANDUAN_AI.md
@@ -143,6 +147,7 @@ jobs:
           git add manifest.json PANDUAN_AI.md
           if ! git diff --staged --quiet; then
             git commit -m "chore: auto-kemaskini manifest.json dan PANDUAN_AI.md [skip ci]"
+            git pull --rebase origin main || true
             git push origin HEAD:main
           else
             echo "Tiada perubahan pada manifest.json atau PANDUAN_AI.md."
