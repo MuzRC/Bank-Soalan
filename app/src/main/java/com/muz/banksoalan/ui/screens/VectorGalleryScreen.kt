@@ -1574,3 +1574,5 @@ private fun inferMainCategoryFromKey(
         else -> null
     }
 }
+
+// Fix applied for paste dialog XML
