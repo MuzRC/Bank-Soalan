@@ -2,10 +2,10 @@
   "updatedAt": "2026-12-07",
   "files": {
     "agama/adab.json": {
-      "version": 2,
-      "count": 30,
-      "lastId": "ADB-030",
-      "sha256": "d0267f122471932fda0ac33c65595a6d8c6f6684c68d9d30389a50a8e0a2d93e"
+      "version": 3,
+      "count": 150,
+      "lastId": "ADB-150",
+      "sha256": "ae7fe4d8217a1fb83f24db86ec14bc711c21335b6060657fcf666326df908495"
     },
     "agama/akidah.json": {
       "version": 3,
@@ -635,6 +635,78 @@
     }
   },
   "vectors": {
+    "adab_baca_quran": {
+      "file": "vektor/adab_baca_quran.xml",
+      "version": 1,
+      "size": 3437,
+      "sha256": "3bb73520b0f54978ce43806a782eb87a144ede73ead4817fc8970ffeeb926d86"
+    },
+    "adab_beri_salam": {
+      "file": "vektor/adab_beri_salam.xml",
+      "version": 1,
+      "size": 4171,
+      "sha256": "18de76965197c0df0c5307b13f33583a5d25f6f413dbbdc6a218e4e1e9189893"
+    },
+    "adab_berpakaian": {
+      "file": "vektor/adab_berpakaian.xml",
+      "version": 1,
+      "size": 3372,
+      "sha256": "3bbd3983ded980de3f7cad45af6037c60be0c29fbc39c874929350825a25a608"
+    },
+    "adab_digital_siber": {
+      "file": "vektor/adab_digital_siber.xml",
+      "version": 1,
+      "size": 3988,
+      "sha256": "3461f04101b49165789ff248cdb305020b680a6f96a6754fef00031fc02e4e4a"
+    },
+    "adab_jaga_alam": {
+      "file": "vektor/adab_jaga_alam.xml",
+      "version": 1,
+      "size": 4003,
+      "sha256": "2228ceeb5bd5abf4210b177352514c7a276116ce9894d0cd1f2cc9b9acae616d"
+    },
+    "adab_keluar_tandas": {
+      "file": "vektor/adab_keluar_tandas.xml",
+      "version": 1,
+      "size": 5996,
+      "sha256": "ef8a73f95f609e8eb0da4c0046d3ea9ad7b30cf6efd02c3676f13ccdff428ed9"
+    },
+    "adab_larang_tiup": {
+      "file": "vektor/adab_larang_tiup.xml",
+      "version": 1,
+      "size": 3495,
+      "sha256": "e3d7df073e123cc25e90a95b12a278bd6ed7731ada358cd6f5799b2055cea923"
+    },
+    "adab_makan_berjemaah": {
+      "file": "vektor/adab_makan_berjemaah.xml",
+      "version": 1,
+      "size": 5451,
+      "sha256": "4338b59e34b2bc7c127bf904ce0d7287712f25cc9eaa21f7db8bbf437d0db326"
+    },
+    "adab_masuk_masjid": {
+      "file": "vektor/adab_masuk_masjid.xml",
+      "version": 1,
+      "size": 7063,
+      "sha256": "b71dbece983561c75e486e3f584ae4f75f9b7b70bb66a3bf0a901807509d8af8"
+    },
+    "adab_menuntut_ilmu": {
+      "file": "vektor/adab_menuntut_ilmu.xml",
+      "version": 1,
+      "size": 5113,
+      "sha256": "0ebece0651c4c0da56c101692162705b9fe7fe54c6740158b33f32d12aa2a888"
+    },
+    "adab_tidur_kanan": {
+      "file": "vektor/adab_tidur_kanan.xml",
+      "version": 1,
+      "size": 5140,
+      "sha256": "546d358abeaa6084eb11970ac16c8c2c93b609d3d8d27553690030ce01b9ef6e"
+    },
+    "adab_zakat_sedekah": {
+      "file": "vektor/adab_zakat_sedekah.xml",
+      "version": 1,
+      "size": 3468,
+      "sha256": "62ad11393d65e9ca04982e5295fa05a48c256666468feaa3e5cfa896c7533891"
+    },
     "sains_kertas_litmus": {
       "file": "vektor/sains_kertas_litmus.xml",
       "version": 1,
