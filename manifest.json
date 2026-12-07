@@ -327,6 +327,18 @@
       "size": 25500,
       "sha256": "ee857a24efc82b5ac987be3e38c15ce565470cced5e9f54ee3d106b7861539e3"
     },
+    "sej_a_famosa": {
+      "file": "gambar/sej_a_famosa.webp",
+      "version": 1,
+      "size": 78840,
+      "sha256": "c0a69db577ace9d5c3496f2eb8d4ff82c6b269b00f2a6ebd1df6b81b82b819d9"
+    },
+    "sej_alat_batu": {
+      "file": "gambar/sej_alat_batu.webp",
+      "version": 1,
+      "size": 18134,
+      "sha256": "db83b74ae7b28b9ad7fac255b422c25ff64b232add4e380ef010c46e7ecc103a"
+    },
     "sej_keris": {
       "file": "gambar/sej_keris.webp",
       "version": 1,
